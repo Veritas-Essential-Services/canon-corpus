@@ -453,5 +453,27 @@
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
   }
+ },
+ "_bloom": {
+  "whazlitt-table-talk": {
+   "bloom_n": [
+    425
+   ],
+   "bloom_title": "Essays and Criticism",
+   "year": "unread",
+   "evidence": "PG catalogue.",
+   "case": "Bloom lists Hazlitt's essays and criticism generically; no Hazlitt shelf exists (only his translations of Luther's Table-Talk and Montaigne). The Waller-Glover Collected Works (12 vols) on PG is the complete edition; Table Talk and The Spirit of the Age are the core if one volume is wanted.",
+   "note": "Pick one: the full 12-volume set, or Table Talk + Spirit of the Age + Characters of Shakespeare's Plays (PG 5085) + Lectures on the English Poets (PG 16209)."
+  },
+  "whazlitt-spirit-of-the-age": {
+   "bloom_n": [
+    425
+   ],
+   "bloom_title": "Essays and Criticism",
+   "year": "unread",
+   "evidence": "PG catalogue.",
+   "case": "Bloom lists Hazlitt's essays and criticism generically; no Hazlitt shelf exists (only his translations of Luther's Table-Talk and Montaigne). The Waller-Glover Collected Works (12 vols) on PG is the complete edition; Table Talk and The Spirit of the Age are the core if one volume is wanted.",
+   "note": "Pick one: the full 12-volume set, or Table Talk + Spirit of the Age + Characters of Shakespeare's Plays (PG 5085) + Lectures on the English Poets (PG 16209)."
+  }
  }
 }

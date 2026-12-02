@@ -183,6 +183,10 @@
    67926,
    "The Prose Works of Percy Bysshe Shelley, vol. 2 (ed. R. H. Shepherd, 1888): The Banquet, Ion, Menexenus, with Shelley's essay On the Symposium",
    "tr. Percy Bysshe Shelley"
+  ],
+  "plato-jowett-1892-v2-pg": [
+   76464,
+   "The Dialogues of Plato, 3rd ed. (1892), vol. 2 of 5, tr. Jowett"
   ]
  },
  "internet_archive": {
@@ -336,6 +340,10 @@
    "bub_gb_CZqC4O8wSdoC",
    "The Sophistes of Plato: a dialogue on true and false teaching, translated with explanatory notes and an introduction on ancient and modern sophistry (London: Williams and Norgate, 1868)",
    "tr. R. W. Mackay"
+  ],
+  "plato-archer-hind-timaeus-1888": [
+   "timaeusofplato00platiala",
+   "The Timaeus of Plato, edited with introduction, notes and translation by R. D. Archer-Hind (London: Macmillan, 1888); Greek text facing, kept per Adam's 2026-10-23 ruling"
   ]
  },
  "_excluded": {
@@ -346,7 +354,7 @@
   "pg29441": "Project Gutenberg Works of Plato: An Index (an index page, not a text)",
   "pg13726": "Apology, Crito and Phaedo of Socrates: Henry Cary translation, not Jowett",
   "Seventh Letter and the Epistles": "Jowett did not translate the Epistles in the Dialogues; not on this shelf",
-  "tlg0059.tlg030.perseus-eng2 (Shorey, Republic)": "Paul Shorey's Loeb Republic: vol. 1 1930, vol. 2 1935; the one Perseus file holds both books and its sourceDesc dates it 1935-37 printings, so it is after the 1930 line as a whole. Not taken; Jowett's, Taylor's and Davis's (Bohn) Republics are held"
+  "tlg0059.tlg030.perseus-eng2 (Shorey, Republic)": "Paul Shorey's Loeb Republic: vol. 1 1930, vol. 2 1935; the one Perseus file holds both books and its sourceDesc dates it 1935-37 printings, so it is after the 1930 line as a whole. Not taken; Jowett's, Taylor's and Davis's (Bohn) Republics are held -- 2026-11-03: vol. II (1935) is unrenewed but held in _pending on a URAA question (US publication date not shown). Vol. I (1930) is PD by date, but the only file found holds both volumes."
  },
  "_cross_ref": {
   "plato-republic": "already held on pipeline/adler_shelf.json as plato-republic (PG 1497, the same Jowett text); not refetched, never a second uid",
@@ -448,12 +456,14 @@
   "plato-wright-phaedrus-lysis-protagoras-1888": "J. Wright",
   "plato-dyde-theaetetus-1899": "S. W. Dyde",
   "plato-paley-philebus-1879": "Paley",
-  "plato-mackay-sophistes-1868": "r. w. mackay"
+  "plato-mackay-sophistes-1868": "r. w. mackay",
+  "plato-jowett-1892-v2-pg": "Jowett",
+  "plato-archer-hind-timaeus-1888": "Archer-Hind"
  },
  "_checks": {
   "plato-charmides": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -465,7 +475,7 @@
   },
   "plato-lysis": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -477,7 +487,7 @@
   },
   "plato-laches": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -489,7 +499,7 @@
   },
   "plato-protagoras": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -501,7 +511,7 @@
   },
   "plato-euthydemus": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -513,7 +523,7 @@
   },
   "plato-cratylus": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -525,7 +535,7 @@
   },
   "plato-phaedrus": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -537,7 +547,7 @@
   },
   "plato-ion": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -549,7 +559,7 @@
   },
   "plato-symposium": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -561,7 +571,7 @@
   },
   "plato-meno": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -573,7 +583,7 @@
   },
   "plato-euthyphro": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -585,7 +595,7 @@
   },
   "plato-crito": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -597,7 +607,7 @@
   },
   "plato-phaedo": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -609,7 +619,7 @@
   },
   "plato-gorgias": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -621,7 +631,7 @@
   },
   "plato-lesser-hippias": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -633,7 +643,7 @@
   },
   "plato-alcibiades-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -644,7 +654,7 @@
   },
   "plato-menexenus": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -656,7 +666,7 @@
   },
   "plato-alcibiades-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "identity": "ok",
@@ -665,7 +675,7 @@
   },
   "plato-eryxias": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "identity": "ok",
@@ -674,7 +684,7 @@
   },
   "plato-timaeus": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -686,7 +696,7 @@
   },
   "plato-critias": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -698,7 +708,7 @@
   },
   "plato-parmenides": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -710,7 +720,7 @@
   },
   "plato-theaetetus": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -722,7 +732,7 @@
   },
   "plato-sophist": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -734,7 +744,7 @@
   },
   "plato-statesman": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -746,7 +756,7 @@
   },
   "plato-philebus": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -758,7 +768,7 @@
   },
   "plato-laws": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Benjamin Jowett",
@@ -770,7 +780,7 @@
   },
   "plato-bohn-cary-v1-pg": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Henry Cary",
@@ -782,7 +792,7 @@
   },
   "plato-bohn-davis-v2-pg": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Henry Davis",
@@ -794,7 +804,7 @@
   },
   "plato-shelley-prose-works-v2": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Percy Bysshe Shelley",
@@ -803,9 +813,21 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "plato-jowett-1892-v2-pg": {
+   "kind": "gutenberg",
+   "checked": "2026-11-03",
+   "name_check": "surname",
+   "author_seen": "plato",
+   "translator_claimed": "Jowett",
+   "translator_in_text": true,
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": "Benjamin Jowett",
+   "translator_match": true
+  },
   "plato-jowett-1892-v1": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "B. Jowett",
@@ -818,7 +840,7 @@
   },
   "plato-jowett-1892-v2": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "B. Jowett",
@@ -831,7 +853,7 @@
   },
   "plato-jowett-1892-v3": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "B. Jowett",
@@ -844,7 +866,7 @@
   },
   "plato-jowett-1892-v4": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "B. Jowett",
@@ -857,7 +879,7 @@
   },
   "plato-jowett-1892-v5": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "B. Jowett",
@@ -870,7 +892,7 @@
   },
   "plato-bohn-v1": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Henry Cary",
@@ -883,7 +905,7 @@
   },
   "plato-bohn-v2": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Henry Davis",
@@ -896,7 +918,7 @@
   },
   "plato-bohn-v3": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "George Burges",
@@ -909,7 +931,7 @@
   },
   "plato-bohn-v4": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "George Burges",
@@ -922,7 +944,7 @@
   },
   "plato-bohn-v5": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "George Burges",
@@ -935,7 +957,7 @@
   },
   "plato-bohn-v6": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "George Burges",
@@ -948,7 +970,7 @@
   },
   "plato-taylor-1804-v1": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Thomas Taylor",
@@ -961,7 +983,7 @@
   },
   "plato-taylor-1804-v2": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Thomas Taylor",
@@ -974,7 +996,7 @@
   },
   "plato-taylor-1804-v3": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Thomas Taylor",
@@ -987,7 +1009,7 @@
   },
   "plato-taylor-1804-v4": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Thomas Taylor",
@@ -1000,7 +1022,7 @@
   },
   "plato-taylor-1804-v5": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Thomas Taylor",
@@ -1013,7 +1035,7 @@
   },
   "plato-davies-vaughan-republic-1892": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "John Llewelyn Davies",
@@ -1026,7 +1048,7 @@
   },
   "plato-whewell-v1-1860": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "William Whewell",
@@ -1039,7 +1061,7 @@
   },
   "plato-whewell-v2-1860": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "William Whewell",
@@ -1052,7 +1074,7 @@
   },
   "plato-whewell-v3-1861": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "William Whewell",
@@ -1065,7 +1087,7 @@
   },
   "plato-spens-republic-everyman": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Harry Spens",
@@ -1078,7 +1100,7 @@
   },
   "plato-church-trial-death-1903": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "F. J. Church",
@@ -1091,7 +1113,7 @@
   },
   "plato-lindsay-republic-1923": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Lindsay",
@@ -1104,7 +1126,7 @@
   },
   "plato-cope-gorgias-1864": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "E. M. Cope",
@@ -1117,7 +1139,7 @@
   },
   "plato-cope-phaedo-1875": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "e. m. cope",
@@ -1130,7 +1152,7 @@
   },
   "plato-wright-phaedrus-lysis-protagoras-1888": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "J. Wright",
@@ -1143,7 +1165,7 @@
   },
   "plato-dyde-theaetetus-1899": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "S. W. Dyde",
@@ -1156,7 +1178,7 @@
   },
   "plato-mason-talks-1891": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "identity": "ok",
@@ -1167,7 +1189,7 @@
   },
   "plato-paley-philebus-1879": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "Paley",
@@ -1180,7 +1202,7 @@
   },
   "plato-mackay-sophistes-1868": {
    "kind": "ia",
-   "checked": "2026-10-03",
+   "checked": "2026-11-03",
    "name_check": "surname",
    "author_seen": "plato",
    "translator_claimed": "r. w. mackay",
@@ -1189,6 +1211,19 @@
    "ia_rights": "ok: published 1868",
    "ia_date": "1868",
    "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "plato-archer-hind-timaeus-1888": {
+   "kind": "ia",
+   "checked": "2026-11-03",
+   "name_check": "surname",
+   "author_seen": "plato",
+   "translator_claimed": "Archer-Hind",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "ok: published 1888",
+   "ia_date": "1888",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
   }
  },
@@ -2117,5 +2152,32 @@
   "attribution": "Perseus Digital Library, Tufts University",
   "share_alike": true,
   "redistribute_whole": false
+ },
+ "_rights_checked": {},
+ "_nonrenewal": {
+  "plato-shorey-republic-v2": {
+   "book": "Shorey, Plato: The Republic, vol. II (Loeb, 1935)",
+   "checked": "2026-11-03: renewal_check.py (NYPL cce-renewals, all renewals 1950-1991) run as '<surname> <title>', --title-only and --surname: no renewal of this book; every candidate read, none is it. Adam's ruling 2026-11-03: 'I want everything that was not renewed' (docs/NONRENEWAL-SWEEP.md).",
+   "renewal_found": null,
+   "uraa": "American translator; simultaneous US (Cambridge, Mass.) and London imprint",
+   "title_page": "read 2026-11-03 (1942 printing)"
+  }
+ },
+ "_pending": {
+  "plato-shorey-republic-v2": {
+   "row": [
+    "republicshorey02platuoft",
+    "Plato, The Republic, with an English translation by Paul Shorey, vol. II: Books VI-X (Loeb; first published 1935; this scan the 1942 printing, title page MCMXLII); Greek facing"
+   ],
+   "why": "URAA hold, 2026-11-03 (coordinator's check). No renewal 1950-1991, but the book is 'Printed in Great Britain' by Heinemann with a US co-publisher, and no US registration was found: the Catalog of Copyright Entries, Books, read for the year of publication (IA catalogofcopyri321libr (1935), OCR searched for the title, the plays/books, 'Nixon'/'Shorey', 'Loeb', 'Classical Library') shows no entry for it, nor for any Loeb volume. So nothing shows the US issue came out first or within 30 days of London, and a work first published in the UK can have been restored by the URAA (1996) whatever its renewal says. The translator was American (URAA needs an author or rightholder from an eligible country; who held the Loeb copyright then is not known here). Held until the US publication date is shown; the scan and its title-page reading are kept below.",
+   "rights_note": "1935 book, US PD by non-renewal (see _nonrenewal). The scan is the 1942 printing (title page read: 'Cambridge, Massachusetts, Harvard University Press; London, William Heinemann, MCMXLII'), a reprint with the 1935 Prefatory Note on Shorey's death; no revision notice. Shorey was American (University of Chicago) and the Loeb imprint is Cambridge, Mass. and London together, so no URAA restoration.",
+   "nonrenewal": {
+    "book": "Shorey, Plato: The Republic, vol. II (Loeb, 1935)",
+    "checked": "2026-11-03: renewal_check.py (NYPL cce-renewals, all renewals 1950-1991) run as '<surname> <title>', --title-only and --surname: no renewal of this book; every candidate read, none is it. Adam's ruling 2026-11-03: 'I want everything that was not renewed' (docs/NONRENEWAL-SWEEP.md).",
+    "renewal_found": null,
+    "uraa": "American translator; simultaneous US (Cambridge, Mass.) and London imprint",
+    "title_page": "read 2026-11-03 (1942 printing)"
+   }
+  }
  }
 }

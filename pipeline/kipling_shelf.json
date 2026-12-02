@@ -886,5 +886,24 @@
   "selections": "Later selections of work already here (PG 16578 The Kipling Reader, 30568 Stories and Poems Every Child Should Know, 28537 Soldier Stories, 8147 The Man Who Would Be King alone, 12715 Danny Deever, 12716 Dedication, 23967 If, 37091 A Song of the English).",
   "translations": "Finnish, French, Spanish and Esperanto translations in the mirror: not his words."
  },
- "_edition_check": "Each book was checked against an Internet Archive scan of a printing (2026-11-03): `share` is the part of the Gutenberg text's four-word runs found in the scan's raw OCR. OCR errors break runs, so about 0.85 or more means the same text, complete. This confirms the edition and that nothing is missing; it is not a word-by-word proofread (the Gutenberg texts are Distributed Proofreaders' and volunteers' own proofread transcriptions)."
+ "_edition_check": "Each book was checked against an Internet Archive scan of a printing (2026-11-03): `share` is the part of the Gutenberg text's four-word runs found in the scan's raw OCR. OCR errors break runs, so about 0.85 or more means the same text, complete. This confirms the edition and that nothing is missing; it is not a word-by-word proofread (the Gutenberg texts are Distributed Proofreaders' and volunteers' own proofread transcriptions).",
+ "internet_archive": {
+  "kipling-verse": [
+   "rudyardkiplingsv0000rudy_h1r8",
+   "Rudyard Kipling's Verse: Inclusive Edition, 1885-1926"
+  ]
+ },
+ "_checks": {
+  "kipling-verse": {
+   "kind": "ia",
+   "checked": "2026-11-03",
+   "name_check": "surname",
+   "author_seen": "rudyard kipling",
+   "identity": "ok",
+   "ia_rights": "ok: published 1927",
+   "ia_date": "1927",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  }
+ }
 }
