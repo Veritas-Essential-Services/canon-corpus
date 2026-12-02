@@ -1,66 +1,479 @@
 {
- "_about": "William Hazlitt. Bloom's Western Canon (1994) lists: Essays and Criticism. Bloom addition 2026-11-03 under Adam's Bloom-only ruling; each row is US public domain (title page, Gutenberg header or IA metadata read, recorded in _bloom).",
- "_author": "William Hazlitt",
+ "_about": "William Hazlitt (1778-1830), essayist and critic: everything of his that is US public domain. The backbone is the Waller and Glover Collected Works (Dent, 1902-06, 12 volumes and an index), which its editors call 'the complete collected writings of Hazlitt with the exception of his Life of Napoleon', all 13 volumes proofread on Project Gutenberg. Beside it, his best-known books as single Gutenberg texts: Characters of Shakespeare's Plays (1817), whose essays on Richard II, Henry IV, Henry V, Henry VI and Richard III are Hazlitt on Shakespeare's Henriad; Table-Talk, The Spirit of the Age, Lectures on the English Poets, Liber Amoris, Winterslow. The Life of Napoleon, which the Collected Works leave out, from Internet Archive scans: the whole of the 1852 edition revised by his son (4 vols, Cornell) and vols II-IV of the first edition (1828-30; no scan of vol. I found). And the three books he compiled or abridged, of which the Collected Works print only his prefaces: The Eloquence of the British Senate (2nd ed., 1812, 2 vols), his Abridgment of Tucker's Light of Nature Pursued (1807), and Select Poets of Great Britain (1825). Gutenberg texts are proofread; IA items are raw OCR, unproofread. Everything here was printed 1807-1906: US public domain. Gutenberg texts were taken from the PG mirror at mirror.csclub.uwaterloo.ca on 2026-11-30 (gutenberg.org answered 503); the shelf records the PG number, so a fetch on the PC gets the same file. No English Henriade (Voltaire) by any Hazlitt exists: the English translations are Lockman (1732), Charles L. S. Jones (1834) and the Smollett/Fleming set (1901, already on the fleming shelf); searched 2026-11-30. Added 2026-11-30 at Adam's request ('Can you get Hazlitt's Henriad and maybe everything he has written into a shelf for him?'). No uids minted.",
+ "_author": "William Hazlitt (1778-1830)",
  "_name_words": [
-  "william",
-  "hazlitt"
+  "hazlitt",
+  "william"
  ],
  "_surname": [
-  "hazlitt",
-  "william hazlitt"
+  "william hazlitt",
+  "w. hazlitt",
+  "hazlitt"
  ],
- "ccel": {},
- "gutenberg": {
-  "hazlitt-table-talk": [
-   3020,
-   "Table Talk: Essays on Men and Manners"
-  ],
-  "hazlitt-spirit-age": [
-   11068,
-   "The Spirit of the Age; Or, Contemporary Portraits"
-  ]
- },
- "internet_archive": {},
- "_bloom": {
-  "hazlitt-table-talk": {
-   "bloom_n": [
-    425
-   ],
-   "bloom_title": "Essays and Criticism",
-   "year": "unread",
-   "evidence": "PG catalogue.",
-   "case": "Bloom lists Hazlitt's essays and criticism generically; no Hazlitt shelf exists (only his translations of Luther's Table-Talk and Montaigne). The Waller-Glover Collected Works (12 vols) on PG is the complete edition; Table Talk and The Spirit of the Age are the core if one volume is wanted.",
-   "note": "Pick one: the full 12-volume set, or Table Talk + Spirit of the Age + Characters of Shakespeare's Plays (PG 5085) + Lectures on the English Poets (PG 16209)."
+ "_surname_note": "William Hazlitt the younger (1811-1893), his son, shares every form (hazlitt-huc shelf); the son revised the 1852 Napoleon, and he edited Winterslow. Told apart by title page, never by name.",
+ "_identity_checked": {
+  "whazlitt-life-of-napoleon-1852-v3": {
+   "author": "Title page read in the OCR: 'THE LIFE NAPOLEON BUONAPARTE. WILLIAM HAZLIIT. EEVISED BY HIS SON. I] ^ FOUR VOLUMES. VOL. III. LONDON: ... OFFICE OF THE ILLUSTRATED LONDON LIBRARY, 227, STRAND. MBCOCLII.' The OCR reads the name as HAZLIIT; Cornell's set of four (cu31924009572557, -776068, -776076, -776084) matches vols I, II, IV."
   },
-  "hazlitt-spirit-age": {
-   "bloom_n": [
-    425
-   ],
-   "bloom_title": "Essays and Criticism",
-   "year": "unread",
-   "evidence": "PG catalogue.",
-   "case": "Bloom lists Hazlitt's essays and criticism generically; no Hazlitt shelf exists (only his translations of Luther's Table-Talk and Montaigne). The Waller-Glover Collected Works (12 vols) on PG is the complete edition; Table Talk and The Spirit of the Age are the core if one volume is wanted.",
-   "note": "Pick one: the full 12-volume set, or Table Talk + Spirit of the Age + Characters of Shakespeare's Plays (PG 5085) + Lectures on the English Poets (PG 16209)."
+  "whazlitt-abridgment-of-tucker-1807": {
+   "author": "Published anonymously; the title page names only Tucker ('An Abridgment of The Light of Nature Pursued, by Abraham Tucker, Esq. ... London: Printed for J. Johnson ... 1807'). Hazlitt's by the Waller and Glover Collected Works, vol. 4, which reprints this preface as his with this title page in its bibliographical note; the scan's preface opens with the same words ('There are two considerations which seem necessary to be attended to in abridging any author')."
   }
  },
+ "ccel": {},
+ "gutenberg": {
+  "whazlitt-collected-works-v01": [
+   "55932",
+   "The Collected Works of William Hazlitt, ed. A. R. Waller and Arnold Glover, with an introduction by W. E. Henley (London: J. M. Dent, 1902), Vol. 1: The Round Table; Characters of Shakespear's Plays; A Letter to William Gifford"
+  ],
+  "whazlitt-collected-works-v02": [
+   "59256",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1902), Vol. 2: Memoirs of Thomas Holcroft; Liber Amoris; Characteristics"
+  ],
+  "whazlitt-collected-works-v03": [
+   "60286",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1902), Vol. 3: Free Thoughts on Public Affairs; Political Essays; from The Eloquence of the British Senate"
+  ],
+  "whazlitt-collected-works-v04": [
+   "61763",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1902), Vol. 4: A Reply to Malthus; The Spirit of the Age; prefaces to the Abridgment of Tucker and to the English Grammar"
+  ],
+  "whazlitt-collected-works-v05": [
+   "64823",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1902), Vol. 5: Lectures on the English Poets; Lectures on the Dramatic Literature of the Age of Elizabeth; from Select British Poets"
+  ],
+  "whazlitt-collected-works-v06": [
+   "66129",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1903), Vol. 6: Table Talk; Conversations of James Northcote"
+  ],
+  "whazlitt-collected-works-v07": [
+   "58408",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1903), Vol. 7: The Plain Speaker; An Essay on the Principles of Human Action; Remarks on Hartley and Helvetius"
+  ],
+  "whazlitt-collected-works-v08": [
+   "59506",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1903), Vol. 8: Lectures on the English Comic Writers; A View of the English Stage; Dramatic Essays from The London Magazine"
+  ],
+  "whazlitt-collected-works-v09": [
+   "57385",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1903), Vol. 9: Sketches of the Principal Picture-Galleries in England; Notes of a Journey through France and Italy; Essays on the Fine Arts"
+  ],
+  "whazlitt-collected-works-v10": [
+   "66734",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1904), Vol. 10: Contributions to the Edinburgh Review"
+  ],
+  "whazlitt-collected-works-v11": [
+   "72168",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1904), Vol. 11: On Abstract Ideas; Fragments of Lectures on Philosophy (1812); contributions to the Morning Chronicle, the Champion, the Examiner, the Times, the Yellow Dwarf, the Edinburgh Magazine, the London Magazine, the Literary Examiner; essays not certainly Hazlitt's"
+  ],
+  "whazlitt-collected-works-v12": [
+   "72206",
+   "The Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1904), Vol. 12: contributions to the New Monthly Magazine, the Monthly Magazine, the Liberal, the London Weekly Review and the Atlas"
+  ],
+  "whazlitt-collected-works-index": [
+   "72232",
+   "An Index to the Collected Works of William Hazlitt, ed. Waller and Glover (Dent, 1906)"
+  ],
+  "whazlitt-characters-of-shakespeares-plays": [
+   "5085",
+   "Characters of Shakespeare's Plays (1817; World's Classics text with Quiller-Couch's introduction), with the essays on the history plays: Richard II, Henry IV, Henry V, Henry VI, Richard III, Henry VIII"
+  ],
+  "whazlitt-table-talk": [
+   "3020",
+   "Table-Talk: Essays on Men and Manners (1821-22)"
+  ],
+  "whazlitt-spirit-of-the-age": [
+   "11068",
+   "The Spirit of the Age: or, Contemporary Portraits (1825)"
+  ],
+  "whazlitt-lectures-on-the-english-poets": [
+   "16209",
+   "Lectures on the English Poets, delivered at the Surrey Institution (2nd edition, 1819)"
+  ],
+  "whazlitt-liber-amoris": [
+   "2049",
+   "Liber Amoris, or, The New Pygmalion (1823)"
+  ],
+  "whazlitt-winterslow": [
+   "39269",
+   "Winterslow: Essays and Characters Written There (1839; World's Classics, Grant Richards, 1902)"
+  ]
+ },
+ "internet_archive": {
+  "whazlitt-life-of-napoleon-1852-v1": [
+   "cu31924009572557",
+   "The Life of Napoleon Buonaparte, revised by his son, in four volumes, Vol. I (London: Office of the Illustrated London Library, 1852)"
+  ],
+  "whazlitt-life-of-napoleon-1852-v2": [
+   "cu31924065776068",
+   "The Life of Napoleon Buonaparte, revised by his son, in four volumes, Vol. II (London: Office of the Illustrated London Library, 1852)"
+  ],
+  "whazlitt-life-of-napoleon-1852-v3": [
+   "cu31924065776076",
+   "The Life of Napoleon Buonaparte, revised by his son, in four volumes, Vol. III (London: Office of the Illustrated London Library, 1852)"
+  ],
+  "whazlitt-life-of-napoleon-1852-v4": [
+   "cu31924065776084",
+   "The Life of Napoleon Buonaparte, revised by his son, in four volumes, Vol. IV (London: Office of the Illustrated London Library, 1852)"
+  ],
+  "whazlitt-life-of-napoleon-1828-v2": [
+   "india.history.resource.70708",
+   "The Life of Napoleon Buonaparte, in four volumes, Vol. II (London: Hunt and Clarke, 1828), first edition",
+   "70708_djvu.txt"
+  ],
+  "whazlitt-life-of-napoleon-1830-v3": [
+   "india.history.resource.52933",
+   "The Life of Napoleon Buonaparte, in four volumes, Vol. III (London: Effingham Wilson; Chapman and Hall, 1830), first edition",
+   "52933_djvu.txt"
+  ],
+  "whazlitt-life-of-napoleon-1830-v4": [
+   "india.history.resource.52936",
+   "The Life of Napoleon Buonaparte, in four volumes, Vol. IV (London: Effingham Wilson; Chapman and Hall, 1830), first edition",
+   "52936_djvu.txt"
+  ],
+  "whazlitt-eloquence-of-the-british-senate-1812-v1": [
+   "eloquenceofbriti01hazliala",
+   "The Eloquence of the British Senate; being a selection of the best speeches of the most distinguished parliamentary speakers, from the beginning of the reign of Charles I to the present time, with notes biographical, critical, and explanatory, second edition, Vol. I (London: Cradock, 1812)"
+  ],
+  "whazlitt-eloquence-of-the-british-senate-1812-v2": [
+   "eloquenceofbriti02hazliala",
+   "The Eloquence of the British Senate, second edition, Vol. II (London: Cradock, 1812)"
+  ],
+  "whazlitt-abridgment-of-tucker-1807": [
+   "anabridgmentofth00tuckuoft",
+   "An Abridgment of The Light of Nature Pursued, by Abraham Tucker, originally published in seven volumes under the name of Edward Search (London: J. Johnson, 1807), abridged by Hazlitt, with his preface"
+  ],
+  "whazlitt-select-poets-of-great-britain-1825": [
+   "selectpoetsgrea00hazlgoog",
+   "Select Poets of Great Britain, to which are prefixed critical notices of each author (London: T. Tegg, 1825; the 1824 Select British Poets reissued)"
+  ]
+ },
+ "_alternates": {
+  "Life of Napoleon, first edition, other scans": "DLI copies of vols II-IV (in.ernet.dli.2015.42585, 42586, 42584), same edition as the shelved Bombay scans; no scan of the 1828 vol. I was found.",
+  "Life of Napoleon, other printings": "1852 Illustrated London Library copies scanned by Google (lifenapoleonbuo00-13hazlgoog) and the 4-in-2 copy lifeofnapoleonbu01hazl; later reprints 1875-91 (lifeofnapoleonbu01-06hazluoft). Same text as the shelved 1852 Cornell set.",
+  "The Eloquence of the British Senate, other editions": "1808 (vol1/vol2eloquenceofb00unse; Munich 10746716bsb, 10746717bsb) and 1810 (eloquencebritis00parlgoog, 01parlgoog)."
+ },
+ "_excluded": {
+  "Hazlitt on English Literature (PG 31132)": "Jacob Zeitlin's 1913 anthology of Hazlitt passages with his own introduction and notes: a selection, every passage already in the Collected Works.",
+  "A New and Improved Grammar of the English Tongue (1810)": "No scan found at the Internet Archive (searched 2026-11-30); its preface is in Collected Works vol. 4.",
+  "The Complete Works, ed. P. P. Howe (1930-34, 21 vols)": "Published 1930 and later; not checked for renewal, and the Waller and Glover set already covers the same writings.",
+  "Letters": "His letters were first collected in 1978 (Sikes, Bonner and Lahey): in copyright. Scattered letters appear in W. C. Hazlitt's Memoirs of William Hazlitt (1867) and Lamb and Hazlitt (1900), which are his grandson's books, not his.",
+  "Works of William Carew Hazlitt (1834-1913), his grandson, and Henry Hazlitt (1894-1993)": "Other men; not this shelf. William Hazlitt the younger's translations are on the hazlitt-huc shelf and elsewhere.",
+  "Voltaire's Henriade": "No Hazlitt translated it (see _about)."
+ },
  "_checks": {
-  "hazlitt-table-talk": {
+  "whazlitt-collected-works-v01": {
    "kind": "gutenberg",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "name_check": "surname",
-   "author_seen": "hazlitt",
+   "author_seen": "william hazlitt",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
-  "hazlitt-spirit-age": {
+  "whazlitt-collected-works-v02": {
    "kind": "gutenberg",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "name_check": "surname",
-   "author_seen": "hazlitt",
+   "author_seen": "william hazlitt",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "whazlitt-collected-works-v03": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v04": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v05": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v06": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v07": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v08": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v09": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v10": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v11": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-v12": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-collected-works-index": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-characters-of-shakespeares-plays": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-table-talk": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-spirit-of-the-age": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-lectures-on-the-english-poets": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-liber-amoris": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-winterslow": {
+   "kind": "gutenberg",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "whazlitt-life-of-napoleon-1852-v1": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1852",
+   "ia_date": "1852",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "whazlitt-life-of-napoleon-1852-v2": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1852",
+   "ia_date": "1852",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "whazlitt-life-of-napoleon-1852-v3": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "ok: published 1852",
+   "ia_date": "1852",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "whazlitt-life-of-napoleon-1852-v4": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1852",
+   "ia_date": "1852",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "whazlitt-life-of-napoleon-1828-v2": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1828",
+   "ia_date": "1828",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "whazlitt-life-of-napoleon-1830-v3": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1830",
+   "ia_date": "1830",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "whazlitt-life-of-napoleon-1830-v4": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1830",
+   "ia_date": "1830",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "whazlitt-eloquence-of-the-british-senate-1812-v1": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1812",
+   "ia_date": "1812",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "whazlitt-eloquence-of-the-british-senate-1812-v2": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1812",
+   "ia_date": "1812",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "whazlitt-abridgment-of-tucker-1807": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "ok: published 1807",
+   "ia_date": "1807",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "whazlitt-select-poets-of-great-britain-1825": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "william hazlitt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1825",
+   "ia_date": "1825",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  }
+ },
+ "_bloom": {
+  "whazlitt-table-talk": {
+   "bloom_n": [
+    425
+   ],
+   "bloom_title": "Essays and Criticism",
+   "year": "unread",
+   "evidence": "PG catalogue.",
+   "case": "Bloom lists Hazlitt's essays and criticism generically; no Hazlitt shelf exists (only his translations of Luther's Table-Talk and Montaigne). The Waller-Glover Collected Works (12 vols) on PG is the complete edition; Table Talk and The Spirit of the Age are the core if one volume is wanted.",
+   "note": "Pick one: the full 12-volume set, or Table Talk + Spirit of the Age + Characters of Shakespeare's Plays (PG 5085) + Lectures on the English Poets (PG 16209)."
+  },
+  "whazlitt-spirit-of-the-age": {
+   "bloom_n": [
+    425
+   ],
+   "bloom_title": "Essays and Criticism",
+   "year": "unread",
+   "evidence": "PG catalogue.",
+   "case": "Bloom lists Hazlitt's essays and criticism generically; no Hazlitt shelf exists (only his translations of Luther's Table-Talk and Montaigne). The Waller-Glover Collected Works (12 vols) on PG is the complete edition; Table Talk and The Spirit of the Age are the core if one volume is wanted.",
+   "note": "Pick one: the full 12-volume set, or Table Talk + Spirit of the Age + Characters of Shakespeare's Plays (PG 5085) + Lectures on the English Poets (PG 16209)."
   }
  }
 }

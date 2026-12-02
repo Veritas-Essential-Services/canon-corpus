@@ -983,12 +983,42 @@ All 413 Lane D shelf URLs (16 shelves) re-checked at the end of the third run: a
 20. **Mathews or Schoolcraft:** The Indian Fairy Book is on two shelves: Cornelius Mathews's 1869 New York printing (his name on the title page) and a 1916 Stokes printing on the schoolcraft shelf whose title page reads 'By Henry R. Schoolcraft'. A quarter of each book's paragraphs are word-for-word in the other. Both are kept as a partial overlap and the shared passages mint once. Say which name the collection should go under, or whether one printing should be held.
 21. **Not taken in batch 27:** Mrs. Sherwood's The Fairchild Family (PG 29725) is Mary E. Palgrave's edition with her introduction, and her death date is not in the text; PG 6897's The Little Savage carries an introduction signed only 'R. B. J.' (Nick Hodson's transcription, PG 21551, was taken instead). Say if either should be added. **The Fairchild Family: shelved 2026-10-17 under decision 22 (Stokes, New York; the Internet Archive record of that printing gives 1902). The Little Savage stays as it is.**
 22. **Life-plus-seventy: RULED by Adam, 2026-10-10 15:10 CDT:** "We are American and do not care about UK Copyright as it conflicts with our own. we follow our rules here." US public domain is the rule; a book's UK status does not block it. The 82 books in AUDIT-D §13 stay on their shelves unmarked. On resume, first job: drop the lane's 'hold if anyone died after 1955 or has no death date' rule for books that are US public domain by publication date, and re-offer the books held only on UK grounds (Ginzberg vols. 3-4 in Radin's translation, decision 18; Jewett's Wonder Tales from Tibet, decision 15; the Milne question). Holds for other reasons stay: an unnamed translator, or a later printing that may add new matter. **Applied 2026-10-17: see the note at the top.**
-23. **Later reprints (AUDIT-D §14):** 24 Lane D books were transcribed by Gutenberg from later reprints of the same text (Dover, Warne and others). No added editor or text was found, but Curtin's Myths and Folk-Tales of Ireland comes from Dover's 1975 reprint, which leaves out the 1890 introduction. Say if you want the Curtin replaced by a scan of the 1890 Little, Brown edition, which would need an Internet Archive source; otherwise it stays as is, with the gap noted.
+23. **Later reprints (AUDIT-D §14):** 24 Lane D books were transcribed by Gutenberg from later reprints of the same text (Dover, Warne and others). No added editor or text was found, but Curtin's Myths and Folk-Tales of Ireland comes from Dover's 1975 reprint, which leaves out the 1890 introduction. Say if you want the Curtin replaced by a scan of the 1890 Little, Brown edition, which would need an Internet Archive source; otherwise it stays as is, with the gap noted. **Default applied 2026-11-03:** the Gutenberg text stays the reading of record for the tales, and the 1890 Boston Little, Brown scan (`mythsfolkloreofi00curtrich`) is on `curtin-folk` as a second witness, `curtin-myths-and-folk-lore-of-ireland-1890`, for the dedication and introduction. Its tales mint once with the Gutenberg text. To undo it, delete that row.
 24. **Post-1930 printings held, batches 48-50 (your US rule):** Burroughs (9 books first printed 1931-1934, and 6 texts taken from 1960s paperback reprints), Wodehouse's Right Ho, Jeeves (1934), Buchan and Newbolt's Days to Remember (first published 1923, but the text names 1935 and 1937 printings, so it may carry later matter), Roy J. Snell (22 books, copyright 1931-1944), Percy Keese Fitzhugh (3 books, 1933-1934) and Upton Sinclair's Mental Radio and Autobiography (both 1962 texts). A post-1930 US book is public domain only if its copyright was never renewed; that was not checked, so each sits in its shelf's `_held`. Say "check renewals" and a later round looks each one up.
 25. **Chesterton overlap fixed:** Lane D's chesterton shelf also listed The Defendant, Heretics, Manalive and Orthodoxy, which main already fetches from CCEL. Those four were dropped from the shelf (the push gate caught it). Nothing to decide; noted so the shelf's smaller count is explained.
 26. **A duplicate-check flaw, fixed 2026-10-18:** the check treated any number in any shelf's notes as a Gutenberg id already taken, so years such as 1895 hid real books. 70 books across 36 authors were found and added (Armadale, The Egoist, The Pathfinder, Almayer's Folly, A Tramp Abroad, Monsieur Beaucaire and others), and volumes 2-3 of Braddon's An Open Verdict, Oliphant's Harry Muir and five volumes of Cooper's Gleanings in Europe, which a title match had taken for repeats, were restored. One more (Hearn's Stray Leaves, PG 55650) belongs on Lane C's hearn shelf and was left to Lane C.
 27. **Post-1930 holds, batches 52-53 (same question as 24):** Anstey's Tourmalin's Time Cheques (PG 46173, its text from a 1986 Leventhal reprint of the 1891 book; a reprint may add nothing, but it was not checked), Nell Speed's The Carter Girls' Mysterious Neighbors (PG 40178, 1931), Jackson Gregory's Marshal of Sundown (PG 77768, 1937) and Arthur Train's The Moon Maker (PG 65438, a 1958 book printing of a 1916 serial; Gutenberg's note says it found no evidence the copyright was renewed). Max Brand's The Garden of Eden was held at first but is taken: its line reads copyright 1922, renewed 1950, and a renewal is not new matter. Each sits in its shelf's `_held`. Say "check renewals" and a later round looks each one up, together with item 24's.
 28. **Post-1930 holds, batch 56 (same question as 24 and 27):** Madeline Brandeis's Little Erik of Sweden (PG 36333, copyright line 1938), The Little Spanish Dancer (PG 40592, 1936), Mitz and Fritz of Germany (PG 40608, 1933) and Little Tony of Italy (PG 40621, 1934). Her 1930 Little Philippe of Belgium is taken: a 1930 publication is US public domain since 2026-01-01. Also held (batch 66): The Mark of the Beast (PG 18815, on `storytellers-tail-17`), whose text names copyrights of 1918 and 1933, so it may be a revised edition. Also held (batch 59): Allan Pinkerton's The Spy of the Rebellion (PG 34973), transcribed from the University of Nebraska Press reprint whose introduction is copyright 1989; the 1883 text is public domain, so a clean source would be an older printing. Also held (batches 67-68, one book each, same question): Shuddering Castle (PG 71806, 1936, `storytellers-tail-29`), Air Monster (PG 55965, 1932, `storytellers-tail-32`), A Kindergarten Story Book (PG 14127, its text names 1966, `storytellers-tail-34`), This Finer Shadow (PG 64251, 1941, `storytellers-tail-38`) and Ernest Vincent Wright's Gadsby (PG 47342, 1939, `storytellers-tail-50`). Gutenberg carries each as US public domain, most likely for want of a renewal; "check renewals" covers these too.
+
+
+**Renewal check, 2026-11-03 (covers 24, 27 and 28).** All 50 held books were looked up in the Stanford Copyright Renewal Database (renewals of US books registered 1923-1963), by title words plus author surname. No renewal was found for 45, so they are US public domain by non-renewal. Two were renewed and stay held: Burroughs's Lost on Venus (the 1935 book, R305497; Gutenberg's text may come from the unrenewed 1933 serial) and Sydney Watson's The Mark of the Beast (the 1933 revision, R271289). Three are not renewal questions and stay held: Pinkerton's Spy of the Rebellion (1989 introduction), Anstey's Tourmalin's Time Cheques (1986 reprint) and A Kindergarten Story Book (1966 text). Upton Sinclair's two 1962 texts (Mental Radio, the Autobiography) were not part of this check. Each shelf's `_held` note records its finding. **Nothing was moved onto a shelf**, because the 2026-10-27 ruling keeps new additions to the ones Adam picks. Say "take the cleared holds" and the 45 move onto their shelves. Recommended: take Wodehouse's Right Ho, Jeeves and Gadsby, and leave the rest held (mostly series fiction: 22 Roy J. Snell, 8 Burroughs, 4 Brandeis, 3 Fitzhugh).
+
+
+## Defaults while Adam is away (2026-11-03)
+
+Adam asked on 2026-11-03 that nothing wait on him. Each open call above now has the default the lane will follow until he says otherwise. Nothing irreversible was done on any of them.
+
+| # | Question | Default |
+|---|---|---|
+| 1 | Minting the Lane D slugs | Waits. The uid pass is attended and runs on Adam's PC (`build_witnesses.py --check`). |
+| 2 | `_contents_key` bug | Waits for his ruling (CLAUDE.md rule 3). The upkeep thread's fix moves 0 ids in the 36 Chesterton books. |
+| 3 | Widen Kipling, Hawthorne and others | No. The 2026-10-27 Bloom-only ruling covers it. |
+| 4 | Aesop reconcile | Done at minting, before the `aesop` slugs mint. |
+| 5 | Mrs. Lang's own shelf | No. Her books stay on Andrew's shelf with her credited. |
+| 6 | Converter options into `structure_texts.py` | Moved at minting time, since they set the unit ids. |
+| 9 | Andersen with no translator named | Held back, as recommended. |
+| 10 | The 1884 Hunt Grimm | Kept as a second witness, for Lang's introduction and the notes. |
+| 11 | Malory's two texts | Both kept. Strachey is a second witness of Caxton's chapters. |
+| 12 | Heimskringla's translator | Laing, revised by Anderson (1889), accepted from the word-for-word collation. |
+| 13 | Webster's stage Daddy Long-Legs | Not taken (Bloom-only ruling). |
+| 14 | Garis's Uncle Wiggily's Story Book | Stays held. No renewal of the Story Book itself was found, but eight Uncle Wiggily stories registered 17 Jul 1939 were renewed in 1966 (R390370-R390377). The 1939 printing may carry some of them. |
+| 16 | `lang-devil-dancers` | Stays held. Lang is a source, not the author. |
+| 17 | MacDonald's four CCEL modern-reprint texts | Stay on the shelf, flagged. Collate them before Armarium republishes. |
+| 19 | Theal's title | The printed title is kept, with the shelf note that says it uses a slur. |
+| 20 | Mathews or Schoolcraft | Filed under Mathews, whose name is on the 1869 title page. Both printings are kept, and the shared passages mint once. |
+| 23 | Curtin's missing 1890 introduction | Applied: the 1890 scan is added as a second witness (see 23). |
+| 24, 27, 28 | Post-1930 holds | Renewals checked (see above). The 45 cleared books stay held until Adam picks. |
+| Little Classics | Authors index, p. 50, MBH index | Left as they are. The index is not typed in; the twin page stands in for p. 50. |
 
 ## OCR collation pilot (2026-10-23)
 
@@ -1019,4 +1049,275 @@ Second sweeps also fixed real-word slips (lie/he, bad/had, li/h), lost drop caps
 Open for Adam:
 - The Authors general index (pp. 259-266) is scrambled in both scans. It is left as is. Typing it would go past the word-level exception; the other choice is rebuilding it from the volumes' own contents.
 - This Authors scan lacks printed p. 50 (its leaf 55 is a faded reshoot of p. 48), so the twin scan's page stands in.
-- The other 12 Little Classics volumes were not swept in this pass.
+- The other 12 Little Classics volumes were not swept in this pass. **Done 2026-11-03; see below.**
+
+### Little Classics, the rest of the set (2026-11-03)
+
+Project Gutenberg has Distributed Proofreaders texts of nine volumes: Exile (PG 46088), Intellect (61668), Tragedy (61003), Romance (61422), Mystery (16405), Comedy (20229), Childhood (15933), Fortune (48696) and Minor Poems (34331). They were made from the 1914 Houghton Mifflin reissue of the same plates (Minor Poems from a c.1900 printing). Measured against the scans' OCR, each has the same stories in the same order, and the Gutenberg text fills leaves the scans lack (Exile, Intellect, Comedy, Childhood). Those nine are now `gutenberg` rows on the shelf. The scans are kept under `_scans` as the page images. Vol. 3's fix list is kept but no longer feeds the shelf. The lane missed this on 2026-10-23 because Gutenberg files the books under 'Stories of ...' with Johnson as editor, not under 'Little Classics'.
+
+The four volumes with no Gutenberg text were swept like the first five:
+
+| Volume | Scan | Collated with | Garbled before | After | Readings |
+|---|---|---|---|---|---|
+| Life | `lifelife00johnrich` | 2 scans | 95 | 3 (marks, not errors) | 64 |
+| Laughter | `laughter00john` | 1 scan | 356 | 0 | 168 |
+| Lyrical Poems | `littleclassics11johngoog` | 1 scan | 264 | 1 (a mark, not an error) | 228 |
+| Humanity | `littleclassicsv01johngoog` | none exists | 589 | 4 (marks, not errors) | 245 |
+
+Beyond the garbled words, Lyrical Poems had 81 real-word slips (morn read as mom, Fame as Tame) where its twin scan disagreed, and all four had a confusion sweep (li read as h, B or E for R in capitals): 87 more readings. Every reading was made from the page image except the sweep's mechanical ones (Wliile, tliey, DEEAMTHORP), which have only one sensible reading.
+
+The whole set now stands: 9 volumes proofread from Gutenberg, 8 OCR volumes corrected, and vol. 16 (Nature), which has no scan online.
+
+Still open for Adam (unchanged): the scrambled Authors index, the twin page for Authors p. 50, the 14 My Book House index spots. Known limit: in Humanity, which has no twin, a slip that makes another real word is caught only by the sweep's patterns.
+
+
+### Round 2: eleven more storyteller volumes (2026-11-03)
+
+Adam's second usage burn. Quality only, no new books. Same method as above: the machine vote over every scan of the printing, then hand readings from the page images. Each fix list is `data/ocr-fixes/<scan>.json`, rows of `[page, OCR token(s), reading]` only.
+
+| Volume | Scan | Collated with | Garbled before | After | Rows |
+|---|---|---|---|---|---|
+| My Book House 1 (1920) | `latchkeyofmybook01mill` | 1 scan | 474 | 3 (names) | 472 |
+| Brave Deeds (YFL 10) | `bravedeeds01unkngoog` | 3 scans | 1,194 | 1 | 201 |
+| Children's Hour 9 | `childrenshourinf09tapp` | 2 scans | 782 | 3 (names, dialect) | 531 |
+| Junior Classics 10 | `juniorclassics0010will` | 2 scans | 553 | 2 + signature marks | 321 |
+| Famous Battles (YFL 16) | `famousbattlesby00unkngoog` | 1 scan | 748 | 3 (correct forms) | 289 |
+| Book of Adventure (YFL 8) | `youngfolkslibra00aldrgoog` | 2 scans | 869 | 3 (correct forms) | 318 |
+| MBH 1928 Up One Pair of Stairs | `uponepairofstair0000oliv_r8y1` | 1 scan | 646 | 0 | 540 |
+| MBH 1928 Through Fairy Halls | `throughfairyhall0000oliv_c0g9` | 2 scans | 775 | 0 | 549 |
+| MBH 1928 Treasure Chest | `mybookhousetreas0000unse` | 2 scans | 722 | 4 (correct forms) | 656 |
+| Journeys Through Bookland 1 | `journeysthroughb0001char` | none usable | 695 | 4 (a scan credit, McCABE) | 338 |
+| Children's Hour 1 | `childrenshourinf01tapp` | 1 scan | 826 | 0 | 2,728 |
+
+"Garbled" is the lane's measure (tokens split on em-dashes, so "Woo—Sir" is not counted). Children's Hour 1's row count is high because its picture, blank and cover pages are cleared word by word (about 2,300 of the rows); its contents and illustrations lists, set in small capitals, were read in full. Junior Classics 10's index had 31 garbled Æsop credits, each read.
+
+**Running heads.** The 1928 My Book House volumes print a running head on every page in a decorative capital face the OCR reads as noise (318, 380 and 397 heads). Each was restored as a whole-line reading: the verso head is the series name, the recto the story's title, checked against the contents and the page image.
+
+**Finding: the Flying Sails scan is misbound.** `flyingsailsofmyb0000oliv_a1f4` (shelf row `mbh-1928-flying-sails`) has the Flying Sails title and contents leaves, then about 250 pages of the 1928 Treasure Chest: 95% of its 4-word runs are in `mybookhousetreas0000unse`. It was not hand-read; its fix list is empty. The only other Flying Sails scans online are 1937 and later printings, with 1936-37 copyrights, so they cannot replace it. **Default:** the row stays and is flagged here. Recommendation: drop it, or keep it marked known-bad until a 1928 copy turns up.
+
+**Note:** the Internet Archive dates `mybookhousetreas0000unse` 1920, but its copyright page reads 1920, 1928. It is the 1928 edition, as the shelf row says.
+
+Not swept yet, roughest first by the same measure: MBH 1920 vols. 2-5, the other Young Folks' Library and Children's Hour volumes.
+
+### Round 3: My Book House 1920-21, vols. 2-5 (2026-11-03)
+
+| Volume | Scan | Collated with | Garbled before | After | Rows |
+|---|---|---|---|---|---|
+| 2, Up One Pair of Stairs (1920) | `latchkeyofmybook02mill` | 3 scans | 533 | 31 (a damaged leaf) | 1,605 |
+| 3, Through Fairy Halls (1920) | `latchkeyofmybook03mill` | 3 scans | 512 | 0 | 970 |
+| 4, The Treasure Chest (1920) | `latchkeyofmybook04mill` | 3 scans | 513 | 1 (a correct form) | 837 |
+| 5, From the Tower Window (1921) | `latchkeyofmybook05mill` | 3 scans | 516 | 1 (the scan credit) | 1,097 |
+
+These four scans' OCR (2011) reads curly quotation marks as `''`, `*'`, `**` or `'*`, and a closing quotation mark after a comma or full stop as `/'`. About 1,400 marks a volume were mended by rule: a two-mark cluster opening a word is “, closing it is ”, and `/'` is ,” before a lowercase word and .” otherwise (checked on the page images: "Well," said the king; it out."). Those rows account for most of each volume's row count. Picture, border and signature noise was cleared line by line, keeping running heads, titles and page numbers.
+
+Hand readings of note:
+- Vol. 5, p. 89, the illuminated *Hymn of Alfred's* (Frank Spreyer), was read line by line from the image.
+- Vol. 5, p. 221, the FOR SALE sign the story quotes.
+- Vol. 3, pp. 55-58: lines a reader had pencil-circled.
+
+**Finding:** in vol. 2's scan, printed pp. 368-369 are a torn leaf, with a fragment of the leaf before showing through, and a curled one. Their OCR mixes two pages, so they were left unread: these are the 31 tokens left. Default: leave them flagged. The twin scans have whole copies, if Adam wants those two pages taken from a twin.
+
+### Round 4: Young Folks' Library 2 and 3, Children's Hour 15 (2026-11-03)
+
+| Volume | Scan | Collated with | Garbled before | After | Rows |
+|---|---|---|---|---|---|
+| YFL 3, Famous Fairy Tales | `youngfolkslibra01aldrgoog` | bwb_T5-CWS-547 | 615 | 0 (2 correct forms) | 388 |
+| YFL 2, The Merry Maker | `bwb_T4-AKB-837_2` | 2 scans | 542 | 50 (a faint page) | see fix list |
+| Children's Hour 15, Wonders of Science | `wondersofscience00tapp` | bwb_S0-BGR-061 | 815 | 9 (correct forms) | 2,724 |
+
+Hand readings of note: the contents and illustration lists of YFL 2 and Children's Hour 15 (small capitals, which the OCR reads as mixed-case nonsense) were read line by line from the images; the Dinosaur Mummy caption in Children's Hour 15 is printed sideways and was read from the rotated page; caption-less plates were cleared.
+
+**Finding:** YFL vol. 2, printed p. 39 (an Alice page) is printed so faintly in this scan that the OCR is mostly noise. It was not retyped: these are 48 of the 50 tokens left. Default: leave it flagged; a twin's page could replace it.
+
+**Finding:** Children's Hour vol. 15 ends with the whole set's Index of Authors and Index of Titles (pp. 485-520, scan pages 538-581). Its garbled tokens are read, but small-capital names that the OCR turned into other letters (Hae for HALE, Epwarp for EDWARD, Bast for BASIL) still pass the garble test, so the index is not clean. Default: leave it; it is back matter. A full read against the 43 page images is a later job if the index will be used for lookups.
+
+### Round 5: The Bookshelf for Boys and Girls, 1912 (2026-11-03)
+
+| Volume | Scan | Garbled before | After | Rows |
+|---|---|---|---|---|
+| 18, Historic Tales and Golden Deeds IV | `bookshelfforboys00univ019` | 634 | 76 | 643 |
+| 9, Children's Book of Fact and Fancy I | `bookshelfforboys00univ9` | 533 | 195 | 377 |
+| 19, Little Journeys into Bookland I | `bookshelfforboys19univ19` | 596 | 245 | 404 |
+
+No second scan of the 1912 printing is online (the other Bookshelf scans on the Archive are the 1945-73 revised editions), so these are tesseract against the 2007 Archive OCR plus readings from the page images. That OCR has steady habits, mended by rule: `]\I` for M, a leading `\'` for V and `\\'` for W, `v/` for w. In vol. 18 the garbled page numbers are set from the printed page (scan page + 197).
+
+What is left, and why it was not read:
+- **The decorated endpapers** (the Book House poem and the Book Tree, front and back, in every volume). The lettering is drawn, and the OCR cannot read it.
+- **The hand-lettered pages.** Vol. 19: scan pp. 64-70 (The Runaway Donkey), 126-129 (May Day), 178-181 (the Indian boy at school). Vol. 9: scan pp. 40, 65, 82-83, 115, 163, 173, 181-182. These are whole poems drawn by hand, and reading them would mean retyping the poems, not fixing words. They are flagged.
+- **Vol. 18's printer's signature marks** (H.T.&G.D. II. 14.). These are printed on the page and left as printed.
+
+Default: leave these flagged. If the read-along or the reader ever needs those poems, they can be typed from the images in a later pass.
+
+### Round 6: The Bookshelf for Boys and Girls, three more volumes (2026-11-03)
+
+| Volume | Scan | Garbled before | After | Rows |
+|---|---|---|---|---|
+| 15, The Book of Wonders | `bookshelfforboys00univ15` | 496 | 54 | 448 |
+| 20, Little Journeys into Bookland II | `bookshelfforboys00univ20` | 335 | 126 | 342 |
+| 13, Nature and Outdoor Life II | `bookshelfforboys00univ13` | 307 | 86 | 437 |
+
+Same method as round 5. Picture captions and credit lines ("Copyright by Underwood & Underwood, N. Y.") were read whole from the image where the OCR lost them; an ink blot over four lines of vol. 13 (scan p. 17) was read word by word.
+
+What is left, and why it was not read:
+- **The decorated endpapers**, as in every volume.
+- **Vol. 20's hand-lettered pages:** scan pp. 139-142 (the band poem), 191-192 (Master Merrivein), 212, 215-216 (the Fairy Trolley), 219. Whole poems drawn by hand; flagged, not retyped.
+- **Vol. 13's animal-track diagrams** (scan pp. 215-216): labels scattered over a drawing. And its printer's signature marks (N.&O.L. II. 4.), left as printed.
+
+Default: leave these flagged.
+
+### Round 7: The Heart of Oak Books, 1906 printing (2026-11-03)
+
+| Volume | Scan | Twins collated | Garbled before | After | Rows |
+|---|---|---|---|---|---|
+| Book 4 | `heartofoakbooks04nort` | `heartoakbooks07nortgoog`, `heartoakbooksfo00nortgoog` | 310 | 31 | 276 |
+| Book 6 | `heartofoakbooks06nort` | none found | 470 | 61 | 715 |
+| Book 7 | `heartofoakbooks07nort` | `books7heartofoak00nort`, `heartoakbooks05nortgoog` | 420 | 67 | 398 |
+
+The twins were picked by shared text (93-94% of four-word runs), not by the Archive's volume labels, which are wrong for several Google scans (`heartoakbooks07nortgoog` is Book 4; `heartoakbooks05nortgoog` is Book 7). No other scan of Book 6 matched.
+
+These three scans are the New York Public Library's copies. Its ownership stamp (ASTOR, LENOX AND TILDEN FOUNDATIONS) is read as text on many pages, and a perforated stamp runs through some lines. The stamp lines are deleted, and the words under the perforations were read from the page images.
+
+What is left is mostly correct as printed: footnote and glossary numbers stuck to words (Burns, Spenser, Milton), and the pronouncing vocabulary at the end of Book 4, whose accent marks the OCR cannot read (flagged). One Greek line in Book 7 (scan p. 41) is still garbled, because the OCR read it as Latin letters.
+
+Default: leave these as they are.
+
+### Round 8: The Heart of Oak Books 1, 2, 3, 5 — the set is done (2026-11-03)
+
+| Volume | Scan | Twins collated | Garbled before | After |
+|---|---|---|---|---|
+| Book 1 | `heartofoakbooks01nort` | `heartoakbooks06nortgoog` | 101 | 4 |
+| Book 2 | `heartofoakbooks02nort` | `heartoakbooks08nortgoog`, `heartofoakbooksr0002char` | 92 | 3 |
+| Book 3 | `heartofoakbooks03nort` | `heartoakbooksfo01nortgoog` | 159 | 12 |
+| Book 5 | `heartofoakbooks05nort` | `books5heartofoak00nort`, `heartofoakbooks00nortrich`, `heartoakbooks03stepgoog` | 251 | 38 |
+
+With round 7, all seven Heart of Oak Books are collated: 1,803 garbled words down to 219. Twins were matched by shared text, as in round 7; the 1895 first edition differs (about 80% shared) and was not used. What is left is footnote and gloss numbers (correct as printed), a cover or two, and a few one-word spots. Default: leave them.
+
+### Round 9: Our Wonder World, vols. 2, 4, 7 (2026-11-03)
+
+| Volume | Scan | Twins collated | Garbled before | After |
+|---|---|---|---|---|
+| 2, Invention and Industry | `ourwonderworldal02unse` | `ourwonderworldin0002unse` | 1,875 | 32 |
+| 4, Exploration, Adventure, and Achievement | `ourwonderworldal04unse` | `ourwonderworldli0004vari`, `ourwonderworldli04geol`, `ourwonderworldli0000unse_t3y9` | 3,143 | 158 |
+| 7, Amateur Handicraft | `ourwonderworldal07unse` | `ourwonderworldvo0007unse_k4p3`, `ourwonderworldli07chic` | 4,093 | 603 |
+
+Twins were matched by shared text (91-97%). The 1918-1930 reissues of vol. 2 share only 77-79% (revised), so they were not used.
+
+What is left:
+- **Vols. 2 and 4:** labels on cutaway diagrams (the engine, the battleship) and the facsimiles of old maps and letters in vol. 4. Those are pictures, not text. Default: leave them.
+- **Vol. 7 is only partly done.** It is a handicraft book full of measurements, and the OCR garbles the small fractions in many ways. The ½ read as "V2", "y2" or "Y2", or as a bare "Y" after a whole number, is mended by rule (24 places). The others are not, because one garble stands for different fractions on different pages (the image shows "i34" as 1½ in one place, and "34" stands for ¾ elsewhere). Mending them safely means reading each one from the image, about 400 spots. Default: leave them flagged. Next pass if wanted: crop every measurement token and read it.
+
+### Round 10: Our Wonder World, vols. 1, 3, 6, 8, 9, 10 (2026-11-03)
+
+| Volume | Twins collated | Garbled before | After |
+|---|---|---|---|
+| 1, The World and Its Peoples | `ourwonderworld0000geol`, `ourwonderworldwo0001vari` | 1,910 | 139 |
+| 3, The Nature Book | `ourwonderworldli0003unse` | 1,984 | 132 |
+| 6, Sports and Pastimes | `ourwonderworld0006vari`, `ourwonderworldli0000vari` | 2,407 | 118 |
+| 8, Story and History | `bwb_S0-DHY-002`, `ourwonderworldst0008unse`, `ourwonderworldvo0000geor` | 2,461 | 144 |
+| 9, The Mother's Home Book | `ourwonderworldmo0009geol` | 1,522 | 172 |
+| 10, The Quiz Book, and Index | `ourwonderworldli0010howa` | 2,210 | 158 |
+
+Twins were matched by shared text (87-97%). Most of what is left is correct as printed: footnote numbers stuck to words (vol. 3 has dozens), Poe's cipher in "The Gold-Bug" (vol. 8), music signs (8va), and picture pages (diagrams, hand-lettered verses, and a facsimile of the Declaration in vol. 8). Rules added: Æ read as "/E" or "jE" (Æneas, Æthra); a closing ’ read as "/" after a word. With vol. 5 not yet run and vol. 7's fractions open, Our Wonder World stands at 9 of 10 volumes collated.
+
+### Round 11: Our Wonder World, vol. 5 (2026-11-03)
+
+| Volume | Twins collated | Garbled before | After |
+|---|---|---|---|
+| 5, Fairy Stories, Folk Tales, Stories and Plays | `ourwonderworld0005geor`, `ourwonderworldli0005unse`, `bwb_W9-CVU-012` | 1,374 | 7 |
+
+A fourth twin (`ourwonderworldvo0000unse`, 94% shared) was not needed. What is left: the copyright-deposit stamp, a footnote mark (ARTHUR¹, correct), "A.D.)." (correct), and the Latin inscription on the Lion of St Mark picture (a picture, left). Readings include the Middle English of Layamon (ð, ē, as printed) and a German nursery verse set in Fraktur. All ten volumes of Our Wonder World are now collated; vol. 7's fractions are still open.
+
+### Round 12: numbers the auto pass had deleted, put back (2026-11-03)
+
+A bug in the scratch helper that proposes mechanical reads: it treated any garbled token with no letters as picture noise and deleted it. Most such tokens are noise, but numbers are letterless too, and some real ones were deleted, among them:
+- times in a camp schedule ("6.00. Reveille.", vol. 6 of Our Wonder World)
+- distances in a table ("1.31 miles", vol. 10)
+- page references in an index ("New York (364-7)", vol. 1)
+- dates ("in 1696-7.", Heart of Oak 2) and prices
+
+All 40 affected fix lists were checked against the page text the reads were made from. A deleted number is now kept unless it sits on a junk line (2 or more tokens, at least 60% of them deleted). A folio or contents number read with a degree sign for a zero ("3°3", "4°6") is read as the number.
+
+| | Count |
+|---|---|
+| Deletions undone | 492 |
+| Folios read | 85 |
+| Junk-line deletions kept | 462 |
+
+The helper is fixed, so later passes will not do this again.
+
+The "after" counts in rounds 1-11 rise a little as a result: some of the restored numbers carry OCR slips (for example "164%"), which the garble survey counts. They are flagged, not deleted.
+
+### Round 13: Our Wonder World vol. 7, the measurements read from the page images (2026-11-03)
+
+Vol. 7 (Amateur Handicraft, `ourwonderworldal07unse`) was the volume round 9 left half done. Its patterns and working drawings print small fractions (½, ¼, ⅞, 3/16) that the OCR garbles a different way on each page, so no rule could mend them. This round, 276 lines on 60 pages were read from a crop of the page image and written into the fix list as word-level readings, one occurrence at a time. The fix list now holds 1,071 readings.
+
+The readings are made against the text as it stands after the twin collation and tesseract's re-read (not the raw scan text). Reading against the raw text missed words that the re-read had already changed.
+
+What is left, and the defaults:
+- **33 body lines still hold a suspect number.** Most are correct: the dress patterns label their points "1-B", "5-D", "16-F-15", and the tables print "4 X 6". Default: leave them.
+- 🔴 **Silent errors on pages not read from the image.** The OCR sometimes reads a fraction as a clean-looking number: on p. 39 "J4" stood for ⅞, and on p. 426 "24" stood for ½. A garble survey cannot see these, because they look like numbers. Every page with a measurement table or a recipe was read from the image. Other pages with an odd-looking measurement in running prose may still hold one. Default: leave them flagged here; a full proof of vol. 7 against the scan is the only sure fix.
+- Hand-lettered labels and captions on the drawings (pp. 63, 104, 112, 128, 143, 160, 379, 393) are pictures and were not retyped.
+
+### Round 14: The Book of Knowledge, 18 of 20 volumes (2026-11-03)
+
+The 1918 Grolier printing is on the shelf as raw Internet Archive OCR. The Archive holds many more scans of the same plates, printed 1912-1927. Twins were found by shared text: 91-94% shared for most, and never under 83% for any twin used. A 1911 two-volumes-in-one rebinding and the 1908 volumes 21-22 were left out. Each volume was collated against its twins and re-read by tesseract where they disagreed.
+
+Mechanical readings were then added by rule:
+- picture and ornament noise deleted;
+- a space read as a period, colon, backslash or quote between two words put back ("is.a", "of\the");
+- stray underlines and marks at word edges dropped;
+- "1s" and "1t" read as "is" and "it";
+- old-style years read with letters ("19ro", "tgo1") read as the number.
+
+No line was read from the image this round.
+
+| Vol. | Scan | Twins collated | Garbled before | After | Readings |
+|---|---|---|---|---|---|
+| 1 | `bookofknowledgec0000arth_r2z4` | `bwb_C0-BYH-450`, `bwb_C0-ACJ-341_1`, `bookofknowledge0000arth_c3h9` | 1,789 | 526 | 462 |
+| 2 | `bookofknowledgec0000arth` | `bookofknowledge0002arth_x9y7`, `bookofknowledge0002arth` | 1,733 | 310 | 655 |
+| 3 | `bookofknowledgec0003arth` | `bwb_Y0-CGZ-773_3`, `bookofknowledge0003arth` | 1,880 | 376 | 643 |
+| 4 | `bookofknowledgec0004arth` | `bookofknowledge0004arth`, `bookofknowledge0000arth_b7u8`, `bookofknowledge0004arth_r5l3` | 1,638 | 409 | 492 |
+| 5 | `bookofknowledgec0000arth_t5y1` | `bookofknowledge0005arth`, `bookofknowledge05meea` | 1,669 | 405 | 584 |
+| 6 | `bwb_T5-ARE-234` | `bookofknowledge0000unse_j9l0`, `bookofknowledgec06thom`, `bookofknowledge0006arth` | 2,276 | 583 | 732 |
+| 7 | `bookofknowledgec0007arth` | `bwb_Y0-CIP-478_7`, `bookofknowledge0007arth` | 1,382 | 771 | 489 |
+| 8 | `bookofknowledgec0008arth` | `bwb_P9-CDR-463`, `bookofknowledgec08thom` | 1,559 | 243 | 626 |
+| 9 | `bookofknowledgec0009arth` | `bwb_S0-DGK-375_9`, `bwb_C0-BYI-445_9` | 1,696 | 307 | 620 |
+| 11 | `bookofknowledgec0011arth` | `bookofknowledgec0011na` | 1,678 | 314 | 697 |
+| 12 | `bookofknowledgec0012arth_i9d1` | `bookofknowledgec0012meea`, `bookofknowledge0012unse_r7q7` | 1,419 | 261 | 494 |
+| 13 | `bookofknowledgec0000na` | `bookofknowledge0013arth` | 1,470 | 245 | 473 |
+| 14 | `bookofknowledgec0014arth` | `bwb_W8-BOP-154_14` | 1,378 | 277 | 498 |
+| 15 | `bookofknowledgec0015arth_g5j5` | `bwb_W8-BOP-162_15`, `bookofknowledgec0015arth_g2a9`, `bookofknowledge0015arth` | 1,805 | 256 | 827 |
+| 16 | `bookofknowledge0016arth` | `bookofknowledgec16meea` | 1,784 | 300 | 645 |
+| 18 | `bookofknowledge0018arth` | `bookofknowledge0000unse_y5v7`, `bookofknowledgec18thom` | 2,396 | 562 | 674 |
+| 19 | `thebookofknowled0019na` | `bookofknowledge0019arth` | 2,377 | 515 | 709 |
+| 20 | `bookofknowledge0000arth_p6m1` | `bookofknowledge0000arth_m4c7` | 2,377 | 522 | 1,106 |
+
+Garbled-word counts use the same survey as earlier rounds. The index volume (20) is counted without its page references ("16-4965"), which the survey wrongly flags. In all, 32,306 garbled words fell to 7,182, through 11,426 word-level readings.
+
+What is left, and the defaults:
+- 🔴 **Captions printed sideways or upside down** beside the pictures. The OCR reads them backwards ("9Y}" for "the"), and they make up most of what is left in every volume (vol. 7 most of all). They are real text, so they were not deleted. Default: leave them; reading them means re-OCRing each picture page turned, which is a job of its own.
+- **Two-letter case slips in prose** ("aS was quite right", "sO mismanaged") and picture debris of the same shape ("eS", "oN") sit side by side, and only the page can tell them apart. Default: leave them for an image pass.
+- **Vols. 10 and 17 have no twin.** No other scan of this printing's vol. 10 is on the Archive, and the only vol. 17s are another edition (50% shared). Default: leave them as raw OCR.
+
+### Round 15: the Book of Knowledge's sideways captions (2026-11-03)
+
+Round 14 left one large class of garble: the long captions printed sideways or upside down beside the pictures, which the OCR reads backwards ("9Y}" for "the"). For each page holding such a caption:
+1. The caption's lines were found by their reversed letters.
+2. That patch of the page image was cut out, turned upright, and re-read by tesseract.
+3. Each garbled line was replaced by one caption line, as a whole-line reading. Captions are paratext, which the rules allow to be read whole; the OCR side of each row is the garble, not book text.
+
+**What was taken.** 55 pages in 18 volumes: 167 caption lines, 5,605 words. The checks that refuse a page:
+- a line that is not mostly dictionary words;
+- fewer caption lines than half the garbled lines;
+- labels rather than a caption (under six words a line);
+- two captions side by side read across as one line;
+- several separate captions on one page;
+- any line outside the caption changed by the reading.
+
+61 pages were refused by those checks. Nine more were refused on reading: two interleaved, two junk, one truncated, one diagram label, one a short verse inside a picture (vol. 16 p. 171, not retyped), and others. A refused page keeps its garble.
+
+**Not proofread.** These lines are tesseract's reading of a clean, upright image, and are mostly right, but slips remain (for example "treading" for "reading", "Towa" for "Iowa", "atit. Itis"). Default: leave them; a proof against the images would settle them.
+
+**Fixed along the way.** `tools-D/ocr/replay.py` now applies a reading as literal text. Before, a reading holding a backslash was read as a regex escape, and one in the vol. 7 list ("\W") stopped the rebuild.
+
+Garbled words across the 18 volumes went from 7,182 (round 14) to 5,605. The other two thirds of the sideways pages (several captions on a page, or captions printed side by side) are still open. They need the captions cut apart one by one.

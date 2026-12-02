@@ -1,0 +1,291 @@
+{
+ "_about": "Thomas Bowdler (1754-1825), physician and editor, whose name gave English the verb 'bowdlerise': everything of his that is public domain and has a scan at the Internet Archive. His Edinburgh medical thesis (1776, Latin); Letters Written in Holland (1788); his Life of General Villettes with letters from a journey to Geneva (1815); The Family Shakspeare, the expurgated Shakespeare 'in which nothing is added to the original text; but those words and expressions are omitted which cannot with propriety be read aloud in a family', in the first complete edition (London 1818, ten volumes; nine are on the Archive) and the ninth edition in one volume (1847, all 36 plays, which also supplies vol. V's four histories); and his expurgated Gibbon (1826, six volumes; four are on the Archive). The Family Shakspeare is its own shelf here, beside (never replacing) the unexpurgated Shakespeare elsewhere in the Armarium. Raw Internet Archive OCR, unproofread; Google's scans carry a Google boilerplate page at the head. Everything here was printed 1776-1847: US public domain. Project Gutenberg holds none of his works (searched 2026-11-30). Added 2026-11-30 at Adam's request ('Can we get Bowdler's family Shakespeare in the Armarium?', then 'Make a whole Bowdler shelf please. I want everything of his that is public domain'). No uids minted.",
+ "_author": "Thomas Bowdler (1754-1825)",
+ "_name_words": [
+  "bowdler",
+  "thomas"
+ ],
+ "_surname": [
+  "bowdler"
+ ],
+ "_held": {
+  "tbowdler-memoir-of-john-bowdler-1824": "Memoir of the Life of John Bowdler, Esq. (London: A. and R. Spottiswoode, 1824; IA memoirlifejohnb00bowdgoog, and the Munich copy 10061966bsb). The catalogues say only 'Thomas Bowdler', and the memoir is of his brother John (1746-1823); its anonymous writer may be this Thomas or his nephew Thomas Bowdler the younger (1780-1856), John's son. Held until the authorship is settled; US public domain either way.",
+  "tbowdler-meditations-and-prayers-1824": "Meditations and Prayers previous to and during the Reception of the Holy Communion (London: T. Cadell, 1824; IA meditationsandp00bowdgoog): anonymous; only Google's catalogue names Thomas Bowdler, and the text never does. Very likely the nephew, a clergyman. Held, not shelved."
+ },
+ "ccel": {},
+ "gutenberg": {},
+ "internet_archive": {
+  "tbowdler-tentamen-medicum-1776": [
+   "b31965568",
+   "Tentamen medicum inaugurale de febrium intermittentium natura et indole (Edinburgh: Balfour et Smellie, 1776), his Edinburgh MD thesis, in Latin"
+  ],
+  "tbowdler-letters-written-in-holland-1788": [
+   "letterswritteni00bowdgoog",
+   "Letters Written in Holland, in the Months of September and October, 1787; to which is added a collection of letters and other papers relating to the journey of the Princess of Orange on the 28th of June, 1787 (London: J. Robson and W. Clarke, 1788)"
+  ],
+  "tbowdler-life-of-villettes-1815": [
+   "shortviewoflifec00bowdiala",
+   "A Short View of the Life and Character of Lieutenant-General Villettes; to which are added letters written during a journey from Calais to Geneva and St. Bernard in 1814, with an appendix of letters and anecdotes of Madame Elizabeth de France (Bath: R. Cruttwell, 1815)"
+  ],
+  "tbowdler-family-shakspeare-1818-v01": [
+   "familyshakspear03bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. I: The Tempest, The Two Gentlemen of Verona, The Merry Wives of Windsor, Twelfth Night (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v02": [
+   "familyshakspear00bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. II: Measure for Measure, Much Ado About Nothing, A Midsummer Night's Dream, Love's Labour's Lost (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v03": [
+   "familyshakspear02bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. III: The Merchant of Venice, As You Like It, All's Well that Ends Well, The Taming of the Shrew (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v04": [
+   "familyshakspear08bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. IV: The Winter's Tale, The Comedy of Errors, Macbeth, King John (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v06": [
+   "familyshakspear07bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. VI: King Henry VI, Parts I-III (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v07": [
+   "familyshakspear06bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. VII: King Richard III, King Henry VIII, Troilus and Cressida (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v08": [
+   "familyshakspear01bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. VIII: Timon of Athens, Coriolanus, Julius Caesar, Antony and Cleopatra (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v09": [
+   "familyshakspear04bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. IX: Cymbeline, Titus Andronicus, King Lear (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1818-v10": [
+   "familyshakspear05bowdgoog",
+   "The Family Shakspeare, in ten volumes, Vol. X: Romeo and Juliet, Hamlet, Othello (London: Longman, Hurst, Rees, Orme, and Brown, 1818)"
+  ],
+  "tbowdler-family-shakspeare-1847-one-volume": [
+   "familyshakespear00shakuoft",
+   "The Family Shakspeare, in one volume, the ninth edition (London: Longman, Brown, Green, & Longmans, 1847): all 36 plays, printed in double columns"
+  ],
+  "tbowdler-gibbon-decline-and-fall-1826-v02": [
+   "gibbonshistoryd02gibbgoog",
+   "Gibbon's History of the Decline and Fall of the Roman Empire, for the use of families and young persons, reprinted from the original text with the careful omission of all passages of an irreligious or immoral tendency, vol. II of six (London: Longman, 1826)"
+  ],
+  "tbowdler-gibbon-decline-and-fall-1826-v03": [
+   "gibbonshistoryd03gibbgoog",
+   "Gibbon's History of the Decline and Fall of the Roman Empire, for the use of families and young persons, reprinted from the original text with the careful omission of all passages of an irreligious or immoral tendency, vol. III of six (London: Longman, 1826)"
+  ],
+  "tbowdler-gibbon-decline-and-fall-1826-v04": [
+   "gibbonshistoryd01gibbgoog",
+   "Gibbon's History of the Decline and Fall of the Roman Empire, for the use of families and young persons, reprinted from the original text with the careful omission of all passages of an irreligious or immoral tendency, vol. IV of six (London: Longman, 1826)"
+  ],
+  "tbowdler-gibbon-decline-and-fall-1826-v05": [
+   "gibbonshistoryd00gibbgoog",
+   "Gibbon's History of the Decline and Fall of the Roman Empire, for the use of families and young persons, reprinted from the original text with the careful omission of all passages of an irreligious or immoral tendency, vol. V of six (London: Longman, 1826)"
+  ]
+ },
+ "_alternates": {
+  "tbowdler-letters-written-in-holland-1788": "Two other scans of the same 1788 printing: letterswrittenin0000thom and bim_eighteenth-century_letters-written-in-holla_bowdler-thomas_1788",
+  "tbowdler-life-of-villettes-1815": "Google's scan of the same 1815 printing: ashortviewlifea00elisgoog",
+  "tbowdler-family-shakspeare-1823": "An 1823 issue in eight volumes (Longman), Google scans familyshakspear00shakgoog to familyshakspear08shakgoog (two dated 1825): the same text, a fallback, not shelved",
+  "tbowdler-family-shakspeare-1827": "An 1827 issue (UC Berkeley scans familyshakspeare01shakrich to 08shakrich, vol. 6 missing): not shelved",
+  "tbowdler-family-shakspeare-1873": "A one-volume Family Shakespeare of 1873 (familyshakespear0000unse): not checked, not shelved"
+ },
+ "_excluded": {
+  "tbowdler-family-shakspeare-1807": "The first Family Shakspeare (Bath: R. Cruttwell, 1807, four volumes, 20 plays), the work of his sister Henrietta Maria Bowdler, published without her name: no scan of it is on the Internet Archive (searched 2026-11-30 by title and date). US public domain; it waits for a HathiTrust or Google Books scan.",
+  "tbowdler-family-shakspeare-1818-v05": "Vol. V of the 1818 set (Richard II, 1 and 2 Henry IV, Henry V) is not on the Internet Archive; its plays are in the 1847 one-volume edition on this shelf.",
+  "tbowdler-gibbon-decline-and-fall-1826-v01-v06": "Vols. I and VI of the 1826 Gibbon are not on the Internet Archive (searched 2026-11-30); they wait for a HathiTrust or Google Books scan.",
+  "bowdler-shakespeare-2009": "The Bowdler Shakespeare in six volumes (bowdlershakespea0000unse, catalogued 2009): a modern reprint, lending library only.",
+  "nephew-thomas-bowdler-1780-1856": "Items catalogued under Thomas Bowdler (1780-1856), his nephew, a clergyman, are a different man and are not on this shelf: Sermons on the Nature, Offices and Character of Jesus Christ (1820), Sermons on the Privileges, Responsibilities and Duties of Members of the Gospel Covenant (1845-46), Quid Romae faciam? (1842), A Letter addressed to the Evangelical Members of the Church of England (1850), Thoughts on Confession and Absolution (1851), and his edition of Thomas Brett's Letters (1850).",
+  "other-bowdlers": "His family's books are not his: Jane Bowdler's Poems and Essays (1786 and later), Elizabeth Stuart Bowdler's Practical Observations on the Revelation (1787/1800), John Bowdler's Reform or Ruin (1797) and Select Pieces (1820). Adam may want them as a Bowdler-family shelf; not done without his say."
+ },
+ "_checks": {
+  "tbowdler-tentamen-medicum-1776": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1776",
+   "ia_date": "1776",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "tbowdler-letters-written-in-holland-1788": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1788",
+   "ia_date": "1788",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-life-of-villettes-1815": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1815",
+   "ia_date": "1815",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v01": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v02": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v03": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v04": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v06": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v07": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v08": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v09": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1818-v10": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1818",
+   "ia_date": "1818",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-family-shakspeare-1847-one-volume": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1847",
+   "ia_date": "1847",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-gibbon-decline-and-fall-1826-v02": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1826",
+   "ia_date": "1826",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-gibbon-decline-and-fall-1826-v03": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1826",
+   "ia_date": "1826",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-gibbon-decline-and-fall-1826-v04": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1826",
+   "ia_date": "1826",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "tbowdler-gibbon-decline-and-fall-1826-v05": {
+   "kind": "ia",
+   "checked": "2026-11-30",
+   "name_check": "surname",
+   "author_seen": "bowdler",
+   "identity": "ok",
+   "ia_rights": "ok: published 1826",
+   "ia_date": "1826",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  }
+ }
+}
