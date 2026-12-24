@@ -102,5 +102,43 @@ check("robin hood: footnote gone", len([k for k in u if k.startswith("pyle-robin
 check("robin hood: epilogue, no licence line", u["pyle-robin-hood:epilogue.1"]["text"] == "End." and
       "pyle-robin-hood:epilogue.2" not in u)
 
+# The children's classics (2026-12-24). Verse keeps its lines; asterisk rows, italics marks and Contents go.
+al = ("CHAPTER I. Down the Hole\n\nOne _two_.\n\n  Line a,\n    Line b.\n\n   *   *   *   *\n\n     *   *   *\n\n"
+      "[\u2018Three,\u2019 said it,)\n\nCHAPTER II. The Pool\n\nFour.\n\nTHE END\n\nafter\n")
+b, u = build("carroll-alice-wonderland", al)
+check("alice: chapter key and title", u["carroll-alice-wonderland:ch1.1"]["ref"].startswith("Chapter I: Down the Hole"))
+check("alice: verse lines joined with a slash", u["carroll-alice-wonderland:ch1.2"]["text"] == "Line a, / Line b.")
+check("alice: asterisks gone, bracket slip mended", u["carroll-alice-wonderland:ch1.3"]["text"] == "(\u2018Three,\u2019 said it,)")
+check("alice: THE END ends it", list(u)[-1] == "carroll-alice-wonderland:ch2.1")
+
+oz = ("Contents\n\n  Introduction\n  1.  The Storm\n" + "\n" * 40 + "Introduction\n\nHello.\n\n1.  The Storm\n\nOne.\n\n"
+      "  2.  The Road\n\nTwo.\n\nEnd of Project Gutenberg's book\n")
+b, u = build("baum-wonderful-wizard-of-oz", oz)
+check("oz: introduction, then numbered chapters", list(u) == ["baum-wonderful-wizard-of-oz:" + k
+      for k in ("intro.1", "ch1.1", "ch2.1")])
+
+kd = ("CHAPTER I\n\nI GO TO SEA IN THE \u201cCOVENANT\u201d: THE ROCKS\n\nOne.\n\n     * A note on\n     two lines.\n\n"
+      "End of the Project Gutenberg EBook\n")
+b, u = build("stevenson-kidnapped", kd)
+check("kidnapped: capitals title in title case", u["stevenson-kidnapped:ch1.1"]["ref"].startswith(
+      "Chapter I: I Go to Sea in the \u201cCovenant\u201d: The Rocks"))
+check("kidnapped: a starred footnote is not verse", " / " not in u["stevenson-kidnapped:ch1.2"]["text"])
+
+cr = "CHAPTER I\u2014START IN LIFE\n\nOne _ship_.\n\nCHAPTER II\u2014SLAVERY\n\nTwo.\n\n***END OF THE PROJECT GUTENBERG X\n"
+b, u = build("defoe-robinson-crusoe", cr)
+check("crusoe: em-dash chapter headings", list(u) == ["defoe-robinson-crusoe:ch1.1", "defoe-robinson-crusoe:ch2.1"] and
+      u["defoe-robinson-crusoe:ch1.1"]["ref"].startswith("Chapter I: Start in Life"))
+
+ka = ("Foreword.\n\nWhole.\n\nContents\n\nThe Winning ... 3\n\n  Prologue.\n\nOld days.\n\n[Illustration: X]\n\nPART I\n\n"
+      "The Winning\n\nHere beginneth.\n\n[Illustration] Chapter First.\n\nHow a thing befell.\n\n"
+      "[Sidenote: A note.] One.\n\nCONCLUSION\n\nDone.\n\nForeword.\n\nSecond.\n\nPART I\n\nMerlin\n\n"
+      "Chapter First.\n\nHow more befell.\n\nTwo.\n\nEnd of the Project Gutenberg EBook\n")
+b, u = build("pyle-king-arthur", ka)
+check("king arthur: two books, no id twice", list(u) == ["pyle-king-arthur:" + k for k in
+      ("0.0.foreword.1", "1.0.prologue.1", "1.1.0.1", "1.1.1.0", "1.1.1.1", "1.1.conclusion.1",
+       "2.0.foreword.1", "2.1.1.0", "2.1.1.1")])
+check("king arthur: chapter's own heading is .0; sidenote gone", u["pyle-king-arthur:1.1.1.0"].get("heading") and
+      u["pyle-king-arthur:1.1.1.1"]["text"] == "One.")
+
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)
