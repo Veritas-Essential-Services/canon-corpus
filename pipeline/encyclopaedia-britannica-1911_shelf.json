@@ -125,10 +125,18 @@
   "eb1911-vol-29": [
    "encyclopaediabri29chisrich",
    "The Encyclopaedia Britannica, eleventh edition, vol. 29 (Index), ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1922-vol-30": [
+   "encyclopaediabri30chisrich",
+   "The Encyclopaedia Britannica, the new volumes (twelfth edition), vol. 30, Abbe to English History, ed. Hugh Chisholm (London and New York: Encyclopaedia Britannica Company, 1922; volume number from the catalogue)"
+  ],
+  "eb1922-vol-31": [
+   "encyclopaediabri31chisrich",
+   "The Encyclopaedia Britannica, the new volumes (twelfth edition), vol. 31, ed. Hugh Chisholm (London and New York: Encyclopaedia Britannica Company, 1922; volume number from the catalogue)"
   ]
  },
  "_pending": {
-  "eb1922-supplements": "vols 30-32 (the 1922 twelfth-edition supplements, encyclopaediabri30chisrich and ...31chisrich found; vol. 32 not looked for) are US public domain too but were not shelved: confirm they are the three volumes his Logos set adds before taking them"
+  "eb1922-vol-32": "the third 1922 new volume (vol. 32). Adam's Logos set is 32 volumes, so it is the 1911's 29 plus the three 1922 new volumes; vols 30-31 are shelved. No scan of vol. 32 was found on the Internet Archive on 2026-12-24 (searched the chisrich and vari series and the title)."
  },
  "_checks": {
   "eb1911-vol-01": {
@@ -449,6 +457,34 @@
    "ia_date": "c1910-1922",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "eb1922-vol-30": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain"
+  },
+  "eb1922-vol-31": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain"
   }
+ },
+ "_rights_checked": {
+  "eb1922-vol-30": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain",
+  "eb1922-vol-31": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain"
  }
 }
