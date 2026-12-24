@@ -1,0 +1,122 @@
+{
+ "_about": "Henry Preston Vaughan Nunn (1878-1960), Cambridge teacher of New Testament Greek and Church Latin, for the Word Hoard: his grammars and studies from Internet Archive scans, 1912-1927. On Adam's Libronix list (A Short Syntax of NT Greek and An Introduction to Ecclesiastical Latin, in the Scholar's Library: Silver and Gold). Books first published by 1930 are US public domain. Every title, imprint and date read from the scan's title page unless the row says catalogue. Added 2026-12-24 by the theology lane. No uids minted.",
+ "_name_words": [
+  "nunn"
+ ],
+ "_surname": [
+  "h. p. v. nunn",
+  "nunn"
+ ],
+ "internet_archive": {
+  "nunn-short-syntax-1912": [
+   "cu31924021607423",
+   "A Short Syntax of New Testament Greek (Cambridge: University Press, catalogue 1912)"
+  ],
+  "nunn-short-syntax-1920": [
+   "shortsyntaxofnew00nunn",
+   "A Short Syntax of New Testament Greek, later edition (Cambridge: University Press, catalogue 1920)"
+  ],
+  "nunn-elements-nt-greek": [
+   "cu31924021607191",
+   "The Elements of New Testament Greek: A Method of Studying the Greek New Testament with Exercises (Cambridge: University Press, catalogue 1914)"
+  ],
+  "nunn-key-elements": [
+   "keytoelementsofn00nunnrich",
+   "Key to the Elements of New Testament Greek (Cambridge: University Press, catalogue 1915)"
+  ],
+  "nunn-christian-inscriptions": [
+   "christianinscrip00nunnrich",
+   "Christian Inscriptions, Texts for Students No. 11 (London: SPCK, catalogue 1920)"
+  ],
+  "nunn-ecclesiastical-latin": [
+   "introductiontoec00nunnuoft",
+   "An Introduction to Ecclesiastical Latin (Cambridge: University Press, catalogue 1922)"
+  ],
+  "nunn-son-of-zebedee": [
+   "sonofzebedeefour0000nunn",
+   "The Son of Zebedee and the Fourth Gospel, preface by W. Temple (London: SPCK, first published 1927)"
+  ]
+ },
+ "_excluded": {
+  "nunn-what-is-modernism": "What is Modernism? (1932) and the 1938 and 1948 printings are after 1930 and lending-library scans"
+ },
+ "_checks": {
+  "nunn-short-syntax-1912": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. p. v. nunn",
+   "identity": "ok",
+   "ia_rights": "ok: published 1912",
+   "ia_date": "1912",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "nunn-short-syntax-1920": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. p. v. nunn",
+   "identity": "ok",
+   "ia_rights": "ok: published 1920",
+   "ia_date": "1920",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "nunn-elements-nt-greek": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. p. v. nunn",
+   "identity": "ok",
+   "ia_rights": "ok: published 1914",
+   "ia_date": "1914",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "nunn-key-elements": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. p. v. nunn",
+   "identity": "ok",
+   "ia_rights": "ok: published 1915",
+   "ia_date": "1915",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "nunn-christian-inscriptions": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. p. v. nunn",
+   "identity": "ok",
+   "ia_rights": "ok: published 1920",
+   "ia_date": "1920",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "nunn-ecclesiastical-latin": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "nunn",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "1922",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "nunn-son-of-zebedee": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. p. v. nunn",
+   "identity": "ok",
+   "ia_rights": "ok: published 1927",
+   "ia_date": "1927",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  }
+ }
+}
