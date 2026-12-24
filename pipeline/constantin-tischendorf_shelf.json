@@ -1,0 +1,108 @@
+{
+ "_about": "Constantin von Tischendorf (1815-1874), Novum Testamentum Graece, editio octava critica maior (Leipzig, 1869-1894): the Greek text and full apparatus (vols I-II) and C. R. Gregory's Latin Prolegomena (vol. III, with Ezra Abbot), from the Wellesley College scans on the Internet Archive. On Adam's Libronix list (Tischendorf's Greek NT, the Original Languages Library and up; its Prolegomena in the Scholar's Library: Gold). US public domain. Vols I-II and Prolegomena part 1 were OCR'd with a Greek model, so even their Latin is garbled: kept under Adam's 2026-10-23 ruling (keep Greek-heavy volumes; re-OCR the Greek later) and flagged for that batch. A machine-readable Tischendorf text (several exist on GitHub) would be the better source for the Greek itself; that is converter work, not a shelf. Added 2026-12-24 by the theology lane. No uids minted.",
+ "_name_words": [
+  "tischendorf"
+ ],
+ "_surname": [
+  "tischendorf",
+  "tischendorfii"
+ ],
+ "internet_archive": {
+  "tischendorf-nt8-vol1": [
+   "novumtestamentum01tisc",
+   "Novum Testamentum Graece, editio octava critica maior, vol. I (Leipzig: Giesecke & Devrient, 1869)"
+  ],
+  "tischendorf-nt8-vol2": [
+   "novumtestamentum02tisc",
+   "Novum Testamentum Graece, editio octava critica maior, vol. II (Leipzig: Giesecke & Devrient, 1872)"
+  ],
+  "tischendorf-nt8-prolegomena-1": [
+   "novumtestamentum31tisc",
+   "Novum Testamentum Graece, editio octava critica maior, vol. III, Prolegomena by Caspar Rene Gregory with Ezra Abbot, first part (Leipzig: J. C. Hinrichs, 1884)"
+  ],
+  "tischendorf-nt8-prolegomena-2": [
+   "novumtestamentum32tisc",
+   "Novum Testamentum Graece, editio octava critica maior, vol. III, Prolegomena by Caspar Rene Gregory, second part (Leipzig: J. C. Hinrichs, 1890)"
+  ],
+  "tischendorf-nt8-prolegomena-1894": [
+   "novumtestamentum33tisc",
+   "Novum Testamentum Graece, editio octava critica maior, vol. III, Prolegomena by Caspar Rene Gregory with Ezra Abbot (Leipzig: J. C. Hinrichs, 1894; the last part, or the parts issued together: not established)"
+  ]
+ },
+ "_identity_checked": {
+  "tischendorf-nt8-vol1": {
+   "author": "title page looked at by eye (page image n4, 2026-12-24): 'NOVUM TESTAMENTUM GRAECE ... Constantinus Tischendorf. Editio octava critica maior. Volumen I. Lipsiae, Giesecke & Devrient, 1869'. The scan's text layer was read with a Greek OCR model, so its Latin is garbled and neither name nor title survives in it.",
+   "title": "title page looked at by eye (page image n4, 2026-12-24): 'NOVUM TESTAMENTUM GRAECE ... Constantinus Tischendorf. Editio octava critica maior. Volumen I. Lipsiae, Giesecke & Devrient, 1869'. The scan's text layer was read with a Greek OCR model, so its Latin is garbled and neither name nor title survives in it."
+  },
+  "tischendorf-nt8-vol2": {
+   "author": "title page looked at by eye (page image n4, 2026-12-24): 'NOVUM TESTAMENTUM GRAECE ... Constantinus Tischendorf. Editio octava critica maior. Volumen II. Lipsiae, Giesecke & Devrient, 1872'. The scan's text layer was read with a Greek OCR model, so its Latin is garbled and neither name nor title survives in it.",
+   "title": "title page looked at by eye (page image n4, 2026-12-24): 'NOVUM TESTAMENTUM GRAECE ... Constantinus Tischendorf. Editio octava critica maior. Volumen II. Lipsiae, Giesecke & Devrient, 1872'. The scan's text layer was read with a Greek OCR model, so its Latin is garbled and neither name nor title survives in it."
+  },
+  "tischendorf-nt8-prolegomena-1": {
+   "author": "page image n7 looked at by eye, 2026-12-24: Gregory's 'Ad interim' notice dated Lipsiae, 22 Februarii 1884, which says pp. 33-68 are Tischendorf's own words; the text layer is Greek-model OCR",
+   "title": "same page: the first part of the Prolegomena to the eighth edition; the title page is not legible in the text layer"
+  }
+ },
+ "_greek_reocr": [
+  "tischendorf-nt8-vol1",
+  "tischendorf-nt8-vol2",
+  "tischendorf-nt8-prolegomena-1"
+ ],
+ "_checks": {
+  "tischendorf-nt8-vol1": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "ok: published 1869",
+   "ia_date": "1869",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "tischendorf-nt8-vol2": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "ok: published 1872",
+   "ia_date": "1872",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "tischendorf-nt8-prolegomena-1": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "ok: published 1884",
+   "ia_date": "1884",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "tischendorf-nt8-prolegomena-2": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "tischendorf",
+   "identity": "ok",
+   "ia_rights": "ok: published 1890",
+   "ia_date": "1890",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "tischendorf-nt8-prolegomena-1894": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "tischendorf",
+   "identity": "ok",
+   "ia_rights": "ok: published 1894",
+   "ia_date": "1894",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  }
+ }
+}
