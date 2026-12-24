@@ -53,9 +53,17 @@ How they were found: every todo poem's title was looked up as a standalone line 
 
 Left as todo, with the reason: poems still in copyright or of doubtful date (Desiderata, The Touch of the Master's Hand, Anyway, Galahad and the Grail), titles too common to pin to one poem (Coleridge's "Epigram", "The Optimist"), several where the only hit was a different poem of the same title (Wordsworth's March was found under its real title, "Written in March"; the Dekker cradle song, Cowper's "The Nightingale" and Sara Coleridge's "Trees" were not), and poems in no Gutenberg book searched.
 
+Batch 3 (hymns, same day) is below; the counts after both are in its table.
+
+## Batch 3: hymns (2026-12-24)
+
+77 hymns cut from a new shelf of seven public-domain hymnals (`pipeline/short-pieces-hymns_shelf.json`): *The Otterbein Hymnal* (1892), the Missouri Synod's *Evangelical Lutheran Hymn-Book* (1912; this printing 1927), Campbell's *Christian Hymn Book*, Samuel Longfellow's *Book of Hymns*, the Universalist *Hymns for Christian Devotion*, *The St. Gregory Hymnal* (1920), all from Gutenberg, and Sankey's *Gospel Hymns Nos. 1 to 6* (1895 words edition) from an Internet Archive scan. Each hymn is found by its first line (the curricula list hymns by their common titles, so the first lines were supplied by hand) and cut from its hymn number to the next. The cut keeps the hymnal's tune name, metre and author line. The Sankey cuts are unproofread OCR.
+
+How Great Thou Art (Hine, 1949) and Day by Day (Skoog's English, 1931) are now `notpd`. The 56 hymns left todo are mostly gospel songs from 1895 to 1923 and English hymns (The King of Love, Immortal, Invisible, For All the Saints) that no clean words-only hymnal searched holds. The music editions on the Internet Archive (the 1905 Methodist Hymnal, Hymns Ancient and Modern, the English Hymnal, Tabernacle Hymns) were tried and dropped, because their OCR mixes the words with the music.
+
 | Status | Rows |
 |---|---|
-| `ok` | 847 |
+| `ok` | 924 |
 | `held` | 138 |
-| `todo` | 543 |
-| `notpd` | 40 |
+| `todo` | 464 |
+| `notpd` | 42 |
