@@ -1,0 +1,202 @@
+{
+ "_about": "The books of 1931, free in the United States on 1 January 2027 (Adam, 2026-12-24: get the house ready for Public Domain Day). Each row is a RECIPE, not a text: which copy to take, with archive.org's own checksum of it, read from the catalogue record alone. Nothing here was downloaded before its day, and nothing can be: every row is in `_opens`, and fetch_shelf.py asks the network for nothing until that day has ended the year in every US state. The house's public list of the same books, with their renewals, is wordhoard apps/thewordhoard/data/release-queue.json (each entry's `recipe` names its row here). On the day: docs/PUBLIC-DOMAIN-DAY-2027.md. US status only.",
+ "_opens": {
+  "ransome-swallowdale": "2027-01-01",
+  "sayers-five-red-herrings": "2027-01-01",
+  "aristotle-ross-v3": "2027-01-01",
+  "williams-many-dimensions": "2027-01-01",
+  "williams-place-of-the-lion": "2027-01-01",
+  "knight-imperial-theme": "2027-01-01",
+  "cather-shadows-on-the-rock": "2027-01-01",
+  "chesterton-all-is-grist": "2027-01-01",
+  "detection-club-floating-admiral": "2027-01-01",
+  "butterfield-whig-interpretation": "2027-01-01",
+  "songs-of-praise-enlarged": "2027-01-01",
+  "brunhoff-histoire-de-babar": "2027-01-01",
+  "shepard-wind-in-the-willows": "2027-01-01",
+  "rackham-the-chimes": "2027-01-01",
+  "gag-snippy-and-snappy": "2027-01-01",
+  "byington-mother-goose-fun": "2027-01-01"
+ },
+ "_read_first": {
+  "williams-many-dimensions": "the record gives no date: which printing is it, and does it add anything (a later foreword)?",
+  "williams-place-of-the-lion": "the record gives no date: which printing is it, and does it add anything (a later foreword)?",
+  "chesterton-all-is-grist": "a second edition of 1933: does its title-page verso call it a reprint of the 1931 text, or are there essays added in 1933 (those wait until 2029)?",
+  "detection-club-floating-admiral": "the record dates it 1931 by the work, not the printing: Simon Brett's foreword (2011) and other modern matter are not free",
+  "butterfield-whig-interpretation": "a 1973 reprint: is it the 1931 text unaltered, with nothing added?",
+  "songs-of-praise-enlarged": "catalogued 1925 but as long as the 1931 enlarged edition (942 images): which is it, which printing, and does any hymn carry a later copyright line?",
+  "shepard-wind-in-the-willows": "is it the 1931 printing its uploader says? The coloured drawings and the 1933 Scribner matter are later",
+  "gag-snippy-and-snappy": "the record gives no date or publisher: is it the 1931 book, unaltered?"
+ },
+ "_rights_checked": {},
+ "_sha1": {
+  "aristotle-ross-v3": "a1b3125dae56fabc4e6ccc5c0068e3cd1d4a3598",
+  "williams-many-dimensions": "38c79915eddc1306c5f405d0e3e061fe31992b78",
+  "williams-place-of-the-lion": "a99ac46cec05e789476db25806e047610dfa0b61",
+  "knight-imperial-theme": "e0384f812a4cef8e1578753f4c55b49e5525b14d",
+  "cather-shadows-on-the-rock": "5d00168dbb13a6c7458483448da26c0877991cb0",
+  "chesterton-all-is-grist": "b87f7ded2fea4051982acf925eba1234d00156f8",
+  "detection-club-floating-admiral": "0734e332dd8dafa152f92ebafc06f7f1f0b85ddc",
+  "butterfield-whig-interpretation": "94ff7da7822b4d4e2a0d079fc24311f97687d64e",
+  "songs-of-praise-enlarged": "e954708cc7630b3d9ddd6c339780eb6c433eace0"
+ },
+ "_name_words": [],
+ "_surname_by_slug": {
+  "ransome-swallowdale": [
+   "ransome"
+  ],
+  "sayers-five-red-herrings": [
+   "sayers"
+  ],
+  "aristotle-ross-v3": [
+   "aristotle"
+  ],
+  "williams-many-dimensions": [
+   "charles williams"
+  ],
+  "williams-place-of-the-lion": [
+   "charles williams"
+  ],
+  "knight-imperial-theme": [
+   "wilson knight"
+  ],
+  "cather-shadows-on-the-rock": [
+   "cather"
+  ],
+  "chesterton-all-is-grist": [
+   "chesterton"
+  ],
+  "detection-club-floating-admiral": [
+   "detection club"
+  ],
+  "butterfield-whig-interpretation": [
+   "butterfield"
+  ],
+  "songs-of-praise-enlarged": [
+   "dearmer"
+  ]
+ },
+ "standard_ebooks": {
+  "ransome-swallowdale": [
+   "arthur-ransome/swallowdale",
+   "Swallowdale (London: Jonathan Cape, 1931)"
+  ],
+  "sayers-five-red-herrings": [
+   "dorothy-l-sayers/the-five-red-herrings",
+   "The Five Red Herrings (London: Gollancz, 1931)"
+  ]
+ },
+ "_se_authors": {
+  "ransome-swallowdale": "Arthur Ransome",
+  "sayers-five-red-herrings": "Dorothy L. Sayers"
+ },
+ "_se_pins": {},
+ "internet_archive": {
+  "aristotle-ross-v3": [
+   "worksofaristotle03arisuoft",
+   "The Works of Aristotle, vol. III: Meteorologica, De Mundo, De Anima, Parva Naturalia, De Spiritu (Oxford, Clarendon Press, 1931)",
+   "worksofaristotle03arisuoft_djvu.txt"
+  ],
+  "williams-many-dimensions": [
+   "in.ernet.dli.2015.182225",
+   "Many Dimensions (London: Gollancz, 1931)",
+   "2015.182225.Many-Dimensions_djvu.txt"
+  ],
+  "williams-place-of-the-lion": [
+   "in.ernet.dli.2015.225993",
+   "The Place of the Lion (London: Mundanus/Gollancz, 1931)",
+   "2015.225993.The-Place_djvu.txt"
+  ],
+  "knight-imperial-theme": [
+   "in.ernet.dli.2015.173564",
+   "The Imperial Theme (London: Oxford University Press, 1931)",
+   "2015.173564.The-Imperial-Theme-Further-Interpretations-Of-Shakespeares-Tragedies-Including-The-Roman-Plays_djvu.txt"
+  ],
+  "cather-shadows-on-the-rock": [
+   "shadowsonrock00cath_1",
+   "Shadows on the Rock (New York: Knopf, 1931, first edition)",
+   "shadowsonrock00cath_1_djvu.txt"
+  ],
+  "chesterton-all-is-grist": [
+   "in.ernet.dli.2015.86879",
+   "All Is Grist (London: Methuen, 1931; this scan catalogued as the second edition, 1933)",
+   "2015.86879.All-Is-Grist-A-Book-Of-Essays-Second-Edition_djvu.txt"
+  ],
+  "detection-club-floating-admiral": [
+   "floating-admiral-mystery-club",
+   "The Floating Admiral (London: Hodder & Stoughton, 1931)",
+   "Floating Admiral_Mystery Club multi-author_djvu.txt"
+  ],
+  "butterfield-whig-interpretation": [
+   "whiginterpretationofhistory",
+   "The Whig Interpretation of History (London: Bell, 1931; this scan a 1973 reprint)",
+   "whiginterpretationofhistory_djvu.txt"
+  ],
+  "songs-of-praise-enlarged": [
+   "songsofpraise0000unse_s2c8",
+   "Songs of Praise, enlarged edition (London: Oxford University Press, 1931)",
+   "songsofpraise0000unse_s2c8_djvu.txt"
+  ]
+ },
+ "_pictures": {
+  "brunhoff-histoire-de-babar": [
+   "histoiredebabarl0000jean_l5y8",
+   "Histoire de Babar, le petit éléphant (Paris: Éditions du Jardin des Modes, 1931)",
+   "histoiredebabarl0000jean_l5y8_jp2.zip",
+   "399482e2392f54b0ffa55a631ea536af9872fc96"
+  ],
+  "shepard-wind-in-the-willows": [
+   "the-wind-in-the-willows-grahame-kenneth-1859-1932-sh",
+   "The Wind in the Willows, E. H. Shepard's drawings (London: Methuen, 38th edition, 1931)",
+   "The Wind in the Willows - Grahame, Kenneth, 1859-1932_ Sh_jp2.zip",
+   "cc4b04d3461a249e5dd6377025e2259c0aaa5c00"
+  ],
+  "rackham-the-chimes": [
+   "the-chimes",
+   "The Chimes, Arthur Rackham's drawings (Limited Editions Club, 1931)",
+   "TheChimes_jp2.zip",
+   "bc276bae2799b0c54356d7cebd9187bf38ca140f"
+  ],
+  "gag-snippy-and-snappy": [
+   "agt-snippy-snappy-gag-7741dd",
+   "Snippy and Snappy, words and pictures by Wanda Gág (New York: Coward-McCann, 1931)",
+   "snippy-snappy-gag_jp2.zip",
+   "28c64eb4449184a55f51563b03095e3f595c487f"
+  ],
+  "byington-mother-goose-fun": [
+   "mothergoosefunmo00byin",
+   "Mother Goose Fun: More Stories in Rhyme, pictures by Kathleen Stowell Frantz (Chicago: Albert Whitman, 1931)",
+   "mothergoosefunmo00byin_jp2.zip",
+   "67850223c0faf4c854ecaa12c85108799efed719"
+  ]
+ },
+ "_no_open_copy": {
+  "_note": "Free on the same day, but no open copy was found on 2026-12-24 (archive.org's advanced search and HathiTrust's volumes API; Gallica and HathiTrust's own search were not reachable). Lending scans on archive.org usually open some time after the day; look again then.",
+  "bonhoeffer-akt-und-sein": "only the 1956 Kaiser reprint, lending",
+  "aulen-christus-victor": "christusvictor0000gust_y6q7 (Macmillan, 1931), lending. The Swedish original of 1930 is free now: aulen-1930-dkf-",
+  "belloc-essays-of-a-catholic": "HathiTrust record 008304375; essaysofcatholic0000hila (1931), lending",
+  "barth-fides-quaerens-intellectum": "none; the English translations are of 1960 and later",
+  "eliot-thoughts-after-lambeth": "none",
+  "eliot-triumphal-march": "none",
+  "flack-angus-and-the-cat": "HathiTrust record 001418534; anguscat00flac (1931), lending",
+  "tietjens-boy-of-the-south-seas": "none",
+  "field-calico-bush": "calicobush0000lewi (1931), lending",
+  "kastner-punktchen-und-anton": "only a 1970 printing, lending",
+  "armer-waterless-mountain": "HathiTrust record 001030939; waterlessmountai0000arme_l2c7 (1931), lending",
+  "lathrop-fairy-circus": "none",
+  "rackham-compleat-angler": "none",
+  "rackham-night-before-christmas": "none dated 1931",
+  "untermeyer-american-poetry-to-whitman": "americanpoetryfr0000loui (1931), lending",
+  "millay-fatal-interview": "fatalinterviewso0000mill (1931), lending",
+  "nash-hard-lines": "hardlines0000nash (1931), lending",
+  "warfield-calvin-and-calvinism": "HathiTrust record 006576499; calvincalvinism0000warf (1931), lending",
+  "warfield-westminster-assembly": "westminsterassem0000warf (1931), lending",
+  "franc-nohain-fables": "none on archive.org; Gallica not searched",
+  "culver-la-mere-oie": "none",
+  "higgins-runaway-rhymes": "bwb_O7-DOB-376 (1931), lending",
+  "barney-weather-signs-and-rhymes": "bwb_P9-BET-807, lending",
+  "johnson-more-necessary-nonsense": "morenecessarynon0000burg (1931), lending",
+  "briggs-pegasus-perplexing": "HathiTrust record 009384160; pegasusperplexin00brig (1931), lending",
+  "fikes-can-you-answer-it": "none"
+ }
+}
