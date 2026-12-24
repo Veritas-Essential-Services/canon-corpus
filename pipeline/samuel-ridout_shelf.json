@@ -14,17 +14,20 @@
   "sridout-person-work-holy-spirit-1900": [
    "personworkofholy00rido",
    "The Person and Work of the Holy Spirit: Seven Lectures (New York: Loizeaux Bros., 1900)"
+  ],
+  "sridout-book-of-job": [
+   "bookofjob0000srid_m8g1",
+   "The Book of Job (New York: Loizeaux Brothers; first edition March 1919, this scan the second edition of July 1943)"
   ]
  },
  "_pending": {
-  "sridout-book-of-job": "The Book of Job (Loizeaux, first edition March 1919): the only open scan, bookofjob0000srid_m8g1, is the second edition of July 1943. Kept off until someone reads whether the 1943 edition adds matter.",
   "sridout-ser-titles": "King Saul; How to Study the Bible; The Bible the True University; Gleanings from Ruth (Goodly Heritage): no open pre-1931 scan found 2026-11-15. STEM Publishing has texts, which would need a fetcher."
  },
  "_excluded": {},
  "_checks": {
   "sridout-person-work-holy-spirit-1900": {
    "kind": "ia",
-   "checked": "2026-11-15",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "s. ridout",
    "identity": "ok",
@@ -32,6 +35,21 @@
    "ia_date": "1900",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "sridout-book-of-job": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "ridout",
+   "identity": "ok",
+   "ia_rights": "ok: published 1919",
+   "ia_date": "1919",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "the scan is the 1943 second edition of the 1919 book (Ridout d. 1930). Read 2026-12-24: the 1943 printing adds no preface, editor, notes or copyright line, only the edition line, and its contents run as the 1919 book's; so its text is the 1919 text, US public domain. No renewal of it in the CCE renewal records (pipeline/renewal_check.py 'Ridout' 'The Book of Job': 0 candidates)."
   }
+ },
+ "_rights_checked": {
+  "sridout-book-of-job": "the scan is the 1943 second edition of the 1919 book (Ridout d. 1930). Read 2026-12-24: the 1943 printing adds no preface, editor, notes or copyright line, only the edition line, and its contents run as the 1919 book's; so its text is the 1919 text, US public domain. No renewal of it in the CCE renewal records (pipeline/renewal_check.py 'Ridout' 'The Book of Job': 0 candidates)."
  }
 }
