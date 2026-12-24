@@ -1,0 +1,186 @@
+{
+ "_about": "Henry Thorne Sell (1854-1928), Congregational minister whose Bible-class textbooks sold in the hundreds of thousands, for the Word Hoard: his studies 1902-1930 from Internet Archive scans. On Adam's Libronix list (Studies in Early Church History, in the Bible Study Library and up). Every title, imprint and date read from the scan's title page unless the row says catalogue. Added 2026-12-24 by the theology lane. No uids minted.",
+ "_name_words": [
+  "sell"
+ ],
+ "_surname": [
+  "henry t. sell",
+  "h. t. sell"
+ ],
+ "internet_archive": {
+  "sell-life-of-christ": [
+   "biblestudiesinli00sell_0",
+   "Bible Studies in the Life of Christ, Historical and Constructive (New York: Fleming H. Revell, catalogue 1902)"
+  ],
+  "sell-life-of-paul": [
+   "biblestudiesinli00sell",
+   "Bible Studies in the Life of Paul, Historical and Constructive (Chicago: Fleming H. Revell, catalogue 1904)"
+  ],
+  "sell-life-of-the-christian": [
+   "studiesinlifeofc00sell",
+   "Studies in the Life of the Christian, His Faith and His Service (Revell, catalogue 1905)"
+  ],
+  "sell-early-church-history": [
+   "studiesinearlych00sell",
+   "Studies in Early Church History (Revell, catalogue 1906)"
+  ],
+  "sell-four-gospels": [
+   "studiesinfourgos00sell",
+   "Studies in the Four Gospels, the Master Books of the World (Revell, catalogue 1917)"
+  ],
+  "sell-twentieth-century-story": [
+   "twentiethcentur00sellgoog",
+   "The Twentieth Century Story of the Christ: An Interweaving of the Four Gospels (New York: Fleming H. Revell, copyright 1917)"
+  ],
+  "sell-great-bible-characters": [
+   "studiesofgreatbi00sell",
+   "Studies of Great Bible Characters (Revell, catalogue 1923)"
+  ],
+  "sell-five-minute-sermons": [
+   "fiveminutesermon00sell",
+   "Five-Minute Sermons in Stories for Young Folks (Revell, catalogue 1923)"
+  ],
+  "sell-famous-bible-women": [
+   "studiesoffamousb00sell",
+   "Studies of Famous Bible Women (Revell, catalogue 1925)"
+  ],
+  "sell-by-doctrines": [
+   "biblestudybydoct00sell_0",
+   "Bible Study by Doctrines: Twenty-Four Studies (Revell, catalogue 1926)"
+  ],
+  "sell-parables": [
+   "studiesofparable00sell",
+   "Studies of the Parables of Our Lord, published after his death (New York: Fleming H. Revell, catalogue 1930)"
+  ]
+ },
+ "_rights_checked": {
+  "sell-parables": "catalogue date 1930; a US work published in 1930 entered the public domain on 1 January 2026 (95-year term), so it is US public domain now (checked 2026-12-24)"
+ },
+ "_excluded": {
+  "sell-by-books-westwood": "biblestudybybook0000henr is a later Revell printing (Westwood, N.J.), not a pre-1931 one; no older scan of Bible Study by Books was found"
+ },
+ "_checks": {
+  "sell-life-of-christ": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1902",
+   "ia_date": "1902",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sell-life-of-paul": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1904",
+   "ia_date": "1904",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "sell-life-of-the-christian": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1905",
+   "ia_date": "1905",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "sell-early-church-history": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1906",
+   "ia_date": "1906",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "sell-four-gospels": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1917",
+   "ia_date": "1917",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "sell-twentieth-century-story": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1917",
+   "ia_date": "1917",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "sell-great-bible-characters": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1923",
+   "ia_date": "1923",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sell-five-minute-sermons": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1923",
+   "ia_date": "1923",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  },
+  "sell-famous-bible-women": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1925",
+   "ia_date": "1925",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sell-by-doctrines": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "ok: published 1926",
+   "ia_date": "1926",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sell-parables": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "henry t. sell",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1930",
+   "ia_date": "1930",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "catalogue date 1930; a US work published in 1930 entered the public domain on 1 January 2026 (95-year term), so it is US public domain now (checked 2026-12-24)"
+  }
+ }
+}
