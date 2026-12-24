@@ -1,0 +1,214 @@
+{
+ "_about": "William Evans (1870-1950), Director of the Bible Course at the Moody Bible Institute and later Associate Dean of the Bible Institute of Los Angeles, for the Word Hoard: his books printed 1902-1926, from Internet Archive scans. On Adam's Libronix list (The Great Doctrines of the Bible, Scholar's Library and up; Logos carried Coder's 1974 enlargement, which is modern, so the 1912 text is shelved here). Every title, imprint and date read from the scan's title page unless the row says catalogue. Not the Welsh historian William Evans (Outline of the History of Welsh Theology, 1900), whom the catalogue conflates with him. Added 2026-12-24 by the theology lane. No uids minted.",
+ "_name_words": [
+  "evans"
+ ],
+ "_surname": [
+  "william evans",
+  "evans"
+ ],
+ "internet_archive": {
+  "wevans-book-of-books": [
+   "bookofbookswhati00evan",
+   "The Book of Books: What It Is; How to Study It (Chicago: Bible Institute Colportage Association, copyright 1902)"
+  ],
+  "wevans-personal-soul-winning": [
+   "personalsoulwinn00evan",
+   "Personal Soul-Winning (Chicago: Bible Institute Colportage Association, catalogue 1910)"
+  ],
+  "wevans-great-doctrines": [
+   "greatdoctrinesof0000revw_z1w4",
+   "The Great Doctrines of the Bible, the original text before the 1939 revision (Evans styled Associate Dean, Bible Institute of Los Angeles; catalogue 1912)"
+  ],
+  "wevans-prepare-sermons": [
+   "howtoprepareserm0000will",
+   "How to Prepare Sermons and Gospel Addresses (catalogue 1913)"
+  ],
+  "wevans-book-method": [
+   "bookmethodofbibl00evan",
+   "The Book-Method of Bible Study (Chicago: Bible Institute Colportage Association, catalogue 1915)"
+  ],
+  "wevans-epochs-life-christ": [
+   "epochsinlifeofch00evan",
+   "Epochs in the Life of Christ (catalogue 1916)"
+  ],
+  "wevans-pentateuch": [
+   "booksofpentateuc00evan",
+   "The Books of the Pentateuch: Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Through the Bible Book by Book (catalogue 1916)"
+  ],
+  "wevans-gospels-acts": [
+   "gospelsactsofapo00evan",
+   "The Gospels and the Acts of the Apostles, Through the Bible Book by Book (catalogue 1917)"
+  ],
+  "wevans-romans-corinthians": [
+   "romansiiicorinth00evan",
+   "The Epistles: Romans and I and II Corinthians, Through the Bible Book by Book (catalogue 1918)"
+  ],
+  "wevans-coming-king": [
+   "comingkingthewor00evan",
+   "The Coming King: The World's Next Great Crisis (catalogue 1923)"
+  ],
+  "wevans-virgin-birth": [
+   "whyibelieveinvir00evan",
+   "Why I Believe in the Virgin Birth of Jesus Christ (catalogue 1924)"
+  ],
+  "wevans-after-death": [
+   "afterdeathwhatth00evan_0",
+   "After Death, What Then? What Lies Beyond the Grave (New York: Fleming H. Revell, copyright 1926)"
+  ],
+  "wevans-last-message": [
+   "christslastmessa0000evan",
+   "Christ's Last Message to His Church: An Exposition of the Seven Letters of Revelation I-III (New York: Fleming H. Revell, copyright 1926)"
+  ]
+ },
+ "_excluded": {
+  "wevans-great-doctrines-1949": "greatdoctrinesof028085mbp is the 1949 revision (revised and copyrighted 1939, revised 1949); the pre-revision text is shelved",
+  "wevans-genesis": "The Book of Genesis (1916, bookofgenesis00evan) is the first part of The Books of the Pentateuch, which is shelved",
+  "wevans-welsh-theology": "An Outline of the History of Welsh Theology (1900) is by a different William Evans"
+ },
+ "_checks": {
+  "wevans-book-of-books": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1902",
+   "ia_date": "1902",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "wevans-personal-soul-winning": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1910",
+   "ia_date": "1910",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "wevans-great-doctrines": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1912",
+   "ia_date": "1912",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "wevans-prepare-sermons": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1913",
+   "ia_date": "1913",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "wevans-book-method": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1915",
+   "ia_date": "1915",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  },
+  "wevans-epochs-life-christ": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1916",
+   "ia_date": "1916",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "wevans-pentateuch": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1916",
+   "ia_date": "1916",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "wevans-gospels-acts": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1917",
+   "ia_date": "1917",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "wevans-romans-corinthians": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1918",
+   "ia_date": "1918",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "wevans-coming-king": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1923",
+   "ia_date": "1923",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  },
+  "wevans-virgin-birth": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1924",
+   "ia_date": "1924",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "wevans-after-death": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1926",
+   "ia_date": "1926",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "wevans-last-message": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william evans",
+   "identity": "ok",
+   "ia_rights": "ok: published 1926",
+   "ia_date": "1926",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  }
+ }
+}
