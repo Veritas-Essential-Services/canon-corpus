@@ -887,6 +887,11 @@ The living truth for project state is the Obsidian vault:
   archive.org scan. `_waiting` (1932-1940 books, on the house release queue), `_pending` and `_excluded`
   are the completeness note.
 
+- The children's classics (2026-12-24): six more `QUEUE_BOOKS` from the GITenberg mirror, pinned by commit, brought in so
+  their pictures have a text to stand in (plates: wordhoard `apps/armarium/data/plates/`): `carroll-alice-wonderland`,
+  `carroll-looking-glass`, `baum-wonderful-wizard-of-oz`, `pyle-king-arthur` (two books, `2.1.3.5` = book.part.chapter.par),
+  `stevenson-kidnapped`, `defoe-robinson-crusoe`. New options of `convert_divided`: `verse`, `title_case`.
+
 - The author shelves (2026-11-03): `pipeline/author_shelves.json` is the ledger for Tolkien, Lewis, Sayers and
   Chesterton. Fetched here: ten Standard Ebooks productions read from SE's GitHub repositories PINNED to a commit
   and to the sha256 of the joined spine (`fetch_se`; SE's CC0 and US-public-domain lines are a gate), and

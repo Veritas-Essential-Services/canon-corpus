@@ -42066,5 +42066,83 @@
    "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
    "redistribute_whole": true
   }
+ },
+ "carroll-alice-wonderland": {
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "format": "gutenberg-txt",
+  "sha256": "49a0b2726606e1290ac03a63978fa1dd1bd38a8d805704d98265f393533ea094",
+  "units": 794,
+  "scheme": {
+   "apparatus": "body cut by QUEUE_BOOKS: kept 3329 of 3357 source lines (front matter, contents, notes and back matter are not the work)",
+   "citation": "chapter + paragraph (carroll-alice-wonderland:ch4.7)",
+   "resolution": "paragraph",
+   "honesty": "Gutenberg's transcription (first published 1865); its capitals stand for Carroll's italics, and the Mouse's tale is not set in the shape of a tail. Lines of verse are parted by \" / \""
+  }
+ },
+ "carroll-looking-glass": {
+  "title": "Through the Looking-Glass, and What Alice Found There",
+  "author": "Lewis Carroll",
+  "format": "gutenberg-txt",
+  "sha256": "24bae70935e7fce7be74357779c53861c0cd04b3687f3005c1a8687f2b909988",
+  "units": 937,
+  "scheme": {
+   "apparatus": "body cut by QUEUE_BOOKS: kept 3896 of 3926 source lines (front matter, contents, notes and back matter are not the work)",
+   "citation": "chapter + paragraph (carroll-looking-glass:ch4.7)",
+   "resolution": "paragraph",
+   "honesty": "Gutenberg's transcription (first published 1871); its capitals stand for Carroll's italics, and the chess diagram and preface are not in it. Lines of verse are parted by \" / \""
+  }
+ },
+ "baum-wonderful-wizard-of-oz": {
+  "title": "The Wonderful Wizard of Oz",
+  "author": "L. Frank Baum",
+  "format": "gutenberg-txt",
+  "sha256": "18274f31ae11aea07ea9b4f707998636c6f75d784c60d7e8fea0b4d5c2d77af6",
+  "units": 1109,
+  "scheme": {
+   "apparatus": "body cut by QUEUE_BOOKS: kept 4689 of 4747 source lines (front matter, contents, notes and back matter are not the work)",
+   "citation": "chapter + paragraph (baum-wonderful-wizard-of-oz:ch4.7)",
+   "resolution": "paragraph",
+   "honesty": "Gutenberg's transcription (first published 1900)"
+  }
+ },
+ "pyle-king-arthur": {
+  "title": "The Story of King Arthur and His Knights",
+  "author": "Howard Pyle",
+  "format": "gutenberg-txt",
+  "sha256": "da24a3fce223373ac12ce3823225f543153cd0c9c79f412d3e727e17c125fa0b",
+  "units": 1381,
+  "scheme": {
+   "apparatus": "body cut by QUEUE_BOOKS: kept 11832 of 11887 source lines (front matter, contents, notes and back matter are not the work)",
+   "citation": "book.part.chapter + paragraph (pyle-king-arthur:2.1.3.5); each chapter's own heading is unit .0, marked heading: true; chapter 0 is what opens a Part",
+   "resolution": "paragraph",
+   "honesty": "Gutenberg's transcription of the 1903 first edition; italics are not carried, and Pyle's marginal summaries (sidenotes) and his picture titles are not ingested"
+  }
+ },
+ "stevenson-kidnapped": {
+  "title": "Kidnapped",
+  "author": "Robert Louis Stevenson",
+  "format": "gutenberg-txt",
+  "sha256": "f2ea387ba7cae60ada941bb1b6b4cc1ee960582503eca48b9b602c9cd07dd237",
+  "units": 1497,
+  "scheme": {
+   "apparatus": "body cut by QUEUE_BOOKS: kept 8200 of 8437 source lines (front matter, contents, notes and back matter are not the work)",
+   "citation": "chapter + paragraph (stevenson-kidnapped:ch4.7)",
+   "resolution": "paragraph",
+   "honesty": "Gutenberg's transcription (first published 1886); Mrs. Stevenson's preface and the dedication are not ingested"
+  }
+ },
+ "defoe-robinson-crusoe": {
+  "title": "Robinson Crusoe",
+  "author": "Daniel Defoe",
+  "format": "gutenberg-txt",
+  "sha256": "036d58d71359033cae59322292692c82469923cb37dadd9bc2f0464de4567c2a",
+  "units": 713,
+  "scheme": {
+   "apparatus": "body cut by QUEUE_BOOKS: kept 9854 of 9917 source lines (front matter, contents, notes and back matter are not the work)",
+   "citation": "chapter + paragraph (defoe-robinson-crusoe:ch4.7)",
+   "resolution": "paragraph",
+   "honesty": "Gutenberg's transcription of the first part (1719), in the modern chapters of the Seeley edition: Defoe's own book has no chapters"
+  }
  }
 }

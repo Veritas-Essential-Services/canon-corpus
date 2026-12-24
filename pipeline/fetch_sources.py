@@ -1634,6 +1634,19 @@ GITENBERG = {
                     "32980ce0f795d24502dd46a36fcd5fe9e64428f5", "21765-0.txt"),
                    ("The-Metamorphoses-of-Ovid-Books-VIII-XV_26073",
                     "3cb226269600e0d797374388d202328e58e76fdf", "26073-0.txt")],
+    # The children's classics (2026-12-24): books with a reading companion, brought in for their plates.
+    # Slugs are the ones the author shelves already name (carroll_shelf.json, baum_shelf.json, ...).
+    "carroll-alice-wonderland": [("Alice-s-Adventures-in-Wonderland_11",
+                                  "7f18748e114b994d5d9454d5793581bc0b9cf9d7", "11-0.txt")],
+    "carroll-looking-glass": [("Through-the-Looking-Glass_12",
+                               "46dc9d18c6a61f94f15e9fb8977416c167fb3415", "12-0.txt")],
+    "baum-wonderful-wizard-of-oz": [("The-Wonderful-Wizard-of-Oz_55",
+                                     "d19a4315b7c6f4471de8840a1a81609b34841dff", "55.txt")],
+    "pyle-king-arthur": [("The-Story-of-King-Arthur-and-his-Knights_60184",
+                          "c8782cad7daef9092ef9d063b485bab4e63d3888", "60184-0.txt")],
+    "stevenson-kidnapped": [("Kidnapped_421", "9c8d81a8c5a780094821215c578e9ec0f33461fa", "421-0.txt")],
+    "defoe-robinson-crusoe": [("The-Life-and-Adventures-of-Robinson-Crusoe_521",
+                               "8de290556fe8c5c6d41e5547bead2a5032722f44", "521-0.txt")],
 }
 GITENBERG_RAW = "https://raw.githubusercontent.com/GITenberg/{repo}/{commit}/{fn}"
 
