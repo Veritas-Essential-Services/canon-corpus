@@ -2574,6 +2574,15 @@ def se_books():
     for who, shelf in author_shelves()["shelves"].items():
         for slug, row in shelf.get("standard_ebooks", {}).items():
             out[slug] = dict(row, author=row.get("author") or shelf["author"])
+    # The books a Public Domain Day opened (2026-12-24): pd<year>_shelf.json, pinned by pipeline/pin_se.py on the
+    # day and never before it. Empty until then.
+    import glob, json
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(AUTHOR_SHELVES), "pd2???_shelf.json"))):
+        with open(path, encoding="utf-8") as f:
+            for slug, row in json.load(f).get("_se_pins", {}).items():
+                if slug in out:
+                    raise ValueError(f"{slug} is pinned twice: author_shelves.json and {os.path.basename(path)}")
+                out[slug] = row
     return out
 
 def archive_gutenberg_books():
@@ -2598,17 +2607,13 @@ def se_gate(joined):
                            ("no US public-domain line", "believed to be in the united states public domain" in flat)) if not ok]
     return "; ".join(why)
 
-def fetch_se(slug, row, corpus=None, get=None):
-    """One Standard Ebooks book, joined from its pinned repository. Present: left alone."""
-    import hashlib
-    corpus = corpus or CORPUS
-    dest = os.path.join(corpus, "standardebooks", slug + ".xhtml")
-    if os.path.exists(dest) and os.path.getsize(dest) > 1000:
-        return "skip"
-    def _get(url):
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-            return r.read().decode("utf-8")
-    get = get or _get
+def _se_get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+        return r.read().decode("utf-8")
+
+def se_join(row, get=None):
+    """(the joined text of a Standard Ebooks book at row's commit, how many files), past the rights gate."""
+    get = get or _se_get
     url = lambda fn: SE_RAW.format(repo=row["repo"], commit=row["commit"], fn=fn)
     spine = se_spine(get(url("content.opf")))
     pre = row.get("files")
@@ -2620,6 +2625,16 @@ def fetch_se(slug, row, corpus=None, get=None):
     why = se_gate(joined)
     if why:
         raise RuntimeError(f"rights gate: {why}; refused")
+    return joined, len(take)
+
+def fetch_se(slug, row, corpus=None, get=None):
+    """One Standard Ebooks book, joined from its pinned repository. Present: left alone."""
+    import hashlib
+    corpus = corpus or CORPUS
+    dest = os.path.join(corpus, "standardebooks", slug + ".xhtml")
+    if os.path.exists(dest) and os.path.getsize(dest) > 1000:
+        return "skip"
+    joined, n = se_join(row, get)
     got = hashlib.sha256(joined.encode("utf-8")).hexdigest()
     if got != row["sha256"]:
         raise RuntimeError(f"sha256 {got[:12]}... is not the ledger's {str(row['sha256'])[:12]}...; refused")
@@ -2627,7 +2642,7 @@ def fetch_se(slug, row, corpus=None, get=None):
     with open(dest + ".tmp", "w", encoding="utf-8") as f:      # atomic, rule 5
         f.write(joined)
     os.replace(dest + ".tmp", dest)
-    return f"{len(take)} files, {len(joined):,} chars (sha256 checked)"
+    return f"{n} files, {len(joined):,} chars (sha256 checked)"
 
 def fetch_archive_gutenberg(slug, row, corpus=None):
     import hashlib

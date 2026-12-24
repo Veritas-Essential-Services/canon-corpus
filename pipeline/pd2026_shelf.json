@@ -1,0 +1,31 @@
+{
+ "_about": "The books of 1930 that came in by pin_se.py (free in the United States since 1 January 2026). One so far: Swallows and Amazons, pinned on 2026-12-24 as the rehearsal of the 2027 openings and kept, since the chest did not have it. ransome_shelf.json holds the same book for the shelf reports; this pin is what the hosted Armarium builds from. US status only.",
+ "_opens": {
+  "ransome-swallows-and-amazons": "2026-01-01"
+ },
+ "_name_words": [],
+ "_surname_by_slug": {
+  "ransome-swallows-and-amazons": [
+   "ransome"
+  ]
+ },
+ "standard_ebooks": {
+  "ransome-swallows-and-amazons": [
+   "arthur-ransome/swallows-and-amazons",
+   "Swallows and Amazons (London: Jonathan Cape, 1930)"
+  ]
+ },
+ "_se_authors": {
+  "ransome-swallows-and-amazons": "Arthur Ransome"
+ },
+ "_se_pins": {
+  "ransome-swallows-and-amazons": {
+   "repo": "arthur-ransome_swallows-and-amazons",
+   "title": "Swallows and Amazons",
+   "year": 1930,
+   "author": "Arthur Ransome",
+   "commit": "bf3ac34482ae2a45b4a99deeb453c48a4d850824",
+   "sha256": "78620f1635a590b7fbdb24b9b34dec623bdf70d2ac0b29ec95cb9e0d8e534220"
+  }
+ }
+}

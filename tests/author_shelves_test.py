@@ -18,7 +18,10 @@ def ok(c, m):
 
 L = fs.author_shelves()
 ok(list(L["shelves"]) == ["tolkien", "lewis", "sayers", "chesterton"], "four shelves, in order")
-se = fs.se_books()
+# the author ledgers' own ten: books pinned on a Public Domain Day (pd<year>_shelf.json) are tests/pd_day_test.py's
+import glob  # noqa: E402
+PD_DAY = {s for p in glob.glob(os.path.join(HERE, "..", "pipeline", "pd2???_shelf.json")) for s in json.load(open(p, encoding="utf-8")).get("_se_pins", {})}
+se = {s: r for s, r in fs.se_books().items() if s not in PD_DAY}
 ok(len(se) == 10 and all(len(r["commit"]) == 40 and len(r["sha256"]) == 64 and r["year"] <= 1930 for r in se.values()),
    "ten Standard Ebooks books, each pinned to a commit and a sha256, each from 1930 or before")
 ok(se["lewis-dymer"]["files"] == "dymer" and se["lewis-spirits-in-bondage"]["repo"] == se["lewis-dymer"]["repo"],
