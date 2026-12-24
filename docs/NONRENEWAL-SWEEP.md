@@ -286,12 +286,29 @@ lines are quotations; he is post-1963), the Nuremberg volumes, a Weird Tales
 poem (C. A. Butz, 1936: pulp), and the lesbian pulp paperbacks (Bannon,
 Herbert), which wait on Adam with the other held titles.
 
+## Batch 11 (2026-12-24): Gutenberg releases below 20000
+
+Method: as batch 10, for texts numbered below 20000 (3,435 with a living,
+late-dying or undated author, none on a shelf). Only 31 headers carry a
+1931-1963 copyright line, since most of Gutenberg's early releases are older
+books. 24 of them are science fiction novels (Norton's Solar Queen books, Tom
+Corbett, Piper, Leinster, Del Rey, Bradley, Nourse), set aside like the
+science fiction in batches 6-10. The other 7 cleared renewal_check and went
+onto nonrenewal-singles (274 now): Hurston's play *Poker!* (1931), Lashin and
+Hastings's Federal Theatre play *Class of '29* (1936), Cavanah's *Abe
+Lincoln Gets His Chance* (1959; her renewal is of *They Knew Abe Lincoln*,
+1952), Ormsbee's *If You're Going to Live in the Country* (1937), Weschcke's
+*Growing Nuts in the North* (1954), Norton's historical novel *Ralestone
+Luck* (1938; her many renewals do not include it), and Elwyn A. Smith's *Men
+Called Him Master* (Westminster, 1948). With this the Gutenberg catalogue is
+swept end to end.
+
 ## Resume point
 
 Next, in order:
-0. Gutenberg releases numbered below 20000 with a 1931-1963 copyright
-   line (batches 6-10 covered 20000 and up). Pulp magazine stories (about
-   1,300) are Lane D's call: send the count, do not shelve.
+0. Gutenberg is done (batches 6-11). Pulp magazine stories and the science
+   fiction set aside (about 1,300 plus 24 from batch 11) are Lane D's call:
+   send the count, do not shelve.
 1. Scans for the `_pending` items above (HathiTrust full view, or a DLI copy).
 2. Batch 3 read every `_excluded`/`_pending`/`_held` note naming a year
    1931-1963 (dumped by a one-off script); what remains is reprint questions
