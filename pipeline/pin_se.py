@@ -8,8 +8,9 @@ Standard Ebooks releases its edition of a book on the day the book enters the US
 GitHub repository. For each row of pipeline/<shelf>_shelf.json this finds that repository's newest commit,
 joins the book from it exactly as fetch_sources.fetch_se will, puts it through the same rights gate (SE's
 CC0 and US-public-domain lines), and writes {repo, commit, title, year, author, sha256} under `_se_pins`.
-From then on the book is one more pinned book: fetch_sources.py fetches it, structure_texts.py builds it,
-and the hosted Armarium has it at its next rebuild. The text itself is not kept here.
+The book is also fetched into data/corpus/ (gitignored), so `structure_texts.py` straight afterwards builds it
+and writes its manifest entry, with no need to fetch the whole collection. Commit the shelf and the manifest,
+and the hosted Armarium has the book at its next rebuild. The text itself is never committed.
 
 A row is left alone until its `_opens` day (reckoned as fetch_shelf.us_today does, at UTC-10); a row with no
 `_opens` day is refused. Pinned rows are not pinned again. A repository not yet public is reported, and the
@@ -63,7 +64,7 @@ def main():
             print(slug, f"waits until {day}" if day else "would be pinned"); continue
         try:
             pins[slug] = pin(shelf, slug)
-            print(slug, "pinned at", pins[slug]["commit"][:12])
+            print(slug, "pinned at", pins[slug]["commit"][:12], "-", fs.fetch_se(slug, pins[slug]))
         except Exception as e:
             failed.append(slug)
             print(slug, "NOT PINNED:", e)
