@@ -1,0 +1,162 @@
+{
+ "_about": "Edward Thurston Hiscox (1814-1901), Baptist pastor and writer on church order, for the Word Hoard: his manuals and Star Books from Internet Archive scans, 1859-1894. On Adam's Libronix list (The Star Book for Ministers, in the Pastor's Library and up). Every title, imprint and date read from the scan's title page unless the row says catalogue. Added 2026-12-24 by the theology lane. No uids minted.",
+ "_name_words": [
+  "hiscox"
+ ],
+ "_surname": [
+  "hiscox",
+  "edward t. hiscox",
+  "e. t. hiscox"
+ ],
+ "internet_archive": {
+  "hiscox-baptist-church-directory": [
+   "baptistchurchdir00hisc_1",
+   "The Baptist Church Directory: A Guide to the Doctrines and Discipline, Officers and Ordinances, Principles and Practices, of Baptist Churches (New York: Sheldon & Company, 1859)"
+  ],
+  "hiscox-baptist-short-method": [
+   "baptistshortmeth00hisc",
+   "The Baptist Short Method with Inquirers and Opponents (Philadelphia: American Baptist Publication Society, 1868)"
+  ],
+  "hiscox-star-book-baptism": [
+   "starbookonchris00hiscgoog",
+   "The Star Book on Christian Baptism, sixth thousand (Philadelphia: American Baptist Publication Society, copyright 1876)"
+  ],
+  "hiscox-star-book-ministers": [
+   "starbookformini00hiscgoog",
+   "The Star Book for Ministers (copyright 1878 by E. T. Hiscox; title page lost in the scan, title from the catalogue)"
+  ],
+  "hiscox-star-book-polity": [
+   "starbookonbapti00hisc",
+   "The Star Book on Baptist Church Polity, eighteenth thousand (New York: Ward & Drummond, catalogue 1880)"
+  ],
+  "hiscox-star-book-councils": [
+   "starbookonbapt00hisc",
+   "The Star Book on Baptist Councils (New York: Ward & Drummond, 1881)"
+  ],
+  "hiscox-standard-manual": [
+   "standardmanualfo01hisc",
+   "The Standard Manual for Baptist Churches (Philadelphia: American Baptist Publication Society, copyright 1890)"
+  ],
+  "hiscox-new-directory": [
+   "newdirectoryforb02hisc",
+   "The New Directory for Baptist Churches (Philadelphia: American Baptist Publication Society, 1894)"
+  ],
+  "hiscox-memorial-palmer": [
+   "memorialofalbert00hisc",
+   "A Memorial of Albert Gallatin Palmer, D.D., Preacher, Pastor, Poet, Scholar, prepared by Hiscox (Philadelphia: American Baptist Publication Society, 1894)"
+  ]
+ },
+ "_excluded": {
+  "hiscox-new-directory-1941": "newdirectoryforb00hisc is the sixteenth printing, 1941; the 1894 printing is shelved instead",
+  "hiscox-baptist-directory-1868": "The Baptist Directory (1868, baptistdirectory00hiscuoft) is a revision of the 1859 Church Directory, which is shelved; the 1894 New Directory is his final form"
+ },
+ "_checks": {
+  "hiscox-baptist-church-directory": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hiscox",
+   "identity": "ok",
+   "ia_rights": "ok: published 1859",
+   "ia_date": "1859",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "hiscox-baptist-short-method": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hiscox",
+   "identity": "ok",
+   "ia_rights": "ok: published 1868",
+   "ia_date": "1868",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "hiscox-star-book-baptism": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "ok: published 1876",
+   "ia_date": "1876",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "hiscox-star-book-ministers": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "ok: published 1878",
+   "ia_date": "1878",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "hiscox-star-book-polity": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hiscox",
+   "identity": "ok",
+   "ia_rights": "ok: published 1880",
+   "ia_date": "1880",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  },
+  "hiscox-star-book-councils": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hiscox",
+   "identity": "ok",
+   "ia_rights": "ok: published 1881",
+   "ia_date": "1881",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  },
+  "hiscox-standard-manual": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hiscox",
+   "identity": "ok",
+   "ia_rights": "ok: published 1890",
+   "ia_date": "1890",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  },
+  "hiscox-new-directory": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hiscox",
+   "identity": "ok",
+   "ia_rights": "ok: published 1894",
+   "ia_date": "1894",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  },
+  "hiscox-memorial-palmer": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hiscox",
+   "identity": "ok",
+   "ia_rights": "ok: published 1894",
+   "ia_date": "1894",
+   "ia_possible_copyright_status": "The Library of Congress is unaware of any copyright restrictions for this item.",
+   "ia_lending": null
+  }
+ },
+ "_identity_checked": {
+  "hiscox-star-book-baptism": {
+   "author": "the title page names him, OCR'd 'E. T. HJSCOX, D. D., author of Baptist Church Directory, Pastor's Manual, Baptist Short Method, Star Book Series' (read 2026-12-24)"
+  },
+  "hiscox-star-book-ministers": {
+   "author": "the copyright line is OCR'd 'COPYRIGHT 1878, BY E. T. BISOOX' (Hiscox); the Star Book series list in his other books names this title as his (read 2026-12-24)"
+  }
+ }
+}
