@@ -44,3 +44,18 @@ Caveats:
 - **Most Internet Archive cuts are OCR** (the Elson grammar-school readers and Baldwin's Thirty More Famous Stories and Old Stories of the East) and keep their page numbers and running heads.
 - **`held` from title matching is a pointer, not a proof.** It names the shelf whose title matched; open it before relying on it.
 - **Undated rows** come from lists that gave no date. They are only `ok` where the collection that holds them is itself public domain.
+
+## Batch 2: poems (2026-12-24)
+
+125 more poems cut, from a new shelf of 39 Gutenberg books (`pipeline/short-pieces-poems_shelf.json`: the poets' own collections and school anthologies such as *Poems Teachers Ask For*, *The Posy Ring*, *Golden Numbers* and *The Book of Humorous Verse*) and from Gutenberg books other shelves already hold. A row whose source is on another shelf names that shelf; nothing was fetched twice.
+
+How they were found: every todo poem's title was looked up as a standalone line in about 850 Gutenberg poetry books (the listed author's books plus English poetry collections), with the author's name required in the book or beside the poem except in a short list of anthologies, where each hit was read. The cut runs to the next heading of the same style. Every cut was read at its first and last lines, and wrong ones were fixed by hand or dropped. The Sing-Song rhymes have no titles in the 1893 book, so they are cut from their first line to the next rhyme's first line.
+
+Left as todo, with the reason: poems still in copyright or of doubtful date (Desiderata, The Touch of the Master's Hand, Anyway, Galahad and the Grail), titles too common to pin to one poem (Coleridge's "Epigram", "The Optimist"), several where the only hit was a different poem of the same title (Wordsworth's March was found under its real title, "Written in March"; the Dekker cradle song, Cowper's "The Nightingale" and Sara Coleridge's "Trees" were not), and poems in no Gutenberg book searched.
+
+| Status | Rows |
+|---|---|
+| `ok` | 847 |
+| `held` | 138 |
+| `todo` | 543 |
+| `notpd` | 40 |
