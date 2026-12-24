@@ -303,13 +303,37 @@ Luck* (1938; her many renewals do not include it), and Elwyn A. Smith's *Men
 Called Him Master* (Westminster, 1948). With this the Gutenberg catalogue is
 swept end to end.
 
+## Batch 12 (2026-12-24): the `_pending` scans
+
+- **Deferrari's Hugh, *On the Sacraments* (1951):** shelved on
+  hugh-of-saint-victor. The open copy is an upload of Google's scan of the
+  UC Santa Cruz library copy; its title and copyright pages read Mediaeval
+  Academy of America, 1951 (no renewal, due 1978-79).
+- **Berkhof, *Principles of Biblical Interpretation* (Baker, 1950):** shelved
+  on louis-berkhof from Princeton Seminary's scan; no renewal (due 1977-78).
+  Not taken: *Systematic Theology* (1938/1941/1949). It shows no renewal of its
+  own, but it is *Reformed Dogmatics* (1932) revised, and that was renewed
+  (R267682), so the 1932 text inside it is still protected. *History of
+  Christian Doctrines* (1937), *Manual of Reformed Doctrine* (1933) and
+  *Summary of Christian Doctrine* (1938) show no renewal but are open only as
+  lending-library scans.
+- **Bounds, *The Weapon of Prayer*:** shelved on e-m-bounds from CCEL. Public
+  domain whatever its date: before 1931 by date, after it by non-renewal (none
+  under Bounds, Hodge or the title).
+- **Still no open scan:** Robertson's *Word Pictures* IV (1931; every 1931-33
+  volume on archive.org is a lending copy), Swenson's *Philosophical
+  Fragments* (1936; the open copies are the 1962 Hong revision, renewed
+  RE488470) and *Edifying Discourses* I (1943; lending copies only).
+
 ## Resume point
 
 Next, in order:
 0. Gutenberg is done (batches 6-11). Pulp magazine stories and the science
    fiction set aside (about 1,300 plus 24 from batch 11) are Lane D's call:
    send the count, do not shelve.
-1. Scans for the `_pending` items above (HathiTrust full view, or a DLI copy).
+1. Scans for the `_pending` items still open (batch 12: Robertson WP IV,
+   Swenson's Fragments 1936 and Edifying Discourses I): HathiTrust full view
+   or a DLI copy; archive.org has only lending copies.
 2. Batch 3 read every `_excluded`/`_pending`/`_held` note naming a year
    1931-1963 (dumped by a one-off script); what remains is reprint questions
    ("later printing"), not new works. Batch 4 began the next source,
