@@ -1321,3 +1321,46 @@ Round 14 left one large class of garble: the long captions printed sideways or u
 **Fixed along the way.** `tools-D/ocr/replay.py` now applies a reading as literal text. Before, a reading holding a backslash was read as a regex escape, and one in the vol. 7 list ("\W") stopped the rebuild.
 
 Garbled words across the 18 volumes went from 7,182 (round 14) to 5,605. The other two thirds of the sideways pages (several captions on a page, or captions printed side by side) are still open. They need the captions cut apart one by one.
+
+### Round 16: Young Folks' Library and Children's Hour, the other 23 volumes (2026-12-24)
+
+Adam's usage burn of 2026-12-24 (quality only, no author batches). Every Young Folks' Library and Children's Hour scan not yet swept: 13 and 10 volumes. Each was collated against other Archive scans of the same plates, found by title and matched by shared word 4-grams (88-98% shared), then re-OCRed where still garbled, then given rule readings, the same passes as earlier rounds:
+- curly quotation marks read as pairs of marks (`''`, `*'`, `**`), and `word/'` (,” before a lowercase word, .” otherwise);
+- a space read as a period or colon between two real words;
+- a stray mark at a word's edge or inside it, kept only when the result is a dictionary word;
+- tokens with no letter and no digit (picture, rule and ornament debris) deleted. Numbers are never deleted.
+
+A word joined to the next by a dash ("papers—such") is not counted as garbled, as in earlier rounds.
+
+| Volume | Scan | Collated with | Garbled before | After | Rule rows |
+|---|---|---|---|---|---|
+| childrens-hour-v11-stories-of-nature | `childrenshour0000evam` | 3 scans | 228 | 105 | 116 |
+| childrens-hour-v2-myths-from-many-lands | `childrenshourinf02tapp` | 3 scans | 490 | 135 | 333 |
+| childrens-hour-v4-stories-of-legendary-heroes | `childrenshourinf04tapp` | 3 scans | 478 | 137 | 316 |
+| childrens-hour-v8-adventures-and-achievements | `childrenshourinf08tapp` | 3 scans | 321 | 138 | 159 |
+| childrens-hour-v10-modern-stories | `childrenshourinf10tapp` | 3 scans | 639 | 285 | 275 |
+| childrens-hour-v13-book-of-humor | `childrenshoursbo0013evam` | 3 scans | 316 | 146 | 158 |
+| yfl-v20-famous-poems | `famouspoems00aldr` | 2 scans | 83 | 41 | 26 |
+| childrens-hour-v14-modern-triumphs | `moderntriumphs00tapp` | 1 scan | 539 | 210 | 280 |
+| childrens-hour-v6-old-fashioned-stories-and-poems | `oldfashionedstor00tapp` | 3 scans | 122 | 41 | 56 |
+| childrens-hour-v7-out-of-door-book | `outofdoorbook00tapp_1` | 2 scans | 293 | 104 | 172 |
+| childrens-hour-v12-sports-and-pastimes | `sportspastimesvo0012evam` | 2 scans | 528 | 198 | 244 |
+| yfl-v01-the-story-teller | `storyteller00nort` | 1 scan | 499 | 175 | 186 |
+| yfl-v04-tales-of-fantasy | `talesoffantasy00jenk` | 3 scans | 156 | 60 | 64 |
+| yfl-v05-myths-and-legends | `youngfolkslibrar05aldr` | 1 scan | 308 | 63 | 117 |
+| yfl-v06-the-animal-story-book | `youngfolkslibrar06aldr` | 1 scan | 342 | 95 | 142 |
+| yfl-v07-school-and-college-days | `youngfolkslibrar07aldr` | 3 scans | 146 | 78 | 55 |
+| yfl-v09-famous-explorers | `youngfolkslibrar09aldr` | 3 scans | 407 | 180 | 77 |
+| yfl-v12-famous-travels | `youngfolkslibrar12aldr` | 2 scans | 206 | 106 | 69 |
+| yfl-v13-sea-stories | `youngfolkslibrar13aldr` | 3 scans | 316 | 64 | 165 |
+| yfl-v15-historic-scenes-in-fiction | `youngfolkslibrar15aldr` | 1 scan | 152 | 75 | 65 |
+| yfl-v17-men-who-have-risen | `youngfolkslibrar17aldr` | 2 scans | 96 | 44 | 31 |
+| yfl-v18-the-book-of-patriotism | `youngfolkslibrar18aldr` | 1 scan | 138 | 72 | 42 |
+| yfl-v19-leaders-of-men | `youngfolkslibrar19aldr` | 1 scan | 90 | 48 | 29 |
+
+In all, 6,893 garbled words fell to 2,600, through 3,177 rule rows (the vote and the re-OCR are not rows; they rerun from the scans).
+
+What is left, and the defaults:
+- **Small capitals** in contents lists, illustration lists and author lines, which the OCR reads as mixed-case nonsense ("WasuineTon"). Default: read them from the page images in round 17.
+- **Picture debris that holds letters or digits** ("4A7", "aA"), and closing quotation marks read as a slash ("since/"), which could be ,” or .” and need the image.
+- Not proofread beyond these passes: a slip that makes another real word is caught only by the vote.
