@@ -31,6 +31,11 @@
    "antichrist",
    "The Antichrist (CCEL; dated 1923, print source not stated)",
    ""
+  ],
+  "pink-sovereignty-1949": [
+   "sovereignty",
+   "The Sovereignty of God, fourth edition (CCEL; Swengel, PA: Bible Truth Depot, I. C. Herendeen, 1949: the 1929 third edition's text with Herendeen's 1949 foreword)",
+   ""
   ]
  },
  "gutenberg": {},
@@ -52,8 +57,7 @@
   "pink-scans": "Scans of the CCEL texts: Divine Inspiration (IA divineinspiratio00pink, 1917), Redeemer's Return (redeemersreturn0000arth, 1918), Why Four Gospels? (whyfourgospels00pink, 1921)"
  },
  "_excluded": {
-  "pink-ccel-sovereignty": "CCEL pink/sovereignty: carries the third and fourth edition forewords and mentions 1949; a post-1930 text",
-  "pink-ccel-comfort": "CCEL pink/comfort: preface signed 1952",
+  "pink-ccel-comfort": "CCEL pink/comfort: preface signed 1952, when Pink lived in Scotland. Never renewed, but where it was first published is not shown (CCEL states no print source); a US first edition (Herendeen, Swengel) would be public domain, a British one restored by URAA. Checked 2026-12-24; wants the first edition's imprint.",
   "pink-late-printings": "Zondervan, Moody, Banner of Truth, Baker and later printings, and The Attributes of God (1930)"
  },
  "_pending": {
@@ -62,7 +66,7 @@
  "_checks": {
   "pink-inspiration": {
    "kind": "ccel",
-   "checked": "2026-10-28",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arthur w. pink",
    "identity": "ok",
@@ -74,7 +78,7 @@
   },
   "pink-redeemers-return": {
    "kind": "ccel",
-   "checked": "2026-10-28",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arthur w. pink",
    "identity": "ok",
@@ -86,7 +90,7 @@
   },
   "pink-why-four-gospels": {
    "kind": "ccel",
-   "checked": "2026-10-28",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arthur w. pink",
    "identity": "ok",
@@ -98,7 +102,19 @@
   },
   "pink-antichrist": {
    "kind": "ccel",
-   "checked": "2026-10-28",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "arthur w. pink",
+   "identity": "ok",
+   "ccel_dc_rights": "Public Domain",
+   "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
+   "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
+  },
+  "pink-sovereignty-1949": {
+   "kind": "ccel",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arthur w. pink",
    "identity": "ok",
@@ -110,7 +126,7 @@
   },
   "pink-sovereignty-1921": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arthur w. pink",
    "identity": "ok",
@@ -121,7 +137,7 @@
   },
   "pink-gleanings-genesis": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arthur w. pink",
    "identity": "ok",
@@ -133,7 +149,7 @@
   },
   "pink-kingdom-heaven": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arthur w. pink",
    "identity": "ok",
@@ -147,5 +163,8 @@
  "_rights_checked": {
   "pink-gleanings-genesis": "Copyright 1922 by the Moody Bible Institute is the only notice; this copy is a later Moody Press printing of the 1922 text with no new matter claimed, so the text is US public domain (published 1922). Read 2026-10-28.",
   "pink-kingdom-heaven": "An Our Hope pamphlet with no copyright notice on cover or title page, received by a library by 1965 (stamp); a US publication before 1978 without notice is public domain whatever its year. Read 2026-10-28."
+ },
+ "_nonrenewal": {
+  "pink-sovereignty-1949": "Non-renewal sweep 2026-12-24. The fourth edition's foreword is signed 'I. C. Herendeen, 1949', Pink's American publisher (Bible Truth Depot, Swengel, Pennsylvania), so a US publication; the text is the third edition's (foreword dated Kentucky, 1929), public domain by date. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the only Pink renewal is Gleanings in Genesis vol. 1 (1922, R60760); none of this book or of Herendeen's. US public domain."
  }
 }

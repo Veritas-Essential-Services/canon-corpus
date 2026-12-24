@@ -325,6 +325,26 @@ swept end to end.
   Fragments* (1936; the open copies are the 1962 Hong revision, renewed
   RE488470) and *Edifying Discourses* I (1943; lending copies only).
 
+## Batch 13 (2026-12-24): Ironside and Pink
+
+- **Ironside (h-a-ironside, +14):** his renewals in NYPL's data are The Lamp
+  of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944),
+  Divine Priorities (1945) and the 1947-55 expository books. Every other title
+  is free, before 1931 by date and in any later printing or revision by
+  non-renewal. Shelved: *Holiness, the False and the True*, *Notes on
+  Philippians* and *Lectures on Colossians* (the three `_pending` items),
+  *Romans*, *Revelation* (1930 text), *Jeremiah*, *Death and Afterwards*, *Not
+  Wrath but Rapture*, *The Mission of the Holy Spirit*, *Baptism* (1930),
+  *Great Words of the Gospel* (Moody, 1944), *A Historical Sketch of the
+  Brethren Movement* (Zondervan, 1942), *The Four Hundred Silent Years* and
+  *The Mormon's Mistake*. Left out: *Notes on Proverbs* (the only open copy
+  is a late printing with new jacket text).
+- **Pink (arthur-w-pink, +1):** NYPL holds one Pink renewal, *Gleanings in
+  Genesis* vol. 1 (1922). *The Sovereignty of God*, fourth edition (Herendeen,
+  Swengel, 1949; the 1929 text) is shelved from CCEL. *Comfort for Christians*
+  (1952) is held: never renewed, but Pink was in Scotland and CCEL gives no
+  imprint, so it may be a British first edition that URAA restored.
+
 ## Resume point
 
 Next, in order:
@@ -342,8 +362,8 @@ Next, in order:
    1931-1963 US imprints. Recreate the list with the script described under
    Batch 4 (catalog x shelf `_surname`, author died >= 1955); then widen to
    authors with no shelf yet (PG's 1931-63 US books are cleared the same way).
-3. Ironside's and Pink's 1931-1950 books one by one (Loizeaux renewed some,
-   not all).
+3. Ironside and Pink: done in batch 13 for every open scan. Pink's other
+   CCEL texts (law, godhood, just, tithing) and Comfort want a dated US imprint.
 4. Loeb volumes of 1931-1963 published in Cambridge, Mass. at the same time as
    London (a simultaneous US publication is not restorable): Lanes B and C
    own those shelves; send them the list, do not shelve directly.

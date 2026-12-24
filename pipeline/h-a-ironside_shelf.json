@@ -35,6 +35,63 @@
   "ironside-life-laid-down": [
    "lifelaiddown0000hair",
    "A Life Laid Down: A Brief Memoir of Fannie M. Arthur (Oakland: Western Book and Tract Co.; New York: Loizeaux Brothers, 1 East 13th Street; no year on title page, catalogue year wrong)"
+  ],
+  "ironside-holiness": [
+   "holinessfalsetru00iron",
+   "Holiness, the False and the True (New York: Loizeaux Brothers, 19 West 21st Street; first edition November 1912, this printing undated)"
+  ],
+  "ironside-philippians": [
+   "notesonphilippia0000hair_j9a5",
+   "Notes on Philippians (New York: Loizeaux Brothers, 19 West 21st Street; preface July 1922, this printing undated)"
+  ],
+  "ironside-colossians": [
+   "lecturesonepistl0000iron",
+   "Lectures on the Epistle to the Colossians (New York: Loizeaux Brothers, 19 West 21st Street; preface 12 December 1928, this printing undated)"
+  ],
+  "ironside-romans": [
+   "lecturesonepistl0000hair_u7v0",
+   "Lectures on the Epistle to the Romans (Loizeaux Brothers; first edition 1928, this a later Neptune, N.J. printing)"
+  ],
+  "ironside-revelation": [
+   "bwb_S0-ECY-973",
+   "Lectures on the Book of Revelation (Loizeaux Brothers; first edition September 1920, text of the 1930 edition, this a later Neptune, N.J. printing)"
+  ],
+  "ironside-jeremiah": [
+   "notesonprophecyl0000hair_b5f0",
+   "Notes on the Prophecy and Lamentations of Jeremiah (Loizeaux Brothers; first edition October 1906, tenth printing September 1973)"
+  ],
+  "ironside-death-afterwards": [
+   "deathafterwardsf0000harr",
+   "Death and Afterwards: For the Christian, For the Christless (Loizeaux Brothers, Neptune, N.J.; undated)"
+  ],
+  "ironside-not-wrath-but-rapture": [
+   "notwrathbutraptu0000hair",
+   "Not Wrath, but Rapture; or, Will the Church Participate in the Great Tribulation? (Loizeaux Brothers, Neptune, N.J.; undated)"
+  ],
+  "ironside-mission-holy-spirit": [
+   "missionofholyspi00iron",
+   "The Mission of the Holy Spirit: Five Addresses (New York: Loizeaux Brothers, 1 East 13th Street; before 1930)"
+  ],
+  "ironside-baptism": [
+   "baptismwhatsaith0000hair",
+   "Baptism: What Saith the Scripture? (Loizeaux Brothers; third edition, newly revised, preface Chicago, May 1930)"
+  ],
+  "ironside-great-words-gospel": [
+   "greatwordsofthegospel",
+   "Great Words of the Gospel (Chicago: Moody Press, Colportage Library no. 188, copyright 1944 by the Moody Bible Institute)",
+   "ironside-h-a-_-great-words-of-the-gospel_djvu.txt"
+  ],
+  "ironside-brethren-movement": [
+   "historicalsketch00iron",
+   "A Historical Sketch of the Brethren Movement (Grand Rapids: Zondervan, copyright 1942)"
+  ],
+  "ironside-four-hundred-silent-years": [
+   "fourhundredsilen0000hair_b6o5",
+   "The Four Hundred Silent Years, from Malachi to Matthew (Loizeaux Brothers; first edition February 1914, this a later Neptune, N.J. printing)"
+  ],
+  "ironside-mormons-mistake": [
+   "mormonsmistakeor00iron",
+   "The Mormon's Mistake; or, What is the Gospel? (Cleveland: Utah Gospel Mission; to be had of Loizeaux Bros., 19 W. 21st St., New York)"
   ]
  },
  "_alternates": {
@@ -42,23 +99,33 @@
   "ironside-evangelistic-songs": "Evangelistic Songs, a hymnal he compiled (Oakland: Western Book and Tract Co.; catalogued 1925; IA evangelisticsong00iron)"
  },
  "_excluded": {
-  "ironside-late-printings": "More than twenty Loizeaux printings from 1941 to 1986 (Neptune, NJ, numbered editions, Zondervan 1940) of Daniel, Revelation, Philippians, Colossians, Holiness, Minor Prophets, Prophecy and others: after 1930",
+  "ironside-late-printings": "More than twenty Loizeaux printings from 1941 to 1986 (Neptune, NJ, numbered editions, Zondervan 1940) of Daniel, Revelation, Philippians, Colossians, Holiness, Minor Prophets, Prophecy and others: after 1930. Since the non-renewal sweep (2026-12-24) a later printing is taken when its title was never renewed (see _nonrenewal); still left out: The Lamp of Prophecy (renewed R428751) and Notes on Proverbs (the only open copy is a late Neptune printing with a new jacket text).",
   "ironside-namesake": "IA machinegundrillsignalscontrolironside: the British army officer"
  },
  "_rights_checked": {
   "ironside-nehemiah": "title page read: Loizeaux Brothers at 1 East 13th Street (their address before 1930), no year; catalogued 1925",
   "ironside-life-laid-down": "title page read: Western Book and Tract Co. and Loizeaux Brothers at 1 East 13th Street, no year; IA's catalogue year (1817) is wrong; dated before 1930 by the Loizeaux address",
-  "ironside-minor-prophets": "title page read: set up and printed January 1928"
+  "ironside-minor-prophets": "title page read: set up and printed January 1928",
+  "ironside-holiness": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 19 West 21st Street; first edition November 1912, this printing undated; never renewed (see _nonrenewal).",
+  "ironside-philippians": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 19 West 21st Street; preface July 1922, this printing undated; never renewed (see _nonrenewal).",
+  "ironside-colossians": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 19 West 21st Street; preface 12 December 1928, this printing undated; never renewed (see _nonrenewal).",
+  "ironside-romans": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition 1928, this a later Neptune, N.J. printing; never renewed (see _nonrenewal).",
+  "ironside-revelation": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition September 1920, text of the 1930 edition, this a later Neptune, N.J. printing; never renewed (see _nonrenewal).",
+  "ironside-jeremiah": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition October 1906, tenth printing September 1973; never renewed (see _nonrenewal).",
+  "ironside-death-afterwards": "Title page and verso read 2026-12-24: Loizeaux Brothers, Neptune, N.J.; undated; never renewed (see _nonrenewal).",
+  "ironside-not-wrath-but-rapture": "Title page and verso read 2026-12-24: Loizeaux Brothers, Neptune, N.J.; undated; never renewed (see _nonrenewal).",
+  "ironside-mission-holy-spirit": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 1 East 13th Street; before 1930; never renewed (see _nonrenewal).",
+  "ironside-baptism": "Title page and verso read 2026-12-24: Loizeaux Brothers; third edition, newly revised, preface Chicago, May 1930; never renewed (see _nonrenewal).",
+  "ironside-great-words-gospel": "Title page and verso read 2026-12-24: Chicago: Moody Press, Colportage Library no. 188, copyright 1944 by the Moody Bible Institute; never renewed (see _nonrenewal).",
+  "ironside-brethren-movement": "Title page and verso read 2026-12-24: Grand Rapids: Zondervan, copyright 1942; never renewed (see _nonrenewal).",
+  "ironside-four-hundred-silent-years": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition February 1914, this a later Neptune, N.J. printing; never renewed (see _nonrenewal).",
+  "ironside-mormons-mistake": "Title page and verso read 2026-12-24: Cleveland: Utah Gospel Mission; to be had of Loizeaux Bros., 19 W. 21st St., New York; never renewed (see _nonrenewal)."
  },
- "_pending": {
-  "ironside-holiness": "IA holinessfalsetru00iron, Holiness, the False and the True: undated, Loizeaux at 19 West 21st Street, an address used both before and after 1930",
-  "ironside-philippians": "IA notesonphilippia0000hair_j9a5: undated new revised edition, 1922 preface, same address question",
-  "ironside-colossians": "IA lecturesonepistl0000iron: 1928 preface, undated, same address question"
- },
+ "_pending": {},
  "_checks": {
   "ironside-two-religions": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "h. a. ironside",
    "identity": "ok",
@@ -69,7 +136,7 @@
   },
   "ironside-esther": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "h. a. ironside",
    "identity": "ok",
@@ -80,7 +147,7 @@
   },
   "ironside-nehemiah": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "h. a. ironside",
    "identity": "ok",
@@ -92,7 +159,7 @@
   },
   "ironside-minor-prophets": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "h. a. ironside",
    "identity": "ok",
@@ -104,7 +171,7 @@
   },
   "ironside-life-laid-down": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "h. a. ironside",
    "identity": "ok",
@@ -113,6 +180,193 @@
    "ia_possible_copyright_status": null,
    "ia_lending": null,
    "rights_override": "title page read: Western Book and Tract Co. and Loizeaux Brothers at 1 East 13th Street, no year; IA's catalogue year (1817) is wrong; dated before 1930 by the Loizeaux address"
+  },
+  "ironside-holiness": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1900",
+   "ia_date": "1900",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 19 West 21st Street; first edition November 1912, this printing undated; never renewed (see _nonrenewal)."
+  },
+  "ironside-philippians": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 19 West 21st Street; preface July 1922, this printing undated; never renewed (see _nonrenewal)."
+  },
+  "ironside-colossians": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1928",
+   "ia_date": "1928",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 19 West 21st Street; preface 12 December 1928, this printing undated; never renewed (see _nonrenewal)."
+  },
+  "ironside-romans": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1928",
+   "ia_date": "1928",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition 1928, this a later Neptune, N.J. printing; never renewed (see _nonrenewal)."
+  },
+  "ironside-revelation": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1920",
+   "ia_date": "1920",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition September 1920, text of the 1930 edition, this a later Neptune, N.J. printing; never renewed (see _nonrenewal)."
+  },
+  "ironside-jeremiah": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1906",
+   "ia_date": "1906",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition October 1906, tenth printing September 1973; never renewed (see _nonrenewal)."
+  },
+  "ironside-death-afterwards": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1928",
+   "ia_date": "1928-01-01",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Loizeaux Brothers, Neptune, N.J.; undated; never renewed (see _nonrenewal)."
+  },
+  "ironside-not-wrath-but-rapture": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1900",
+   "ia_date": "1900",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Loizeaux Brothers, Neptune, N.J.; undated; never renewed (see _nonrenewal)."
+  },
+  "ironside-mission-holy-spirit": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "CHECK: published 1930",
+   "ia_date": "1930",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York: Loizeaux Brothers, 1 East 13th Street; before 1930; never renewed (see _nonrenewal)."
+  },
+  "ironside-baptism": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1930",
+   "ia_date": "1930",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Loizeaux Brothers; third edition, newly revised, preface Chicago, May 1930; never renewed (see _nonrenewal)."
+  },
+  "ironside-great-words-gospel": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1944",
+   "ia_date": "1944",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Chicago: Moody Press, Colportage Library no. 188, copyright 1944 by the Moody Bible Institute; never renewed (see _nonrenewal)."
+  },
+  "ironside-brethren-movement": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1942",
+   "ia_date": "1942",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Grand Rapids: Zondervan, copyright 1942; never renewed (see _nonrenewal)."
+  },
+  "ironside-four-hundred-silent-years": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "ok: published 1914",
+   "ia_date": "1914",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Loizeaux Brothers; first edition February 1914, this a later Neptune, N.J. printing; never renewed (see _nonrenewal)."
+  },
+  "ironside-mormons-mistake": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "h. a. ironside",
+   "identity": "ok",
+   "ia_rights": "CHECK: no date on the record",
+   "ia_date": "18--?]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Cleveland: Utah Gospel Mission; to be had of Loizeaux Bros., 19 W. 21st St., New York; never renewed (see _nonrenewal)."
   }
+ },
+ "_nonrenewal": {
+  "ironside-holiness": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-philippians": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-colossians": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-romans": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-revelation": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-jeremiah": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-death-afterwards": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-not-wrath-but-rapture": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-mission-holy-spirit": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-baptism": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-great-words-gospel": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-brethren-movement": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-four-hundred-silent-years": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing.",
+  "ironside-mormons-mistake": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, author plus title, and every Ironside renewal. His renewals are of The Lamp of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944), Divine Priorities (1945) and the 1947-55 expository books (Thessalonians, Timothy, Mark, Matthew, The Daily Sacrifice, Ezekiel, Joshua, Psalms, Isaiah, Doctor Ironside's Bible): none of this book. Written before his death in 1951; published in the US. Public domain in the US: before 1931 by date, any later edition or revision by non-renewal; a later printing of the same text adds nothing."
+ },
+ "_identity_checked": {
+  "ironside-mission-holy-spirit": "Title page read 2026-12-24: the OCR gives 'H. A. IRONSIDE' as 'on. A. IRONSIDE'; Loizeaux Brothers, 1 East 13th Street."
  }
 }
