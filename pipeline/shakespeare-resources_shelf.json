@@ -1,0 +1,1097 @@
+{
+ "_about": "The best public-domain Shakespeare resources, curated to fill what the Armarium lacks. Already held elsewhere and not repeated: the Complete Works (PG 100, the 'shakespeare' book), Bowdler's Family Shakspeare (thomas-bowdler), Hazlitt's Characters of Shakespeare's Plays (william-hazlitt), Lamb's and Nesbit's Tales, North's Plutarch (plutarch), Golding's Ovid (ovid), Florio's Montaigne (florio), Boswell-Stone's Shakespeare's Holinshed (mason-history), Elze, Ulrici, Brandes, Pater's Appreciations, Maurice Morgann (his own shelf; his Falstaff essay is also inside the Nichol Smith collection here), MacDonald's Dish of Orts. TEXTS: the Cambridge Edition of Clark and Wright (1863-66), the scholarly standard text of the century, every volume Gutenberg has (vol. 1 as five plays plus the introduction; vols 2-8; vol. 9 is not on Gutenberg), and the First Folio of 1623 in old spelling. REFERENCE: Schmidt's Shakespeare-Lexicon (3rd ed. 1902), Bartlett's Concordance (1896), Abbott's Shakespearian Grammar (1901), Onions's Shakespeare Glossary (1911). CRITICISM, the canon of it: Johnson's Preface and Notes (1765), the Nichol Smith Eighteenth Century Essays (with Morgann on Falstaff), Coleridge's Lectures and Notes (Ashe, 1884), Schlegel's Lectures, Jameson's Shakespeare's Heroines, Dowden's Mind and Art, Swinburne, Moulton, Bradley's Shakespearean Tragedy and Oxford Lectures (with The Rejection of Falstaff), Sidney Lee's Life, MacCallum's Roman Plays. SOURCES: Holinshed's Chronicles (1587) for the reigns the history plays cover, John to Richard III. THE NEW VARIORUM (Furness, 1871-1919): all nineteen volumes printed before 1931. THE HENRIAD in Shakespeare's sense (Richard II, 1 and 2 Henry IV, Henry V) runs through it: Cambridge vol. 4, Holinshed's Richard II, Henry IV and Henry V, Morgann and Bradley on Falstaff, Hazlitt's essays on the shelf named above. No Variorum of the Henriad plays was printed before 1931 (1 Henry IV 1936, 2 Henry IV 1940, Richard II 1955). Voltaire's Henriade is on voltaire-henriade. Gutenberg texts proofread; IA items are raw OCR, unproofread. Everything was printed 1587-1919: US public domain (Variorum printings later than 1930 not used). Added 2026-12-24 at Adam's request (2026-12-04: 'give me voltaire's henriade if there is an edition in english. what other henriad resources are there? and also shakespeare resources. collect the best of the best in the public domain for me.'). No uids minted.",
+ "_author": "William Shakespeare (1564-1616): texts, reference, criticism, sources",
+ "_name_words": [
+  "shakespeare",
+  "shakspere",
+  "shakspeare",
+  "william"
+ ],
+ "_surname": [
+  "abbott",
+  "bartlett",
+  "bradley",
+  "clark",
+  "coleridge",
+  "dowden",
+  "furness",
+  "holinshead",
+  "holinshed",
+  "hollinshed",
+  "jameson",
+  "johnson",
+  "maccallum",
+  "morgann",
+  "moulton",
+  "nichol smith",
+  "onions",
+  "samuel johnson",
+  "schlegel",
+  "schmidt",
+  "shakespeare",
+  "sidney lee",
+  "swinburne",
+  "w. aldis wright",
+  "william aldis wright"
+ ],
+ "_surname_by_slug": {
+  "cambridge-intro": [
+   "william aldis wright",
+   "w. aldis wright",
+   "clark"
+  ],
+  "cambridge-v1-tempest": [
+   "shakespeare"
+  ],
+  "cambridge-v1-two-gentlemen-of-verona": [
+   "shakespeare"
+  ],
+  "cambridge-v1-merry-wives-of-windsor": [
+   "shakespeare"
+  ],
+  "cambridge-v1-measure-for-measure": [
+   "shakespeare"
+  ],
+  "cambridge-v1-comedy-of-errors": [
+   "shakespeare"
+  ],
+  "cambridge-v2": [
+   "shakespeare"
+  ],
+  "cambridge-v3": [
+   "shakespeare"
+  ],
+  "cambridge-v4": [
+   "shakespeare"
+  ],
+  "cambridge-v5": [
+   "shakespeare"
+  ],
+  "cambridge-v6": [
+   "shakespeare"
+  ],
+  "cambridge-v7": [
+   "shakespeare"
+  ],
+  "cambridge-v8": [
+   "shakespeare"
+  ],
+  "first-folio": [
+   "shakespeare",
+   "shakespeare"
+  ],
+  "johnson-preface": [
+   "samuel johnson",
+   "johnson"
+  ],
+  "johnson-notes-comedies": [
+   "samuel johnson",
+   "johnson"
+  ],
+  "johnson-notes-tragedies": [
+   "samuel johnson",
+   "johnson"
+  ],
+  "eighteenth-century-essays": [
+   "nichol smith",
+   "morgann"
+  ],
+  "schlegel-lectures": [
+   "schlegel"
+  ],
+  "bradley-shakespearean-tragedy": [
+   "bradley"
+  ],
+  "bradley-oxford-lectures": [
+   "bradley"
+  ],
+  "swinburne-study": [
+   "swinburne"
+  ],
+  "moulton-dramatic-artist": [
+   "moulton"
+  ],
+  "jameson-characteristics": [
+   "jameson"
+  ],
+  "lee-life": [
+   "sidney lee"
+  ],
+  "maccallum-roman-plays": [
+   "maccallum"
+  ],
+  "holinshed-king-john": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "holinshed-richard-ii": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "holinshed-henry-iv": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "holinshed-1587-v3-2": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "holinshed-1587-v3-3": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "holinshed-edward-iv": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "holinshed-edward-v-more": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "holinshed-richard-iii": [
+   "holinshed",
+   "holinshead",
+   "hollinshed"
+  ],
+  "schmidt-lexicon-v1": [
+   "schmidt"
+  ],
+  "schmidt-lexicon-v2": [
+   "schmidt"
+  ],
+  "bartlett-concordance": [
+   "bartlett"
+  ],
+  "abbott-grammar": [
+   "abbott"
+  ],
+  "onions-glossary": [
+   "onions"
+  ],
+  "coleridge-lectures": [
+   "coleridge"
+  ],
+  "dowden-mind-and-art": [
+   "dowden"
+  ],
+  "variorum-romeo": [
+   "furness"
+  ],
+  "variorum-macbeth": [
+   "furness"
+  ],
+  "variorum-hamlet-1": [
+   "furness"
+  ],
+  "variorum-hamlet-2": [
+   "furness"
+  ],
+  "variorum-lear": [
+   "furness"
+  ],
+  "variorum-othello": [
+   "furness"
+  ],
+  "variorum-merchant": [
+   "furness"
+  ],
+  "variorum-as-you-like-it": [
+   "furness"
+  ],
+  "variorum-tempest": [
+   "furness"
+  ],
+  "variorum-midsummer": [
+   "furness"
+  ],
+  "variorum-winters-tale": [
+   "furness"
+  ],
+  "variorum-much-ado": [
+   "furness"
+  ],
+  "variorum-twelfth-night": [
+   "furness"
+  ],
+  "variorum-loves-labours-lost": [
+   "furness"
+  ],
+  "variorum-antony": [
+   "furness"
+  ],
+  "variorum-richard-iii": [
+   "furness"
+  ],
+  "variorum-julius-caesar": [
+   "furness"
+  ],
+  "variorum-cymbeline": [
+   "furness"
+  ],
+  "variorum-king-john": [
+   "furness"
+  ]
+ },
+ "_surname_note": "A multi-author shelf: each item is checked against its own editor's or author's name.",
+ "ccel": {},
+ "gutenberg": {
+  "cambridge-intro": [
+   23041,
+   "The Works of William Shakespeare, Cambridge Edition (1863-66), ed. W. G. Clark and W. Aldis Wright: introduction"
+  ],
+  "cambridge-v1-tempest": [
+   23042,
+   "Cambridge Edition vol. I: The Tempest"
+  ],
+  "cambridge-v1-two-gentlemen-of-verona": [
+   23043,
+   "Cambridge Edition vol. I: Two Gentlemen of Verona"
+  ],
+  "cambridge-v1-merry-wives-of-windsor": [
+   23044,
+   "Cambridge Edition vol. I: The Merry Wives of Windsor"
+  ],
+  "cambridge-v1-measure-for-measure": [
+   23045,
+   "Cambridge Edition vol. I: Measure for Measure"
+  ],
+  "cambridge-v1-comedy-of-errors": [
+   23046,
+   "Cambridge Edition vol. I: The Comedy of Errors"
+  ],
+  "cambridge-v2": [
+   45128,
+   "The Works of William Shakespeare, Cambridge Edition, vol. 2 of 9"
+  ],
+  "cambridge-v3": [
+   50559,
+   "The Works of William Shakespeare, Cambridge Edition, vol. 3 of 9"
+  ],
+  "cambridge-v4": [
+   50095,
+   "The Works of William Shakespeare, Cambridge Edition, vol. 4 of 9 (King John, Richard II, 1-2 Henry IV, Henry V: the Henriad)"
+  ],
+  "cambridge-v5": [
+   49297,
+   "The Works of William Shakespeare, Cambridge Edition, vol. 5 of 9"
+  ],
+  "cambridge-v6": [
+   49007,
+   "The Works of William Shakespeare, Cambridge Edition, vol. 6 of 9"
+  ],
+  "cambridge-v7": [
+   47715,
+   "The Works of William Shakespeare, Cambridge Edition, vol. 7 of 9"
+  ],
+  "cambridge-v8": [
+   49008,
+   "The Works of William Shakespeare, Cambridge Edition, vol. 8 of 9"
+  ],
+  "first-folio": [
+   2270,
+   "The Complete Shakespeare's First Folio (1623), 35 plays, old spelling"
+  ],
+  "johnson-preface": [
+   5429,
+   "Samuel Johnson, Preface to Shakespeare (1765)"
+  ],
+  "johnson-notes-comedies": [
+   7780,
+   "Samuel Johnson, Notes to Shakespeare, vol. I: Comedies (1765)"
+  ],
+  "johnson-notes-tragedies": [
+   15566,
+   "Samuel Johnson, Notes to Shakespeare, vol. III: Tragedies (1765)"
+  ],
+  "eighteenth-century-essays": [
+   30227,
+   "Eighteenth Century Essays on Shakespeare, ed. D. Nichol Smith (1903): Rowe, Dennis, Pope, Theobald, Hanmer, Warburton, Johnson, Farmer, Morgann's Essay on the Dramatic Character of Sir John Falstaff"
+  ],
+  "schlegel-lectures": [
+   7148,
+   "A. W. Schlegel, Lectures on Dramatic Art and Literature, tr. John Black, rev. A. J. W. Morrison (Bohn, 1846)"
+  ],
+  "bradley-shakespearean-tragedy": [
+   16966,
+   "A. C. Bradley, Shakespearean Tragedy: Lectures on Hamlet, Othello, King Lear, Macbeth (1904)"
+  ],
+  "bradley-oxford-lectures": [
+   36773,
+   "A. C. Bradley, Oxford Lectures on Poetry (1909): The Rejection of Falstaff, Antony and Cleopatra, Shakespeare's Theatre and Audience, Shakespeare the Man"
+  ],
+  "swinburne-study": [
+   16412,
+   "A. C. Swinburne, A Study of Shakespeare (1880)"
+  ],
+  "moulton-dramatic-artist": [
+   43435,
+   "Richard G. Moulton, Shakespeare as a Dramatic Artist (1885)"
+  ],
+  "jameson-characteristics": [
+   26152,
+   "Anna Jameson, Characteristics of Women, Moral, Poetical and Historical (1832; 'Shakespeare's Heroines')"
+  ],
+  "lee-life": [
+   23464,
+   "Sidney Lee, A Life of William Shakespeare (1898)"
+  ],
+  "maccallum-roman-plays": [
+   69937,
+   "M. W. MacCallum, Shakespeare's Roman Plays and their Background (1910)"
+  ],
+  "holinshed-king-john": [
+   45526,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): John"
+  ],
+  "holinshed-richard-ii": [
+   52147,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): Richard II"
+  ],
+  "holinshed-henry-iv": [
+   28188,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): Henry IV"
+  ],
+  "holinshed-1587-v3-2": [
+   46671,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): vol. 3, England part 2 of 9 (Henry V)"
+  ],
+  "holinshed-1587-v3-3": [
+   46672,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): vol. 3, England part 3 of 9 (Henry VI)"
+  ],
+  "holinshed-edward-iv": [
+   45593,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): Edward IV"
+  ],
+  "holinshed-edward-v-more": [
+   45614,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): Edward V and Richard III (Sir Thomas More's unfinished history)"
+  ],
+  "holinshed-richard-iii": [
+   45611,
+   "Holinshed's Chronicles (1587, the edition Shakespeare used, 1807-08 reprint): Richard III"
+  ]
+ },
+ "internet_archive": {
+  "schmidt-lexicon-v1": [
+   "shaklexicon01schmuoft",
+   "Alexander Schmidt, Shakespeare-Lexicon, 3rd ed. rev. G. Sarrazin (Berlin: Reimer, 1902), vol. I (A-L)"
+  ],
+  "schmidt-lexicon-v2": [
+   "shaklexicon02schmuoft",
+   "Alexander Schmidt, Shakespeare-Lexicon, 3rd ed. (1902), vol. II (M-Z)"
+  ],
+  "bartlett-concordance": [
+   "newandcompleteco00bartuoft",
+   "John Bartlett, A New and Complete Concordance or Verbal Index to Words, Phrases and Passages in the Dramatic Works of Shakespeare (Macmillan, 1896)"
+  ],
+  "abbott-grammar": [
+   "shakespeariangra00abbouoft",
+   "E. A. Abbott, A Shakespearian Grammar (new ed., Macmillan, 1901)"
+  ],
+  "onions-glossary": [
+   "shakespearegloss00oniouoft",
+   "C. T. Onions, A Shakespeare Glossary (Oxford: Clarendon, 1911)"
+  ],
+  "coleridge-lectures": [
+   "cu31924013156678",
+   "S. T. Coleridge, Lectures and Notes on Shakspere and Other English Poets, ed. T. Ashe (Bell, 1884)"
+  ],
+  "dowden-mind-and-art": [
+   "shaksperecritica00dowduoft",
+   "Edward Dowden, Shakspere: a Critical Study of his Mind and Art (Harper, 1881 printing)"
+  ],
+  "variorum-romeo": [
+   "newvariorumediti01shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Romeo and Juliet (1871)"
+  ],
+  "variorum-macbeth": [
+   "newvariorumediti02shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Macbeth (1873)"
+  ],
+  "variorum-hamlet-1": [
+   "newvariorumediti03shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Hamlet, vol. I (1877)"
+  ],
+  "variorum-hamlet-2": [
+   "newvariorumediti04shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Hamlet, vol. II (1877)"
+  ],
+  "variorum-lear": [
+   "newvariorumediti05shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): King Lear (1880)"
+  ],
+  "variorum-othello": [
+   "newvariorumediti13shak",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Othello (1886)"
+  ],
+  "variorum-merchant": [
+   "newvariorumediti07shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): The Merchant of Venice (1888)"
+  ],
+  "variorum-as-you-like-it": [
+   "newvariorumediti08shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): As You Like It (1890)"
+  ],
+  "variorum-tempest": [
+   "newvariorumediti09shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): The Tempest (1892)"
+  ],
+  "variorum-midsummer": [
+   "newvariorumediti10shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): A Midsummer Night's Dream (1895)"
+  ],
+  "variorum-winters-tale": [
+   "newvariorumediti11shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): The Winter's Tale (1898)"
+  ],
+  "variorum-much-ado": [
+   "in.ernet.dli.2015.94001",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Much Adoe about Nothing (1899)",
+   "2015.94001.A-New-Variorum-Edition-Of-Shakespearemuch-Adoe-About-Nothingvol12ed2_djvu.txt"
+  ],
+  "variorum-twelfth-night": [
+   "newvariorumediti13shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Twelfe Night (1901)"
+  ],
+  "variorum-loves-labours-lost": [
+   "in.ernet.dli.2015.94000",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Loues Labours Lost (1904)",
+   "2015.94000.A-New-Variorum-Edition-Of-Shakespeareloues-Labours-Lostvol14_djvu.txt"
+  ],
+  "variorum-antony": [
+   "newvariorumediti15shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Antony and Cleopatra (1907)"
+  ],
+  "variorum-richard-iii": [
+   "newvariorumediti16shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Richard the Third (1908, ed. H. H. Furness Jr.)"
+  ],
+  "variorum-julius-caesar": [
+   "newvariorumediti17shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Julius Caesar (1913, ed. H. H. Furness Jr.)"
+  ],
+  "variorum-cymbeline": [
+   "newvariorumediti18shakuoft",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): Cymbeline (1913)"
+  ],
+  "variorum-king-john": [
+   "in.ernet.dli.2015.261670",
+   "A New Variorum Edition of Shakespeare, ed. H. H. Furness (Lippincott): The Life and Death of King John (1919, ed. H. H. Furness Jr.)",
+   "2015.261670.A-New_djvu.txt"
+  ]
+ },
+ "_pending": {
+  "cambridge-v9": "Cambridge Edition vol. 9 (Hamlet, Lear, Othello, Antony, Cymbeline, Pericles, the poems) is not on Gutenberg; an IA scan of the 1866 volume could be added."
+ },
+ "_excluded": {
+  "shakespeares-plutarch": "Skeat's Shakespeare's Plutarch (1875): selections from North, whose full Lives are on the plutarch shelf.",
+  "variorum-post-1930": "Variorum volumes printed 1931 or later (the Henriad plays, Troilus, Sonnets, Poems, etc.): not US public domain by date unless shown unrenewed.",
+  "cowden-clarke-concordance": "Mary Cowden Clarke's Concordance (1845) covers the plays only and is superseded by Bartlett's, which takes the poems too."
+ },
+ "_checks": {
+  "cambridge-intro": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "w. aldis wright",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v1-tempest": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v1-two-gentlemen-of-verona": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v1-merry-wives-of-windsor": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v1-measure-for-measure": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v1-comedy-of-errors": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v2": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v3": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v4": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v5": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v6": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v7": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "cambridge-v8": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "first-folio": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "shakespeare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "johnson-preface": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "samuel johnson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "johnson-notes-comedies": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "samuel johnson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "johnson-notes-tragedies": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "samuel johnson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "eighteenth-century-essays": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "nichol smith",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "schlegel-lectures": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "schlegel",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": "John Black"
+  },
+  "bradley-shakespearean-tragedy": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "bradley",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "bradley-oxford-lectures": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "bradley",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "swinburne-study": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "swinburne",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "moulton-dramatic-artist": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "moulton",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "jameson-characteristics": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "jameson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "lee-life": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "sidney lee",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "maccallum-roman-plays": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "maccallum",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-king-john": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-richard-ii": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-henry-iv": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-1587-v3-2": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-1587-v3-3": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-edward-iv": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-edward-v-more": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "holinshed-richard-iii": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "holinshed",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "schmidt-lexicon-v1": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "schmidt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1902",
+   "ia_date": "1902",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "schmidt-lexicon-v2": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "schmidt",
+   "identity": "ok",
+   "ia_rights": "ok: published 1902",
+   "ia_date": "1902",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "bartlett-concordance": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "bartlett",
+   "identity": "ok",
+   "ia_rights": "ok: published 1896",
+   "ia_date": "1896",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "abbott-grammar": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "abbott",
+   "identity": "ok",
+   "ia_rights": "ok: published 1901",
+   "ia_date": "1901",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "onions-glossary": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "onions",
+   "identity": "ok",
+   "ia_rights": "ok: published 1911",
+   "ia_date": "1911",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "coleridge-lectures": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "coleridge",
+   "identity": "ok",
+   "ia_rights": "ok: published 1884",
+   "ia_date": "1884",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "dowden-mind-and-art": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "dowden",
+   "identity": "ok",
+   "ia_rights": "ok: published 1881",
+   "ia_date": "[1881]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-romeo": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-macbeth": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-hamlet-1": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-hamlet-2": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-lear": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-othello": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1886",
+   "ia_date": "1886",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "variorum-merchant": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-as-you-like-it": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-tempest": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-midsummer": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-winters-tale": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-much-ado": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1900",
+   "ia_date": "1900",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "variorum-twelfth-night": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-loves-labours-lost": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1904",
+   "ia_date": "1904",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "variorum-antony": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-richard-iii": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-julius-caesar": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-cymbeline": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1871",
+   "ia_date": "[1871]",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "variorum-king-john": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "furness",
+   "identity": "ok",
+   "ia_rights": "ok: published 1919",
+   "ia_date": "1919",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  }
+ },
+ "_rights_note": {
+  "johnson-notes-comedies": "Augustan Reprint Society facsimile selection (UCLA, 1957-58), ed. Arthur Sherbo; Johnson's 1765 notes are PD, and Gutenberg's clearance says no US copyright subsists (the 1931-63 non-renewal rule applies to Sherbo's short introduction).",
+  "johnson-notes-tragedies": "Same Augustan Reprint Society series (1958), same reading."
+ }
+}

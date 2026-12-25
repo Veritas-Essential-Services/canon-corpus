@@ -1,0 +1,270 @@
+{
+ "_about": "Voltaire's La Henriade (1723; final form 1728), his epic of Henri IV and the siege of Paris, in every English translation with a public scan, the French original, Voltaire's own English essay that launched it, and the best public-domain books on Henri IV around it. TRANSLATIONS: John Lockman's blank verse (London 1732, the first English Henriade, dedicated by Voltaire to Queen Caroline); an anonymous rhymed version 'with large historical and critical notes' (Lincoln: Burton, 1797); Charles L. S. Jones's 'The Henriad, a poem, with the notes and variations' (Mobile, Alabama: Sidney Smith, 1834; heroic couplets, the first American one); O. W. Wight's Select Works of Voltaire vol. II (New York: Derby & Jackson, 1859), the Smollett/Francklin translation revised against the French by F. W. Ricord, with notes from the commentators: THE PICK for reading, being the revised standard English text. The same Smollett/Francklin translation as reissued by William F. Fleming in the St. Hubert Guild Works of Voltaire (1901, vol. XXI) is already on the fleming shelf (fle-sh-21) and is not repeated. Also the anonymous Paris 1804 translation of Canto IX set beside Virgil's Aeneid IV (PG 20144, by 'the Translator of the Henriad'). FRENCH: La Henriade with the Poeme de Fontenoy and Voltaire's pieces on the epic (Paris: Garnier, Moland's text). Voltaire's own English Essay upon the Civil Wars of France and upon the Epick Poetry (1727) is pending: its only scan's OCR is unusable. HENRI IV: the Memoirs of Sully, his minister (tr. Charlotte Lennox, 1756; the 1817 five-volume London printing), P. F. Willert's Henry of Navarre and the Huguenots in France (Heroes of the Nations, 1893), and John S. C. Abbott's Henry IV (Makers of History, PG). Henry M. Baird's The Huguenots and Henry of Navarre (1886) is already on the henry-baird shelf. SHAKESPEARE'S 'Henriad' (Richard II, 1-2 Henry IV, Henry V), the other thing the word means, is on the shakespeare-resources shelf. Raw Internet Archive OCR, unproofread (Google scans carry Google's boilerplate page first); PG text proofread. Everything was printed 1727-1900: US public domain. Added 2026-12-24 at Adam's request (2026-12-04: 'give me voltaire's henriade if there is an edition in english. what other henriad resources are there? and also shakespeare resources. collect the best of the best in the public domain for me.'). No uids minted.",
+ "_author": "Voltaire (1694-1778), La Henriade, with translators and books on Henri IV",
+ "_name_words": [
+  "voltaire",
+  "henriade",
+  "henriad",
+  "henry",
+  "sully",
+  "willert",
+  "abbott"
+ ],
+ "_surname": [
+  "voltaire",
+  "sully",
+  "willert",
+  "abbott"
+ ],
+ "_surname_by_slug": {
+  "henriade-lockman-1732": [
+   "voltaire"
+  ],
+  "henriade-rhyme-1797": [
+   "voltaire"
+  ],
+  "henriade-jones-1834": [
+   "charles l. s. jones",
+   "voltaire"
+  ],
+  "henriade-wight-1859": [
+   "voltaire",
+   "wight"
+  ],
+  "henriade-canto9-1804": [
+   "voltaire"
+  ],
+  "henriade-french-garnier": [
+   "voltaire"
+  ],
+  "sully-memoirs-1817-v1": [
+   "sully"
+  ],
+  "sully-memoirs-1817-v2": [
+   "sully"
+  ],
+  "sully-memoirs-1817-v3": [
+   "sully"
+  ],
+  "sully-memoirs-1817-v4": [
+   "sully"
+  ],
+  "sully-memoirs-1817-v5": [
+   "sully"
+  ],
+  "willert-henry-of-navarre-1893": [
+   "willert"
+  ],
+  "abbott-henry-iv": [
+   "abbott"
+  ]
+ },
+ "_surname_note": "Per item: Voltaire for his own texts and their translations (the translators of 1732 and 1797 are not named in the books, so no translator is claimed for them); Sully, Willert, Abbott for the books on Henri IV.",
+ "ccel": {},
+ "gutenberg": {
+  "henriade-canto9-1804": [
+   20144,
+   "The Fourth Book of Virgil's Aeneid and the Ninth Book of Voltaire's Henriad, translated into English verse (Paris: Crapelet, 1804), anonymous"
+  ],
+  "abbott-henry-iv": [
+   29603,
+   "John S. C. Abbott, History of Henry the Fourth, King of France and Navarre (Makers of History)"
+  ]
+ },
+ "internet_archive": {
+  "henriade-lockman-1732": [
+   "henriadeanepick01voltgoog",
+   "Henriade: an Epick Poem, in ten canto's, translated into English blank verse [by John Lockman] (London, 1732)"
+  ],
+  "henriade-rhyme-1797": [
+   "henriadeanepicp00voltgoog",
+   "The Henriade, an Epic Poem, in Ten Cantos, translated from the French of Voltaire into English rhyme, with large historical and critical notes (Lincoln: Burton, 1797), anonymous"
+  ],
+  "henriade-jones-1834": [
+   "henriadapoem00jonegoog",
+   "The Henriad; a Poem; with the notes and variations, by M. de Voltaire, by Charles L. S. Jones (Mobile: Sidney Smith, 1834)"
+  ],
+  "henriade-wight-1859": [
+   "henriadewithbatt00voltrich",
+   "Select Works of Voltaire, vol. II: The Henriade, with the Battle of Fontenoy, Dissertations on Man, etc., tr. Smollett, Francklin and others, revised by F. W. Ricord, ed. O. W. Wight (New York: Derby & Jackson, 1859)"
+  ],
+  "henriade-french-garnier": [
+   "lahenriadelep00volt",
+   "La Henriade, le poeme de Fontenoy, avec les divers morceaux composes par Voltaire pour accompagner son epopee (Paris: Garnier), in French"
+  ],
+  "sully-memoirs-1817-v1": [
+   "memoirsofdukeofs01sull",
+   "The Memoirs of the Duke of Sully, Prime-Minister to Henry the Great, tr. Charlotte Lennox, vol. 1 (London, 1817)"
+  ],
+  "sully-memoirs-1817-v2": [
+   "memoirsofdukeofs02sull",
+   "The Memoirs of the Duke of Sully, vol. 2 (London, 1817)"
+  ],
+  "sully-memoirs-1817-v3": [
+   "memoirsofdukeofs03sull",
+   "The Memoirs of the Duke of Sully, vol. 3 (London, 1817)"
+  ],
+  "sully-memoirs-1817-v4": [
+   "memoirsofdukeofs04sull",
+   "The Memoirs of the Duke of Sully, vol. 4 (London, 1817)"
+  ],
+  "sully-memoirs-1817-v5": [
+   "memoirsofdukeofs05sull",
+   "The Memoirs of the Duke of Sully, vol. 5 (London, 1817)"
+  ],
+  "willert-henry-of-navarre-1893": [
+   "henrynavarreand01willgoog",
+   "P. F. Willert, Henry of Navarre and the Huguenots in France (New York: Putnam, Heroes of the Nations, 1893)"
+  ]
+ },
+ "_excluded": {
+  "henriade-fleming-1901": "Smollett/Francklin as reissued by Fleming, St. Hubert Guild vol. XXI (1901): already shelved as fleming/fle-sh-21.",
+  "henriade-other-scans": "Duplicate scans of Lockman 1732 (henriadeanepick00voltgoog, the bim_ ECCO copy) and of the 1797 rhyme (bim_ copy); dozens of 18th-c. French printings; German, Italian translations; the burlesque Henriade travestie (1745): not taken, one copy of each English text is enough.",
+  "henriade-wagniere-memoirs": "Wagniere's Historical Memoirs of the Author of the Henriade (1777, English): a memoir of Voltaire, not of the poem; left for a Voltaire shelf."
+ },
+ "_pending": {
+  "henriade-essay-civil-wars-1727": "Voltaire's own English Essay upon the Civil Wars of France ... and upon the Epick Poetry (London 1727): the only scan (ECCO, bim_eighteenth-century_an-essay-upon-the-civil-_voltaire_1727) has OCR too damaged to use (long s, blotted type; the name never reads). Wants a better scan or a re-OCR."
+ },
+ "_checks": {
+  "henriade-canto9-1804": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "voltaire",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "abbott-henry-iv": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "abbott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "henriade-lockman-1732": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "voltaire",
+   "identity": "ok",
+   "ia_rights": "ok: published 1732",
+   "ia_date": "1732",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "henriade-rhyme-1797": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "voltaire",
+   "title_weak": true,
+   "identity": "title_weak",
+   "ia_rights": "ok: published 1797",
+   "ia_date": "1797",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "henriade-jones-1834": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "voltaire",
+   "identity": "ok",
+   "ia_rights": "ok: published 1834",
+   "ia_date": "1834",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "henriade-wight-1859": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "voltaire",
+   "identity": "ok",
+   "ia_rights": "ok: published 1859",
+   "ia_date": "1859",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  },
+  "henriade-french-garnier": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "voltaire",
+   "identity": "ok",
+   "ia_rights": "ok: published 1900",
+   "ia_date": "1900",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sully-memoirs-1817-v1": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "sully",
+   "identity": "ok",
+   "ia_rights": "ok: published 1817",
+   "ia_date": "1817",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sully-memoirs-1817-v2": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "sully",
+   "identity": "ok",
+   "ia_rights": "ok: published 1817",
+   "ia_date": "1817",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sully-memoirs-1817-v3": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "sully",
+   "identity": "ok",
+   "ia_rights": "ok: published 1817",
+   "ia_date": "1817",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sully-memoirs-1817-v4": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "sully",
+   "identity": "ok",
+   "ia_rights": "ok: published 1817",
+   "ia_date": "1817",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "sully-memoirs-1817-v5": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "sully",
+   "identity": "ok",
+   "ia_rights": "ok: published 1817",
+   "ia_date": "1817",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "willert-henry-of-navarre-1893": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "willert",
+   "identity": "ok",
+   "ia_rights": "ok: published 1893",
+   "ia_date": "1893",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null
+  }
+ }
+}
