@@ -94,7 +94,9 @@ Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, D
 
 | Status | Rows |
 |---|---|
-| `ok` | 1047 |
-| `held` | 171 |
-| `todo` | 294 |
+A second pass held 33 more rows in shelved works: Paradise Lost Book I, the Mowgli stories, Pygmalion, Molière's Don Juan, the Rule of St Benedict, the Spiritual Exercises, Ursinus's Commentary, Lincoln's and Burke's speeches, Foxe on Cranmer, the Chalcedonian Creed and Trent's decree on justification (Schaff's Creeds, vol. II), Franklin's arrival in Philadelphia, the opening of A Tale of Two Cities, the First Catilinarian, Gentz, Nolan's speech, Bucephalus (Plutarch), the Trojan Horse (Aeneid II), Aladdin (Lang), the capture of Quebec (Parkman), Reid's Inquiry, and eleven Bible passages (KJV, with the chapter in each note). Some of these held books are archive.org scans, and their notes say so. Two Baldwin stories were cut from Fifty Famous Stories Retold. The seven stories from his Thirty More Famous Stories (1905) stay `todo`, because the only copy is a scan.
+
+| `ok` | 1049 |
+| `held` | 205 |
+| `todo` | 258 |
 | `notpd` | 56 |
