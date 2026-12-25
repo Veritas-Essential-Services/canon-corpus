@@ -1410,3 +1410,23 @@ Same method and conventions as part 1. Leader dots that the OCR misread in table
 | childrens-hour-v14-modern-triumphs | `moderntriumphs00tapp` | 210 | 102 | 308 |
 
 In all, 1,467 garbled words fell to 427, through 1,276 image rows. What is left in Explorers and Modern Triumphs is mostly right as printed (degrees, fractions, clock times, "F-4", dashes run into words), plus a few map and picture fragments. The Book of Humor's remainder is dialect spelling the counter cannot judge. Round 16's 23 volumes are done. Next: Pictured Knowledge 1-5, Bookshelf 6/8/10/21, Journeys vol. 9, Scudder.
+
+### Round 18, part 1: first passes on the last eleven set volumes (2026-12-25)
+
+Pictured Knowledge 1-5, Bookshelf for Boys and Girls 6, 8, 10, 21, Journeys through Bookland 9, and Scudder's Children's Book got their first collation: the vote against other scans of the same printing where one exists (found by shared 4-grams), tesseract on the garbled pages, then rule readings. One new rule: a long run of hatching strokes read as letters ("iiiiiii…M", "llll!ll") is picture debris and is deleted. Pictured Knowledge is a picture book first, so most of its rows are such deletions. Bookshelf 6 was also read from its page images.
+
+| Volume | Scan | Twins | Before | After | Rows |
+|---|---|---|---|---|---|
+| pictured-knowledge-v1 | `picturedknowledg01unse_0` | 2 | 1970 | 1288 | 5704 |
+| pictured-knowledge-v2 | `picturedknowledg02unse_0` | 2 | 1575 | 1066 | 5610 |
+| pictured-knowledge-v3 | `picturedknowledg03unse` | 1 | 1338 | 739 | 6844 |
+| pictured-knowledge-v4 | `picturedknowledg04unse` | 3 | 1521 | 1033 | 5304 |
+| pictured-knowledge-v5 | `picturedknowledg05unse` | 0 | 994 | 633 | 4921 |
+| bookshelf-boys-girls-v06 | `bookshelfforboys00univ6` | 0 | 176 | 41 | 182 |
+| bookshelf-boys-girls-v08 | `bookshelfforboys00univ08` | 1 | 215 | 164 | 91 |
+| bookshelf-boys-girls-v10 | `bookshelfforboys00univ10` | 0 | 250 | 203 | 92 |
+| bookshelf-boys-girls-v21 | `bookshelfforboys00univ21` | 0 | 398 | 123 | 322 |
+| journeys-bookland-v9 | `journeysthroughbo09sylv` | 2 | 419 | 393 | 82 |
+| scudder-childrens-book-1881 | `childrensbookcol00scud` | 0 | 531 | 406 | 304 |
+
+"Before" is the garble count after the vote alone; "After" is the counter on the corrected text. Next: read the rest from the page images, smallest first.
