@@ -123,3 +123,14 @@ Three documents were cut: Washington's Farewell Address and Monroe's Seventh Ann
 | `held` | 206 |
 | `todo` | 213 |
 | `notpd` | 56 |
+
+## Batches 10 to 12: speeches, stories, and pieces already on the shelves (2026-12-25)
+
+14 more cut and 10 held. Cut: Madison's speech for the Constitution (Virginia convention, 1788) and Calhoun's speech on the slavery question (1850), both from Johnston's American Eloquence; Glaspell's A Jury of Her Peers (Best Short Stories of 1917); Amendments I to XV (Richardson); Newton's Opticks, Queries 28 to 31 in one cut; Elizabeth's Tilbury speech; Putnam's Little Gingerbread Man; Baldwin's Cincinnatus; McGuffey's The Money Amy Didn't Earn; Yeats, Willis and Rands; There Is a Happy Land and Ken's Evening Hymn. Held: King Midas, Bellerophon and the Minotaur in Hawthorne, Daedalus in Guerber, the possum's tail in Mooney, two Aesop fables, the sword in the stone in Pyle, the Cyclops in Colum, and Valiant-for-Truth's song in The Pilgrim's Progress.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1107 |
+| `held` | 216 |
+| `todo` | 189 |
+| `notpd` | 56 |
