@@ -67,11 +67,13 @@ Batch 4 (the other kinds, same day) is below; the counts after it are in its tab
 
 46 more pieces cut by the same title search, run over about 670 more Gutenberg books (each listed author's story, essay and speech collections, plus Lang's fairy books, Baldwin's story books and other school anthologies). Most come from books other shelves already hold: Lang's Blue Fairy Book, Baldwin's Fifty Famous Stories, Joyce's Dubliners, Twain's speeches, Chesterton, Tennyson's Idylls. Eight new books are on `pipeline/short-pieces-prose_shelf.json` (Perrault's Tales of Passed Times, Stickney's two Andersen volumes, Gilbert's Bab Ballads, Jewett's Best Stories, Van Dyke's The Mansion, Poe selections, an Aesop). Three pieces that are whole Gutenberg books (Bartleby, The Gift of the Magi, The Mansion) are cut to the end of the text.
 
+A second pass by hand added 16 more: the Gettysburg Address, Douglass's "What to the Slave Is the Fourth of July?" (the extract he printed in My Bondage and My Freedom), Luther's Ninety-five Theses, Open Letter to the Christian Nobility and Babylonian Captivity (the 1915 Philadelphia Works), Emerson's Self-Reliance, The Legend of Sleepy Hollow, The Jumping Frog (English text only), Forster's The Machine Stops, Perrault's Cinderella, Moodie's Burning the Fallow, four Aesop fables and two stories from Abbott's The Child at Home. Four more books went on the prose shelf for them.
+
 Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, Douglass, the Treaty of Versailles, Kant), which sit inside larger books under headings the title search cannot match, so they need locating by hand.
 
 | Status | Rows |
 |---|---|
-| `ok` | 970 |
+| `ok` | 986 |
 | `held` | 139 |
-| `todo` | 417 |
+| `todo` | 401 |
 | `notpd` | 42 |
