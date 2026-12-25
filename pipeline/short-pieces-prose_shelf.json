@@ -5,9 +5,12 @@
   "abbott",
   "abraham",
   "aesop",
+  "alexander",
   "allan",
   "andersen",
+  "brien",
   "cabot",
+  "cady",
   "charles",
   "christian",
   "court",
@@ -15,35 +18,52 @@
   "douglass",
   "dyke",
   "edgar",
+  "edward",
+  "elizabeth",
   "emerson",
   "fitzgerald",
+  "foxe",
   "frederick",
+  "george",
   "gilbert",
   "hans",
+  "haven",
   "henry",
+  "isaac",
   "james",
   "jewett",
   "john",
   "johnson",
+  "johnston",
+  "joseph",
   "kennedy",
   "lincoln",
   "luther",
   "martin",
+  "melanchthon",
+  "newton",
   "orne",
   "perrault",
+  "philipp",
   "poe",
+  "putnam",
   "ralph",
   "richard",
   "richardson",
+  "roosevelt",
   "samuel",
   "sarah",
+  "stanton",
   "states",
   "steele",
   "stevens",
   "supreme",
+  "theodore",
   "united",
   "van",
-  "waldo"
+  "waldo",
+  "wilson",
+  "woodrow"
  ],
  "_surname_by_slug": {
   "abbott-child-at-home-principles": [
@@ -70,6 +90,10 @@
    "emerson",
    "ralph emerson"
   ],
+  "foxe-book-of-martyrs-22400": [
+   "foxe",
+   "john foxe"
+  ],
   "gilbert-bab-ballads": [
    "gilbert",
    "w. gilbert"
@@ -81,6 +105,14 @@
   "johnson-works-samuel-johnson-ll": [
    "johnson",
    "samuel johnson"
+  ],
+  "johnston-american-eloquence-1": [
+   "johnston",
+   "alexander johnston"
+  ],
+  "johnston-american-eloquence-2": [
+   "johnston",
+   "alexander johnston"
   ],
   "kennedy-john-f-kennedy-s": [
    "kennedy",
@@ -94,6 +126,18 @@
    "luther",
    "martin luther"
   ],
+  "melanchthon-apology-augsburg-confession": [
+   "melanchthon",
+   "philipp melanchthon"
+  ],
+  "newton-opticks": [
+   "newton",
+   "isaac newton"
+  ],
+  "obrien-best-short-stories-1917": [
+   "o'brien",
+   "edward o'brien"
+  ],
   "perrault-tales-passed-times": [
    "perrault",
    "charles perrault"
@@ -102,6 +146,10 @@
    "poe",
    "edgar poe"
   ],
+  "putnam-little-gingerbread-man": [
+   "putnam",
+   "george putnam"
+  ],
   "richardson-messages-papers-monroe": [
    "richardson",
    "james richardson"
@@ -109,6 +157,14 @@
   "richardson-messages-papers-washington": [
    "richardson",
    "james richardson"
+  ],
+  "roosevelt-strenuous-life": [
+   "roosevelt",
+   "theodore roosevelt"
+  ],
+  "stanton-history-woman-suffrage-i": [
+   "stanton",
+   "elizabeth stanton"
   ],
   "steele-tatler": [
    "steele",
@@ -120,6 +176,10 @@
   "van-dyke-mansion": [
    "van dyke",
    "henry van dyke"
+  ],
+  "wilson-addresses-harper": [
+   "wilson",
+   "woodrow wilson"
   ]
  },
  "gutenberg": {
@@ -151,9 +211,17 @@
    16643,
    "Ralph Waldo Emerson, Essays by Ralph Waldo Emerson (PG 16643)"
   ],
+  "foxe-book-of-martyrs-22400": [
+   22400,
+   "John Foxe, Fox's Book of Martyrs Or A History of the Lives, Sufferings, and Triumphant Deaths of the Primitive Protestant Martyrs (PG 22400)"
+  ],
   "gilbert-bab-ballads": [
    54452,
    "W. S. Gilbert, The Bab Ballads, with Which Are Included Songs of a Savoyard (PG 54452)"
+  ],
+  "harvard-classics-38": [
+   5694,
+   "The Harvard Classics Volume 38 Scientific Papers (Physiology, Medicine, Surgery, Geology) (PG 5694)"
   ],
   "jewett-best-stories-2": [
    74980,
@@ -162,6 +230,14 @@
   "johnson-works-samuel-johnson-ll": [
    12050,
    "Samuel Johnson, The Works of Samuel Johnson, LL.D. in Nine Volumes, Volume 04 The Adventurer; The Idler (PG 12050)"
+  ],
+  "johnston-american-eloquence-1": [
+   15391,
+   "Alexander Johnston (ed.), American Eloquence, Volume 1 Studies In American Political History (1896) (PG 15391)"
+  ],
+  "johnston-american-eloquence-2": [
+   15392,
+   "Alexander Johnston (ed.), American Eloquence, Volume 2 Studies In American Political History (1896) (PG 15392)"
   ],
   "kennedy-john-f-kennedy-s": [
    3,
@@ -175,6 +251,18 @@
    1911,
    "Martin Luther, Concerning Christian Liberty; with Letter of Martin Luther to Pope Leo X. (PG 1911)"
   ],
+  "melanchthon-apology-augsburg-confession": [
+   6744,
+   "Philipp Melanchthon, The Apology of the Augsburg Confession, tr. F. Bente and W. H. T. Dau (PG 6744)"
+  ],
+  "newton-opticks": [
+   33504,
+   "Isaac Newton, Opticks (PG 33504)"
+  ],
+  "obrien-best-short-stories-1917": [
+   20872,
+   "Edward J. (Edward Joseph) O'Brien (ed.), The best short stories of 1917, and the yearbook of the American short story (PG 20872)"
+  ],
   "perrault-tales-passed-times": [
    33511,
    "Charles Perrault, Tales of Passed Times (PG 33511)"
@@ -183,6 +271,10 @@
    8893,
    "Edgar Allan Poe, Selections from Poe (PG 8893)"
   ],
+  "putnam-little-gingerbread-man": [
+   25877,
+   "George Haven Putnam, The Little Gingerbread Man (PG 25877)"
+  ],
   "richardson-messages-papers-monroe": [
    10919,
    "James D. Richardson (ed.), A Compilation of the Messages and Papers of the Presidents. Volume 2, part 1: James Monroe (PG 10919)"
@@ -190,6 +282,14 @@
   "richardson-messages-papers-washington": [
    11314,
    "James D. Richardson (ed.), A Compilation of the Messages and Papers of the Presidents. Volume 1, part 1: George Washington (PG 11314)"
+  ],
+  "roosevelt-strenuous-life": [
+   58821,
+   "Theodore Roosevelt, The Strenuous Life (Works, Executive Edition, vol. 12; Collier) (PG 58821)"
+  ],
+  "stanton-history-woman-suffrage-i": [
+   28020,
+   "Elizabeth Cady Stanton (ed.), History of Woman Suffrage, Volume I (PG 28020)"
   ],
   "steele-tatler": [
    49009,
@@ -202,6 +302,10 @@
   "van-dyke-mansion": [
    38312,
    "Henry Van Dyke, The Mansion (PG 38312)"
+  ],
+  "wilson-addresses-harper": [
+   17427,
+   "Woodrow Wilson, President Wilson's Addresses, ed. George McLean Harper (Holt, 1918) (PG 17427)"
   ]
  },
  "internet_archive": {},
@@ -269,11 +373,29 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "foxe-book-of-martyrs-22400": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "foxe",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "gilbert-bab-ballads": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gilbert",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "harvard-classics-38": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "legacy: any _name_words substring",
+   "author_seen": true,
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
@@ -292,6 +414,24 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "johnson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "johnston-american-eloquence-1": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "johnston",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "johnston-american-eloquence-2": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "johnston",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
@@ -323,6 +463,33 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "melanchthon-apology-augsburg-confession": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "melanchthon",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "newton-opticks": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "newton",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "obrien-best-short-stories-1917": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "o'brien",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "perrault-tales-passed-times": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -341,6 +508,15 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "putnam-little-gingerbread-man": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "putnam",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "richardson-messages-papers-monroe": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -355,6 +531,24 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "richardson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "roosevelt-strenuous-life": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "roosevelt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "stanton-history-woman-suffrage-i": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "stanton",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
@@ -382,6 +576,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "van dyke",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "wilson-addresses-harper": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "wilson",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
