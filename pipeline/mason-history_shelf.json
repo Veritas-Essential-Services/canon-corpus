@@ -384,6 +384,9 @@
   "scott-tales-grandfather": [
    "scott",
    "walter scott"
+  ],
+  "callcott-little-arthurs-history": [
+   "callcott"
   ]
  },
  "ccel": {},
@@ -435,6 +438,10 @@
   "prescott-history-conquest-mexico-4": [
    59832,
    "W. H. Prescott, History of the Conquest of Mexico (PG edition, printing not stated), vol 4"
+  ],
+  "callcott-little-arthurs-history": [
+   70529,
+   "Lady Callcott, Little Arthur's History of England (Crowell, 1884)"
   ]
  },
  "internet_archive": {
@@ -806,6 +813,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "prescott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "callcott-little-arthurs-history": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "callcott",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null

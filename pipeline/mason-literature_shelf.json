@@ -325,6 +325,9 @@
   ],
   "fanciulli-little-blue-man": [
    "fanciulli"
+  ],
+  "benson-memoirs-arthur-hamilton": [
+   "benson"
   ]
  },
  "ccel": {},
@@ -448,6 +451,10 @@
   "caldecott-babes-wood-snow": [
    19361,
    "The Babes in the Wood: one of R. Caldecott's Picture Books (London: F. Warne, 1879)"
+  ],
+  "benson-memoirs-arthur-hamilton": [
+   16438,
+   "A. C. Benson, Memoirs of Arthur Hamilton, B.A. of Trinity College, Cambridge (1886)"
   ]
  },
  "internet_archive": {
@@ -833,6 +840,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "caldecott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "benson-memoirs-arthur-hamilton": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "benson",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null

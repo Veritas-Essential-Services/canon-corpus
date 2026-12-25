@@ -256,6 +256,9 @@
   "sorabji-sun-babies": [
    "sorabji",
    "cornelia sorabji"
+  ],
+  "brassey-voyage-in-the-sunbeam": [
+   "brassey"
   ]
  },
  "ccel": {},
@@ -379,6 +382,10 @@
   "shioya-when-i-was": [
    55939,
    "Sakae Shioya, When I Was a Boy in Japan (Boston: Lothrop, Lee & Shepard, 1906)"
+  ],
+  "brassey-voyage-in-the-sunbeam": [
+   14836,
+   "Annie Brassey, A Voyage in the 'Sunbeam' (1878)"
   ]
  },
  "internet_archive": {
@@ -733,6 +740,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "shioya",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "brassey-voyage-in-the-sunbeam": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "brassey",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
