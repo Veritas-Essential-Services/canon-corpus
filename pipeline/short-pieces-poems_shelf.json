@@ -9,6 +9,7 @@
   "belloc",
   "blake",
   "bliss",
+  "butler",
   "carman",
   "carolyn",
   "carryl",
@@ -75,7 +76,8 @@
   "wilcox",
   "william",
   "wordsworth",
-  "wright"
+  "wright",
+  "yeats"
  ],
  "_surname_by_slug": {
   "baldwin-eighth-reader": [
@@ -237,6 +239,10 @@
   "wordsworth-two-volumes": [
    "wordsworth",
    "william wordsworth"
+  ],
+  "yeats-wind-among-reeds": [
+   "yeats",
+   "w. yeats"
   ]
  },
  "gutenberg": {
@@ -423,6 +429,10 @@
   "wordsworth-two-volumes": [
    8824,
    "William Wordsworth, Poems in Two Volumes, Volume 2 (PG 8824)"
+  ],
+  "yeats-wind-among-reeds": [
+   32233,
+   "W. B. (William Butler) Yeats, The Wind Among the Reeds (PG 32233)"
   ]
  },
  "internet_archive": {},
@@ -837,6 +847,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wordsworth",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "yeats-wind-among-reeds": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "yeats",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
