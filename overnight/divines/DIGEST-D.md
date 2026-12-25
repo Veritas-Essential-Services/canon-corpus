@@ -1393,3 +1393,20 @@ Every word round 16 left garbled in these 15 volumes was cut from its page image
 | childrens-hour-v4-stories-of-legendary-heroes | `childrenshourinf04tapp` | 137 | 18 | 119 |
 
 In all, 1,133 garbled words fell to 206, through 975 image rows. Most of what is left is right as printed but looks odd to the counter (times, degrees, dashes run into words), or a word split across a picture's edge that the scan cannot settle. Next: the other 8 volumes of round 16 (Story-Teller, Explorers, Children's Hour 2, 8, 10, 13, 12, 14).
+
+### Round 17, part 2: the other eight volumes (2026-12-24)
+
+Same method and conventions as part 1. Leader dots that the OCR misread in tables of contents are written as dots; whole picture pages, cover cloth and endpapers are deleted.
+
+| Volume | Scan | After round 16 | After round 17 | Image rows |
+|---|---|---|---|---|
+| yfl-v01-the-story-teller | `storyteller00nort` | 175 | 37 | 138 |
+| yfl-v09-famous-explorers | `youngfolkslibrar09aldr` | 180 | 102 | 109 |
+| childrens-hour-v2-myths-from-many-lands | `childrenshourinf02tapp` | 135 | 10 | 126 |
+| childrens-hour-v8-adventures-and-achievements | `childrenshourinf08tapp` | 138 | 15 | 125 |
+| childrens-hour-v10-modern-stories | `childrenshourinf10tapp` | 285 | 51 | 234 |
+| childrens-hour-v13-book-of-humor | `childrenshoursbo0013evam` | 146 | 55 | 91 |
+| childrens-hour-v12-sports-and-pastimes | `sportspastimesvo0012evam` | 198 | 55 | 145 |
+| childrens-hour-v14-modern-triumphs | `moderntriumphs00tapp` | 210 | 102 | 308 |
+
+In all, 1,467 garbled words fell to 427, through 1,276 image rows. What is left in Explorers and Modern Triumphs is mostly right as printed (degrees, fractions, clock times, "F-4", dashes run into words), plus a few map and picture fragments. The Book of Humor's remainder is dialect spelling the counter cannot judge. Round 16's 23 volumes are done. Next: Pictured Knowledge 1-5, Bookshelf 6/8/10/21, Journeys vol. 9, Scudder.
