@@ -160,6 +160,15 @@
    "Greek Lives from Plutarch, newly translated (London: Edward Arnold, 1907): Theseus, Lycurgus, Aristides, Themistocles, Pericles, Alcibiades, Dion, Demosthenes, Alexander",
    "tr. C. E. Byles"
   ],
+  "plutarch-loeb-moralia-v1": [
+   "plutarchsmoralia01plut_0",
+   "Moralia, vol. I, tr. Frank Cole Babbitt (Loeb; London: Heinemann; New York: G. P. Putnam's Sons, 1927)"
+  ],
+  "plutarch-loeb-moralia-v2": [
+   "plutarchs-moralia-vol.-2-loeb-222",
+   "Moralia, vol. II, tr. Frank Cole Babbitt (Loeb; London: Heinemann; New York: G. P. Putnam's Sons, 1928)",
+   "Plutarch's Moralia, vol.2 [Loeb 222]_djvu.txt"
+  ],
   "plutarch-loeb-moralia-v3": [
    "moraliainfifteen03plutuoft",
    "Moralia, vol. III, tr. Frank Cole Babbitt (Loeb, first printed 1931; this scan the 1961 reprint)"
@@ -196,7 +205,7 @@
   "pg3052": "Complete Works of Plutarch vol. 3, Essays and Miscellanies: an older Gutenberg text of the Goodwin edition, superseded by the 5-vol. set",
   "pg2484": "The Boys' and Girls' Plutarch: adaptation",
   "Shakespeare's Plutarch (Skeat 1875; Tucker Brooke 1909)": "selections from North; the full North kept",
-  "Bernadotte Perrin and F. C. Babbitt, Loeb": "held from Perseus, English only: Perrin's Lives complete as Perseus has them (66 texts, Loeb 1914-26; plutarch-perseus-perrin-*) and 14 of Babbitt's Moralia (plutarch-perseus-babbitt-*). The later Moralia volumes: III, IV, V, VI, VII, X and XII (1931-59) were never renewed and are shelved as plutarch-loeb-moralia-v* (non-renewal sweep 2026-12-25). Not taken: vol. IX (1961, renewed RE440151) and vols. VIII, XI, XIII-XV and the index (1965-2004: renewal was automatic for 1964 and later). Vols. I-II (1927-28) are free by date, but Perseus's 14 Babbitt texts already come from them; their complete scans (Greek included) wait on Adam",
+  "Bernadotte Perrin and F. C. Babbitt, Loeb": "held from Perseus, English only: Perrin's Lives complete as Perseus has them (66 texts, Loeb 1914-26; plutarch-perseus-perrin-*) and 14 of Babbitt's Moralia (plutarch-perseus-babbitt-*). The later Moralia volumes: III, IV, V, VI, VII, X and XII (1931-59) were never renewed and are shelved as plutarch-loeb-moralia-v* (non-renewal sweep 2026-12-25). Not taken: vol. IX (1961, renewed RE440151) and vols. VIII, XI, XIII-XV and the index (1965-2004: renewal was automatic for 1964 and later). Vols. I-II (1927-28, free by date) are shelved as full scans too, plutarch-loeb-moralia-v1/v2, so the set runs with its Greek from the first volume (coordinator's call 2026-12-25, not yet Adam's; easy to undo). OVERLAP: Perseus's 14 plutarch-perseus-babbitt-* texts are the same translation, English only, from these two volumes; both are kept",
   "plutarchslivesn05accigoog": "a second scan of North vol. 5, worse OCR (clean-word 0.74 against 0.95 for plutarchslivesn06accigoog, which is kept)"
  },
  "_surname": [
@@ -313,7 +322,9 @@
   "plutarch-loeb-moralia-v6": "W. C. Helmbold",
   "plutarch-loeb-moralia-v7": "Phillip H. De Lacy",
   "plutarch-loeb-moralia-v10": "Harold North Fowler",
-  "plutarch-loeb-moralia-v12": "Harold Cherniss"
+  "plutarch-loeb-moralia-v12": "Harold Cherniss",
+  "plutarch-loeb-moralia-v1": "Frank Cole Babbitt",
+  "plutarch-loeb-moralia-v2": "Frank Cole Babbitt"
  },
  "_translator_unchecked": {
   "plutarch-goodwin-moralia-v1": "no single translator to check: several hands, ed. William W. Goodwin (1870)",
@@ -673,6 +684,34 @@
    "ia_date": "[1907]",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "plutarch-loeb-moralia-v1": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Frank Cole Babbitt",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "ok: published 1927",
+   "ia_date": "1927",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page read 2026-12-25: London, William Heinemann Ltd; New York, G. P. Putnam's Sons; MCMXXVII; preface dated September 1922. Published 1927: public domain in the US by date. Greek text kept in this scan."
+  },
+  "plutarch-loeb-moralia-v2": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Frank Cole Babbitt",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "ok: published 1928",
+   "ia_date": "1928",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page read 2026-12-25: London, William Heinemann Ltd; New York, G. P. Putnam's Sons; preface dated November 1926; 1928. Public domain in the US by date. Chosen over moraliainfifteen02plutuoft (a 1962/66 reprint whose OCR lost the Greek)."
   },
   "plutarch-loeb-moralia-v3": {
    "kind": "ia",
@@ -2956,6 +2995,8 @@
   "plutarch-loeb-moralia-v6": "Title page and verso read 2026-12-25: first printed 1939, reprinted 1957, 1962; Harvard University Press and Heinemann. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
   "plutarch-loeb-moralia-v7": "Title page and verso read 2026-12-25: Cambridge, Massachusetts, Harvard University Press; London, Heinemann; copyright the President and Fellows of Harvard College (date line damaged in the OCR; the preface cites work of 1958, and the volume is of 1959). The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
   "plutarch-loeb-moralia-v10": "Title page and verso read 2026-12-25: first printed 1936 (reprint line damaged in the OCR); Harvard University Press and Heinemann; Fowler (1859-1955) taught at Western Reserve. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
-  "plutarch-loeb-moralia-v12": "Title page and verso read 2026-12-25: Cambridge, Mass., Harvard University Press; London, Heinemann; 1957 (renewal would have fallen due in 1985). The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
+  "plutarch-loeb-moralia-v12": "Title page and verso read 2026-12-25: Cambridge, Mass., Harvard University Press; London, Heinemann; 1957 (renewal would have fallen due in 1985). The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
+  "plutarch-loeb-moralia-v1": "Title page read 2026-12-25: London, William Heinemann Ltd; New York, G. P. Putnam's Sons; MCMXXVII; preface dated September 1922. Published 1927: public domain in the US by date. Greek text kept in this scan.",
+  "plutarch-loeb-moralia-v2": "Title page read 2026-12-25: London, William Heinemann Ltd; New York, G. P. Putnam's Sons; preface dated November 1926; 1928. Public domain in the US by date. Chosen over moraliainfifteen02plutuoft (a 1962/66 reprint whose OCR lost the Greek)."
  }
 }

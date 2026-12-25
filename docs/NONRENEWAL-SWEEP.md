@@ -432,9 +432,10 @@ and Einarson, 1959), X (H. N. Fowler, 1936) and XII (Cherniss and Helmbold,
 from 1934), and every translator of these seven was American, so URAA could
 not restore any of them even if London printed first. Not taken: IX
 (renewed), VIII, XI, XIII-XV and the 2004 index (1965 and later: renewal was
-automatic). Vols I-II (1927-28) are free by date, but Perseus's 14 Babbitt
-texts on the shelf come from them; the complete scans (with the Greek) wait on
-Adam.
+automatic). Vols I-II (1927-28) are free by date and are shelved as full scans
+too (first printings, London/Putnam, Greek kept), so the set runs from vol. I;
+the coordinator's call, easy to undo. Perseus's 14 Babbitt texts on the shelf
+are the same translation from those two volumes, English only; both kept.
 
 ## Resume point
 
