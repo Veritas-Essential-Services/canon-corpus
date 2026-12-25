@@ -1,5 +1,5 @@
 {
- "_about": "Jim Kjelgaard, American author, for the Word Hoard. Added 2026-11-15 by the non-renewal sweep, batch 8 (Adam 2026-11-03: \"I want everything that was not renewed\"): the Gutenberg texts of Jim Kjelgaard's 1931-1963 books that were never renewed, each checked in NYPL's cce-renewals. No uids minted.",
+ "_about": "Jim Kjelgaard, American author, for the Word Hoard. Added 2026-11-15 by the non-renewal sweep, batch 8 (Adam 2026-11-03: \"I want everything that was not renewed\"): the Gutenberg texts of Jim Kjelgaard's 1931-1963 books that were never renewed, each checked in NYPL's cce-renewals. No uids minted. Faded Page texts (batch 18, 2026-12-25): Faded Page posts what is public domain in Canada; the US status of each is on this shelf (_nonrenewal, _rights_checked). Faded Page asks to be contacted before its text is changed (other than for display) or used commercially.",
  "_name_words": [
   "kjelgaard"
  ],
@@ -27,11 +27,63 @@
   ]
  },
  "internet_archive": {},
+ "fadedpage": {
+  "kjelgaard-trading-jeff-and-his-dog": [
+   "20120733",
+   "Trading Jeff and His Dog"
+  ],
+  "kjelgaard-double-challenge": [
+   "20120708",
+   "Double Challenge"
+  ],
+  "kjelgaard-swamp-cat": [
+   "20110312",
+   "Swamp Cat"
+  ],
+  "kjelgaard-black-fawn": [
+   "20110314",
+   "The Black Fawn"
+  ],
+  "kjelgaard-land-is-bright": [
+   "20120209",
+   "The Land is Bright"
+  ],
+  "kjelgaard-rescue-dog-of-the-high-pass": [
+   "20131102",
+   "Rescue Dog of the High Pass"
+  ],
+  "kjelgaard-story-of-geronimo": [
+   "20120304",
+   "The Story of Geronimo"
+  ],
+  "kjelgaard-hi-jolly": [
+   "20120831",
+   "Hi Jolly!"
+  ],
+  "kjelgaard-ulysses-and-his-woodland-zoo": [
+   "20131032",
+   "Ulysses and His Woodland Zoo"
+  ],
+  "kjelgaard-tigre": [
+   "20130639",
+   "Tigre"
+  ]
+ },
  "_nonrenewal": {
   "kjelgaard-the-lost-wagon": "Non-renewal sweep batch 8, 2026-11-15. The Gutenberg text's own copyright line: 'Copyright, 1955 by Jim Kjelgaard'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1982-83): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "kjelgaard-we-were-there-at-the-oklahoma-land-run": "Non-renewal sweep batch 8, 2026-11-15. The Gutenberg text's own copyright line: 'Copyright JIM KJELGAARD 1957'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1984-85): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "kjelgaard-the-duck-footed-hound": "Non-renewal sweep batch 8, 2026-11-15. The Gutenberg text's own copyright line: '_Copyright_ © _1960 by Eddy Kjelgaard_'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1987-88): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
-  "kjelgaard-the-spell-of-the-white-sturgeon": "Non-renewal sweep batch 8, 2026-11-15. The Gutenberg text's own copyright line: 'Copyright, 1953'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1980-81): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading."
+  "kjelgaard-the-spell-of-the-white-sturgeon": "Non-renewal sweep batch 8, 2026-11-15. The Gutenberg text's own copyright line: 'Copyright, 1953'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1980-81): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
+  "kjelgaard-trading-jeff-and-his-dog": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20120733, proofread by Distributed Proofreaders Canada. First published 1956 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-double-challenge": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20120708, proofread by Distributed Proofreaders Canada. First published 1957 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-swamp-cat": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20110312, proofread by Distributed Proofreaders Canada. First published 1957 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-black-fawn": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20110314, proofread by Distributed Proofreaders Canada. First published 1958 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-land-is-bright": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20120209, proofread by Distributed Proofreaders Canada. First published 1958 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-rescue-dog-of-the-high-pass": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20131102, proofread by Distributed Proofreaders Canada. First published 1958 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-story-of-geronimo": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20120304, proofread by Distributed Proofreaders Canada. First published 1958 by Grosset & Dunlap (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-hi-jolly": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20120831, proofread by Distributed Proofreaders Canada. First published 1959 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-ulysses-and-his-woodland-zoo": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20131032, proofread by Distributed Proofreaders Canada. First published 1959 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kjelgaard-tigre": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20130639, proofread by Distributed Proofreaders Canada. First published 1961 by Dodd, Mead & Company (Faded Page's record). Kjelgaard, Jim (James Arthur) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal."
  },
  "_excluded": {},
  "_checks": {
@@ -70,6 +122,106 @@
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "kjelgaard-trading-jeff-and-his-dog": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20120733",
+   "fp_first_published": "1956"
+  },
+  "kjelgaard-double-challenge": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20120708",
+   "fp_first_published": "1957"
+  },
+  "kjelgaard-swamp-cat": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20110312",
+   "fp_first_published": "1957"
+  },
+  "kjelgaard-black-fawn": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20110314",
+   "fp_first_published": "1958"
+  },
+  "kjelgaard-land-is-bright": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20120209",
+   "fp_first_published": "1958"
+  },
+  "kjelgaard-rescue-dog-of-the-high-pass": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20131102",
+   "fp_first_published": "1958"
+  },
+  "kjelgaard-story-of-geronimo": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20120304",
+   "fp_first_published": "1958"
+  },
+  "kjelgaard-hi-jolly": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20120831",
+   "fp_first_published": "1959"
+  },
+  "kjelgaard-ulysses-and-his-woodland-zoo": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20131032",
+   "fp_first_published": "1960"
+  },
+  "kjelgaard-tigre": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jim kjelgaard",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20130639",
+   "fp_first_published": "1961"
   }
  }
 }

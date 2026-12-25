@@ -1,5 +1,5 @@
 {
- "_about": "Leo Edwards: novels and stories. Every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-22 at the coordinator's relay of Adam's keep-going message (Adam may veto).",
+ "_about": "Leo Edwards: novels and stories. Every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-22 at the coordinator's relay of Adam's keep-going message (Adam may veto). Faded Page texts (batch 18, 2026-12-25): Faded Page posts what is public domain in Canada; the US status of each is on this shelf (_nonrenewal, _rights_checked). Faded Page asks to be contacted before its text is changed (other than for display) or used commercially.",
  "_author": "Leo Edwards",
  "_name_words": [
   "edwards",
@@ -37,6 +37,12 @@
   ]
  },
  "internet_archive": {},
+ "fadedpage": {
+  "ledwards-poppy-ott-hits-the-trail": [
+   "20210514",
+   "Poppy Ott Hits the Trail (Poppy Ott #8)"
+  ]
+ },
  "_excluded": {},
  "_held": {},
  "_checks": {
@@ -93,6 +99,19 @@
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "ledwards-poppy-ott-hits-the-trail": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "leo edwards",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20210514",
+   "fp_first_published": "1933"
   }
+ },
+ "_nonrenewal": {
+  "ledwards-poppy-ott-hits-the-trail": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20210514, proofread by Distributed Proofreaders Canada. First published 1933 by Grosset & Dunlap (Faded Page's record). Lee, Edward Edson is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Edwards, Leo), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Published as by \"Leo Edwards\". Other Poppy Ott books are renewed (R162895, R226932); this one is not. Public domain in the US by non-renewal."
  }
 }
