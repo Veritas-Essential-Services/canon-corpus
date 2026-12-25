@@ -814,7 +814,7 @@ be-still-my-soul	Be Still My Soul	Katharina von Schlegel; tr. Jane Borthwick	175
 be-thou-my-vision	Be Thou My Vision	Old Irish; tr. Mary Byrne, versified Eleanor Hull	1905/1912 (tr.)	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 beauty-and-the-beast	Beauty and the Beast	Jeanne-Marie Leprince de Beaumont	1756	fairy_tale	stanford;ambleside	short-pieces-prose	perrault-tales-passed-times	lines:^[^A-Za-z0-9]*BEAUTY[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+BEAST(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BENEVOLENT[^A-Za-z0-9]+FROG(?![A-Za-z0-9])|2	ok	Perrault's collection as translated in Tales of Passed Times prints Madame de Beaumont's tale
 before-the-rain	Before the Rain	Thomas Bailey Aldrich		poem	ambleside	short-pieces-poems	wiggin-golden-numbers-youth	lines:^[^A-Za-z0-9]*Before[^A-Za-z0-9]+the[^A-Za-z0-9]+Rain(?![A-Za-z0-9])|^[^A-Za-z0-9]*Rain[^A-Za-z0-9]+in[^A-Za-z0-9]+Summer(?![A-Za-z0-9])|2	ok	
-bellerophon-and-the-chimera	Bellerophon and the Chimera	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+bellerophon-and-the-chimera	Bellerophon and the Chimera	Greek myth		excerpt	pudewa				held	held in hawthorne-wonder-book (The Chimaera)
 beneath-the-cross-of-jesus	Beneath the Cross of Jesus	Elizabeth C. Clephane	1868	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^32\b|^33\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
 beowulf	Beowulf	Anonymous	c. 700-1000	poem	callihan;kern;omnibus;pudewa;stanford				held	held as a whole work: beowulf, beowulf, beowulf-gummere
 beowulf-the-monsters-and-the-critics	Beowulf: The Monsters and the Critics	J. R. R. Tolkien	1936	essay	stanford				notpd	published after 1930
@@ -841,7 +841,7 @@ children-of-the-heavenly-father	Children of the Heavenly Father	Carolina Sandell
 choruses-from-the-rock	"Choruses from ""The Rock"""	T. S. Eliot	1934	poem	kern				notpd	published after 1930
 christmas-day	Christmas Day	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-verses	lines:^[^A-Za-z0-9]*CHRISTMAS[^A-Za-z0-9]+DAY(?![A-Za-z0-9])|^[^A-Za-z0-9]*CHRISTMASTIDE(?![A-Za-z0-9])	ok	
 christmas-day-and-every-day	Christmas Day and Every Day	George MacDonald		poem	ambleside	short-pieces-poems	hyett-fifty-christmas-children	lines:^[^A-Za-z0-9]*CHRISTMAS[^A-Za-z0-9]+DAY[^A-Za-z0-9]+AND[^A-Za-z0-9]+EVERY[^A-Za-z0-9]+DAY(?![A-Za-z0-9])|^[^A-Za-z0-9]*GEORGE[^A-Za-z0-9]+MACDONALD(?![A-Za-z0-9])	ok	
-cincinnatus-rules-rome	Cincinnatus Rules Rome	Roman legend (Livy)		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+cincinnatus-rules-rome	Cincinnatus Rules Rome	Roman legend (Livy)		excerpt	pudewa	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+STORY[^A-Za-z0-9]+OF[^A-Za-z0-9]+CINCINNATUS(?![A-Za-z0-9])|^THE STORY OF REGULUS\.\s*$	ok	Baldwin's The Story of Cincinnatus (Fifty Famous Stories Retold), from Livy's tale
 cinderella	Cinderella	traditional (Perrault/Grimm)	1697/1812	fable	kern				held	same text as the-glass-slipper (Perrault's Cinderella)
 cinderella-rackham	Cinderella	Arthur Rackham and C. S. Evans	1919	fairy_tale	pudewa				todo	PD; not yet found in a shelved collection
 cinderella-tale	Cinderella	folk tale (Perrault/Grimm)	1697	fairy_tale	stanford				held	same text as the-glass-slipper (Perrault's Cinderella)
@@ -866,7 +866,7 @@ count-your-blessings	Count Your Blessings	Johnson Oatman Jr.	1897	hymn	ambleside
 courage	Courage	Sister M. Eulalia, RSM		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 crown-him-with-many-crowns	Crown Him with Many Crowns	Matthew Bridges; Godfrey Thring	1851; 1874	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^300\b|^301\b	ok	
 crumbs-to-the-birds	Crumbs To The Birds	Charles Lamb		poem	ambleside	lamb	lamb-works-lucas-books-for-children	lines:^[^A-Za-z0-9]*CRUMBS[^A-Za-z0-9]+TO[^A-Za-z0-9]+THE[^A-Za-z0-9]+BIRDS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ROOK[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+SPARROWS(?![A-Za-z0-9])	ok	
-daedalus-and-icarus	Daedalus and Icarus	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+daedalus-and-icarus	Daedalus and Icarus	Greek myth		excerpt	pudewa				held	held in guerber-myths-of-greece-and-rome (Daedalus and Icarus)
 daffadowndilly	Daffadowndilly	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*Growing[^A-Za-z0-9]+in[^A-Za-z0-9]+the[^A-Za-z0-9]+vale(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+linnet[^A-Za-z0-9]+in[^A-Za-z0-9]+a[^A-Za-z0-9]+gilded[^A-Za-z0-9]+cage(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
 damon-and-pythias-legend	Damon and Pythias	Greek legend		excerpt	pudewa	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*DAMON[^A-Za-z0-9]+AND[^A-Za-z0-9]+PYTHIAS(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+LACONIC[^A-Za-z0-9]+ANSWER(?![A-Za-z0-9])	ok	
 daniel-and-the-lions-den	Daniel and the Lions' Den (Daniel 6)	Bible		excerpt	pudewa				held	held in kjv (Daniel 6)
@@ -1056,7 +1056,7 @@ julius-caesar	Julius Caesar	William Shakespeare	1599	play	kern;omnibus;pudewa			
 july	July	Susan Hartley Swett		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 just-as-i-am-without-one-plea	Just As I Am, Without One Plea	Charlotte Elliott	1835	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^235\b|^236\b	ok	
 king-lear	King Lear	William Shakespeare	c. 1606	play	callihan				held	held as a whole work: shakespeare
-king-midas	King Midas	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+king-midas	King Midas	Greek myth		excerpt	pudewa				held	held in hawthorne-wonder-book (The Golden Touch)
 king-phillip-to-the-white-settler	King Phillip to the White Settler	Edward Everett	by 1912 (in reader)	speech	elson	elson-readers	elson-grammar-school-literature-4	lines:^[^A-Za-z0-9]*KING[^A-Za-z0-9]+PHILIP[^A-Za-z0-9]+TO[^A-Za-z0-9]+THE[^A-Za-z0-9]+WHITE[^A-Za-z0-9]+SETTLER(?![A-Za-z0-9])|^ +\* +\* +\* +\* +\*|2	ok	Elson Grammar School Literature, Book Four
 lady-moon	Lady Moon	Richard Monckton Milnes		poem	ambleside	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*Lady[^A-Za-z0-9]+Moon(?![A-Za-z0-9])|^Breathes There the Man|2	ok	cut from an anthology; attribution line included
 laughing-song	Laughing Song	William Blake	1789	poem	ambleside	mason-poetry	blake-songs-innocence	lines:^[^A-Za-z0-9]*LAUGHING[^A-Za-z0-9]+SONG(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+CRADLE[^A-Za-z0-9]+SONG(?![A-Za-z0-9])	ok	
@@ -1147,7 +1147,7 @@ o-worship-the-king	O Worship the King	Robert Grant	1833	hymn	ambleside	short-pie
 ode-intimations-of-immortality	Ode: Intimations of Immortality	William Wordsworth	1807	poem	callihan	short-pieces-poems	wordsworth-two-volumes	lines:^[^A-Za-z0-9]*ODE(?![A-Za-z0-9])|^_?NOTES_?\.?\s*$|2	ok	the 1807 text, printed under the title 'Ode'
 ode-to-mt-blanc	Ode to Mt. Blanc	Samuel Taylor Coleridge	1802	poem	mcguffey	mason-poetry	coleridge-kubla-khan-christabel	lines:^[^A-Za-z0-9]*HYMN[^A-Za-z0-9]+BEFORE[^A-Za-z0-9]+SUN[^A-Za-z0-9]+RISE[^A-Za-z0-9]+IN[^A-Za-z0-9]+THE[^A-Za-z0-9]+VALE[^A-Za-z0-9]+OF[^A-Za-z0-9]+CHAMOUNI[^A-Za-z0-9]+376[^A-Za-z0-9]+2(?![A-Za-z0-9])|^1802\.\s*$	ok	Coleridge's 'Hymn before Sun-rise, in the Vale of Chamouni' (1802), with his headnote; date line and editor's footnotes left out
 odes-of-pindar	Odes of Pindar	Pindar	5th c. BC	poem	callihan				held	held as a whole work: pindar-laurent-prose-1824, pindar-myers, pindar-paley-1868
-odysseus-and-the-cyclops	Odysseus and the Cyclops	Homer; via Padraic Colum, The Adventures of Odysseus and the Tale of Troy		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+odysseus-and-the-cyclops	Odysseus and the Cyclops	Homer; via Padraic Colum, The Adventures of Odysseus and the Tale of Troy		excerpt	pudewa				held	held in colum-adventures-of-odysseus (Part II, Odysseus's tale of the Cyclops)
 oedipus-at-colonus	Oedipus at Colonus	Sophocles	401 BC	play	callihan				held	held as a whole work: sophocles-hull-oedipus-coloneus-1894, sophocles-oedipus-colonus-jebb, sophocles-storr-theban
 oedipus-rex	Oedipus Rex	Sophocles	-429	play	stanford				held	held as a whole work: sophocles-storr-theban (Storr), sophocles-oedipus-tyrannus-jebb (Jebb)
 oedipus-the-king	Oedipus the King	Sophocles	c. 429 BC	play	callihan				held	held as a whole work: sophocles-doyle-oedipus-1849, sophocles-murray-oedipus, sophocles-storr-theban
@@ -1316,7 +1316,7 @@ the-devil-and-daniel-webster	The Devil and Daniel Webster	Stephen Vincent Benet	
 the-didache	The Didache	Anonymous	c. AD 100	document	callihan				held	held as a whole work: didache-lake, didache-lightfoot
 the-divine-comedy	The Divine Comedy	Dante Alighieri	c. 1308-1320	poem	omnibus;pudewa;white				held	held as a whole work: divine_comedy, divine_comedy, longfellow-inferno
 the-dog-and-the-shadow	The Dog and the Shadow	Aesop (attrib.)		fable	pudewa	aesop	aesop-jacobs	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Dog[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Shadow(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Lion[^A-Za-z0-9]+s[^A-Za-z0-9]+Share(?![A-Za-z0-9])|2	ok	
-the-donkey-and-the-load-of-salt	The Donkey and the Load of Salt	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-donkey-and-the-load-of-salt	The Donkey and the Load of Salt	Aesop (attrib.)		fable	pudewa				held	held in aesop-townsend (The Salt Merchant and His Ass)
 the-duke-of-plaza-toro	The Duke of Plaza-Toro	W. S. Gilbert	1889	excerpt	pudewa	short-pieces-prose	gilbert-bab-ballads	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+DUKE[^A-Za-z0-9]+OF[^A-Za-z0-9]+PLAZA[^A-Za-z0-9]+TORO(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BABY[^A-Za-z0-9]+S[^A-Za-z0-9]+VENGEANCE(?![A-Za-z0-9])|2	ok	
 the-dwarves-song	The Dwarves' Song	J. R. R. Tolkien	1937 (post-1930)	poem	memoria				notpd	published after 1930
 the-eagle-and-the-jackdaw	The Eagle and the Jackdaw	Aesop (attrib.)		fable	pudewa	aesop	aesop-townsend	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Eagle[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Jackdaw(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Eagle[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Fox(?![A-Za-z0-9])|2	ok	
@@ -1406,12 +1406,12 @@ the-merchant-of-venice	The Merchant of Venice	William Shakespeare	c. 1597	play	c
 the-milkmaid-and-her-pail	The Milkmaid and Her Pail	Aesop (attrib.)		fable	pudewa	aesop	aesop-jacobs	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Milkmaid[^A-Za-z0-9]+and[^A-Za-z0-9]+Her[^A-Za-z0-9]+Pail(?![A-Za-z0-9])|^The Horse and the Ass|2	ok	
 the-miracle-at-cana	The Miracle at Cana (John 2)	Bible		excerpt	pudewa				held	held as a whole work: strong-miracle-cana
 the-missouri-compromise	The Missouri Compromise	Henry Clay	1820	document	cc				todo	PD; not yet found in a shelved collection
-the-money-amy-didn-t-earn	The Money Amy didn't Earn		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+the-money-amy-didn-t-earn	The Money Amy didn't Earn		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MONEY[^A-Za-z0-9]+AMY[^A-Za-z0-9]+DID[^A-Za-z0-9]+N[^A-Za-z0-9]+T[^A-Za-z0-9]+EARN(?![A-Za-z0-9])|^LESSON XLVIII\.\s*$	ok	McGuffey's Third Reader, lesson XLVII
 the-monroe-doctrine	The Monroe Doctrine	James Monroe	1823	speech	cc	short-pieces-prose	richardson-messages-papers-monroe	lines:^[^A-Za-z0-9]*SEVENTH[^A-Za-z0-9]+ANNUAL[^A-Za-z0-9]+MESSAGE(?![A-Za-z0-9])|^JAMES MONROE\.\s*$	ok	the whole Seventh Annual Message (2 December 1823), which holds the doctrine's two passages; Richardson, vol. 2 (PG 10919)
 the-moon-on-the-lake	The Moon on the Lake	Albery Whitman		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 the-most-dangerous-game	The Most Dangerous Game	Richard Connell	1924	short_story	pudewa;white				todo	PD; not yet found in a shelved collection
 the-mountain-sister	The Mountain Sister		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MOUNTAIN[^A-Za-z0-9]+SISTER(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
-the-mule-and-his-buyer	The Mule and His Buyer	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-mule-and-his-buyer	The Mule and His Buyer	Aesop (attrib.)		fable	pudewa				held	held in aesop-townsend (The Ass and His Purchaser)
 the-mutabilitie-cantos	The Mutabilitie Cantos	Edmund Spenser	1609	excerpt	callihan				held	held in spenser-faerie-queene-smith-2 (Book VII)
 the-nettle	The Nettle	Dr. Walsh	by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-fourth-reader	lines:^[^A-Za-z0-9]*XLIV[^A-Za-z0-9]+THE[^A-Za-z0-9]+NETTLE[^A-Za-z0-9]+121(?![A-Za-z0-9])|^[^A-Za-z0-9]*XLV[^A-Za-z0-9]+THE[^A-Za-z0-9]+TEMPEST[^A-Za-z0-9]+125(?![A-Za-z0-9])	ok	cut from a school reader; includes the reader's own notes
 the-new-colossus	The New Colossus	Emma Lazarus	1883	poem	cc	short-pieces-poems	lazarus-emma-lazarus	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+NEW[^A-Za-z0-9]+COLOSSUS(?![A-Za-z0-9])|^[^A-Za-z0-9]*VENUS[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+LOUVRE(?![A-Za-z0-9])	ok	
@@ -1469,7 +1469,7 @@ the-story-of-ulysses	The Story of Ulysses	(retold)	by 1911 (in reader)	short_sto
 the-strenuous-life	The Strenuous Life (excerpts)	Theodore Roosevelt	1899	excerpt	pudewa	short-pieces-prose	roosevelt-strenuous-life	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+STRENUOUS[^A-Za-z0-9]+LIFE(?![A-Za-z0-9])|^EXPANSION AND PEACE|3	ok	speech before the Hamilton Club, Chicago, 10 April 1899
 the-sunshine	The Sunshine	Mary Howitt		poem	ambleside	short-pieces-poems	howitt-mary-howitt	lines:^[^A-Za-z0-9]*SUNSHINE(?![A-Za-z0-9])|^[^A-Za-z0-9]*SUMMER(?![A-Za-z0-9])	ok	
 the-swan-and-the-goose	The Swan and the Goose	William Ellery Leonard		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-sword-in-the-stone	The Sword in the Stone	Arthurian legend		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-sword-in-the-stone	The Sword in the Stone	Arthurian legend		excerpt	pudewa				held	held in pyle-king-arthur (the sword, the anvil and the marble stone, Book I)
 the-sword-of-damocles-legend	The Sword of Damocles	Greek legend (Cicero, Tusculan Disputations)		excerpt	pudewa	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SWORD[^A-Za-z0-9]+OF[^A-Za-z0-9]+DAMOCLES(?![A-Za-z0-9])|^[^A-Za-z0-9]*DAMON[^A-Za-z0-9]+AND[^A-Za-z0-9]+PYTHIAS(?![A-Za-z0-9])	ok	
 the-tale-of-mr-jeremy-fisher	The Tale of Mr. Jeremy Fisher	Beatrix Potter		short_story	pudewa				held	held as a whole work: potter-mr-jeremy-fisher
 the-taming-of-bucephalus	The Taming of Bucephalus	Plutarch (Life of Alexander)		excerpt	pudewa				held	held in plutarch-alexander-perrin (Life of Alexander, ch. 6)
@@ -1510,7 +1510,7 @@ there-is-but-one-may-in-the-year	There is but one May in the year	Christina Ross
 there-is-no-frigate-like-a-book	There is No Frigate Like a Book	Emily Dickinson	c.1873	poem	memoria	emily-dickinson	dickinson-poems	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+BOOK(?![A-Za-z0-9])|^XVII\.|2	ok	Dickinson's title in Poems, Third Series: 'A Book'
 there-s-snow-on-the-fields	There's snow on the fields	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*There[^A-Za-z0-9]+s[^A-Za-z0-9]+snow[^A-Za-z0-9]+on[^A-Za-z0-9]+the[^A-Za-z0-9]+fields(?![A-Za-z0-9])|^[^A-Za-z0-9]*Dead[^A-Za-z0-9]+in[^A-Za-z0-9]+the[^A-Za-z0-9]+cold[^A-Za-z0-9]+a[^A-Za-z0-9]+song[^A-Za-z0-9]+singing[^A-Za-z0-9]+thrush(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
 there-was-an-old-person-whose-habits	There Was an Old Person Whose Habits	Edward Lear	1872	poem	pudewa	short-pieces-poems	lear-nonsense	lines:^[^A-Za-z0-9]*There[^A-Za-z0-9]+was[^A-Za-z0-9]+an[^A-Za-z0-9]+Old[^A-Za-z0-9]+Person[^A-Za-z0-9]+whose[^A-Za-z0-9]+habits(?![A-Za-z0-9])|^[^A-Za-z0-9]*34(?![A-Za-z0-9])	ok	
-theseus-and-the-minotaur	Theseus and the Minotaur	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+theseus-and-the-minotaur	Theseus and the Minotaur	Greek myth		excerpt	pudewa				held	held in hawthorne-tanglewood-tales (The Minotaur)
 thirty-days-hath-september	Thirty Days Hath September	traditional		poem	memoria	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*(?![A-Za-z0-9])|^THE GARDEN YEAR|3406	ok	printed as 'Days of the Month' in the anthology
 this-is-my-father-s-world	This is My Father's World	Maltbie D. Babcock	1901	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 thus-far-the-lord-has-led-me-on	Thus Far The Lord Has Led Me On	Isaac Watts	1709	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^39\b|^40\b	ok	
@@ -1559,7 +1559,7 @@ who-made-the-stars	Who Made the Stars?		by 1879 (in reader)	poem	mcguffey	mcguff
 why-alexander-wept	Why Alexander Wept	James Baldwin (reteller)	1905	short_story	baldwin				todo	PD; not yet found in a shelved collection
 why-i-live-at-the-p-o	Why I Live at the P.O.	Eudora Welty	1941	short_story	white				notpd	US work 1931-63, but renewed: Atlantic, Apr. 1941; renewed 1968 (R438747)
 why-i-write	Why I Write	George Orwell	1946	essay	stanford				notpd	published after 1930
-why-opossum-has-a-bare-tail	Why Opossum Has a Bare Tail	Cherokee folk tale		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+why-opossum-has-a-bare-tail	Why Opossum Has a Bare Tail	Cherokee folk tale		fable	pudewa				held	held in mooney-myths-of-the-cherokee (myth 18, Why the Possum's Tail Is Bare)
 why-the-sea-is-salt-norwegian	Why the Sea is Salt	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*WHY[^A-Za-z0-9]+THE[^A-Za-z0-9]+SEA[^A-Za-z0-9]+IS[^A-Za-z0-9]+SALT(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MASTER[^A-Za-z0-9]+CAT[^A-Za-z0-9]+OR[^A-Za-z0-9]+PUSS[^A-Za-z0-9]+IN[^A-Za-z0-9]+BOOTS(?![A-Za-z0-9])|2	ok	
 wise-old-owl	Wise Old Owl	anonymous (nursery rhyme)		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
 wishing-wilcox	Wishing	Ella Wheeler Wilcox		poem	ambleside	short-pieces-poems	wilcox-power	lines:^[^A-Za-z0-9]*WISHING(?![A-Za-z0-9])|^[^A-Za-z0-9]*WE[^A-Za-z0-9]+TWO(?![A-Za-z0-9])	ok	
