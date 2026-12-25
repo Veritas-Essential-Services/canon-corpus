@@ -1,5 +1,5 @@
 {
- "_about": "Every public-domain Samuel Rutherford (1600?-1661) text the Word Hoard holds that is not already on the Andrew Bonar shelf. Bonar's editions of the Letters (Gutenberg 42557), the Quaint Sermons (1885) and the Fourteen Communion Sermons (1876) are held there, recorded here under _held and not refetched. CCEL ThML is fetched for both CCEL titles. Internet Archive OCR adds Lex, Rex (1843 reprint) and the major treatises, which survive on IA only in their first printings (1644-1655): raw, unconverted, and old-type OCR, so expect long-s errors. Not to be confused with the novelist S. R. (Samuel Rutherford) Crockett, whose many books share the name on IA.",
+ "_about": "Every public-domain Samuel Rutherford (1600?-1661) text the Word Hoard holds that is not already on the Andrew Bonar shelf. Bonar's editions of the Letters (Gutenberg 42557), the Quaint Sermons (1885) and the Fourteen Communion Sermons (1876) are held there, recorded here under _held and not refetched. CCEL ThML is fetched for both CCEL titles. Internet Archive OCR adds Lex, Rex (1843 reprint) and the major treatises, which survive on IA only in their first printings (1644-1655): raw, unconverted, and old-type OCR, so expect long-s errors. Not to be confused with the novelist S. R. (Samuel Rutherford) Crockett, whose many books share the name on IA. Added 2026-12-25 (theology quality pass): the EEBO-TCP hand-keyed transcriptions (CC0) of the three 1640s-50s printings whose scan OCR scored 77-87% (long s read as f), listed in `_clean_text` beside the scan they replace for reading, and four more works the shelf had pending for want of a scan.",
  "_ccel_author": "r/rutherford",
  "_name_words": [
   "rutherford",
@@ -63,35 +63,36 @@
   "journalofsamuelr00dund": "Samuel Rutherford Dundass: different person"
  },
  "_pending": {
-  "Exercitationes Apologeticae pro Divina Gratia (1636); Disputatio Scholastica de Divina Providentia (1649); Examen Arminianismi (1668)": "Latin works; not searched this burn",
-  "A Survey of the Spiritual Antichrist (1648); The Influences of the Life of Grace (1659)": "no scan verified yet",
-  "christd00ruth (Christ Dying and Drawing Sinners to Himself (London, 1647))": "refused by the fetcher's identity check 2026-10-02: the 1640s OCR never names Rutherford (title page reads only initials or is lost). Shelve after a look by eye at the scan.",
-  "divinerightofchu00ruth (The Divine Right of Church-Government and Excommunication (London, 1646))": "refused by the fetcher's identity check 2026-10-02: the 1640s OCR never names Rutherford (title page reads only initials or is lost). Shelve after a look by eye at the scan."
+  "Exercitationes Apologeticae pro Divina Gratia (1636); Disputatio Scholastica de Divina Providentia (1649); Examen Arminianismi (1668)": "Latin works; not searched this burn"
  },
  "_checks": {
   "rutherford-letters-selection": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rutherford",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "rutherford-trial-triumph": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rutherford",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": true,
+   "ccel_print_source": "London: John Field (1645)",
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "rutherford-lex-rex-1843": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rutherford",
    "identity": "ok",
@@ -102,7 +103,7 @@
   },
   "rutherford-free-disputation-1649": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rutherfurd",
    "title_weak": true,
@@ -114,7 +115,7 @@
   },
   "rutherford-covenant-life-1655": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rutherford",
    "identity": "ok",
@@ -125,7 +126,7 @@
   },
   "rutherford-due-right-1644": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rutherfurd",
    "identity": "ok",
@@ -133,6 +134,167 @@
    "ia_date": "1644",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "rutherford-free-disputation-1649-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rutherfurd",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Rutherford, Samuel, 1600?-1661.",
+    "Rutherford, Samuel, 1600?-1661."
+   ],
+   "tcp_dates": [
+    "1649",
+    "MDCIL. [1649]"
+   ],
+   "tcp_gaps": 1964,
+   "tcp_gaps_illegible": 1820
+  },
+  "rutherford-covenant-life-1655-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rutherfurd",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Rutherford, Samuel, 1600?-1661.",
+    "Rutherford, Samuel, 1600?-1661."
+   ],
+   "tcp_dates": [
+    "1655",
+    "1655."
+   ],
+   "tcp_gaps": 978,
+   "tcp_gaps_illegible": 706
+  },
+  "rutherford-due-right-1644-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rutherfurd",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Rutherford, Samuel, 1600?-1661.",
+    "Rutherford, Samuel, 1600?-1661."
+   ],
+   "tcp_dates": [
+    "1644",
+    "1644."
+   ],
+   "tcp_gaps": 3778,
+   "tcp_gaps_illegible": 3447
+  },
+  "rutherford-christ-dying-1647-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rutherfurd",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Rutherford, Samuel, 1600?-1661.",
+    "Rutherford, Samuel, 1600?-1661."
+   ],
+   "tcp_dates": [
+    "1647",
+    "1647."
+   ],
+   "tcp_gaps": 3432,
+   "tcp_gaps_illegible": 3106
+  },
+  "rutherford-divine-right-1646-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rutherfurd",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Rutherford, Samuel, 1600?-1661.",
+    "Rutherford, Samuel, 1600?-1661."
+   ],
+   "tcp_dates": [
+    "1646",
+    "MDCXLVI. [1646]"
+   ],
+   "tcp_gaps": 2205,
+   "tcp_gaps_illegible": 1825
+  },
+  "rutherford-spiritual-antichrist-1648-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rutherfurd",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Rutherford, Samuel, 1600?-1661.",
+    "Rutherford, Samuel, 1600?-1661."
+   ],
+   "tcp_dates": [
+    "1648",
+    "1648."
+   ],
+   "tcp_gaps": 2932,
+   "tcp_gaps_illegible": 2867
+  },
+  "rutherford-influences-1659-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rutherfurd",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Rutherford, Samuel, 1600?-1661.",
+    "Rutherford, Samuel, 1600?-1661."
+   ],
+   "tcp_dates": [
+    "1659",
+    "1659."
+   ],
+   "tcp_gaps": 328,
+   "tcp_gaps_illegible": 230
   }
+ },
+ "tcp": {
+  "rutherford-free-disputation-1649-tcp": [
+   "A92140",
+   "A Free Disputation against Pretended Liberty of Conscience (London, 1649; EEBO-TCP transcription)"
+  ],
+  "rutherford-covenant-life-1655-tcp": [
+   "A57966",
+   "The Covenant of Life Opened (Edinburgh, 1655; EEBO-TCP transcription)"
+  ],
+  "rutherford-due-right-1644-tcp": [
+   "A57969",
+   "The Due Right of Presbyteries (London, 1644; EEBO-TCP transcription)"
+  ],
+  "rutherford-christ-dying-1647-tcp": [
+   "A57963",
+   "Christ Dying and Drawing Sinners to Himself (London, 1647; EEBO-TCP transcription)"
+  ],
+  "rutherford-divine-right-1646-tcp": [
+   "A92138",
+   "The Divine Right of Church-Government and Excommunication (London, 1646; EEBO-TCP transcription)"
+  ],
+  "rutherford-spiritual-antichrist-1648-tcp": [
+   "A57980",
+   "A Survey of the Spiritual Antichrist (London, 1648; EEBO-TCP transcription)"
+  ],
+  "rutherford-influences-1659-tcp": [
+   "A92141",
+   "The Influences of the Life of Grace (London, 1659; EEBO-TCP transcription)"
+  ]
+ },
+ "_clean_text": {
+  "rutherford-free-disputation-1649": "rutherford-free-disputation-1649-tcp",
+  "rutherford-covenant-life-1655": "rutherford-covenant-life-1655-tcp",
+  "rutherford-due-right-1644": "rutherford-due-right-1644-tcp"
  }
 }
