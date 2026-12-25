@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""
 # prov: 2026-12-25 edited (Claude Code): leaves held packed, per-leaf analysis on demand, finished books staged on disk
+"""
 build_commentaries.py -- six public-domain commentaries and lectures, shelved
 as drafts, keyed where they can be by the verse they comment on.
 
