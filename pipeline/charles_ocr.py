@@ -51,22 +51,35 @@ WORD = re.compile(r'<span class="ocrx_word"[^>]*title="bbox (\d+) (\d+) (\d+) (\
 
 def read_hocr(path):
     """[{w, h, lines: [{bbox, xs, words: [(x0, y0, x1, y1, conf, text)], text}]}], one per leaf."""
-    with open(path, encoding="utf-8") as f:
+    return list(iter_hocr(path))
+
+
+def iter_hocr(path):
+    """read_hocr's leaves one at a time. The file is split on its ASCII page
+    marker as bytes and each page decoded alone, so only one page's text is
+    ever a str (a 114 MB volume no longer costs ~1 GB to read)."""
+    with open(path, "rb") as f:
         s = f.read()
-    out = []
-    for p in s.split('<div class="ocr_page"')[1:]:
-        ms = list(LINE.finditer(p))
-        lines = []
-        for i, m in enumerate(ms):
-            seg = p[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(p)]
-            words = [(int(w.group(1)), int(w.group(2)), int(w.group(3)), int(w.group(4)),
-                      int(w.group(5)), html.unescape(re.sub('<[^>]+>', '', w.group(6))))
-                     for w in WORD.finditer(seg)]
-            lines.append({"bbox": tuple(map(int, m.group(2, 3, 4, 5))), "xs": float(m.group(6)),
-                          "words": words, "text": " ".join(w[5] for w in words)})
-        bb = re.search(r'bbox 0 0 (\d+) (\d+)', p)
-        out.append({"w": int(bb.group(1)), "h": int(bb.group(2)), "lines": lines})
-    return out
+    marker = b'<div class="ocr_page"'
+    at = s.find(marker)
+    while at != -1:
+        nxt = s.find(marker, at + len(marker))
+        yield _hocr_page(s[at + len(marker): nxt if nxt != -1 else len(s)].decode("utf-8"))
+        at = nxt
+
+
+def _hocr_page(p):
+    ms = list(LINE.finditer(p))
+    lines = []
+    for i, m in enumerate(ms):
+        seg = p[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(p)]
+        words = [(int(w.group(1)), int(w.group(2)), int(w.group(3)), int(w.group(4)),
+                  int(w.group(5)), html.unescape(re.sub('<[^>]+>', '', w.group(6))))
+                 for w in WORD.finditer(seg)]
+        lines.append({"bbox": tuple(map(int, m.group(2, 3, 4, 5))), "xs": float(m.group(6)),
+                      "words": words, "text": " ".join(w[5] for w in words)})
+    bb = re.search(r'bbox 0 0 (\d+) (\d+)', p)
+    return {"w": int(bb.group(1)), "h": int(bb.group(2)), "lines": lines}
 
 
 def save_pages(pages, path):
@@ -84,6 +97,46 @@ def load_pages(path):
             l["bbox"] = tuple(l["bbox"])
             l["words"] = [tuple(w) for w in l["words"]]
     return pages
+
+
+def save_leaves(pages, path):
+    """One leaf per line (gzipped JSON lines), so a reader can take a few
+    leaves without holding the volume (load_leaves)."""
+    import os
+    with gzip.open(path + ".tmp", "wt", encoding="utf-8") as f:
+        for p in pages:
+            f.write(json.dumps(p, ensure_ascii=False))
+            f.write("\n")
+    os.replace(path + ".tmp", path)
+
+
+def iter_leaves(path):
+    """Every leaf of a save_leaves file in order, one held at a time."""
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            p = json.loads(line)
+            for l in p["lines"]:
+                l["bbox"] = tuple(l["bbox"])
+                l["words"] = [tuple(w) for w in l["words"]]
+            yield p
+
+
+def load_leaves(path, leaves):
+    """{leaf: page} for the leaves asked for, as load_pages shapes them; the
+    other lines are read past, never parsed."""
+    want = set(leaves)
+    out = {}
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for i, line in enumerate(f):
+            if i in want:
+                p = json.loads(line)
+                for l in p["lines"]:
+                    l["bbox"] = tuple(l["bbox"])
+                    l["words"] = [tuple(w) for w in l["words"]]
+                out[i] = p
+                if len(out) == len(want):
+                    break
+    return out
 
 # ------------------------------------------------------------------ numbers
 

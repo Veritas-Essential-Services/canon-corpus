@@ -214,7 +214,7 @@ GUTENBERG = {
         "pg": 50857,
         "url": "https://www.gutenberg.org/cache/epub/50857/pg50857-images.html",
         "file": "pg50857-images.html",
-        "sha256": "5d62c4f3b025f31c71d724c26b143cebec11636983e9be797d9fcab090b688d3",
+        "sha256": "4b2162398e6ecc62013a71a0d7bd31b5368189f68beb3cc32d68c16a0893f2b8",
         "title": "St Paul's Epistles to the Colossians and to Philemon",
         "short": "Lightfoot, Col.",
         "author": "J. B. Lightfoot",
