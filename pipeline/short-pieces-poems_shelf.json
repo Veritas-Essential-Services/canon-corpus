@@ -5,15 +5,19 @@
   "alfred",
   "amy",
   "archibald",
+  "baldwin",
   "belloc",
   "blake",
   "bliss",
   "carman",
   "carolyn",
+  "carryl",
+  "charles",
   "christina",
   "coleridge",
   "conkling",
   "douglas",
+  "dudley",
   "edmund",
   "edward",
   "elizabeth",
@@ -24,6 +28,7 @@
   "georgina",
   "grahame",
   "grantland",
+  "guy",
   "hamilton",
   "herford",
   "hilaire",
@@ -31,6 +36,7 @@
   "howitt",
   "hyett",
   "isaac",
+  "james",
   "john",
   "kate",
   "kenneth",
@@ -57,10 +63,13 @@
   "taylor",
   "tennyson",
   "turner",
+  "untermeyer",
   "walter",
   "ward",
+  "warner",
   "watts",
   "wells",
+  "wetmore",
   "wheeler",
   "wiggin",
   "wilcox",
@@ -69,6 +78,10 @@
   "wright"
  ],
  "_surname_by_slug": {
+  "baldwin-eighth-reader": [
+   "baldwin",
+   "james baldwin"
+  ],
   "belloc-bad-child-s-beasts": [
    "belloc",
    "hilaire belloc"
@@ -89,6 +102,10 @@
    "carman",
    "bliss carman"
   ],
+  "carryl-mother-goose-grown-ups": [
+   "carryl",
+   "guy carryl"
+  ],
   "coleridge-rime-ancient-mariner": [
    "coleridge",
    "samuel coleridge"
@@ -96,6 +113,10 @@
   "conkling-little-girl": [
    "conkling",
    "hilda conkling"
+  ],
+  "de-la-mare-come-hither-collection-rhymes": [
+   "de la mare",
+   "walter de la mare"
   ],
   "de-la-mare-down-adown-derry": [
    "de la mare",
@@ -175,8 +196,16 @@
   "turner-daisy-cautionary-stories": [
    "turner"
   ],
+  "untermeyer-modern-american-poetry": [
+   "untermeyer",
+   "louis untermeyer"
+  ],
   "ward-songs-little-ones-at": [
    "mary o. ward"
+  ],
+  "warner-library-world-s-best": [
+   "warner",
+   "charles warner"
   ],
   "watts-watt-s-songs-against": [
    "watts",
@@ -186,6 +215,10 @@
    "carolyn wells"
   ],
   "wiggin-golden-numbers-youth": [
+   "wiggin",
+   "kate wiggin"
+  ],
+  "wiggin-pinafore-palace": [
    "wiggin",
    "kate wiggin"
   ],
@@ -227,6 +260,10 @@
    19469,
    "Poems Teachers Ask For, Book Two (PG 19469)"
   ],
+  "baldwin-eighth-reader": [
+   30559,
+   "James Baldwin (ed.), Eighth Reader (PG 30559)"
+  ],
   "belloc-bad-child-s-beasts": [
    27175,
    "Hilaire Belloc, The Bad Child's Book of Beasts (PG 27175)"
@@ -247,6 +284,10 @@
    18007,
    "Bliss Carman, More Songs From Vagabondia (PG 18007)"
   ],
+  "carryl-mother-goose-grown-ups": [
+   50310,
+   "Guy Wetmore Carryl, Mother Goose for Grown-ups (PG 50310)"
+  ],
   "coleridge-rime-ancient-mariner": [
    151,
    "Samuel Taylor Coleridge, The Rime of the Ancient Mariner (PG 151)"
@@ -254,6 +295,10 @@
   "conkling-little-girl": [
    1612,
    "Hilda Conkling, Poems By a Little Girl (PG 1612)"
+  ],
+  "de-la-mare-come-hither-collection-rhymes": [
+   62119,
+   "Walter De la Mare (ed.), Come Hither: A Collection of Rhymes and Poems for the Young of All Ages (PG 62119)"
   ],
   "de-la-mare-down-adown-derry": [
    32091,
@@ -335,9 +380,17 @@
    45082,
    "Mrs. (Elizabeth) Turner, The Daisy, or, Cautionary Stories in Verse. Adapted to the Ideas of Children from Four to Eight Years Old. (PG 45082)"
   ],
+  "untermeyer-modern-american-poetry": [
+   58992,
+   "Louis Untermeyer (ed.), Modern American Poetry (PG 58992)"
+  ],
   "ward-songs-little-ones-at": [
    54732,
    "Mary O. Ward (ed.), Songs for the Little Ones at Home (PG 54732)"
+  ],
+  "warner-library-world-s-best": [
+   12369,
+   "Charles Dudley Warner (ed.), Library of the World's Best Literature, Ancient and Modern — Volume 01 (PG 12369)"
   ],
   "watts-watt-s-songs-against": [
    37543,
@@ -350,6 +403,10 @@
   "wiggin-golden-numbers-youth": [
    34237,
    "Kate Douglas Smith Wiggin (ed.), Golden Numbers: A Book of Verse for Youth (PG 34237)"
+  ],
+  "wiggin-pinafore-palace": [
+   29378,
+   "Kate Douglas Smith Wiggin (ed.), Pinafore Palace (PG 29378)"
   ],
   "wiggin-posy-ring-children": [
    22922,
@@ -415,6 +472,15 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "baldwin-eighth-reader": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "baldwin",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "belloc-bad-child-s-beasts": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -460,6 +526,15 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "carryl-mother-goose-grown-ups": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "carryl",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "coleridge-rime-ancient-mariner": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -474,6 +549,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "conkling",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "de-la-mare-come-hither-collection-rhymes": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "de la mare",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
@@ -658,11 +742,29 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "untermeyer-modern-american-poetry": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "untermeyer",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "ward-songs-little-ones-at": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mary o. ward",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "warner-library-world-s-best": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "warner",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
@@ -686,6 +788,15 @@
    "pg_translator": null
   },
   "wiggin-golden-numbers-youth": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "wiggin",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "wiggin-pinafore-palace": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
    "name_check": "surname",

@@ -112,3 +112,14 @@ Three documents were cut: Washington's Farewell Address and Monroe's Seventh Ann
 | `held` | 205 |
 | `todo` | 234 |
 | `notpd` | 56 |
+
+## Batches 8 and 9: poems and hymns found by first line (2026-12-25)
+
+20 more cut and 2 held. The remaining titles were searched by their first lines across every cached Gutenberg text, which found pieces printed under another heading: Stevenson's Requiem for "The Hunter Home from the Hill", Rossetti's "A Birthday Gift" for "My Gift", Dekker's "Golden Slumbers" for "A Cradle Song", van Dyke's Hymn of Joy for "Joyful, Joyful", and Alexander's All Things Bright and Beautiful for "Maker of Heaven and Earth". Also Sandburg's Fog, Hodgson's Time, You Old Gipsy Man, Carryl's Miss Muffet, Riley's Prayer Perfect, Wells's Overworked Elocutionist and the Garden Party (held in the Mansfield shelf). Seven Gutenberg books were added to `short-pieces-poems` and `short-pieces-hymns`.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1093 |
+| `held` | 206 |
+| `todo` | 213 |
+| `notpd` | 56 |
