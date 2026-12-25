@@ -15,7 +15,7 @@ naming PG 2600. Each shelf then fetches it, the library holds it under two
 slugs, and the uid pass would mint it twice. This reads every shelf and
 reports each source named more than once.
 
-Only the fetch dicts count (`ccel`, `gutenberg`, `internet_archive`,
+Only the fetch dicts count (`ccel`, `gutenberg`, `internet_archive`, `fadedpage`,
 `perseus`). `_held`, `_cross_ref`, `_pending`, `_excluded` and `_alternates`
 are pointers or wishlists by design and are ignored.
 
@@ -37,7 +37,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
 SHELF_RE = re.compile(r"^pipeline/([^/]+)_shelf\.json$")
 LANE_RE = re.compile(r"^\s*(?:lane|relay)\s+([A-D])\b", re.I)
-KINDS = ("gutenberg", "internet_archive", "ccel", "perseus")
+KINDS = ("gutenberg", "internet_archive", "ccel", "perseus", "fadedpage")
 
 
 def _git(*args):
@@ -138,7 +138,7 @@ def normalize(kind, ident, shelf_name, shelf):
             return s.strip("/").lower()
         author = shelf.get("_ccel_author") or f"{shelf_name[0]}/{shelf_name}"
         return f"{author.strip('/')}/{s}".lower()
-    return s.lower()  # perseus URN
+    return s.lower()  # perseus URN; a Faded Page eBook number
 
 
 def entries(shelves):

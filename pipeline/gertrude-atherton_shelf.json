@@ -1,5 +1,5 @@
 {
- "_about": "Gertrude Atherton's California novels and others: every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-18 at the coordinator's relay of Adam's keep-going message (Adam may veto). Dates are as each title page gives them; many texts are undated.",
+ "_about": "Gertrude Atherton's California novels and others: every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-18 at the coordinator's relay of Adam's keep-going message (Adam may veto). Dates are as each title page gives them; many texts are undated. Faded Page texts (batch 18, 2026-12-25): Faded Page posts what is public domain in Canada; the US status of each is on this shelf (_nonrenewal, _rights_checked). Faded Page asks to be contacted before its text is changed (other than for display) or used commercially.",
  "_author": "Gertrude Atherton",
  "_name_words": [
   "atherton"
@@ -150,6 +150,12 @@
   ]
  },
  "internet_archive": {},
+ "fadedpage": {
+  "gatherton-golden-peacock": [
+   "20260105",
+   "Golden Peacock"
+  ]
+ },
  "_excluded": {},
  "_checks": {
   "gatherton-valiant-runaways": {
@@ -439,6 +445,19 @@
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "gatherton-golden-peacock": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "gertrude atherton",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260105",
+   "fp_first_published": "1936"
   }
+ },
+ "_nonrenewal": {
+  "gatherton-golden-peacock": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20260105, proofread by Distributed Proofreaders Canada. First published 1936 by Houghton Mifflin Company (Faded Page's record). Atherton, Gertrude Franklin Horn is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal."
  }
 }

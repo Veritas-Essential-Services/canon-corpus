@@ -1,5 +1,5 @@
 {
- "_about": "Robert W. Chambers's romances and weird tales (The King in Yellow and others): every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-17 at the coordinator's relay of Adam's keep-going message (Adam may veto). Dates are as each title page gives them; many texts are undated.",
+ "_about": "Robert W. Chambers's romances and weird tales (The King in Yellow and others): every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-17 at the coordinator's relay of Adam's keep-going message (Adam may veto). Dates are as each title page gives them; many texts are undated. Faded Page texts (batch 18, 2026-12-25): Faded Page posts what is public domain in Canada; the US status of each is on this shelf (_nonrenewal, _rights_checked). Faded Page asks to be contacted before its text is changed (other than for display) or used commercially.",
  "_author": "Robert W. Chambers",
  "_name_words": [
   "chambers"
@@ -231,6 +231,16 @@
   ]
  },
  "internet_archive": {},
+ "fadedpage": {
+  "rwchambers-gitana": [
+   "20250406",
+   "Gitana"
+  ],
+  "rwchambers-young-mans-girl": [
+   "20260649",
+   "The Young Man’s Girl"
+  ]
+ },
  "_excluded": {
   "pg-26651": "PG 26651 The Flaming Jewel: a second Gutenberg edition of a title already on the shelf."
  },
@@ -648,6 +658,30 @@
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "rwchambers-gitana": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "robert w. chambers",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20250406",
+   "fp_first_published": "1931"
+  },
+  "rwchambers-young-mans-girl": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "robert w. chambers",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260649",
+   "fp_first_published": "1934"
   }
+ },
+ "_nonrenewal": {
+  "rwchambers-gitana": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20250406, proofread by Distributed Proofreaders Canada. First published 1931 by Appelton and Company (Faded Page's record). Chambers, Robert William is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "rwchambers-young-mans-girl": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20260649, proofread by Distributed Proofreaders Canada. First published 1934 by D. Appleton-Century Company, Inc. (Faded Page's record). Chambers, Robert William is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal."
  }
 }
