@@ -779,7 +779,7 @@ amendments-to-the-constitution	Amendments to the Constitution	U.S. Congress / st
 american-and-french-revolutions-compared	American and French Revolutions Compared	Friedrich von Gentz	1800	essay	omnibus				held	held as a whole work: gentz-origin-principles-1800 (John Quincy Adams's translation; an archive.org scan)
 american-romantics-unit	American Romantics unit (stories provided)	various		short_story	stanford				todo	date not recorded by the list; not found in a shelved collection
 amoretti	Amoretti (Sonnets I, XXX, LXXV)	Edmund Spenser	1595	poem	callihan	short-pieces-poems	spenser-poetical-works-edmund-spenser	lines:^[^A-Za-z0-9]*AMORETTI(?![A-Za-z0-9])|^[^A-Za-z0-9]*EPITHALAMION(?![A-Za-z0-9])|2	ok	the whole sequence with the editor's notes; sonnets I, XXX and LXXV are inside it
-an-admonition-to-the-parliament	An Admonition to the Parliament	John Field and Thomas Wilcox	1572	document	callihan				todo	PD; not yet found in a shelved collection
+an-admonition-to-the-parliament	An Admonition to the Parliament	John Field and Thomas Wilcox	1572	document	callihan				held	held as a whole work: field-wilcox-admonition-parliament-1572 (EEBO-TCP A00718, the 1572 printing)
 an-enquiry-concerning-human-understanding	An Enquiry Concerning Human Understanding (Sections IV, V, XII)	David Hume	1748	excerpt	callihan				held	held as a whole work: hume-enquiry
 an-essay-on-criticism	An Essay on Criticism	Alexander Pope	1711	poem	callihan	mason-poetry	pope-rape-lock	lines:^[^A-Za-z0-9]*AN[^A-Za-z0-9]+ESSAY[^A-Za-z0-9]+ON[^A-Za-z0-9]+CRITICISM(?![A-Za-z0-9])|^[^A-Za-z0-9]*AN[^A-Za-z0-9]+ESSAY[^A-Za-z0-9]+ON[^A-Za-z0-9]+MAN(?![A-Za-z0-9])|3	ok	
 an-essay-on-man	An Essay on Man	Alexander Pope	1734	poem	callihan	mason-poetry	pope-essay-man	lines:^[^A-Za-z0-9]*AN[^A-Za-z0-9]+ESSAY[^A-Za-z0-9]+ON[^A-Za-z0-9]+MAN(?![A-Za-z0-9])|^MORAL ESSAYS,|2	ok	all four epistles, with Pope's Design and arguments
@@ -879,7 +879,7 @@ death-of-a-salesman	Death of a Salesman	Arthur Miller	1949	play	omnibus				notpd
 declaration-of-independence	Declaration of Independence	Thomas Jefferson et al. (Continental Congress)	1776	document	omnibus;pudewa;cc				held	held whole as founding-declaration on american-founding
 deeds-of-kindness	Deeds of Kindness		by 1879 (in reader)	short_story	mcguffey	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*DEEDS[^A-Za-z0-9]+OF[^A-Za-z0-9]+KINDNESS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LION[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+MOUSE(?![A-Za-z0-9])	ok	a poem by Epes Sargent, as the anthology credits it
 defense-of-the-alamo	Defense of the Alamo	Joaquin Miller		poem	cc				todo	date not recorded by the list; not found in a shelved collection
-defensor-pacis	Defensor Pacis	Marsilius of Padua	1324	excerpt	callihan				todo	PD; not yet found in a shelved collection
+defensor-pacis	Defensor Pacis	Marsilius of Padua	1324	excerpt	callihan				held	held as a whole work: marsilius-defence-of-peace-1535 (EEBO-TCP A07430, William Marshall's 1535 English)
 democracy-in-america	Democracy in America (selections)	Alexis de Tocqueville	1835-1840	excerpt	callihan;omnibus				held	held as a whole work: tocqueville-democracy-1, tocqueville-democracy-2
 desiderata	Desiderata	Max Ehrmann	1927	poem	pudewa				todo	PD; not yet found in a shelved collection
 desiree-s-baby	Desiree's Baby	Kate Chopin	1893	short_story	white	storytellers-tail-01	kchopin-bayou-folk	lines:^[^A-Za-z0-9]*D[^A-Za-z0-9]+SIR[^A-Za-z0-9]+E[^A-Za-z0-9]+S[^A-Za-z0-9]+BABY(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+TURKEY[^A-Za-z0-9]+HUNT(?![A-Za-z0-9])|2	ok	
