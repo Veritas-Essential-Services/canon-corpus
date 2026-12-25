@@ -91,18 +91,27 @@
   "mcconnell-human-needs": [
    "humanneedsworldc0000fran",
    "Human needs and world christianity (Friendship Press, 1929)"
+  ],
+  "mcconnell-aids-to-christian-belief": [
+   "aidstochristianb00mcco",
+   "Aids to Christian Belief (New York: Abingdon, 1932)"
   ]
  },
  "_alternates": {},
  "_excluded": {},
- "_rights_checked": {},
+ "_rights_checked": {
+  "mcconnell-aids-to-christian-belief": "Title page and verso read 2026-12-24: The Abingdon Press, New York, Cincinnati, Chicago; copyright 1932 (OCR \"1982\"); printed in the United States. Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {},
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "mcconnell-aids-to-christian-belief": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every McConnell renewal dated 1931-63, read by hand. His own renewals are Christianity and Coercion (1933), John Wesley (1939) and Evangelicals, Revolutionists, and Idealists (1942); the rest name him in forewords: none of this book. Published in the US in 1932; public domain in the US by non-renewal."
+ },
  "_checks": {
   "mcconnell-diviner-immanence": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -113,7 +122,7 @@
   },
   "mcconnell-christmas-sermons": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -124,7 +133,7 @@
   },
   "mcconnell-gayer-andrews": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -135,7 +144,7 @@
   },
   "mcconnell-religious-certainty": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -146,7 +155,7 @@
   },
   "mcconnell-increase-of-faith": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -157,7 +166,7 @@
   },
   "mcconnell-personal-christianity": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -168,7 +177,7 @@
   },
   "mcconnell-essentials-methodism": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -179,7 +188,7 @@
   },
   "mcconnell-understanding-scriptures": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -190,7 +199,7 @@
   },
   "mcconnell-democratic-christianity": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -201,7 +210,7 @@
   },
   "mcconnell-public-opinion": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -212,7 +221,7 @@
   },
   "mcconnell-church-finance": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -223,7 +232,7 @@
   },
   "mcconnell-preacher-people": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -234,7 +243,7 @@
   },
   "mcconnell-christian-citizenship": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis j. mcconnell",
    "identity": "ok",
@@ -245,7 +254,7 @@
   },
   "mcconnell-living-together": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -256,7 +265,7 @@
   },
   "mcconnell-just-weight": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -267,7 +276,7 @@
   },
   "mcconnell-christlike-god": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -278,7 +287,7 @@
   },
   "mcconnell-humanism": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -289,7 +298,7 @@
   },
   "mcconnell-bowne": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -300,7 +309,7 @@
   },
   "mcconnell-human-needs": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "francis john mcconnell",
    "identity": "ok",
@@ -308,6 +317,18 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "mcconnell-aids-to-christian-belief": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "francis john mcconnell",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: The Abingdon Press, New York, Cincinnati, Chicago; copyright 1932 (OCR \"1982\"); printed in the United States. Never renewed (see _nonrenewal)."
   }
  }
 }

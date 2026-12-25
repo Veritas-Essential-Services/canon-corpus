@@ -13,13 +13,24 @@
   "lane-cooper-aristotelian-theory-of-comedy-1922": [
    "aristoteliantheo00coop",
    "An Aristotelian Theory of Comedy, with an adaptation of the Poetics and a translation of the Tractatus Coislinianus, by Lane Cooper (New York: Harcourt, Brace, 1922)"
+  ],
+  "cooper-aristotle-galileo-tower-of-pisa": [
+   "in.ernet.dli.2015.59618",
+   "Aristotle, Galileo, and the Tower of Pisa (Ithaca: Cornell University Press, 1935)",
+   "2015.59618.Aristotle-Galileo-And-The-Tower-Of-Pisa_djvu.txt"
   ]
  },
  "_excluded": {},
+ "_nonrenewal": {
+  "cooper-aristotle-galileo-tower-of-pisa": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Lane Cooper renewal dated 1931-63, read by hand. His renewals are The Rhetoric of Aristotle (1932), Aristotelian Papers (1939), Plato on the Trial and Death of Socrates (1941), Experiments in Education and Fifteen Greek Plays (1943), Louis Agassiz as a Teacher (1945) and three 1952 books: none of this book. Published in the US in 1935; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "cooper-aristotle-galileo-tower-of-pisa": "Title page and verso read 2026-12-24: Ithaca, New York, Cornell University Press, 1935 (London: Humphrey Milford as agent). Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "lane-cooper-aristotelian-theory-of-comedy-1922": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "lane cooper",
    "identity": "ok",
@@ -27,6 +38,18 @@
    "ia_date": "1922",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "cooper-aristotle-galileo-tower-of-pisa": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "lane cooper",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1935",
+   "ia_date": "1935",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Ithaca, New York, Cornell University Press, 1935 (London: Humphrey Milford as agent). Never renewed (see _nonrenewal)."
   }
  }
 }

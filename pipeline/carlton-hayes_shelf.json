@@ -14,13 +14,28 @@
   "carlton-hayes-sources-germanic-invasions-1909": [
    "introductiontoso00hayerich",
    "An Introduction to the Sources relating to the Germanic Invasions, by Carlton Huntley Hayes (New York: Columbia University, 1909)"
+  ],
+  "hayes-wartime-mission-in-spain": [
+   "wartimemissionin00haye",
+   "Wartime Mission in Spain, 1942-1945 (New York: Macmillan, 1945)"
   ]
  },
  "_excluded": {},
+ "_nonrenewal": {
+  "hayes-wartime-mission-in-spain": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Hayes renewal dated 1931-63, read by hand. He renewed 26 items (his textbooks, A Generation of Materialism, Christianity and Western Civilization, Nationalism: A Religion); Wartime Mission in Spain is not among them: none of this book. Published in the US in 1945; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "hayes-wartime-mission-in-spain": "Title page and verso read 2026-12-24: The Macmillan Company, New York, 1946 printing; copyright 1945 by Carlton J. H. Hayes. Never renewed (see _nonrenewal)."
+ },
+ "_identity_checked": {
+  "hayes-wartime-mission-in-spain": {
+   "author": "Carlton J. H. Hayes (title page prints initials, 'CARLTON J. H. HAYES, Late American Ambassador to Spain'; copyright 1945 by Carlton J. H. Hayes)"
+  }
+ },
  "_checks": {
   "carlton-hayes-sources-germanic-invasions-1909": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "carlton huntley hayes",
    "identity": "ok",
@@ -28,6 +43,18 @@
    "ia_date": "1909",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "hayes-wartime-mission-in-spain": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "CHECK: published 1945",
+   "ia_date": "1945",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: The Macmillan Company, New York, 1946 printing; copyright 1945 by Carlton J. H. Hayes. Never renewed (see _nonrenewal)."
   }
  }
 }

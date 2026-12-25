@@ -28,13 +28,23 @@
   "rogers-english-american-philosophy-since-1800-1922": [
    "englishamericanp0000roge_a5i3",
    "English and American Philosophy since 1800 (Macmillan, 1922)"
+  ],
+  "rogers-ethics-and-moral-tolerance": [
+   "ethicsmoraltoler00roge",
+   "Ethics and Moral Tolerance (New York: Macmillan, 1934)"
   ]
  },
  "_excluded": {},
+ "_nonrenewal": {
+  "rogers-ethics-and-moral-tolerance": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Rogers renewal dated 1931-63, read by hand. His only renewal is The Socratic Problem (1933): none of this book. Published in the US in 1934; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "rogers-ethics-and-moral-tolerance": "Title page and verso read 2026-12-24: New York, Macmillan, 1934; copyright 1934. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "rogers-brief-introduction-modern-philosophy-1923": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "kenyon rogers",
    "identity": "ok",
@@ -45,7 +55,7 @@
   },
   "rogers-students-history-of-philosophy-1925": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "kenyon rogers",
    "identity": "ok",
@@ -56,7 +66,7 @@
   },
   "rogers-religious-conception-of-the-world-1907": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "kenyon rogers",
    "identity": "ok",
@@ -67,7 +77,7 @@
   },
   "rogers-english-american-philosophy-since-1800-1922": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "kenyon rogers",
    "identity": "ok",
@@ -75,6 +85,18 @@
    "ia_date": "1922",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "rogers-ethics-and-moral-tolerance": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "rogers",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1934",
+   "ia_date": "1934",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Macmillan, 1934; copyright 1934. Never renewed (see _nonrenewal)."
   }
  }
 }

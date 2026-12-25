@@ -54,6 +54,45 @@
   "macartney-sons-thunder": [
    "sonsofthunderpul0000clar",
    "Sons of Thunder: Pulpit Power of The Past (Fleming H. Revell Company, 1929)"
+  ],
+  "macartney-six-kings-american-pulpit": [
+   "sixkingsoftheame012142mbp",
+   "Six Kings of the American Pulpit (Philadelphia: Westminster Press, 1942)"
+  ],
+  "macartney-grant-and-his-generals": [
+   "granthisgenerals00maca",
+   "Grant and His Generals (New York: McBride, 1953)"
+  ],
+  "macartney-christian-faith-spirit-of-age": [
+   "christian-faith-and-the-spirit-of-the-age",
+   "Christian Faith and the Spirit of the Age (New York: American Tract Society, 1940)",
+   "Christian Faith and the Spirit of the Age_djvu.txt"
+  ],
+  "macartney-lincoln-and-the-bible": [
+   "lincolnbible00maca",
+   "Lincoln and the Bible (New York and Nashville: Abingdon-Cokesbury, 1949)"
+  ],
+  "macartney-dorrance-bonapartes-in-america": [
+   "bonapartesinamer00maca",
+   "The Bonapartes in America, with Gordon Dorrance (Philadelphia: Dorrance, 1939)"
+  ],
+  "macartney-more-sermons-from-life": [
+   "more-sermons-from-life",
+   "More Sermons from Life (Nashville: Cokesbury, 1939)",
+   "More Sermons From Life_djvu.txt"
+  ],
+  "macartney-greatest-men-of-the-bible": [
+   "greatestmenofthe012375mbp",
+   "The Greatest Men of the Bible (New York and Nashville: Abingdon-Cokesbury, 1941)"
+  ],
+  "macartney-not-far-from-pittsburgh": [
+   "notfarfrompittsb00maca",
+   "Not Far from Pittsburgh (Pittsburgh: Gibson Press, 1936)"
+  ],
+  "macartney-the-lords-prayer": [
+   "the-lords-prayer_202608",
+   "The Lord's Prayer (New York: Revell, 1942)",
+   "The Lord's Prayer_djvu.txt"
   ]
  },
  "_alternates": {},
@@ -64,15 +103,35 @@
   "macartney-dups": "the other scans of Paul the Man and The Minister's Son"
  },
  "_rights_checked": {
-  "macartney-unbelief": "the scan is undated, but Shall Unbelief Win? answers Fosdick's sermon of May 1922 and was first published that year; a text first published before 1930 is public domain in the US whatever the date of this printing"
+  "macartney-unbelief": "the scan is undated, but Shall Unbelief Win? answers Fosdick's sermon of May 1922 and was first published that year; a text first published before 1930 is public domain in the US whatever the date of this printing",
+  "macartney-six-kings-american-pulpit": "Title page and verso read 2026-12-24: Philadelphia, The Westminster Press; copyright 1942 by the Westminster Press; printed in the United States. Never renewed (see _nonrenewal).",
+  "macartney-grant-and-his-generals": "Title page and verso read 2026-12-24: New York; copyright 1953; published simultaneously in Canada. Never renewed (see _nonrenewal).",
+  "macartney-christian-faith-spirit-of-age": "Title page and verso read 2026-12-24: New York; copyright 1940; printed in the United States. Never renewed (see _nonrenewal).",
+  "macartney-lincoln-and-the-bible": "Title page and verso read 2026-12-24: Abingdon-Cokesbury Press, New York and Nashville; copyright MCMXLIX; Parthenon Press, Nashville. Never renewed (see _nonrenewal).",
+  "macartney-dorrance-bonapartes-in-america": "Title page and verso read 2026-12-24: Philadelphia, Dorrance & Company; copyright 1939; by Macartney and Gordon Dorrance (no Dorrance renewal of it either). Never renewed (see _nonrenewal).",
+  "macartney-more-sermons-from-life": "Title page and verso read 2026-12-24: Nashville, Cokesbury Press; copyright MCMXXXIX; Parthenon Press. Never renewed (see _nonrenewal).",
+  "macartney-greatest-men-of-the-bible": "Title page and verso read 2026-12-24: Abingdon-Cokesbury Press, New York and Nashville; copyright MCMXLI; Parthenon Press. Never renewed (see _nonrenewal).",
+  "macartney-not-far-from-pittsburgh": "Title page and verso read 2026-12-24: Pittsburgh, The Gibson Press; copyrighted MCMXXXVI. Never renewed (see _nonrenewal).",
+  "macartney-the-lords-prayer": "Title page and verso read 2026-12-24: New York, Fleming H. Revell Company; copyright MCMXLII; printed in the United States. Never renewed (see _nonrenewal)."
  },
  "_identity_checked": {},
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "macartney-six-kings-american-pulpit": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1942; public domain in the US by non-renewal.",
+  "macartney-grant-and-his-generals": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1953; public domain in the US by non-renewal.",
+  "macartney-christian-faith-spirit-of-age": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1940; public domain in the US by non-renewal.",
+  "macartney-lincoln-and-the-bible": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1949; public domain in the US by non-renewal.",
+  "macartney-dorrance-bonapartes-in-america": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1939; public domain in the US by non-renewal.",
+  "macartney-more-sermons-from-life": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1939; public domain in the US by non-renewal.",
+  "macartney-greatest-men-of-the-bible": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1941; public domain in the US by non-renewal.",
+  "macartney-not-far-from-pittsburgh": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1936; public domain in the US by non-renewal.",
+  "macartney-the-lords-prayer": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Macartney renewal dated 1931-63, read by hand. His 1931-63 renewals are Lincoln and His Cabinet (1931), The Way of a Man with a Maid (1931), Sermons from Life (1933), Sermons on Old Testament Heroes (1935), Bible Epitaphs (1936), Peter and His Lord (1937), Mr. Lincoln's Admirals and The Man Who Forgot (1956): none of this book. Published in the US in 1942; public domain in the US by non-renewal."
+ },
  "_checks": {
   "macartney-parables-ot": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -83,7 +142,7 @@
   },
   "macartney-ministers-son": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -94,7 +153,7 @@
   },
   "macartney-truths-tested": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -105,7 +164,7 @@
   },
   "macartney-unbelief": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -117,7 +176,7 @@
   },
   "macartney-twelve-questions": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -128,7 +187,7 @@
   },
   "macartney-immortality": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -139,7 +198,7 @@
   },
   "macartney-chose-twelve": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -150,7 +209,7 @@
   },
   "macartney-common-sense": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -161,7 +220,7 @@
   },
   "macartney-paul": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -172,7 +231,7 @@
   },
   "macartney-sons-thunder": {
    "kind": "ia",
-   "checked": "2026-10-24",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "macartney",
    "identity": "ok",
@@ -180,6 +239,114 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "macartney-six-kings-american-pulpit": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1942",
+   "ia_date": "1942",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Philadelphia, The Westminster Press; copyright 1942 by the Westminster Press; printed in the United States. Never renewed (see _nonrenewal)."
+  },
+  "macartney-grant-and-his-generals": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1953",
+   "ia_date": "1953",
+   "ia_possible_copyright_status": "Public domain. Published 1923-1963 with notice but no evidence of copyright renewal found in Stanford Copyright Renewal Database. Contact digicc@library.illinois.edu for information.",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York; copyright 1953; published simultaneously in Canada. Never renewed (see _nonrenewal)."
+  },
+  "macartney-christian-faith-spirit-of-age": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1940",
+   "ia_date": "1940",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York; copyright 1940; printed in the United States. Never renewed (see _nonrenewal)."
+  },
+  "macartney-lincoln-and-the-bible": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1949",
+   "ia_date": "1949",
+   "ia_possible_copyright_status": "Public domain. Published 1923-1963 with notice but no evidence of copyright renewal found in Stanford Copyright Renewal Database. Contact digicc@library.illinois.edu for information.",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Abingdon-Cokesbury Press, New York and Nashville; copyright MCMXLIX; Parthenon Press, Nashville. Never renewed (see _nonrenewal)."
+  },
+  "macartney-dorrance-bonapartes-in-america": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1939",
+   "ia_date": "1939",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Philadelphia, Dorrance & Company; copyright 1939; by Macartney and Gordon Dorrance (no Dorrance renewal of it either). Never renewed (see _nonrenewal)."
+  },
+  "macartney-more-sermons-from-life": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1939",
+   "ia_date": "1939",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Nashville, Cokesbury Press; copyright MCMXXXIX; Parthenon Press. Never renewed (see _nonrenewal)."
+  },
+  "macartney-greatest-men-of-the-bible": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1941",
+   "ia_date": "1941",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Abingdon-Cokesbury Press, New York and Nashville; copyright MCMXLI; Parthenon Press. Never renewed (see _nonrenewal)."
+  },
+  "macartney-not-far-from-pittsburgh": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1936",
+   "ia_date": "1936",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Pittsburgh, The Gibson Press; copyrighted MCMXXXVI. Never renewed (see _nonrenewal)."
+  },
+  "macartney-the-lords-prayer": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "macartney",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1942",
+   "ia_date": "1942",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Fleming H. Revell Company; copyright MCMXLII; printed in the United States. Never renewed (see _nonrenewal)."
   }
  }
 }

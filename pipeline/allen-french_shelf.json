@@ -15,17 +15,40 @@
    "The Story of Rolf and the Viking's Bow (1904)"
   ]
  },
- "internet_archive": {},
+ "internet_archive": {
+  "french-historic-concord": [
+   "historicconcordh00fren_0",
+   "Historic Concord (Concord, Mass., 1942)"
+  ]
+ },
  "_excluded": {},
+ "_nonrenewal": {
+  "french-historic-concord": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Allen French renewal dated 1931-63, read by hand. His renewals are General Gage's Informers (1932), The First Year of the American Revolution (1934), Red Keep (1938), The Lost Baron (1940) and Charles the First (1955): none of this book. Published in the US in 1942; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "french-historic-concord": "Title page and verso read 2026-12-24: Copyright 1942 by Allen French; printed in Cambridge, Massachusetts. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "allen-french-rolf": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "allen french",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "french-historic-concord": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "allen french",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1942",
+   "ia_date": "1942",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Copyright 1942 by Allen French; printed in Cambridge, Massachusetts. Never renewed (see _nonrenewal)."
   }
  }
 }

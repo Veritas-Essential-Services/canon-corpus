@@ -25,18 +25,31 @@
   "lowell-public-opinion-popular-government-1921": [
    "publicopinionan01lowegoog",
    "Public Opinion and Popular Government (Longmans, 1913; impression of 1921)"
+  ],
+  "lowell-what-a-university-president-has-learned": [
+   "whatuniversitypr00lowe",
+   "What a University President Has Learned (New York: Macmillan, 1938)"
   ]
  },
  "_excluded": {},
  "_identity_checked": {
   "lowell-government-of-england-1908-v2": {
    "author": "A. Lawrence Lowell (title page OCR drops the name: 'THE GOVERNMENT OF ENGLAND BY PKOFESSOR OF THE SCIENCE OF GOVERNMENT IN HARVAEB'; verso 'Copyright, 1908, By A. LAWRENCE LOWELL')"
+  },
+  "lowell-what-a-university-president-has-learned": {
+   "author": "A. Lawrence Lowell (title page OCR puts a stray apostrophe in the name: \"A. LAWRENCE' LOWELL\"; Macmillan, 1938)"
   }
+ },
+ "_nonrenewal": {
+  "lowell-what-a-university-president-has-learned": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Lowell renewal dated 1931-63, read by hand. His renewals are Conflicts of Principle and At War with Academic Traditions; this book is not among them: none of this book. Published in the US in 1938; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "lowell-what-a-university-president-has-learned": "Title page and verso read 2026-12-24: New York, Macmillan, 1938; copyright 1938. Never renewed (see _nonrenewal)."
  },
  "_checks": {
   "lowell-government-of-england-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "lawrence lowell",
    "identity": "ok",
@@ -45,7 +58,7 @@
   },
   "lowell-government-of-england-1908-v2": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "lawrence lowell",
    "identity": "ok",
@@ -56,7 +69,7 @@
   },
   "lowell-public-opinion-popular-government-1921": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "lawrence lowell",
    "identity": "ok",
@@ -64,6 +77,18 @@
    "ia_date": "1913",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "lowell-what-a-university-president-has-learned": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "CHECK: published 1938",
+   "ia_date": "1938",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Macmillan, 1938; copyright 1938. Never renewed (see _nonrenewal)."
   }
  }
 }

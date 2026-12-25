@@ -25,15 +25,26 @@
    "The Arkansaw Bear"
   ]
  },
- "internet_archive": {},
+ "internet_archive": {
+  "paine-life-and-lillian-gish": [
+   "lifelilliangish00pain",
+   "Life and Lillian Gish (New York: Macmillan, 1932)"
+  ]
+ },
  "_excluded": {
   "albert-paine-mr-rabbits-wedding": "PG 28193, Mr. Rabbit's Wedding: a small reprint book. 96% of its long paragraphs are in Hollow Tree Nights and Days (PG 24410), held here; measured by the sixth audit pass. Held once.",
   "albert-paine-mr-turtles-flying-adventure": "PG 28192, Mr. Turtle's Flying Adventure: a small reprint book. 91% of its long paragraphs are in Hollow Tree Nights and Days (PG 24410), held here; measured by the sixth audit pass. Held once."
  },
+ "_nonrenewal": {
+  "paine-life-and-lillian-gish": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Paine renewal dated 1931-63, read by hand. His only 1931-63 renewal is Mark Twain's Notebook (1935): none of this book. Published in the US in 1932; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "paine-life-and-lillian-gish": "Title page and verso read 2026-12-24: New York, Macmillan; published October 1932; copyright 1932. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "albert-paine-hollow-tree-nights-and-days": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "albert bigelow paine",
    "identity": "ok",
@@ -42,7 +53,7 @@
   },
   "albert-paine-how-mr-rabbit-lost-his-tail": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "albert bigelow paine",
    "identity": "ok",
@@ -51,12 +62,24 @@
   },
   "albert-paine-arkansaw-bear": {
    "kind": "gutenberg",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "albert bigelow paine",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "paine-life-and-lillian-gish": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "albert bigelow paine",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": "Copyright either not claimed or not renewed; item is in the public domain.",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Macmillan; published October 1932; copyright 1932. Never renewed (see _nonrenewal)."
   }
  }
 }

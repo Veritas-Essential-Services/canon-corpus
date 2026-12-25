@@ -75,18 +75,58 @@
   "mcafee-message-program": [
    "christianmessage00mcaf",
    "The Christian message and program, twelve studies for class use or personal reading (Philadelphia : Printed for the Leadership training publishing association by the Westminster press, 1929)"
+  ],
+  "mcafee-forming-of-missionary-policy": [
+   "formingofmission00mcaf",
+   "The Forming of Missionary Policy (paper, 1933)"
+  ],
+  "mcafee-major-christian-enterprise": [
+   "the-major-christian-enterprise",
+   "The Major Christian Enterprise: The Pastor's Place in It (New York: Presbyterian Board of Foreign Missions, 1933)",
+   "The Major Christian Enterprise_djvu.txt"
+  ],
+  "mcafee-foreign-missionary-enterprise-critics": [
+   "the-foreign-missionary-enterprise-and-its-sincere-critics",
+   "The Foreign Missionary Enterprise and Its Sincere Critics (New York: Revell, 1935)",
+   "The Foreign Missionary Enterprise and its Sincere Critics_djvu.txt"
+  ],
+  "mcafee-cooperation-missionary-board": [
+   "cooperationinmis00mcaf",
+   "Cooperation in Missionary Board Administration (paper, 1934)"
+  ],
+  "mcafee-uncut-nerve-of-missions": [
+   "the-uncut-nerve-of-missions",
+   "The Uncut Nerve of Missions (New York: Revell, 1932)",
+   "The Uncut Nerve of Missions_djvu.txt"
   ]
  },
  "_alternates": {},
  "_excluded": {},
- "_rights_checked": {},
- "_identity_checked": {},
+ "_rights_checked": {
+  "mcafee-forming-of-missionary-policy": "Title page and verso read 2026-12-24: A typed paper with no imprint or copyright notice; public domain whether published without notice or unpublished (McAfee died 1944). Never renewed (see _nonrenewal).",
+  "mcafee-major-christian-enterprise": "Title page and verso read 2026-12-24: Board of Foreign Missions, Presbyterian Church, U.S.A., 156 Fifth Avenue, New York; no copyright notice. Never renewed (see _nonrenewal).",
+  "mcafee-foreign-missionary-enterprise-critics": "Title page and verso read 2026-12-24: Fleming H. Revell, New York (158 Fifth Avenue), London and Edinburgh; copyright MCMXXXV. Never renewed (see _nonrenewal).",
+  "mcafee-cooperation-missionary-board": "Title page and verso read 2026-12-24: A typed paper for the Foreign Missions Conference with no imprint or copyright notice; public domain whether published without notice or unpublished (McAfee died 1944). Never renewed (see _nonrenewal).",
+  "mcafee-uncut-nerve-of-missions": "Title page and verso read 2026-12-24: Fleming H. Revell, New York (158 Fifth Avenue), London and Edinburgh; copyright MCMXXXII. Never renewed (see _nonrenewal)."
+ },
+ "_identity_checked": {
+  "mcafee-cooperation-missionary-board": {
+   "author": "Cleland B. McAfee (the typed heading's byline OCRs as \"Cleland' B, Meares\"; IA catalogues it under McAfee, Cleland Boyd, 1866-1944, and the paper is on the Foreign Missions Conference he served)"
+  }
+ },
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "mcafee-forming-of-missionary-policy": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every McAfee renewal dated 1931-63, read by hand. There is no McAfee renewal at all for 1931-63: none of this book. Published in the US in 1933; public domain in the US by non-renewal.",
+  "mcafee-major-christian-enterprise": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every McAfee renewal dated 1931-63, read by hand. There is no McAfee renewal at all for 1931-63: none of this book. Published in the US in 1933; public domain in the US by non-renewal.",
+  "mcafee-foreign-missionary-enterprise-critics": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every McAfee renewal dated 1931-63, read by hand. There is no McAfee renewal at all for 1931-63: none of this book. Published in the US in 1935; public domain in the US by non-renewal.",
+  "mcafee-cooperation-missionary-board": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every McAfee renewal dated 1931-63, read by hand. There is no McAfee renewal at all for 1931-63: none of this book. Published in the US in 1934; public domain in the US by non-renewal.",
+  "mcafee-uncut-nerve-of-missions": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every McAfee renewal dated 1931-63, read by hand. There is no McAfee renewal at all for 1931-63: none of this book. Published in the US in 1932; public domain in the US by non-renewal."
+ },
  "_checks": {
   "mcafee-where-he-is": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland b. mcafee",
    "identity": "ok",
@@ -97,7 +137,7 @@
   },
   "mcafee-growing-church": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -108,7 +148,7 @@
   },
   "mcafee-worth-of-man": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -119,7 +159,7 @@
   },
   "mcafee-mosaic-law": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -130,7 +170,7 @@
   },
   "mcafee-sermon-on-mount": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -141,7 +181,7 @@
   },
   "mcafee-greatest-english-classic": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -152,7 +192,7 @@
   },
   "mcafee-his-peace": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -163,7 +203,7 @@
   },
   "mcafee-old-new-theology": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -174,7 +214,7 @@
   },
   "mcafee-westminster-confession": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -185,7 +225,7 @@
   },
   "mcafee-psalms-social-life": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -196,7 +236,7 @@
   },
   "mcafee-faith-new-day": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -207,7 +247,7 @@
   },
   "mcafee-christian-conviction": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -218,7 +258,7 @@
   },
   "mcafee-foreign-missions": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -229,7 +269,7 @@
   },
   "mcafee-ministerial-practices": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland b. mcafee",
    "identity": "ok",
@@ -240,7 +280,7 @@
   },
   "mcafee-message-program": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "cleland boyd mcafee",
    "identity": "ok",
@@ -248,6 +288,66 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "mcafee-forming-of-missionary-policy": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "cleland b. mcafee",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1933",
+   "ia_date": "1933",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: A typed paper with no imprint or copyright notice; public domain whether published without notice or unpublished (McAfee died 1944). Never renewed (see _nonrenewal)."
+  },
+  "mcafee-major-christian-enterprise": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "cleland b. mcafee",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1933",
+   "ia_date": "1933",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Board of Foreign Missions, Presbyterian Church, U.S.A., 156 Fifth Avenue, New York; no copyright notice. Never renewed (see _nonrenewal)."
+  },
+  "mcafee-foreign-missionary-enterprise-critics": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "cleland b. mcafee",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1935",
+   "ia_date": "1935",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Fleming H. Revell, New York (158 Fifth Avenue), London and Edinburgh; copyright MCMXXXV. Never renewed (see _nonrenewal)."
+  },
+  "mcafee-cooperation-missionary-board": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": null,
+   "identity": "identity_override",
+   "ia_rights": "CHECK: published 1934",
+   "ia_date": "1934",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: A typed paper for the Foreign Missions Conference with no imprint or copyright notice; public domain whether published without notice or unpublished (McAfee died 1944). Never renewed (see _nonrenewal)."
+  },
+  "mcafee-uncut-nerve-of-missions": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "cleland boyd mcafee",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Fleming H. Revell, New York (158 Fifth Avenue), London and Edinburgh; copyright MCMXXXII. Never renewed (see _nonrenewal)."
   }
  }
 }

@@ -345,6 +345,61 @@ swept end to end.
   (1952) is held: never renewed, but Pink was in Scotland and CCEL gives no
   imprint, so it may be a British first edition that URAA restored.
 
+## Batch 14 (2026-12-24): open Internet Archive scans by shelved authors
+
+Source: archive.org's open (not lending-only) items dated 1931-1963, searched
+author by author for every shelf's name form: 33,395 hits, 9,299 by the
+shelf's own author, 457 by American authors who lived past 1935. Each was run
+through `renewal_check.py` (title under any name, author plus title), and,
+because long titles and "Revised Edition" slip past word matching (Dewey's
+1932 *Ethics*, R258155, was missed that way), every author's whole 1931-63
+renewal list was then read by hand. About 265 show no renewal; this batch
+shelves the 53 whose title page and verso were read and give a US imprint.
+
+- **Macartney (+9):** *Six Kings of the American Pulpit* (1942), *Grant and
+  His Generals* (1953), *Christian Faith and the Spirit of the Age* (1940),
+  *Lincoln and the Bible* (1949), *The Bonapartes in America* (with Gordon
+  Dorrance, 1939), *More Sermons from Life* (1939), *The Greatest Men of the
+  Bible* (1941), *Not Far from Pittsburgh* (1936), *The Lord's Prayer* (1942).
+  Renewed, so not taken: *Sermons from Life*, *Lincoln and His Cabinet*,
+  *Peter and His Lord*, *Bible Epitaphs*, *Old Testament Heroes*.
+- **Mott (+6):** *The Present-Day Summons* (1931), *Cooperation and the World
+  Mission* (1935), *Liberating the Lay Forces* (1932), *Methodists United*
+  (1939), *The Price That Must Be Paid* (1944), *A Message to the World
+  Mission* (1932). Only *Five Decades* (1939) is renewed.
+- **Rufus M. Jones (+3):** *A Preface to Christian Faith* (1932), *Some
+  Problems of Life* (1937), *A Small-Town Boy* (1941).
+- **Speer (+3):** *George Bowen of Bombay* (1938, printed "not copyrighted"),
+  *A Foreign Missionary Appraisal* (1937), *One Century Past* (1937).
+- **McAfee (+5; no renewals at all):** *The Uncut Nerve of Missions* (1932),
+  *The Foreign Missionary Enterprise and Its Sincere Critics* (1935), *The
+  Major Christian Enterprise* (1933), and two typed conference papers (free
+  either way: no notice, or unpublished and he died in 1944).
+- **Stidger (+3):** *The Human Side of Greatness* (1940), *Edwin Markham*
+  (1933), *The Seeing Eye* (1934, no imprint).
+- **Gaebelein (+3):** *The Conflict of the Ages* (1933), *The Hope of the
+  Ages* (1938), *Hopeless, Yet There Is Hope* (1935).
+- **Weatherford (+2):** *Race Relations* (with Charles S. Johnson, Heath,
+  1934), *American Churches and the Negro* (1957).
+- **One each:** Chappell *The Seven Words* (1952); McConnell *Aids to
+  Christian Belief* (1932); Riley *Hitlerism* (1941); Jefferson *Like a
+  Trumpet* (1934); Coe *Educating for Citizenship* (1932); H. O. Taylor *A
+  Layman's View of History* (1935); Beard (ed.) *America Faces the Future*
+  (1932); Lane Cooper *Aristotle, Galileo, and the Tower of Pisa* (1935); H.
+  B. Alexander *God and Man's Destiny* (1936); Lowell *What a University
+  President Has Learned* (1938); Hayes *Wartime Mission in Spain* (1945); Buck
+  *Comparative Grammar of Greek and Latin* (1933); D. M. Robinson *Baalbek,
+  Palmyra* (1946); A. K. Rogers *Ethics and Moral Tolerance* (1934); Isaac
+  Goldberg *Major Noah* (1936) and *The Wonder of Words* (1938); Paine *Life
+  and Lillian Gish* (1932); Dorothy Canfield Fisher *A Fair World for All*
+  (1952); Allen French *Historic Concord* (1942).
+- **Left out:** Dewey's *Problems of Men* (1946): no renewal of the book, but
+  it reprints essays whose periodical printings were renewed (`_excluded` on
+  john-dewey says which). Renewed and so not taken, from the same pass: most of
+  Fosdick, Brooks, Beard's 1932-37 books, Dewey's 1932-39 books, Rufus
+  Jones's later books, Gaebelein 1939-45, Chappell's sermon series, Lane
+  Cooper's 1932-52 books, Stidger's story books, Hayes's textbooks.
+
 ## Resume point
 
 Next, in order:
@@ -368,3 +423,10 @@ Next, in order:
    London (a simultaneous US publication is not restorable): Lanes B and C
    own those shelves; send them the list, do not shelve directly.
 5. Bloom-list candidates go to Lane B's staging area only (Adam, 10/27).
+6. Batch 14's IA pass: about 210 more no-renewal hits wait for a title-page
+   read (lists in the batch 14 session; rebuild them with an IA advancedsearch
+   per shelf name form, `date:[1931-01-01 TO 1963-12-31]`,
+   `-access-restricted-item:true`, then renewal_check plus a hand read of the
+   author's whole renewal list). British authors (URAA), translations of
+   foreign works, Loebs (Lanes B/C) and science fiction (Lane D's count) are
+   skipped.

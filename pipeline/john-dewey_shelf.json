@@ -134,7 +134,9 @@
    "The Sources of a Science of Education (Horace Liveright, 1929)"
   ]
  },
- "_excluded": {},
+ "_excluded": {
+  "dewey-problems-of-men-1946": "Not taken 2026-12-24 (non-renewal sweep): Problems of Men (Philosophical Library, 1946) has no renewal of its own, but it collects essays first printed 1935-46, and some of those first printings were renewed as periodical pieces (e.g. 'Authority and resistance to social change', Surrey Graphic 1936; 'Does human nature change?', Rotarian 1938). A book that reprints renewed essays is not clear as a whole; scan problemsofmen00dewe_0 if Adam wants the unrenewed essays alone."
+ },
  "_checks": {
   "dewey-critical-theory-of-ethics-1891": {
    "kind": "gutenberg",

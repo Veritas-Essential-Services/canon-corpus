@@ -48,6 +48,19 @@
   "rmjones-world-within": [
    "worldwithin00jonerich",
    "The World Within (New York: Macmillan, 1918)"
+  ],
+  "jones-preface-to-christian-faith": [
+   "prefacetochristi00jone",
+   "A Preface to Christian Faith in a New Age (New York: Macmillan, 1932)"
+  ],
+  "jones-some-problems-of-life": [
+   "dli.ernet.470277",
+   "Some Problems of Life (Nashville: Cokesbury, 1937)",
+   "470277-Some Problems Of Life_djvu.txt"
+  ],
+  "jones-a-small-town-boy": [
+   "smalltownboy00jone",
+   "A Small-Town Boy (New York: Macmillan, 1941)"
   ]
  },
  "_alternates": {
@@ -62,14 +75,22 @@
   }
  },
  "_rights_checked": {
-  "rmjones-quakers-american-colonies": "title page read: Isaac Sharpless and Amelia M. Gummere named as assistants; Jones died 1948, so these pre-1930 books are US public domain and, at life plus 70, public domain in the UK since 2019"
+  "rmjones-quakers-american-colonies": "title page read: Isaac Sharpless and Amelia M. Gummere named as assistants; Jones died 1948, so these pre-1930 books are US public domain and, at life plus 70, public domain in the UK since 2019",
+  "jones-preface-to-christian-faith": "Title page and verso read 2026-12-24: New York, Macmillan; published April 1932. Never renewed (see _nonrenewal).",
+  "jones-some-problems-of-life": "Title page and verso read 2026-12-24: Nashville, Cokesbury Press; copyright MCMXXXVII; Parthenon Press. Never renewed (see _nonrenewal).",
+  "jones-a-small-town-boy": "Title page and verso read 2026-12-24: New York, Macmillan; published June 1941. Never renewed (see _nonrenewal)."
  },
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "jones-preface-to-christian-faith": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Rufus M. Jones renewal dated 1931-63, read by hand. His renewals are Pathways to the Reality of God (1931), The Eternal Gospel (1938), The Flowering of Mysticism (1939), Spirit in Man (1941) and his 1943-48 books, plus books he only introduced: none of this book. Published in the US in 1932; public domain in the US by non-renewal.",
+  "jones-some-problems-of-life": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Rufus M. Jones renewal dated 1931-63, read by hand. His renewals are Pathways to the Reality of God (1931), The Eternal Gospel (1938), The Flowering of Mysticism (1939), Spirit in Man (1941) and his 1943-48 books, plus books he only introduced: none of this book. Published in the US in 1937; public domain in the US by non-renewal.",
+  "jones-a-small-town-boy": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Rufus M. Jones renewal dated 1931-63, read by hand. His renewals are Pathways to the Reality of God (1931), The Eternal Gospel (1938), The Flowering of Mysticism (1939), Spirit in Man (1941) and his 1943-48 books, plus books he only introduced: none of this book. Published in the US in 1941; public domain in the US by non-renewal."
+ },
  "_checks": {
   "rmjones-spiritual-reformers": {
    "kind": "gutenberg",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -78,7 +99,7 @@
   },
   "rmjones-inner-life": {
    "kind": "gutenberg",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -87,7 +108,7 @@
   },
   "rmjones-double-search": {
    "kind": "gutenberg",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -96,7 +117,7 @@
   },
   "rmjones-social-law": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -107,7 +128,7 @@
   },
   "rmjones-mystical-religion": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -118,7 +139,7 @@
   },
   "rmjones-quakers-american-colonies": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -130,7 +151,7 @@
   },
   "rmjones-later-periods-1": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -141,7 +162,7 @@
   },
   "rmjones-later-periods-2": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -152,7 +173,7 @@
   },
   "rmjones-world-within": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "rufus m. jones",
    "identity": "ok",
@@ -160,6 +181,42 @@
    "ia_date": "1918",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "jones-preface-to-christian-faith": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "rufus m. jones",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Macmillan; published April 1932. Never renewed (see _nonrenewal)."
+  },
+  "jones-some-problems-of-life": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "rufus m. jones",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1937",
+   "ia_date": "1937",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Nashville, Cokesbury Press; copyright MCMXXXVII; Parthenon Press. Never renewed (see _nonrenewal)."
+  },
+  "jones-a-small-town-boy": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "rufus m. jones",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1941",
+   "ia_date": "1941",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Macmillan; published June 1941. Never renewed (see _nonrenewal)."
   }
  }
 }

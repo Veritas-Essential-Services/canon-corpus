@@ -23,13 +23,23 @@
   "david-m-robinson-ancient-sinope": [
    "ancientsinope00robirich",
    "Ancient Sinope: a dissertation (University of Chicago, Department of Greek), by David M. Robinson (no imprint year in the OCR; IA catalogues 1906)"
+  ],
+  "robinson-baalbek-palmyra": [
+   "baalbekpalmyra00robi",
+   "Baalbek, Palmyra (New York: J. J. Augustin, 1946)"
   ]
  },
  "_excluded": {},
+ "_nonrenewal": {
+  "robinson-baalbek-palmyra": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every David M. Robinson renewal dated 1931-63, read by hand. His renewals are Greek Love-Names (1937), the Olynthus volumes (1938-42) and two 1942-43 books: none of this book. Published in the US in 1946; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "robinson-baalbek-palmyra": "Title page and verso read 2026-12-24: J. J. Augustin, New York; copyright 1946; published October 1946 in the United States. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "robinson-sappho-and-her-influence-1924": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "david m. robinson",
    "identity": "ok",
@@ -38,7 +48,7 @@
   },
   "david-m-robinson-ancient-sinope": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "david m. robinson",
    "identity": "ok",
@@ -46,6 +56,18 @@
    "ia_date": "1906",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "robinson-baalbek-palmyra": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "david m. robinson",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1946",
+   "ia_date": "1946",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: J. J. Augustin, New York; copyright 1946; published October 1946 in the United States. Never renewed (see _nonrenewal)."
   }
  }
 }

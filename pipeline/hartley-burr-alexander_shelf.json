@@ -24,13 +24,23 @@
   "alexander-truth-and-the-faith-1929": [
    "truthfaithinterp00alex",
    "Truth and the Faith (Holt, 1929)"
+  ],
+  "alexander-god-and-mans-destiny": [
+   "godmansdestinyin00alex",
+   "God and Man's Destiny (New York: Oxford University Press, 1936)"
   ]
  },
  "_excluded": {},
+ "_nonrenewal": {
+  "alexander-god-and-mans-destiny": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Hartley Burr Alexander renewal dated 1931-63, read by hand. His only renewal is The World's Rim (1953): none of this book. Published in the US in 1936; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "alexander-god-and-mans-destiny": "Title page and verso read 2026-12-24: Oxford University Press, New York, Inc., 1936. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "alexander-letters-to-teachers-1919": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "hartley burr alexander",
    "identity": "ok",
@@ -41,7 +51,7 @@
   },
   "alexander-nature-and-human-nature-1923": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "hartley burr alexander",
    "identity": "ok",
@@ -52,7 +62,7 @@
   },
   "alexander-truth-and-the-faith-1929": {
    "kind": "ia",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "hartley burr alexander",
    "identity": "ok",
@@ -60,6 +70,18 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "alexander-god-and-mans-destiny": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hartley burr alexander",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1936",
+   "ia_date": "1936",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Oxford University Press, New York, Inc., 1936. Never renewed (see _nonrenewal)."
   }
  }
 }

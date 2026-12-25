@@ -79,20 +79,60 @@
   "mott-continuation-committee": [
    "continuationcomm00mott",
    "The Continuation Committee (Edinburgh : International Missionary Council, 1910)"
+  ],
+  "mott-present-day-summons": [
+   "in.ernet.dli.2015.268449",
+   "The Present-Day Summons to the World Mission of Christianity (Cole Lectures; Nashville: Cokesbury, 1931)",
+   "2015.268449.The-Present_djvu.txt"
+  ],
+  "mott-cooperation-and-world-mission": [
+   "cooperationandth009506mbp",
+   "Cooperation and the World Mission (New York: International Missionary Council, 1935)"
+  ],
+  "mott-liberating-lay-forces": [
+   "MN41704ucmf_2",
+   "Liberating the Lay Forces of Christianity (New York: Macmillan, 1932)"
+  ],
+  "mott-methodists-united": [
+   "methodistsunited00mott",
+   "Methodists United for Action (Nashville, 1939)"
+  ],
+  "mott-price-that-must-be-paid": [
+   "pricethatmustbep00mott",
+   "The Price That Must Be Paid (address to the National Council of the Y.M.C.A., Buffalo, 1944)"
+  ],
+  "mott-message-world-mission-crisis": [
+   "messagetoworldmi00mott",
+   "A Message to the World Mission at a Time of World Crisis (International Missionary Council, 1932)"
   ]
  },
  "_alternates": {},
  "_excluded": {
   "mott-men-religion": "Men and Religion (1911, several authors)"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "mott-present-day-summons": "Title page and verso read 2026-12-24: Nashville, Cokesbury Press; copyright MCMXXXI by Lamar & Whitmore; Parthenon Press, Nashville. Never renewed (see _nonrenewal).",
+  "mott-cooperation-and-world-mission": "Title page and verso read 2026-12-24: New York, 1935; Rumford Press. Never renewed (see _nonrenewal).",
+  "mott-liberating-lay-forces": "Title page and verso read 2026-12-24: New York, The Macmillan Company; copyright 1932. Never renewed (see _nonrenewal).",
+  "mott-methodists-united": "Title page and verso read 2026-12-24: Nashville, Tenn.; copyright 1939. Never renewed (see _nonrenewal).",
+  "mott-price-that-must-be-paid": "Title page and verso read 2026-12-24: An address at the Hotel Statler, Buffalo, N.Y., 22 October 1944, printed without a copyright notice. Never renewed (see _nonrenewal).",
+  "mott-message-world-mission-crisis": "Title page and verso read 2026-12-24: A circular letter to the mission boards from the S.S. Aquitania after the 1932 Herrnhut meeting, printed without a copyright notice (IA: [New York?], International Missionary Council). Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {},
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "mott-present-day-summons": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Mott renewal dated 1931-63, read by hand. His only 1931-63 renewal of his own is Five Decades and a Forward View (1939); the others name him in a foreword or as subject: none of this book. Published in the US in 1931; public domain in the US by non-renewal.",
+  "mott-cooperation-and-world-mission": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Mott renewal dated 1931-63, read by hand. His only 1931-63 renewal of his own is Five Decades and a Forward View (1939); the others name him in a foreword or as subject: none of this book. Published in the US in 1935; public domain in the US by non-renewal.",
+  "mott-liberating-lay-forces": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Mott renewal dated 1931-63, read by hand. His only 1931-63 renewal of his own is Five Decades and a Forward View (1939); the others name him in a foreword or as subject: none of this book. Published in the US in 1932; public domain in the US by non-renewal.",
+  "mott-methodists-united": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Mott renewal dated 1931-63, read by hand. His only 1931-63 renewal of his own is Five Decades and a Forward View (1939); the others name him in a foreword or as subject: none of this book. Published in the US in 1939; public domain in the US by non-renewal.",
+  "mott-price-that-must-be-paid": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Mott renewal dated 1931-63, read by hand. His only 1931-63 renewal of his own is Five Decades and a Forward View (1939); the others name him in a foreword or as subject: none of this book. Published in the US in 1944; public domain in the US by non-renewal.",
+  "mott-message-world-mission-crisis": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Mott renewal dated 1931-63, read by hand. His only 1931-63 renewal of his own is Five Decades and a Forward View (1939); the others name him in a foreword or as subject: none of this book. Published in the US in 1932; public domain in the US by non-renewal."
+ },
  "_checks": {
   "mott-student-volunteer-history": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -103,7 +143,7 @@
   },
   "mott-strategic-points": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -114,7 +154,7 @@
   },
   "mott-two-hundred-million": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -125,7 +165,7 @@
   },
   "mott-evangelization-world": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "mott",
    "identity": "ok",
@@ -136,7 +176,7 @@
   },
   "mott-power-of-jesus": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -147,7 +187,7 @@
   },
   "mott-native-arm": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -158,7 +198,7 @@
   },
   "mott-students-north-america": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -169,7 +209,7 @@
   },
   "mott-pastor-missions": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -180,7 +220,7 @@
   },
   "mott-worlds-evangelization": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -191,7 +231,7 @@
   },
   "mott-future-leadership": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -202,7 +242,7 @@
   },
   "mott-chinese-students": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -213,7 +253,7 @@
   },
   "mott-jesus-reality": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -224,7 +264,7 @@
   },
   "mott-consecration": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -235,7 +275,7 @@
   },
   "mott-far-east": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -246,7 +286,7 @@
   },
   "mott-decisive-hour": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -257,7 +297,7 @@
   },
   "mott-continuation-committee": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "john r. mott",
    "identity": "ok",
@@ -265,6 +305,78 @@
    "ia_date": "1910",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "mott-present-day-summons": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "john r. mott",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1931",
+   "ia_date": "1931",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Nashville, Cokesbury Press; copyright MCMXXXI by Lamar & Whitmore; Parthenon Press, Nashville. Never renewed (see _nonrenewal)."
+  },
+  "mott-cooperation-and-world-mission": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "john r. mott",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1935",
+   "ia_date": "1935",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, 1935; Rumford Press. Never renewed (see _nonrenewal)."
+  },
+  "mott-liberating-lay-forces": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "john r. mott",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, The Macmillan Company; copyright 1932. Never renewed (see _nonrenewal)."
+  },
+  "mott-methodists-united": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "john r. mott",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1939",
+   "ia_date": "1939",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Nashville, Tenn.; copyright 1939. Never renewed (see _nonrenewal)."
+  },
+  "mott-price-that-must-be-paid": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "john r. mott",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1944",
+   "ia_date": "1944",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: An address at the Hotel Statler, Buffalo, N.Y., 22 October 1944, printed without a copyright notice. Never renewed (see _nonrenewal)."
+  },
+  "mott-message-world-mission-crisis": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "mott",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: A circular letter to the mission boards from the S.S. Aquitania after the 1932 Herrnhut meeting, printed without a copyright notice (IA: [New York?], International Missionary Council). Never renewed (see _nonrenewal)."
   }
  }
 }
