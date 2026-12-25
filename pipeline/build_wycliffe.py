@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # prov: 2026-10-03 drafted (Claude Code)
+# prov: 2026-12-25 edited (Claude Code): leaves read per book, the eBible pin moved
 # fable_review: pending
 """
 build_wycliffe.py -- the Wycliffite Bible as Forshall and Madden printed it,
@@ -115,7 +116,7 @@ VOLUMES = {
 # nine books only. Used only to MEASURE the later version's verse division:
 # each decoded verse is compared with eBible's verse of the same number.
 EBIBLE = {"url": "https://ebible.org/Scriptures/engWycliffe_usfm.zip", "file": "engWycliffe_usfm.zip",
-          "sha256": "d3bca9a2304c1c2df8b190c1bdde27baca3ddc25eb32d666da301f8c4f35ef3c",
+          "sha256": "d349872cf447f0cc5e353ff5b1ef11da47373329f54cf8d23687f59947987837",
           "books": {"Gen": "GEN", "Exod": "EXO", "Lev": "LEV", "Num": "NUM", "Deut": "DEU", "Matt": "MAT",
                     "Mark": "MRK", "Luke": "LUK", "John": "JHN"}}
 EDITION = ("Josiah Forshall and Frederic Madden (eds), The Holy Bible, containing the Old and New "
@@ -289,41 +290,66 @@ WORD = re.compile(r'<span class="ocrx_word"[^>]*?title="bbox (\d+) (\d+) (\d+) (
 
 
 def read_hocr(path):
-    with open(path, encoding="utf-8") as f:
+    return list(iter_hocr(path))
+
+
+def iter_hocr(path):
+    """read_hocr's leaves one at a time, each page decoded alone (as
+    charles_ocr.iter_hocr), so a ~100 MB volume is never one str."""
+    with open(path, "rb") as f:
         s = f.read()
-    out = []
-    for p in s.split('<div class="ocr_page"')[1:]:
-        ms = list(LINE.finditer(p))
-        lines = []
-        for i, m in enumerate(ms):
-            seg = p[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(p)]
-            words = [(int(w.group(1)), int(w.group(2)), int(w.group(3)), int(w.group(4)), int(w.group(5)),
-                      html.unescape(re.sub('<[^>]+>', '', w.group(6))).strip()) for w in WORD.finditer(seg)]
-            words = [w for w in words if w[5]]
-            if words:
-                lines.append({"bbox": tuple(map(int, m.group(1, 2, 3, 4))), "xs": float(m.group(5)),
-                              "words": words, "text": " ".join(w[5] for w in words)})
-        bb = re.search(r'bbox 0 0 (\d+) (\d+)', p)
-        out.append({"w": int(bb.group(1)), "h": int(bb.group(2)), "lines": lines})
-    return out
+    marker = b'<div class="ocr_page"'
+    at = s.find(marker)
+    while at != -1:
+        nxt = s.find(marker, at + len(marker))
+        yield _hocr_page(s[at + len(marker): nxt if nxt != -1 else len(s)].decode("utf-8"))
+        at = nxt
+
+
+def _hocr_page(p):
+    ms = list(LINE.finditer(p))
+    lines = []
+    for i, m in enumerate(ms):
+        seg = p[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(p)]
+        words = [(int(w.group(1)), int(w.group(2)), int(w.group(3)), int(w.group(4)), int(w.group(5)),
+                  html.unescape(re.sub('<[^>]+>', '', w.group(6))).strip()) for w in WORD.finditer(seg)]
+        words = [w for w in words if w[5]]
+        if words:
+            lines.append({"bbox": tuple(map(int, m.group(1, 2, 3, 4))), "xs": float(m.group(5)),
+                          "words": words, "text": " ".join(w[5] for w in words)})
+    bb = re.search(r'bbox 0 0 (\d+) (\d+)', p)
+    return {"w": int(bb.group(1)), "h": int(bb.group(2)), "lines": lines}
+
+
+def leaves_file(vol):
+    """The volume parsed once and cached beside the hOCR, one leaf per line,
+    so a book reads only its own leaves: the build fits in Render Starter's
+    512 MB (it peaked at 1.2 GB holding all four volumes)."""
+    v = VOLUMES[vol]
+    cache = os.path.join(CACHE, f"{v['ia']}.{v['sha256'][:12]}.leaves.jsonl.gz")
+    if not os.path.exists(cache):
+        src = hocr_path(vol)
+        if not os.path.exists(src) or sha256_file(src) != v["sha256"]:
+            raise SystemExit(f"pinned hOCR missing or changed: {src}\n  run: python3 pipeline/build_wycliffe.py --fetch")
+        C.save_leaves(iter_hocr(src), cache)
+    return cache
 
 
 _PAGES = {}
 
 
-def pages(vol):
-    """The volume's leaves, parsed once and cached (gzipped JSON) beside the hOCR."""
-    if vol in _PAGES:
-        return _PAGES[vol]
-    v = VOLUMES[vol]
-    cache = os.path.join(CACHE, f"{v['ia']}.{v['sha256'][:12]}.pages.json.gz")
-    if not os.path.exists(cache):
-        src = hocr_path(vol)
-        if not os.path.exists(src) or sha256_file(src) != v["sha256"]:
-            raise SystemExit(f"pinned hOCR missing or changed: {src}\n  run: python3 pipeline/build_wycliffe.py --fetch")
-        C.save_pages(read_hocr(src), cache)
-    _PAGES[vol] = C.load_pages(cache)
-    return _PAGES[vol]
+def pages(vol, a, b):
+    """{leaf: page} for leaves a..b of the volume (the last range asked for is kept)."""
+    key = (vol, a, b)
+    if key not in _PAGES:
+        _PAGES.clear()
+        _PAGES[key] = C.load_leaves(leaves_file(vol), range(a, b + 1))
+    return _PAGES[key]
+
+
+def all_pages(vol):
+    """Every leaf of the volume, in order, one at a time."""
+    return C.iter_leaves(leaves_file(vol))
 
 # ------------------------------------------------------------------ numbers
 
@@ -611,7 +637,7 @@ def volume_gutters(vol):
     together (a book's first page, under a full-width prologue) uses it."""
     if vol not in _GUTTERS:
         found = {0: [], 1: []}
-        for lf, p in enumerate(pages(vol)):
+        for lf, p in enumerate(all_pages(vol)):
             g = gutter(body_lines(p)[1], p["w"])
             if g:
                 found[lf % 2].append(g)
@@ -672,7 +698,7 @@ def book_rows(vol, a, b, side, nxt_same_leaf):
     """The column's rows for a book: from the first chapter heading on its
     first leaf to (on a last leaf it shares with the next book) the next
     book's opening rubric or first heading."""
-    P = pages(vol)
+    P = pages(vol, a, b)
     rows, heads, stats = [], {}, collections.Counter()
     for lf in range(a, b + 1):
         rr, hc, dropped = leaf_rows(P[lf], side, volume_gutters(vol).get(lf % 2))
@@ -865,9 +891,8 @@ def survey():
     """Each leaf where a column's heading reads chapter I (or a book's
     opening rubric stands), for filling BOOKS."""
     for vol in VOLUMES:
-        P = pages(vol)
         print(f"== vol {vol}")
-        for lf, p in enumerate(P):
+        for lf, p in enumerate(all_pages(vol)):
             out = []
             for side in "LR":
                 rr, hc, _ = leaf_rows(p, side, volume_gutters(vol).get(lf % 2))

@@ -91,7 +91,7 @@ VOLUMES = {
 }
 # the KJV Apocrypha, used only to MEASURE the verse decoding (eBible.org, PD)
 KJV_CHECK = {"url": "https://ebible.org/Scriptures/eng-kjv_usfm.zip", "file": "eng-kjv_usfm.zip",
-             "sha256": "1bab5d4d030439831fc0b39d7f11001dd8527fc6277405e7f6512273c200c3a4"}
+             "sha256": "2d88d0a00a0af0862457416c15656f617cfa64fe4c52b68cd8c4127302385508"}
 
 # key, vol, title, contributor(s) as the volume lists them, first and last
 # text leaf, layout, options. Leaves are the scan's page index (0-based, as in
@@ -191,18 +191,19 @@ def fetch():
     print("  eng-kjv_usfm.zip (verse lists for the measure): present, sha256 pinned")
 
 
-def pages(vol):
-    """The volume's leaves, parsed once and cached (gzipped JSON) beside the hOCR."""
+def pages(vol, leaves):
+    """{leaf: page} for one book's leaves. The volume is parsed once and cached
+    beside the hOCR as one leaf per line, and a book reads only its own leaves:
+    the whole build then fits in Render Starter's 512 MB (it peaked at 873 MB
+    holding whole volumes)."""
     v = VOLUMES[vol]
     src = os.path.join(CACHE, v["file"])
-    cache = os.path.join(CACHE, f"{v['ia']}.{v['sha256'][:12]}.pages.json.gz")
-    if os.path.exists(cache):
-        return C.load_pages(cache)
-    if not os.path.exists(src) or sha256_file(src) != v["sha256"]:
-        raise SystemExit(f"pinned hOCR missing or changed: {src}\n  run: python3 pipeline/build_charles.py --fetch")
-    P = C.read_hocr(src)
-    C.save_pages(P, cache)
-    return C.load_pages(cache)
+    cache = os.path.join(CACHE, f"{v['ia']}.{v['sha256'][:12]}.leaves.jsonl.gz")
+    if not os.path.exists(cache):
+        if not os.path.exists(src) or sha256_file(src) != v["sha256"]:
+            raise SystemExit(f"pinned hOCR missing or changed: {src}\n  run: python3 pipeline/build_charles.py --fetch")
+        C.save_leaves(C.iter_hocr(src), cache)
+    return C.load_leaves(cache, leaves)
 
 
 def kjv_verses():
@@ -293,7 +294,7 @@ def cite(key, o, u):
 
 
 def build_book(key, vol, title, editor, a, b, layout, o, kjv):
-    P = pages(vol)
+    P = pages(vol, range(a, b + 1))
     v = VOLUMES[vol]
     slug = f"charles-{key}"
     measure = {}

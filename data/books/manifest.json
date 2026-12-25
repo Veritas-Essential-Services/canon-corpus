@@ -28821,7 +28821,7 @@
   "title": "St Paul's Epistles to the Colossians and to Philemon",
   "author": "J. B. Lightfoot",
   "format": "gutenberg-html",
-  "sha256": "5d62c4f3b025f31c71d724c26b143cebec11636983e9be797d9fcab090b688d3",
+  "sha256": "4b2162398e6ecc62013a71a0d7bd31b5368189f68beb3cc32d68c16a0893f2b8",
   "units": 548,
   "scheme": {
    "citation": "note: book.chapter.verse of the verse commented on (a run of verses: book.chapter.verse-end); epistle text: text.book.chapter.verse; everything else: printed page (p.N)",
@@ -28864,7 +28864,7 @@
    },
    "scripture_links": {
     "read": 2116,
-    "resolved": 1923,
+    "resolved": 1920,
     "ranges": 52,
     "ranges_start_only": 0
    },
@@ -28876,7 +28876,7 @@
     "mixed_script_tokens": 43
    }
   },
-  "built_sha256": "7d75acb54de65ea1bcafc5b034e5cf2b837b750d80fecb522e74f267597bcd0b"
+  "built_sha256": "efb5cd1c7d4ea66c5f5974785b460d2a0a76725d074359f0faa540de60975cc7"
  },
  "westcott-hebrews": {
   "title": "The Epistle to the Hebrews",
