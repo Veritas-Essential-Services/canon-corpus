@@ -134,3 +134,14 @@ Three documents were cut: Washington's Farewell Address and Monroe's Seventh Ann
 | `held` | 216 |
 | `todo` | 189 |
 | `notpd` | 56 |
+
+## Batches 13 and 14: Ryden's hymn stories, documents on the shelves, two EEBO-TCP texts (2026-12-25)
+
+Three hymns were cut from Ryden's *The Story of Our Hymns* (1930), which prints them whole: Break Thou the Bread of Life, O Love That Wilt Not Let Me Go, and Ah, Holy Jesus in Bridges's translation. Nine rows were marked held. Three of them point at archive.org scans already on the shelves, because no digital transcription was found, and their notes say so: the Northwest Ordinance and the Missouri Compromise in MacDonald's *Select Documents*, and Patrick's *Confession* in Hamilton's translation. Newton's General Scholium and Laws of Motion are held in the Motte scan; Gutenberg has Motte's text only as HTML (PG 76404), a candidate for the text-only plan. A new shelf, `pipeline/short-pieces-tcp_shelf.json`, holds three EEBO-TCP transcriptions: Hooker's *Lawes of Ecclesiasticall Politie* (1604), the 1572 *Admonition to the Parliament* (the whole piece) and Marshall's 1535 English *Defence of Peace* (Marsilius). MacDonald's Baby-Sermon is Diamond's song in *At the Back of the North Wind*.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1110 |
+| `held` | 225 |
+| `todo` | 177 |
+| `notpd` | 56 |

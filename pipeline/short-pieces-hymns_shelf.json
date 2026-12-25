@@ -8,12 +8,15 @@
   "concordia",
   "dyke",
   "edmund",
+  "edwin",
+  "ernest",
   "henry",
   "john",
   "longfellow",
   "lorenz",
   "montani",
   "nicola",
+  "ryden",
   "samuel",
   "sankey",
   "van"
@@ -40,6 +43,10 @@
   "montani-st-gregory-hymnal-catholic": [
    "montani",
    "nicola montani"
+  ],
+  "ryden-story-our-hymns": [
+   "ryden",
+   "ernest ryden"
   ],
   "sankey-gospel-hymns-1-6": [
    "sankey"
@@ -73,6 +80,10 @@
   "montani-st-gregory-hymnal-catholic": [
    23673,
    "Nicola A. Montani (ed.), The St. Gregory Hymnal and Catholic Choir Book (PG 23673)"
+  ],
+  "ryden-story-our-hymns": [
+   33998,
+   "Ernest Edwin Ryden, The Story of Our Hymns (PG 33998)"
   ],
   "van-dyke-thy-sea-is-great": [
    43094,
@@ -136,6 +147,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "montani",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "ryden-story-our-hymns": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "ryden",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
