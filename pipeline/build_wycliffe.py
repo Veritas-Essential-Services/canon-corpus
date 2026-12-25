@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # prov: 2026-10-03 drafted (Claude Code)
-# prov: 2026-12-25 edited (Claude Code): leaves read per book, the eBible pin moved
 # fable_review: pending
 """
 build_wycliffe.py -- the Wycliffite Bible as Forshall and Madden printed it,
@@ -295,15 +294,15 @@ def read_hocr(path):
 
 def iter_hocr(path):
     """read_hocr's leaves one at a time, each page decoded alone (as
-    charles_ocr.iter_hocr), so a ~100 MB volume is never one str."""
-    with open(path, "rb") as f:
-        s = f.read()
-    marker = b'<div class="ocr_page"'
-    at = s.find(marker)
-    while at != -1:
-        nxt = s.find(marker, at + len(marker))
-        yield _hocr_page(s[at + len(marker): nxt if nxt != -1 else len(s)].decode("utf-8"))
-        at = nxt
+    charles_ocr.iter_hocr): the file is mapped, never read into memory whole."""
+    import mmap
+    with open(path, "rb") as f, mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as s:
+        marker = b'<div class="ocr_page"'
+        at = s.find(marker)
+        while at != -1:
+            nxt = s.find(marker, at + len(marker))
+            yield _hocr_page(s[at + len(marker): nxt if nxt != -1 else len(s)].decode("utf-8"))
+            at = nxt
 
 
 def _hocr_page(p):

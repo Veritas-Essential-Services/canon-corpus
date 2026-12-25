@@ -55,17 +55,17 @@ def read_hocr(path):
 
 
 def iter_hocr(path):
-    """read_hocr's leaves one at a time. The file is split on its ASCII page
-    marker as bytes and each page decoded alone, so only one page's text is
-    ever a str (a 114 MB volume no longer costs ~1 GB to read)."""
-    with open(path, "rb") as f:
-        s = f.read()
-    marker = b'<div class="ocr_page"'
-    at = s.find(marker)
-    while at != -1:
-        nxt = s.find(marker, at + len(marker))
-        yield _hocr_page(s[at + len(marker): nxt if nxt != -1 else len(s)].decode("utf-8"))
-        at = nxt
+    """read_hocr's leaves one at a time. The file is mapped (never read into
+    memory whole) and split on its ASCII page marker, each page decoded alone,
+    so only one page's text is ever a str."""
+    import mmap
+    with open(path, "rb") as f, mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as s:
+        marker = b'<div class="ocr_page"'
+        at = s.find(marker)
+        while at != -1:
+            nxt = s.find(marker, at + len(marker))
+            yield _hocr_page(s[at + len(marker): nxt if nxt != -1 else len(s)].decode("utf-8"))
+            at = nxt
 
 
 def _hocr_page(p):
@@ -119,6 +119,48 @@ def iter_leaves(path):
                 l["bbox"] = tuple(l["bbox"])
                 l["words"] = [tuple(w) for w in l["words"]]
             yield p
+
+
+class Leaves:
+    """A volume's leaves as a read-only sequence that holds them compressed:
+    each line of a save_leaves file is kept zlib-packed, and a leaf is unpacked
+    when asked for (the last `keep` asked for stay unpacked). A whole volume
+    unpacked costs ~400 MB; this costs a few tens."""
+
+    def __init__(self, path, keep=64):
+        import zlib
+        self._z = zlib
+        self._packed = []
+        with gzip.open(path, "rb") as f:
+            for line in f:
+                self._packed.append(zlib.compress(line, 1))
+        self._keep = keep
+        self._hot = collections.OrderedDict()
+
+    def __len__(self):
+        return len(self._packed)
+
+    def __getitem__(self, i):
+        if isinstance(i, slice):
+            return [self[j] for j in range(*i.indices(len(self)))]
+        if i < 0:
+            i += len(self._packed)
+        p = self._hot.get(i)
+        if p is not None:
+            self._hot.move_to_end(i)
+            return p
+        p = json.loads(self._z.decompress(self._packed[i]))
+        for l in p["lines"]:
+            l["bbox"] = tuple(l["bbox"])
+            l["words"] = [tuple(w) for w in l["words"]]
+        self._hot[i] = p
+        if len(self._hot) > self._keep:
+            self._hot.popitem(last=False)
+        return p
+
+    def __iter__(self):
+        for i in range(len(self._packed)):
+            yield self[i]
 
 
 def load_leaves(path, leaves):

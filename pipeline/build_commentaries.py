@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """
+# prov: 2026-12-25 edited (Claude Code): leaves held packed, per-leaf analysis on demand, finished books staged on disk
 build_commentaries.py -- six public-domain commentaries and lectures, shelved
 as drafts, keyed where they can be by the verse they comment on.
 
@@ -610,38 +611,97 @@ def _title(attrs):
 def read_hocr(path):
     """charles_ocr.read_hocr's output, from either attribute order (the
     Hort file puts lang before title)."""
-    with open(path, encoding="utf-8") as f:
-        s = f.read()
-    out = []
-    for p in s.split('<div class="ocr_page"')[1:]:
-        ms = list(LINE.finditer(p))
-        lines = []
-        for i, m in enumerate(ms):
-            seg = p[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(p)]
-            bbox, xs, _ = _title(m.group(1))
-            words = []
-            for w in WORD.finditer(seg):
-                wb, _, conf = _title(w.group(1))
-                t = html.unescape(re.sub('<[^>]+>', '', w.group(2))).strip()
-                if t:
-                    words.append(wb + (conf, t))
-            if words:
-                lines.append({"bbox": bbox, "xs": xs, "words": words, "text": " ".join(w[5] for w in words)})
-        bb = re.search(r'bbox 0 0 (\d+) (\d+)', p)
-        out.append({"w": int(bb.group(1)), "h": int(bb.group(2)), "lines": lines})
-    return out
+    return list(iter_hocr(path))
+
+
+def iter_hocr(path):
+    """read_hocr's leaves one at a time, each page decoded alone (as
+    charles_ocr.iter_hocr): the file is mapped, never read into memory whole."""
+    import mmap
+    with open(path, "rb") as f, mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as s:
+        marker = b'<div class="ocr_page"'
+        at = s.find(marker)
+        while at != -1:
+            nxt = s.find(marker, at + len(marker))
+            yield _hocr_page(s[at + len(marker): nxt if nxt != -1 else len(s)].decode("utf-8"))
+            at = nxt
+
+
+def _hocr_page(p):
+    ms = list(LINE.finditer(p))
+    lines = []
+    for i, m in enumerate(ms):
+        seg = p[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(p)]
+        bbox, xs, _ = _title(m.group(1))
+        words = []
+        for w in WORD.finditer(seg):
+            wb, _, conf = _title(w.group(1))
+            t = html.unescape(re.sub('<[^>]+>', '', w.group(2))).strip()
+            if t:
+                words.append(wb + (conf, t))
+        if words:
+            lines.append({"bbox": bbox, "xs": xs, "words": words, "text": " ".join(w[5] for w in words)})
+    bb = re.search(r'bbox 0 0 (\d+) (\d+)', p)
+    return {"w": int(bb.group(1)), "h": int(bb.group(2)), "lines": lines}
+
+
+class LazyMap:
+    """{leaf: fn(P[leaf])} for a range of leaves, computed when asked for and
+    the last `keep` kept: a reader's per-leaf analysis holds the page's lines,
+    so a dict of every leaf held the whole volume again. fn must be pure."""
+
+    def __init__(self, fn, P, leaves, keep=64):
+        self.fn, self.P, self.leaves, self.keep = fn, P, range(leaves.start, leaves.stop), keep
+        self._hot = collections.OrderedDict()
+
+    def __contains__(self, leaf):
+        return leaf in self.leaves
+
+    def __len__(self):
+        return len(self.leaves)
+
+    def __iter__(self):
+        return iter(self.leaves)
+
+    def keys(self):
+        return iter(self.leaves)
+
+    def __getitem__(self, leaf):
+        if leaf not in self.leaves:
+            raise KeyError(leaf)
+        v = self._hot.get(leaf)
+        if v is None:
+            v = self._hot[leaf] = self.fn(self.P[leaf])
+            if len(self._hot) > self.keep:
+                self._hot.popitem(last=False)
+        else:
+            self._hot.move_to_end(leaf)
+        return v
+
+    def get(self, leaf, default=None):
+        return self[leaf] if leaf in self.leaves else default
+
+    def items(self):
+        for leaf in self.leaves:
+            yield leaf, self[leaf]
+
+
+def leaves_cache(s):
+    return os.path.join(CACHE, f"{s['ia']}.{s['sha256'][:12]}.leaves.jsonl.gz")
 
 
 def pages(slug, s=None):
+    """The scan's leaves (charles_ocr.Leaves: indexable, iterable, held packed).
+    Parsed once and cached beside the hOCR one leaf per line; a volume held
+    whole cost ~400 MB, past what Render Starter's 512 MB leaves a rebuild."""
     s = s or SCANS[slug]
     src = os.path.join(CACHE, f"{s['ia']}_hocr.html")
-    cache = os.path.join(CACHE, f"{s['ia']}.{s['sha256'][:12]}.pages.json.gz")
-    if os.path.exists(cache):
-        return C.load_pages(cache)
-    if not os.path.exists(src) or sha256_file(src) != s["sha256"]:
-        raise SystemExit(f"pinned hOCR missing or changed: {src}\n  run: python3 pipeline/build_commentaries.py --fetch")
-    C.save_pages(read_hocr(src), cache)
-    return C.load_pages(cache)
+    cache = leaves_cache(s)
+    if not os.path.exists(cache):
+        if not os.path.exists(src) or sha256_file(src) != s["sha256"]:
+            raise SystemExit(f"pinned hOCR missing or changed: {src}\n  run: python3 pipeline/build_commentaries.py --fetch")
+        C.save_leaves(iter_hocr(src), cache)
+    return C.Leaves(cache)
 
 # ------------------------------------------------------------------ the page
 
@@ -1595,7 +1655,7 @@ def build_scan(slug, ids):
         P = pages(slug, s)
         a0, b0 = s["leaves"] if s["leaves"] else hort_leaves(P)
         spans.append((a0, b0))
-        A = {leaf: analyse(P[leaf]) for leaf in range(a0, b0 + 1)}
+        A = LazyMap(analyse, P, range(a0, b0 + 1))
         pp = printed_pages({leaf: a["nums"] for leaf, a in A.items()})
         pps[vol] = pp
         seg, start = {}, {}
@@ -2729,7 +2789,7 @@ def work_numbering(book, ids, series="kd"):
 def scan_present(slug):
     """Its pages can be read here: the pages cache, or the hOCR (which pages() checks against its pin)."""
     s = SCANS[slug]
-    return (os.path.exists(os.path.join(CACHE, f"{s['ia']}.{s['sha256'][:12]}.pages.json.gz"))
+    return (os.path.exists(leaves_cache(s))
             or os.path.exists(os.path.join(CACHE, f"{s['ia']}_hocr.html")))
 
 
@@ -2771,12 +2831,12 @@ def build_scan_2b(slug, ids, votes_only=False):
         seg = {}            # WAVE8: a volume under BY_PAGE_FLOOR verse coverage is kept by page (leaf.N)
     m = collections.Counter()
     units = []
-    A = {leaf: analyse(P[leaf]) for leaf in range(a0, b0 + 1)}
+    A = LazyMap(analyse, P, range(a0, b0 + 1))
     nums = {leaf: list(a["nums"]) for leaf, a in A.items()}
     SC = {}
     if reader not in ("alford", "egt"):      # WAVE8: egt reads Alford's page
+        SC = LazyMap(sc_page, P, range(a0, b0 + 1))
         for leaf in range(a0, b0 + 1):
-            SC[leaf] = sc_page(P[leaf])
             nums[leaf] = sorted(set(nums[leaf]) | set(SC[leaf][1]))
     pp = printed_pages(nums)
     kjv_counts = {book: verse_counts(ids, book) for book, _, _ in s["epistles"]}
@@ -3741,8 +3801,8 @@ def build_scan_meyer(slug, ids):
             seg[leaf] = book
     m = collections.Counter()
     units = []
-    A = {leaf: analyse(P[leaf]) for leaf in range(a0, b0 + 1)}
-    SC = {leaf: sc_page(P[leaf]) for leaf in range(a0, b0 + 1)}
+    A = LazyMap(analyse, P, range(a0, b0 + 1))
+    SC = LazyMap(sc_page, P, range(a0, b0 + 1))
     pp = printed_pages({leaf: sorted(set(A[leaf]["nums"]) | set(SC[leaf][1])) for leaf in A})
     kjv_counts = {book: verse_counts(ids, book) for book, _, _ in s["epistles"]}
     nch = {book: max(c) for book, c in kjv_counts.items()}
@@ -4309,8 +4369,8 @@ def build_scan_kdh(slug, ids, votes_only=False):
             seg[leaf] = book
     m = collections.Counter()
     units = []
-    A = {leaf: analyse(P[leaf]) for leaf in range(a0, b0 + 1)}
-    SC = {leaf: kdh_page(P[leaf]) for leaf in range(a0, b0 + 1)}
+    A = LazyMap(analyse, P, range(a0, b0 + 1))
+    SC = LazyMap(kdh_page, P, range(a0, b0 + 1))
     pp = printed_pages({leaf: sorted(set(A[leaf]["nums"]) | set(SC[leaf][1])) for leaf in A})
     kjv_counts = {book: verse_counts(ids, book) for book, _, _ in s["epistles"]}
     counts = {}
@@ -5419,7 +5479,12 @@ def source_absent(slug):
     return slug in GUTENBERG and not os.path.exists(os.path.join(CACHE, GUTENBERG[slug]["file"]))
 
 
-def build(slugs=None):
+def build(slugs=None, keep_blob=True):
+    """{slug: (None, staged file or None, manifest entry)}. A finished book is
+    let go at once: its bytes wait on disk beside the books (<slug>.json.tmp,
+    renamed into place by main once every book is built, as before) unless only
+    the entry is wanted (--check, --report). Holding all 85 in memory grew a
+    full build past Render Starter's 512 MB."""
     ids = kjv_ids()
     out = {}
     for slug in ORDER:
@@ -5431,7 +5496,13 @@ def build(slugs=None):
             continue
         book = build_book(slug, ids)
         blob = json.dumps(book, ensure_ascii=False).encode("utf-8")
-        out[slug] = (book, blob, entry(book, blob))
+        staged = None
+        if keep_blob:
+            staged = os.path.join(BOOKS_DIR, slug + ".json.tmp")
+            with open(staged, "wb") as f:
+                f.write(blob)
+        out[slug] = (None, staged, entry(book, blob))
+        del book, blob
     return out
 
 
@@ -5444,10 +5515,10 @@ def main():
     a = ap.parse_args()
     if a.fetch:
         fetch()
-    built = build(a.books)
+    built = build(a.books, keep_blob=not (a.check or a.report))
     with open(MANIFEST, encoding="utf-8") as f:
         manifest = json.load(f)
-    for slug, (book, _, e) in built.items():
+    for slug, (_, _, e) in built.items():
         m = e["measure"]
         cov = " ".join(f"{b} {c['commented']}/{c['kjv_verses']}" for b, c in m.get("kjv_coverage", {}).items())
         print(f"  {slug:<22}{e['units']:>5} units  {dict(m['units'])}  {cov}  "
@@ -5464,8 +5535,8 @@ def main():
             raise SystemExit(f"CHECK FAILED: rebuilt books differ from the manifest: {bad}")
         print("  CHECK PASSED: every book = its committed manifest entry (built_sha256).")
         return
-    for slug, (_, blob, e) in built.items():
-        write_atomic(os.path.join(BOOKS_DIR, slug + ".json"), blob)
+    for slug, (_, staged, e) in built.items():
+        os.replace(staged, os.path.join(BOOKS_DIR, slug + ".json"))
         manifest[slug] = e
     write_atomic(MANIFEST, json.dumps(manifest, indent=1, ensure_ascii=False).encode("utf-8"))
     print(f"  wrote {len(built)} books + {len(manifest)}-entry manifest")
