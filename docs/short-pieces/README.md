@@ -85,3 +85,16 @@ Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, D
 | `held` | 141 |
 | `todo` | 339 |
 | `notpd` | 56 |
+
+## Batch 6: held works and poems (2026-12-25)
+
+30 rows are now `held`, because a shelf already carries the whole work they name or come from: the Divine Comedy (Longfellow), the Faerie Queene (Smith) for Book I and the Mutabilitie Cantos, Wilde's two comedies, Oedipus and the Theban plays (Storr, Jebb), Livy's early books and the Hannibal books (Bohn), Calvin's Institutes (Beveridge), the Father Brown books, two passages from the Confessions, Donne's Meditation XVII, Scott's Tales of a Grandfather, Chesterton's Defence of Penny Dreadfuls, a chapter of The Brothers Karamazov, the seven Canterbury Tales rows (Purves's edition, already on the adler shelf), and In Memoriam with its section XXVIII.
+
+15 poems were cut: Donne's Holy Sonnets X and XIV (Grierson), Byron's Eve before Waterloo and Apostrophe to the Ocean (Childe Harold), The Owl and the Pussy-Cat, two Dickinson poems, Lowell's First Snow-Fall, Scott's Lullaby of an Infant Chief, Coleridge's Hymn before Sun-rise (the list's "Ode to Mt. Blanc") and the "He prayeth well" stanzas, Emerson's The Titmouse (the list's "Chickadee"), Rands's Cat of Cats, and Belloc's Matilda and Rebecca from Cautionary Tales (PG 27424, added to `short-pieces-poems`). Every text is a Gutenberg transcription.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1047 |
+| `held` | 171 |
+| `todo` | 294 |
+| `notpd` | 56 |
