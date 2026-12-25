@@ -1,0 +1,144 @@
+{
+ "_about": "Public-domain hymnals that hold the hymns the curricula assign (docs/short-pieces/SHORT-PIECES.tsv): each hymn is cut out by a line locator there. Added 2026-12-24 (short-pieces batch 3). No uids minted.",
+ "_author": "various",
+ "_name_words": [
+  "adams",
+  "alexander",
+  "campbell",
+  "concordia",
+  "edmund",
+  "john",
+  "longfellow",
+  "lorenz",
+  "montani",
+  "nicola",
+  "samuel",
+  "sankey"
+ ],
+ "_surname_by_slug": {
+  "adams-hymns-christian-devotion": [
+   "adams"
+  ],
+  "campbell-christian-hymn": [
+   "campbell",
+   "alexander campbell"
+  ],
+  "longfellow-hymns-public-private-devotion": [
+   "longfellow",
+   "samuel longfellow"
+  ],
+  "lorenz-otterbein-hymnal": [
+   "lorenz",
+   "edmund lorenz"
+  ],
+  "missouri-synod-lutheran-hymn-book": [
+   "concordia"
+  ],
+  "montani-st-gregory-hymnal-catholic": [
+   "montani",
+   "nicola montani"
+  ],
+  "sankey-gospel-hymns-1-6": [
+   "sankey"
+  ]
+ },
+ "gutenberg": {
+  "adams-hymns-christian-devotion": [
+   20476,
+   "John G. Adams, Hymns for Christian Devotion Especially Adapted to the Universalist Denomination (PG 20476)"
+  ],
+  "campbell-christian-hymn": [
+   46041,
+   "Alexander Campbell (ed.), The Christian Hymn Book A Compilation of Psalms, Hymns and Spiritual Songs, Original and Selected, by A. Campbell and Others (PG 46041)"
+  ],
+  "longfellow-hymns-public-private-devotion": [
+   33180,
+   "Samuel Longfellow (ed.), Book of Hymns for Public and Private Devotion (PG 33180)"
+  ],
+  "lorenz-otterbein-hymnal": [
+   16455,
+   "Edmund S. Lorenz (ed.), The Otterbein Hymnal For Use in Public and Social Worship (PG 16455)"
+  ],
+  "missouri-synod-lutheran-hymn-book": [
+   76498,
+   "Evangelical Lutheran Hymn-Book, St. Louis: Concordia, 1912 (this printing 1927) (PG 76498)"
+  ],
+  "montani-st-gregory-hymnal-catholic": [
+   23673,
+   "Nicola A. Montani (ed.), The St. Gregory Hymnal and Catholic Choir Book (PG 23673)"
+  ]
+ },
+ "internet_archive": {
+  "sankey-gospel-hymns-1-6": [
+   "gospelhymnsnos1t00sank",
+   "Ira D. Sankey, James McGranahan and George C. Stebbins, Gospel Hymns Nos. 1 to 6, words edition, New York: Biglow & Main, 1895 (IA gospelhymnsnos1t00sank)"
+  ]
+ },
+ "_checks": {
+  "adams-hymns-christian-devotion": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "adams",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "campbell-christian-hymn": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "campbell",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "longfellow-hymns-public-private-devotion": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "longfellow",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "lorenz-otterbein-hymnal": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "lorenz",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "missouri-synod-lutheran-hymn-book": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "concordia",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "montani-st-gregory-hymnal-catholic": {
+   "kind": "gutenberg",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "montani",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "sankey-gospel-hymns-1-6": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "sankey",
+   "identity": "ok",
+   "ia_rights": "ok: published 1895",
+   "ia_date": "1895",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  }
+ }
+}

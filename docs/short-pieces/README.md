@@ -44,3 +44,38 @@ Caveats:
 - **Most Internet Archive cuts are OCR** (the Elson grammar-school readers and Baldwin's Thirty More Famous Stories and Old Stories of the East) and keep their page numbers and running heads.
 - **`held` from title matching is a pointer, not a proof.** It names the shelf whose title matched; open it before relying on it.
 - **Undated rows** come from lists that gave no date. They are only `ok` where the collection that holds them is itself public domain.
+
+## Batch 2: poems (2026-12-24)
+
+125 more poems cut, from a new shelf of 39 Gutenberg books (`pipeline/short-pieces-poems_shelf.json`: the poets' own collections and school anthologies such as *Poems Teachers Ask For*, *The Posy Ring*, *Golden Numbers* and *The Book of Humorous Verse*) and from Gutenberg books other shelves already hold. A row whose source is on another shelf names that shelf; nothing was fetched twice.
+
+How they were found: every todo poem's title was looked up as a standalone line in about 850 Gutenberg poetry books (the listed author's books plus English poetry collections), with the author's name required in the book or beside the poem except in a short list of anthologies, where each hit was read. The cut runs to the next heading of the same style. Every cut was read at its first and last lines, and wrong ones were fixed by hand or dropped. The Sing-Song rhymes have no titles in the 1893 book, so they are cut from their first line to the next rhyme's first line.
+
+Left as todo, with the reason: poems still in copyright or of doubtful date (Desiderata, The Touch of the Master's Hand, Anyway, Galahad and the Grail), titles too common to pin to one poem (Coleridge's "Epigram", "The Optimist"), several where the only hit was a different poem of the same title (Wordsworth's March was found under its real title, "Written in March"; the Dekker cradle song, Cowper's "The Nightingale" and Sara Coleridge's "Trees" were not), and poems in no Gutenberg book searched.
+
+Batch 3 (hymns, same day) is below; the counts after both are in its table.
+
+## Batch 3: hymns (2026-12-24)
+
+77 hymns cut from a new shelf of seven public-domain hymnals (`pipeline/short-pieces-hymns_shelf.json`): *The Otterbein Hymnal* (1892), the Missouri Synod's *Evangelical Lutheran Hymn-Book* (1912; this printing 1927), Campbell's *Christian Hymn Book*, Samuel Longfellow's *Book of Hymns*, the Universalist *Hymns for Christian Devotion*, *The St. Gregory Hymnal* (1920), all from Gutenberg, and Sankey's *Gospel Hymns Nos. 1 to 6* (1895 words edition) from an Internet Archive scan. Each hymn is found by its first line (the curricula list hymns by their common titles, so the first lines were supplied by hand) and cut from its hymn number to the next. The cut keeps the hymnal's tune name, metre and author line. The Sankey cuts are unproofread OCR.
+
+How Great Thou Art (Hine, 1949) and Day by Day (Skoog's English, 1931) are now `notpd`. The 56 hymns left todo are mostly gospel songs from 1895 to 1923 and English hymns (The King of Love, Immortal, Invisible, For All the Saints) that no clean words-only hymnal searched holds. The music editions on the Internet Archive (the 1905 Methodist Hymnal, Hymns Ancient and Modern, the English Hymnal, Tabernacle Hymns) were tried and dropped, because their OCR mixes the words with the music.
+
+Batch 4 (the other kinds, same day) is below; the counts after it are in its table.
+
+## Batch 4: stories, fairy tales, fables and speeches (2026-12-24)
+
+46 more pieces cut by the same title search, run over about 670 more Gutenberg books (each listed author's story, essay and speech collections, plus Lang's fairy books, Baldwin's story books and other school anthologies). Most come from books other shelves already hold: Lang's Blue Fairy Book, Baldwin's Fifty Famous Stories, Joyce's Dubliners, Twain's speeches, Chesterton, Tennyson's Idylls. Eight new books are on `pipeline/short-pieces-prose_shelf.json` (Perrault's Tales of Passed Times, Stickney's two Andersen volumes, Gilbert's Bab Ballads, Jewett's Best Stories, Van Dyke's The Mansion, Poe selections, an Aesop). Three pieces that are whole Gutenberg books (Bartleby, The Gift of the Magi, The Mansion) are cut to the end of the text.
+
+A second pass by hand added 16 more: the Gettysburg Address, Douglass's "What to the Slave Is the Fourth of July?" (the extract he printed in My Bondage and My Freedom), Luther's Ninety-five Theses, Open Letter to the Christian Nobility and Babylonian Captivity (the 1915 Philadelphia Works), Emerson's Self-Reliance, The Legend of Sleepy Hollow, The Jumping Frog (English text only), Forster's The Machine Stops, Perrault's Cinderella, Moodie's Burning the Fallow, four Aesop fables and two stories from Abbott's The Child at Home. Four more books went on the prose shelf for them.
+
+A third pass searched the school readers the reading lists drew from (McGuffey's Third, Fifth and Sixth, Elson's Book Four) and the Grimm and Perrault books already held: 29 more cut, among them fifteen McGuffey lessons, Hansel and Gretel, Rumpelstiltskin, Snow-white, The Elves and the Shoemaker, Perrault's Sleeping Beauty and Little Red Riding-Hood, and Baldwin's Damon and Pythias and Sword of Damocles. Two Cinderella rows are `held` as the same text as the-glass-slipper. Twenty rows are now `notpd`: the Omnibus volumes' modern essays, Flannery O'Connor, and Benét's The Devil and Daniel Webster (1936, renewal not checked).
+
+Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, Douglass, the Treaty of Versailles, Kant), which sit inside larger books under headings the title search cannot match, so they need locating by hand.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1015 |
+| `held` | 141 |
+| `todo` | 350 |
+| `notpd` | 62 |

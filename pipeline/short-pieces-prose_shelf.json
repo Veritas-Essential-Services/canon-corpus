@@ -1,0 +1,238 @@
+{
+ "_about": "Collections that hold assigned short stories, fairy tales, fables, speeches and excerpts from the curricula in docs/short-pieces/SHORT-PIECES.tsv: each piece is cut out by a line locator there. Added 2026-12-24 (short-pieces batch 4). No uids minted.",
+ "_author": "various",
+ "_name_words": [
+  "abbott",
+  "aesop",
+  "allan",
+  "andersen",
+  "cabot",
+  "charles",
+  "christian",
+  "douglass",
+  "dyke",
+  "edgar",
+  "emerson",
+  "frederick",
+  "gilbert",
+  "hans",
+  "henry",
+  "jewett",
+  "john",
+  "orne",
+  "perrault",
+  "poe",
+  "ralph",
+  "sarah",
+  "stevens",
+  "van",
+  "waldo"
+ ],
+ "_surname_by_slug": {
+  "abbott-child-at-home-principles": [
+   "abbott",
+   "john abbott"
+  ],
+  "aesop-aesop-s-fables-new": [
+   "aesop"
+  ],
+  "aesop-fables-new-revised": [
+   "aesop"
+  ],
+  "andersen-fairy-tales-first-series": [
+   "andersen"
+  ],
+  "andersen-fairy-tales-second-series": [
+   "andersen"
+  ],
+  "douglass-my-bondage-my-freedom": [
+   "douglass",
+   "frederick douglass"
+  ],
+  "emerson-essays-ralph-waldo-emerson": [
+   "emerson",
+   "ralph emerson"
+  ],
+  "gilbert-bab-ballads": [
+   "gilbert",
+   "w. gilbert"
+  ],
+  "jewett-best-stories-2": [
+   "jewett",
+   "sarah jewett"
+  ],
+  "perrault-tales-passed-times": [
+   "perrault",
+   "charles perrault"
+  ],
+  "poe-selections-from-poe": [
+   "poe",
+   "edgar poe"
+  ],
+  "van-dyke-mansion": [
+   "van dyke",
+   "henry van dyke"
+  ]
+ },
+ "gutenberg": {
+  "abbott-child-at-home-principles": [
+   18533,
+   "John S. C. (John Stevens Cabot) Abbott, The Child at Home: The Principles of Filial Duty, Familiarly Illustrated (PG 18533)"
+  ],
+  "aesop-aesop-s-fables-new": [
+   11339,
+   "Aesop, Aesop's Fables; a new translation (PG 11339)"
+  ],
+  "aesop-fables-new-revised": [
+   18732,
+   "Aesop, Aesop's Fables: A New Revised Version From Original Sources (PG 18732)"
+  ],
+  "andersen-fairy-tales-first-series": [
+   32571,
+   "Hans Christian Andersen, Hans Andersen's Fairy Tales, First Series, ed. J. H. Stickney, Ginn, 1886/1914 (PG 32571)"
+  ],
+  "andersen-fairy-tales-second-series": [
+   32572,
+   "Hans Christian Andersen, Hans Andersen's Fairy Tales, Second Series, ed. J. H. Stickney, Ginn (PG 32572)"
+  ],
+  "douglass-my-bondage-my-freedom": [
+   202,
+   "Frederick Douglass, My Bondage and My Freedom (PG 202)"
+  ],
+  "emerson-essays-ralph-waldo-emerson": [
+   16643,
+   "Ralph Waldo Emerson, Essays by Ralph Waldo Emerson (PG 16643)"
+  ],
+  "gilbert-bab-ballads": [
+   54452,
+   "W. S. Gilbert, The Bab Ballads, with Which Are Included Songs of a Savoyard (PG 54452)"
+  ],
+  "jewett-best-stories-2": [
+   74980,
+   "Sarah Orne Jewett, The best stories of Sarah Orne Jewett, Volume 2 (of 2) (PG 74980)"
+  ],
+  "perrault-tales-passed-times": [
+   33511,
+   "Charles Perrault, Tales of Passed Times (PG 33511)"
+  ],
+  "poe-selections-from-poe": [
+   8893,
+   "Edgar Allan Poe, Selections from Poe (PG 8893)"
+  ],
+  "van-dyke-mansion": [
+   38312,
+   "Henry Van Dyke, The Mansion (PG 38312)"
+  ]
+ },
+ "internet_archive": {},
+ "_checks": {
+  "abbott-child-at-home-principles": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "abbott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "aesop-aesop-s-fables-new": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "aesop",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": "V. S. Vernon Jones"
+  },
+  "aesop-fables-new-revised": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "aesop",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "andersen-fairy-tales-first-series": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "andersen",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "andersen-fairy-tales-second-series": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "andersen",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "douglass-my-bondage-my-freedom": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "douglass",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "emerson-essays-ralph-waldo-emerson": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "emerson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "gilbert-bab-ballads": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "gilbert",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "jewett-best-stories-2": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jewett",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "perrault-tales-passed-times": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "perrault",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "poe-selections-from-poe": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "poe",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "van-dyke-mansion": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "van dyke",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  }
+ }
+}

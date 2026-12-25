@@ -725,65 +725,65 @@ yussouf	Yussouf	James Russell Lowell	by 1912 (in reader)	poem	elson	elson-reader
 1789-abolition-speech	1789 Abolition Speech	William Wilberforce	1789	speech	pudewa				todo	PD; not yet found in a shelved collection
 3-10-to-yuma	3:10 to Yuma	Elmore Leonard	1953	short_story	white				notpd	published after 1930
 a-baby-sermon	A Baby Sermon	George MacDonald		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-a-better-resurrection	A Better Resurrection	Christina Rossetti	1862	poem	callihan				todo	PD; not yet found in a shelved collection
-a-bird-came-down-the-walk	A bird came down the walk	Emily Dickinson		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-a-birthday	A Birthday	Christina Rossetti	1862	poem	callihan				todo	PD; not yet found in a shelved collection
-a-calendar	A Calendar	Sara Coleridge	1834	poem	ambleside;memoria				todo	PD; not yet found in a shelved collection
-a-charge-to-keep-i-have	A Charge to Keep I Have	Charles Wesley	1762	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-a-child-of-the-king	A Child of the King	Hattie E. Buell	1877	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-a-child-s-prayer	A Child's Prayer	Matilda Betham-Edwards		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+a-better-resurrection	A Better Resurrection	Christina Rossetti	1862	poem	callihan	christina-rossetti	rossetti-poems	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+BETTER[^A-Za-z0-9]+RESURRECTION(?![A-Za-z0-9])|^[^A-Za-z0-9]*ADVENT(?![A-Za-z0-9])	ok	
+a-bird-came-down-the-walk	A bird came down the walk	Emily Dickinson		poem	ambleside	emily-dickinson	dickinson-poems	lines:^[^A-Za-z0-9]*IN[^A-Za-z0-9]+THE[^A-Za-z0-9]+GARDEN(?![A-Za-z0-9])|^[IVXLC]+\.\s*$	ok	titled 'In the Garden' in the 1890s editions
+a-birthday	A Birthday	Christina Rossetti	1862	poem	callihan	christina-rossetti	rossetti-poems	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+BIRTHDAY(?![A-Za-z0-9])|^[^A-Za-z0-9]*REMEMBER(?![A-Za-z0-9])	ok	
+a-calendar	A Calendar	Sara Coleridge	1834	poem	ambleside;memoria	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*(?![A-Za-z0-9])|^Sara Coleridge \[|3411	ok	printed as 'The Garden Year' in the anthology
+a-charge-to-keep-i-have	A Charge to Keep I Have	Charles Wesley	1762	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^403\b|^404\b	ok	
+a-child-of-the-king	A Child of the King	Hattie E. Buell	1877	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^352\b|^353\b	ok	
+a-child-s-prayer	A Child's Prayer	Matilda Betham-Edwards		poem	ambleside	short-pieces-poems	anthology-required-reading-memorizing	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+CHILD[^A-Za-z0-9]+S[^A-Za-z0-9]+PRAYER(?![A-Za-z0-9])|^[^A-Za-z0-9]*JACK[^A-Za-z0-9]+FROST(?![A-Za-z0-9])	ok	
 a-christmas-carol	A Christmas Carol	Christina Rossetti	1872	poem	ambleside				held	held as a whole work: dickens-carol, dickens-carol, dickens-christmas-carol
 a-clean-well-lighted-place	A Clean, Well-Lighted Place	Ernest Hemingway	1933	short_story	white				notpd	published after 1930
 a-cradle-song	A Cradle Song	Thomas Dekker		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 a-defence-of-penny-dreadfuls	A Defence of Penny Dreadfuls	G. K. Chesterton	1901	essay	stanford				todo	PD; not yet found in a shelved collection
-a-descent-into-the-maelstr-m	A Descent into the Maelström	Edgar Allan Poe	1841	short_story	elson				todo	PD; not yet found in a shelved collection
+a-descent-into-the-maelstr-m	A Descent into the Maelström	Edgar Allan Poe	1841	short_story	elson	short-pieces-prose	poe-selections-from-poe	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+DESCENT[^A-Za-z0-9]+INTO[^A-Za-z0-9]+THE[^A-Za-z0-9]+MAELSTR[^A-Za-z0-9]+M(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MASQUE[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+RED[^A-Za-z0-9]+DEATH(?![A-Za-z0-9])|2	ok	
 a-good-man-is-hard-to-find	A Good Man Is Hard to Find	Flannery O'Connor	1953	short_story	white;stanford				notpd	published after 1930
 a-happy-new-year	A Happy New Year	Margaret Sangster		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 a-house-divided	A House Divided	Abraham Lincoln	1858	speech	cc				todo	PD; not yet found in a shelved collection
-a-house-of-cards	A house of cards	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+a-house-of-cards	A house of cards	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+house[^A-Za-z0-9]+of[^A-Za-z0-9]+cards(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+rose[^A-Za-z0-9]+with[^A-Za-z0-9]+such[^A-Za-z0-9]+a[^A-Za-z0-9]+bonny[^A-Za-z0-9]+blush(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
 a-jury-of-her-peers	A Jury of Her Peers	Susan Glaspell	1917	short_story	white				todo	PD; not yet found in a shelved collection
-a-laconic-answer	A Laconic Answer	James Baldwin (reteller)	1896	short_story	baldwin;ambleside				todo	PD; not yet found in a shelved collection
+a-laconic-answer	A Laconic Answer	James Baldwin (reteller)	1896	short_story	baldwin;ambleside	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+LACONIC[^A-Za-z0-9]+ANSWER(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+UNGRATEFUL[^A-Za-z0-9]+GUEST(?![A-Za-z0-9])	ok	
 a-man-for-all-seasons	A Man for All Seasons	Robert Bolt	1960	play	pudewa				notpd	published after 1930
 a-midsummer-night-s-dream	A Midsummer Night's Dream	William Shakespeare	c. 1595	play	kern;omnibus;white;stanford				held	held as a whole work: shakespeare
-a-mighty-fortress-is-our-god	A Mighty Fortress is our God	Martin Luther; tr. Frederick H. Hedge	1529; tr. 1853	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+a-mighty-fortress-is-our-god	A Mighty Fortress is our God	Martin Luther; tr. Frederick H. Hedge	1529; tr. 1853	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^273\b|^274\b	ok	
 a-mother-s-gift	A Mother's Gift	W. Fergusson	by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
 a-retrieved-reformation	A Retrieved Reformation	O. Henry		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
 a-rose-for-emily	A Rose for Emily	William Faulkner	1930	short_story	white				todo	PD; not yet found in a shelved collection
 a-serenade-for-new-year-s-eve	A Serenade for New Year's Eve	anonymous		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 a-song-from-the-suds	A Song from the Suds	Louisa May Alcott	1868	poem	pudewa				todo	PD; not yet found in a shelved collection
 a-thanksgiving	A Thanksgiving	John Kendrick Bangs		poem	ambleside				held	held as a whole work: krauth-altar-threshing-floor, krauth-former-days
-a-thought	A Thought	Robert Louis Stevenson	1885	poem	memoria				todo	PD; not yet found in a shelved collection
-a-valediction-forbidding-mourning	A Valediction: Forbidding Mourning	John Donne	1611	poem	callihan				todo	PD; not yet found in a shelved collection
+a-thought	A Thought	Robert Louis Stevenson	1885	poem	memoria	stevenson	stevenson-a-childs-garden-of-verses	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+THOUGHT(?![A-Za-z0-9])|^[^A-Za-z0-9]*AT[^A-Za-z0-9]+THE[^A-Za-z0-9]+SEA[^A-Za-z0-9]+SIDE(?![A-Za-z0-9])|2	ok	
+a-valediction-forbidding-mourning	A Valediction: Forbidding Mourning	John Donne	1611	poem	callihan	donne-poems	donne-poems-grierson-1	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+Valediction[^A-Za-z0-9]+forbidding[^A-Za-z0-9]+mourning(?![A-Za-z0-9])|^[^A-Za-z0-9]*Loves[^A-Za-z0-9]+diet(?![A-Za-z0-9])	ok	Grierson's edition (1912): his textual notes are printed among the lines
 a-young-lady-named-bright	A Young Lady Named Bright	Edward Lear		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-absalom	Absalom	Nathaniel Parker Wills	by 1912 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
-address-at-a-gathering-of-americans-in-london-july-4-1872	Address at a Gathering of Americans in London, July 4, 1872	Mark Twain	1872	speech	pudewa				todo	PD; not yet found in a shelved collection
-advantages-of-industry	Advantages of Industry	Jacob Abbott	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+absalom	Absalom	Nathaniel Parker Wills	by 1912 (in reader)	poem	elson	elson-readers	elson-grammar-school-literature-4	lines:^[^A-Za-z0-9]*ABSALOM(?![A-Za-z0-9])|^ +\* +\* +\* +\* +\*|3	ok	Elson Grammar School Literature, Book Four, with its headnote and study questions
+address-at-a-gathering-of-americans-in-london-july-4-1872	Address at a Gathering of Americans in London, July 4, 1872	Mark Twain	1872	speech	pudewa	mark-twain	twain-mark-twains-speeches	lines:^[^A-Za-z0-9]*ADDRESS[^A-Za-z0-9]+AT[^A-Za-z0-9]+A[^A-Za-z0-9]+GATHERING[^A-Za-z0-9]+OF[^A-Za-z0-9]+AMERICANS[^A-Za-z0-9]+IN[^A-Za-z0-9]+LONDON[^A-Za-z0-9]+JULY[^A-Za-z0-9]+4[^A-Za-z0-9]+1872(?![A-Za-z0-9])|^[^A-Za-z0-9]*ABOUT[^A-Za-z0-9]+LONDON(?![A-Za-z0-9])	ok	
+advantages-of-industry	Advantages of Industry	Jacob Abbott	by 1879 (in reader)	short_story	mcguffey	short-pieces-prose	abbott-child-at-home-principles	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ADVANTAGES[^A-Za-z0-9]+OF[^A-Za-z0-9]+INDUSTRY(?![A-Za-z0-9])|^[^A-Za-z0-9]*CHAPTER[^A-Za-z0-9]+VII(?![A-Za-z0-9])	ok	
 after-the-party	After the Party	William Wise		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 after-the-rain	After the Rain	Thomas Bailey Aldrich		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-against-idleness-and-mischief	Against Idleness and Mischief	Isaac Watts	1715	poem	ambleside				todo	PD; not yet found in a shelved collection
+against-idleness-and-mischief	Against Idleness and Mischief	Isaac Watts	1715	poem	ambleside	short-pieces-poems	watts-watt-s-songs-against	lines:^[^A-Za-z0-9]*AGAINST[^A-Za-z0-9]+IDLENESS[^A-Za-z0-9]+AND[^A-Za-z0-9]+MISCHIEF(?![A-Za-z0-9])|^[^A-Za-z0-9]*SOLEMN[^A-Za-z0-9]+THOUGHTS[^A-Za-z0-9]+ON[^A-Za-z0-9]+GOD[^A-Za-z0-9]+AND[^A-Za-z0-9]+DEATH(?![A-Za-z0-9])	ok	
 agamemnon	Agamemnon	Aeschylus	458 BC	play	callihan				held	held as a whole work: aeschylus-agamemnon-smyth, aeschylus-agamemnon-smyth, aeschylus-ellis-agamemnon-1920
 ah-holy-jesus	Ah, Holy Jesus	Johann Heermann; tr. Robert Bridges	1630; tr. 1899	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-aladdin-and-the-wonderful-lamp	Aladdin and the Wonderful Lamp	Arabian Nights (Galland); in Lang 1889	c.1710	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
-alas-and-did-my-savior-bleed	Alas, And Did My Savior Bleed? (At the Cross)	Isaac Watts	1707	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+aladdin-and-the-wonderful-lamp	Aladdin and the Wonderful Lamp	Arabian Nights (Galland); in Lang 1889	c.1710	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*ALADDIN[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+WONDERFUL[^A-Za-z0-9]+LAMP(?![A-Za-z0-9])|^THE TALE OF A YOUTH WHO SET OUT|2	ok	
+alas-and-did-my-savior-bleed	Alas, And Did My Savior Bleed? (At the Cross)	Isaac Watts	1707	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^121\b|^122\b	ok	
 all-creatures-of-our-god-and-king	All Creatures of Our God and King	Francis of Assisi; para. William H. Draper	c.1225; para. c.1919	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-all-hail-the-power	All Hail the Power	Edward Perronet	1779	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+all-hail-the-power	All Hail the Power	Edward Perronet	1779	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^154\b|^155\b	ok	
 all-my-hope-on-god-is-founded	All My Hope on God is Founded	Joachim Neander; tr. Robert Bridges	1680; tr. 1899	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 all-praise-to-thee-my-god-this-night	All Praise to Thee, My God, This Night (Tallis's Canon)	Thomas Ken	1674	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-all-s-well	All's Well	John Greenleaf Whittier	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
-all-the-way-my-savior-leads-me	All the Way My Savior Leads Me	Fanny Crosby	1875	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-all-things-bright-and-beautiful	All Things Bright and Beautiful	Cecil Frances Alexander	1848	poem	memoria				todo	PD; not yet found in a shelved collection
+all-s-well	All's Well	John Greenleaf Whittier	by 1911 (in reader)	poem	elson	john-greenleaf-whittier	whittier-works	lines:^[^A-Za-z0-9]*ALL[^A-Za-z0-9]+S[^A-Za-z0-9]+WELL(?![A-Za-z0-9])|^[^A-Za-z0-9]*1850(?![A-Za-z0-9])|2	ok	
+all-the-way-my-savior-leads-me	All the Way My Savior Leads Me	Fanny Crosby	1875	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^42\b|^43\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
+all-things-bright-and-beautiful	All Things Bright and Beautiful	Cecil Frances Alexander	1848	poem	memoria	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*All[^A-Za-z0-9]+things[^A-Za-z0-9]+bright[^A-Za-z0-9]+and[^A-Za-z0-9]+beautiful(?![A-Za-z0-9])|^[^A-Za-z0-9]*An[^A-Za-z0-9]+Order[^A-Za-z0-9]+for[^A-Za-z0-9]+a[^A-Za-z0-9]+Picture(?![A-Za-z0-9])	ok	
 alypius-and-the-gladiators	Alypius and the Gladiators (Confessions VI)	Saint Augustine	c.397-400	excerpt	cc				todo	PD; not yet found in a shelved collection
-am-i-a-soldier-of-the-cross	Am I A Soldier Of The Cross?	Isaac Watts	c.1724	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-amazing-grace	Amazing Grace	John Newton	1779	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+am-i-a-soldier-of-the-cross	Am I A Soldier Of The Cross?	Isaac Watts	c.1724	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^426\b|^427\b	ok	
+amazing-grace	Amazing Grace	John Newton	1779	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^332\b|^333\b	ok	
 amendments-to-the-constitution	Amendments to the Constitution	U.S. Congress / states	1789-	document	cc				todo	PD; not yet found in a shelved collection
 american-and-french-revolutions-compared	American and French Revolutions Compared	Friedrich von Gentz	1800	essay	omnibus				todo	PD; not yet found in a shelved collection
 american-romantics-unit	American Romantics unit (stories provided)	various		short_story	stanford				todo	date not recorded by the list; not found in a shelved collection
-amoretti	Amoretti (Sonnets I, XXX, LXXV)	Edmund Spenser	1595	poem	callihan				todo	PD; not yet found in a shelved collection
+amoretti	Amoretti (Sonnets I, XXX, LXXV)	Edmund Spenser	1595	poem	callihan	short-pieces-poems	spenser-poetical-works-edmund-spenser	lines:^[^A-Za-z0-9]*AMORETTI(?![A-Za-z0-9])|^[^A-Za-z0-9]*EPITHALAMION(?![A-Za-z0-9])|2	ok	the whole sequence with the editor's notes; sonnets I, XXX and LXXV are inside it
 an-admonition-to-the-parliament	An Admonition to the Parliament	John Field and Thomas Wilcox	1572	document	callihan				todo	PD; not yet found in a shelved collection
 an-enquiry-concerning-human-understanding	An Enquiry Concerning Human Understanding (Sections IV, V, XII)	David Hume	1748	excerpt	callihan				held	held as a whole work: hume-enquiry
-an-essay-on-criticism	An Essay on Criticism	Alexander Pope	1711	poem	callihan				todo	PD; not yet found in a shelved collection
-an-essay-on-man	An Essay on Man	Alexander Pope	1734	poem	callihan				todo	PD; not yet found in a shelved collection
-an-evening-hymn	An Evening Hymn	Thomas Ken	1695	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+an-essay-on-criticism	An Essay on Criticism	Alexander Pope	1711	poem	callihan	mason-poetry	pope-rape-lock	lines:^[^A-Za-z0-9]*AN[^A-Za-z0-9]+ESSAY[^A-Za-z0-9]+ON[^A-Za-z0-9]+CRITICISM(?![A-Za-z0-9])|^[^A-Za-z0-9]*AN[^A-Za-z0-9]+ESSAY[^A-Za-z0-9]+ON[^A-Za-z0-9]+MAN(?![A-Za-z0-9])|3	ok	
+an-essay-on-man	An Essay on Man	Alexander Pope	1734	poem	callihan	mason-poetry	pope-essay-man	lines:^[^A-Za-z0-9]*AN[^A-Za-z0-9]+ESSAY[^A-Za-z0-9]+ON[^A-Za-z0-9]+MAN(?![A-Za-z0-9])|^MORAL ESSAYS,|2	ok	all four epistles, with Pope's Design and arguments
+an-evening-hymn	An Evening Hymn	Thomas Ken	1695	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^36\b|^37\b	ok	
 an-evening-prayer	An Evening Prayer (If I have wounded any soul today)	Charles H. Gabriel	1911	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 an-ideal-husband	An Ideal Husband	Oscar Wilde	1895	play	stanford				todo	PD; not yet found in a shelved collection
 an-inquiry-into-the-human-mind-on-the-principles-of-common-s	An Inquiry into the Human Mind on the Principles of Common Sense (selections)	Thomas Reid	1764	excerpt	callihan				todo	PD; not yet found in a shelved collection
@@ -797,87 +797,87 @@ apologia	Apologia (excerpt)	Christopher Columbus	c.1500	letter	cc				todo	PD; no
 apology-of-the-augsburg-confession	Apology of the Augsburg Confession	Philip Melanchthon	1531	excerpt	callihan				todo	PD; not yet found in a shelved collection
 apostles-creed	Apostles' Creed	Anonymous (early church)	c. 2nd-8th c.	document	omnibus				held	held as a whole work: witsius-apostles-creed-1, witsius-apostles-creed-2
 apostrophe-to-the-ocean	Apostrophe to the Ocean	Lord Byron	1818	excerpt	elson				todo	PD; not yet found in a shelved collection
-araby	Araby	James Joyce	1914	short_story	stanford				todo	PD; not yet found in a shelved collection
+araby	Araby	James Joyce	1914	short_story	stanford	james-joyce	joyce-dubliners	lines:^[^A-Za-z0-9]*ARABY(?![A-Za-z0-9])|^[^A-Za-z0-9]*EVELINE(?![A-Za-z0-9])	ok	
 are-women-human	Are Women Human?	Dorothy L. Sayers	1938	essay	stanford				notpd	published after 1930
 articles-of-confederation	Articles of Confederation	Continental Congress	1777/1781	document	omnibus;cc				todo	PD; not yet found in a shelved collection
 as-rich-as-croesus	As Rich as Croesus	James Baldwin (reteller)	1905	short_story	baldwin				todo	PD; not yet found in a shelved collection
 at-calvary	At Calvary	William R. Newell	1895	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-at-the-seaside	At the Seaside	Robert Louis Stevenson	1885	poem	pudewa				todo	PD; not yet found in a shelved collection
+at-the-seaside	At the Seaside	Robert Louis Stevenson	1885	poem	pudewa	short-pieces-poems	stevenson-child-s-garden	lines:^[^A-Za-z0-9]*AT[^A-Za-z0-9]+THE[^A-Za-z0-9]+SEASIDE(?![A-Za-z0-9])|^[^A-Za-z0-9]*HAPPY[^A-Za-z0-9]+THOUGHT(?![A-Za-z0-9])|2	ok	
 at-the-zoo	At The Zoo	William Makepeace Thackeray		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 atlanta-exposition-address	Atlanta Exposition Address	Booker T. Washington	1895	speech	cc				todo	PD; not yet found in a shelved collection
-autumn-rilke	Autumn (Herbst)	Rainer Maria Rilke	1902	poem	white				todo	PD; not yet found in a shelved collection
-awake-my-soul-and-with-the-sun	Awake My Soul and With the Sun	Thomas Ken	1674	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+autumn-rilke	Autumn (Herbst)	Rainer Maria Rilke	1902	poem	white	jessie-lemont	jle-38594	lines:^[^A-Za-z0-9]*AUTUMN(?![A-Za-z0-9])|^[^A-Za-z0-9]*SILENT[^A-Za-z0-9]+HOUR(?![A-Za-z0-9])|2	ok	
+awake-my-soul-and-with-the-sun	Awake My Soul and With the Sun	Thomas Ken	1674	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^52\b|^53\b	ok	
 ballad-of-the-tempest	Ballad of the Tempest	James T. Fields		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 baptismal-instructions	Baptismal Instructions	John Chrysostom	c. 390	sermon	callihan				todo	PD; not yet found in a shelved collection
-bartleby-the-scrivener	Bartleby, the Scrivener	Herman Melville		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
+bartleby-the-scrivener	Bartleby, the Scrivener	Herman Melville		short_story	pudewa	melville	melville-bartleby-the-scrivener	lines:^[^A-Za-z0-9]*Bartleby[^A-Za-z0-9]+The[^A-Za-z0-9]+Scrivener(?![A-Za-z0-9])|END OF TH[EI]S? ?PROJECT GUTENBERG	ok	the whole book (PG 11231); runs to the end of the text
 be-still-my-soul	Be Still My Soul	Katharina von Schlegel; tr. Jane Borthwick	1752; tr. 1855	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 be-thou-my-vision	Be Thou My Vision	Old Irish; tr. Mary Byrne, versified Eleanor Hull	1905/1912 (tr.)	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-beauty-and-the-beast	Beauty and the Beast	Jeanne-Marie Leprince de Beaumont	1756	fairy_tale	stanford;ambleside				todo	the heading found was Jacobs's note on the tale, not the tale
-before-the-rain	Before the Rain	Thomas Bailey Aldrich		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+beauty-and-the-beast	Beauty and the Beast	Jeanne-Marie Leprince de Beaumont	1756	fairy_tale	stanford;ambleside	short-pieces-prose	perrault-tales-passed-times	lines:^[^A-Za-z0-9]*BEAUTY[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+BEAST(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BENEVOLENT[^A-Za-z0-9]+FROG(?![A-Za-z0-9])|2	ok	Perrault's collection as translated in Tales of Passed Times prints Madame de Beaumont's tale
+before-the-rain	Before the Rain	Thomas Bailey Aldrich		poem	ambleside	short-pieces-poems	wiggin-golden-numbers-youth	lines:^[^A-Za-z0-9]*Before[^A-Za-z0-9]+the[^A-Za-z0-9]+Rain(?![A-Za-z0-9])|^[^A-Za-z0-9]*Rain[^A-Za-z0-9]+in[^A-Za-z0-9]+Summer(?![A-Za-z0-9])|2	ok	
 bellerophon-and-the-chimera	Bellerophon and the Chimera	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-beneath-the-cross-of-jesus	Beneath the Cross of Jesus	Elizabeth C. Clephane	1868	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+beneath-the-cross-of-jesus	Beneath the Cross of Jesus	Elizabeth C. Clephane	1868	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^32\b|^33\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
 beowulf	Beowulf	Anonymous	c. 700-1000	poem	callihan;kern;omnibus;pudewa;stanford				held	held as a whole work: beowulf, beowulf, beowulf-gummere
 beowulf-the-monsters-and-the-critics	Beowulf: The Monsters and the Critics	J. R. R. Tolkien	1936	essay	stanford				notpd	published after 1930
-beware-of-the-first-drink	Beware of the First Drink		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
-blessed-assurance	Blessed Assurance	Fanny Crosby	1873	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-blest-be-the-tie-that-binds	Blest Be the Tie That Binds	John Fawcett	1782	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-blowing-bubbles	Blowing Bubbles	William Allingham		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+beware-of-the-first-drink	Beware of the First Drink		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*BEWARE[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+FIRST[^A-Za-z0-9]+DRINK(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
+blessed-assurance	Blessed Assurance	Fanny Crosby	1873	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^304\b|^305\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
+blest-be-the-tie-that-binds	Blest Be the Tie That Binds	John Fawcett	1782	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^471\b|^472\b	ok	
+blowing-bubbles	Blowing Bubbles	William Allingham		poem	ambleside	short-pieces-poems	wiggin-golden-numbers-youth	lines:^[^A-Za-z0-9]*Blowing[^A-Za-z0-9]+Bubbles(?![A-Za-z0-9])|^[^A-Za-z0-9]*Bicycling[^A-Za-z0-9]+Song(?![A-Za-z0-9])|2	ok	
 book-of-common-prayer-of-ceremonies-order-for-holy-communion	Book of Common Prayer: Of Ceremonies; Order for Holy Communion; Form of Solemnization of Matrimony	Church of England	1559	excerpt	callihan				todo	PD; not yet found in a shelved collection
 brandenburg-gate-speech	Brandenburg Gate Speech (Tear Down This Wall)	Ronald Reagan	1987	speech	pudewa				notpd	published after 1930
 break-thou-the-bread-of-life	Break Thou The Bread of Life	Mary A. Lathbury	1877	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 brown-v-board-of-education-of-topeka	Brown v. Board of Education of Topeka	Earl Warren	1954 (post-1930)	document	cc				notpd	published after 1930
-burning-of-fallow	Burning of Fallow	Mrs. Susanna Moodie	by 1879 (in reader)	excerpt	mcguffey				todo	PD; not yet found in a shelved collection
+burning-of-fallow	Burning of Fallow	Mrs. Susanna Moodie	by 1879 (in reader)	excerpt	mcguffey	susanna-moodie	smoodie-roughing-it-in-the-bush	lines:^[^A-Za-z0-9]*BURNING[^A-Za-z0-9]+THE[^A-Za-z0-9]+FALLOW(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+FORGOTTEN[^A-Za-z0-9]+DREAM(?![A-Za-z0-9])	ok	
 caesar-and-the-pirates	Caesar and the Pirates	Charles Morris (adapted)		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 casabianca-hemans	Casabianca	Felicia Hemans	1826	poem	elson				held	same cut as casabianca
-casey-at-the-bat	Casey at the Bat	Ernest Lawrence Thayer	1888	poem	pudewa				todo	PD; not yet found in a shelved collection
-casey-s-revenge	Casey's Revenge	Grantland Rice	1907	poem	pudewa				todo	PD; not yet found in a shelved collection
+casey-at-the-bat	Casey at the Bat	Ernest Lawrence Thayer	1888	poem	pudewa	short-pieces-poems	wells-humorous	lines:^[^A-Za-z0-9]*CASEY[^A-Za-z0-9]+AT[^A-Za-z0-9]+THE[^A-Za-z0-9]+BAT(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+PIED[^A-Za-z0-9]+PIPER[^A-Za-z0-9]+OF[^A-Za-z0-9]+HAMELIN(?![A-Za-z0-9])	ok	
+casey-s-revenge	Casey's Revenge	Grantland Rice	1907	poem	pudewa	short-pieces-poems	rice-base-ball-ballads	lines:^[^A-Za-z0-9]*CASEY[^A-Za-z0-9]+S[^A-Za-z0-9]+REVENGE(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BUG[^A-Za-z0-9]+S[^A-Za-z0-9]+VIEW[^A-Za-z0-9]+POINT(?![A-Za-z0-9])|2	ok	
 cassio-and-iago	Cassio and Iago	William Shakespeare (Othello)	c.1603	excerpt	elson				held	held as a whole work: shakespeare
 celery	Celery	Ogden Nash	1941	poem	pudewa				notpd	published after 1930
 certainty	Certainty	Emily Dickinson		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 chalcedonian-creed	Chalcedonian Creed (Definition of Chalcedon)	Council of Chalcedon	AD 451	document	omnibus				todo	PD; not yet found in a shelved collection
-charlie-and-rob	Charlie and Rob		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+charlie-and-rob	Charlie and Rob		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*CHARLIE[^A-Za-z0-9]+AND[^A-Za-z0-9]+ROB(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 chickadee	Chickadee	Ralph Waldo Emerson	1863	poem	ambleside				todo	PD; not yet found in a shelved collection
 children-of-the-heavenly-father	Children of the Heavenly Father	Carolina Sandell Berg; tr. Ernst W. Olson	c.1855; tr. 1925	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 choruses-from-the-rock	"Choruses from ""The Rock"""	T. S. Eliot	1934	poem	kern				notpd	published after 1930
-christmas-day	Christmas Day	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-christmas-day-and-every-day	Christmas Day and Every Day	George MacDonald		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+christmas-day	Christmas Day	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-verses	lines:^[^A-Za-z0-9]*CHRISTMAS[^A-Za-z0-9]+DAY(?![A-Za-z0-9])|^[^A-Za-z0-9]*CHRISTMASTIDE(?![A-Za-z0-9])	ok	
+christmas-day-and-every-day	Christmas Day and Every Day	George MacDonald		poem	ambleside	short-pieces-poems	hyett-fifty-christmas-children	lines:^[^A-Za-z0-9]*CHRISTMAS[^A-Za-z0-9]+DAY[^A-Za-z0-9]+AND[^A-Za-z0-9]+EVERY[^A-Za-z0-9]+DAY(?![A-Za-z0-9])|^[^A-Za-z0-9]*GEORGE[^A-Za-z0-9]+MACDONALD(?![A-Za-z0-9])	ok	
 cincinnatus-rules-rome	Cincinnatus Rules Rome	Roman legend (Livy)		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-cinderella	Cinderella	traditional (Perrault/Grimm)	1697/1812	fable	kern				todo	PD; not yet found in a shelved collection
+cinderella	Cinderella	traditional (Perrault/Grimm)	1697/1812	fable	kern				held	same text as the-glass-slipper (Perrault's Cinderella)
 cinderella-rackham	Cinderella	Arthur Rackham and C. S. Evans	1919	fairy_tale	pudewa				todo	PD; not yet found in a shelved collection
-cinderella-tale	Cinderella	folk tale (Perrault/Grimm)	1697	fairy_tale	stanford				todo	PD; not yet found in a shelved collection
+cinderella-tale	Cinderella	folk tale (Perrault/Grimm)	1697	fairy_tale	stanford				held	same text as the-glass-slipper (Perrault's Cinderella)
 civil-disobedience	Civil Disobedience	Henry David Thoreau	1849	essay	omnibus				held	held as a whole work: thoreau-walden
 clericis-laicos	Clericis Laicos	Boniface VIII	1296	document	callihan				todo	PD; not yet found in a shelved collection
 code-of-hammurabi	Code of Hammurabi	Hammurabi	c. 1754 BC	document	omnibus				todo	PD; not yet found in a shelved collection
 come-down-o-love-divine	Come Down, O Love Divine	Bianco da Siena; tr. R. F. Littledale	c.1400; tr. 1867	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-come-thou-almighty-king	Come Thou Almighty King	anonymous	c.1757	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-come-thou-fount-of-every-blessing	Come Thou Fount of Every Blessing	Robert Robinson	1758	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+come-thou-almighty-king	Come Thou Almighty King	anonymous	c.1757	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^75\b|^76\b	ok	
+come-thou-fount-of-every-blessing	Come Thou Fount of Every Blessing	Robert Robinson	1758	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^338\b|^339\b	ok	
 come-unto-these-yellow-sands	Come unto These Yellow Sands	William Shakespeare	c.1611	poem	elson				held	held as a whole work: shakespeare
-come-ye-disconsolate	Come, Ye Disconsolate	Thomas Moore	1816	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-come-ye-sinners-poor-and-needy	Come Ye Sinners, Poor and Needy	Joseph Hart	1759	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-come-ye-thankful-people-come	Come, Ye Thankful People, Come	Henry Alford	1844	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+come-ye-disconsolate	Come, Ye Disconsolate	Thomas Moore	1816	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^374\b|^375\b	ok	
+come-ye-sinners-poor-and-needy	Come Ye Sinners, Poor and Needy	Joseph Hart	1759	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^223\b|^224\b	ok	
+come-ye-thankful-people-come	Come, Ye Thankful People, Come	Henry Alford	1844	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^295\b|^296\b	ok	
 commentary-on-the-heidelberg-catechism	Commentary on the Heidelberg Catechism (Questions 86-91)	Zacharias Ursinus	1585	excerpt	callihan				todo	PD; not yet found in a shelved collection
 common-sense	Common Sense	Thomas Paine	1776	essay	omnibus				held	held as a whole work: lang-cock-lane, paine-common-sense, singles-nonfiction-2-yoritomo-tashi-common-sense-how-to-exercise-it
 compendium-of-theology	Compendium of Theology (chs. 1-15, 72-83, 103-107, 114-117, 127-184, 241-246)	Thomas Aquinas	c. 1273	excerpt	callihan				held	held as a whole work: pendleton-christian-doctrines
 confession	Confession	St. Patrick	5th c.	letter	callihan				todo	PD; not yet found in a shelved collection
-conscience-and-remorse	Conscience and Remorse	Paul Laurence Dunbar		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-consequences-of-idleness	Consequences of Idleness	Jacob Abbott	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+conscience-and-remorse	Conscience and Remorse	Paul Laurence Dunbar		poem	pudewa	paul-laurence-dunbar	pldunbar-complete-poems-of-paul-laurence-dunbar	lines:^[^A-Za-z0-9]*CONSCIENCE[^A-Za-z0-9]+AND[^A-Za-z0-9]+REMORSE(?![A-Za-z0-9])|^[^A-Za-z0-9]*IONE(?![A-Za-z0-9])|2	ok	
+consequences-of-idleness	Consequences of Idleness	Jacob Abbott	by 1879 (in reader)	short_story	mcguffey	short-pieces-prose	abbott-child-at-home-principles	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+CONSEQUENCES[^A-Za-z0-9]+OF[^A-Za-z0-9]+IDLENESS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ADVANTAGES[^A-Za-z0-9]+OF[^A-Za-z0-9]+INDUSTRY(?![A-Za-z0-9])	ok	
 council-of-trent-decree-on-justification	Council of Trent: Decree on Justification	Council of Trent	1547	document	callihan				todo	PD; not yet found in a shelved collection
 count-your-blessings	Count Your Blessings	Johnson Oatman Jr.	1897	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 courage	Courage	Sister M. Eulalia, RSM		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-crown-him-with-many-crowns	Crown Him with Many Crowns	Matthew Bridges; Godfrey Thring	1851; 1874	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-crumbs-to-the-birds	Crumbs To The Birds	Charles Lamb		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+crown-him-with-many-crowns	Crown Him with Many Crowns	Matthew Bridges; Godfrey Thring	1851; 1874	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^300\b|^301\b	ok	
+crumbs-to-the-birds	Crumbs To The Birds	Charles Lamb		poem	ambleside	lamb	lamb-works-lucas-books-for-children	lines:^[^A-Za-z0-9]*CRUMBS[^A-Za-z0-9]+TO[^A-Za-z0-9]+THE[^A-Za-z0-9]+BIRDS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ROOK[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+SPARROWS(?![A-Za-z0-9])	ok	
 daedalus-and-icarus	Daedalus and Icarus	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-daffadowndilly	Daffadowndilly	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-damon-and-pythias-legend	Damon and Pythias	Greek legend		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+daffadowndilly	Daffadowndilly	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*Growing[^A-Za-z0-9]+in[^A-Za-z0-9]+the[^A-Za-z0-9]+vale(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+linnet[^A-Za-z0-9]+in[^A-Za-z0-9]+a[^A-Za-z0-9]+gilded[^A-Za-z0-9]+cage(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
+damon-and-pythias-legend	Damon and Pythias	Greek legend		excerpt	pudewa	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*DAMON[^A-Za-z0-9]+AND[^A-Za-z0-9]+PYTHIAS(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+LACONIC[^A-Za-z0-9]+ANSWER(?![A-Za-z0-9])	ok	
 daniel-and-the-lions-den	Daniel and the Lions' Den (Daniel 6)	Bible		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 dare-to-do-right	Dare to Do Right	George L. Taylor	1857	poem	elson				todo	PD; not yet found in a shelved collection
 david-and-goliath	David and Goliath (1 Samuel 17)	Bible		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-day-by-day	Day by Day (and with each passing moment)	Carolina Sandell Berg; tr. A. L. Skoog	1865; tr. 1931	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+day-by-day	Day by Day (and with each passing moment)	Carolina Sandell Berg; tr. A. L. Skoog	1865; tr. 1931	hymn	ambleside				notpd	the usual English is A. L. Skoog, 1931
 de-descriptione-temporum	De Descriptione Temporum	C. S. Lewis	1954	essay	callihan				notpd	published after 1930
 dear-lord-and-father-of-mankind	Dear Lord and Father of Mankind	John Greenleaf Whittier	1872	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 death-of-a-salesman	Death of a Salesman	Arthur Miller	1949	play	omnibus				notpd	published after 1930
 declaration-of-independence	Declaration of Independence	Thomas Jefferson et al. (Continental Congress)	1776	document	omnibus;pudewa;cc				held	held whole as founding-declaration on american-founding
-deeds-of-kindness	Deeds of Kindness		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+deeds-of-kindness	Deeds of Kindness		by 1879 (in reader)	short_story	mcguffey	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*DEEDS[^A-Za-z0-9]+OF[^A-Za-z0-9]+KINDNESS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LION[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+MOUSE(?![A-Za-z0-9])	ok	a poem by Epes Sargent, as the anthology credits it
 defense-of-the-alamo	Defense of the Alamo	Joaquin Miller		poem	cc				todo	date not recorded by the list; not found in a shelved collection
 defensor-pacis	Defensor Pacis	Marsilius of Padua	1324	excerpt	callihan				todo	PD; not yet found in a shelved collection
 democracy-in-america	Democracy in America (selections)	Alexis de Tocqueville	1835-1840	excerpt	callihan;omnibus				held	held as a whole work: tocqueville-democracy-1, tocqueville-democracy-2
@@ -888,54 +888,54 @@ divine-comedy-paradise	Divine Comedy: Paradise (Esolen trans.)	Dante Alighieri	c
 divine-comedy-paradiso	Divine Comedy: Paradiso	Dante Alighieri	c. 1308-1320	poem	callihan				todo	PD; not yet found in a shelved collection
 divine-comedy-purgatorio	Divine Comedy: Purgatorio	Dante Alighieri	c. 1308-1320	poem	callihan				todo	PD; not yet found in a shelved collection
 divine-comedy-purgatory	Divine Comedy: Purgatory (Esolen trans.)	Dante Alighieri	c. 1308-1320	poem	kern				held	held as a whole work: longfellow-purgatorio
-doctor-goldsmith	Doctor Goldsmith	James Baldwin (reteller)	1896	short_story	baldwin;ambleside				todo	PD; not yet found in a shelved collection
+doctor-goldsmith	Doctor Goldsmith	James Baldwin (reteller)	1896	short_story	baldwin;ambleside	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*DOCTOR[^A-Za-z0-9]+GOLDSMITH(?![A-Za-z0-9])|^THE KINGDOMS\.	ok	
 don-juan	Don Juan	Moliere	1665	play	stanford				todo	PD; not yet found in a shelved collection
-don-t-kill-the-birds	Don't Kill the Birds		by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
-dover-beach	Dover Beach	Matthew Arnold	1867	poem	callihan				todo	PD; not yet found in a shelved collection
+don-t-kill-the-birds	Don't Kill the Birds		by 1879 (in reader)	poem	mcguffey	short-pieces-poems	anthology-gems-poetry-girls-boys	lines:^[^A-Za-z0-9]*DON[^A-Za-z0-9]+T[^A-Za-z0-9]+KILL[^A-Za-z0-9]+THE[^A-Za-z0-9]+BIRDS(?![A-Za-z0-9])|^[^A-Za-z0-9]*QUESTIONS[^A-Za-z0-9]+AND[^A-Za-z0-9]+ANSWERS(?![A-Za-z0-9])	ok	
+dover-beach	Dover Beach	Matthew Arnold	1867	poem	callihan	mason-poetry	arnold-poems-matthew-arnold	lines:^[^A-Za-z0-9]*DOVER[^A-Za-z0-9]+BEACH(?![A-Za-z0-9])|^[^A-Za-z0-9]*GROWING[^A-Za-z0-9]+OLD(?![A-Za-z0-9])|2	ok	
 dred-scott-v-sandford	Dred Scott v. Sandford	Roger B. Taney	1857	document	cc				todo	PD; not yet found in a shelved collection
-east-of-the-sun-and-west-of-the-moon	East of the Sun and West of the Moon	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+east-of-the-sun-and-west-of-the-moon	East of the Sun and West of the Moon	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*EAST[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+SUN[^A-Za-z0-9]+AND[^A-Za-z0-9]+WEST[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+MOON(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+YELLOW[^A-Za-z0-9]+DWARF(?![A-Za-z0-9])|2	ok	
 eclogues-and-georgics	Eclogues and Georgics	Virgil	c. 39-29 BC	poem	omnibus				held	held as a whole work: virgil-conington-works-1880, virgil-eclogues, virgil-fairclough-v1
 england-s-sovereigns-in-verse	England's Sovereigns in Verse	anonymous (mnemonic verse)		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
 enlightenment-thinkers	Enlightenment Thinkers	Various (Kramnick ed.)	17th-18th c.	excerpt	omnibus				todo	PD; not yet found in a shelved collection
-envy	Envy	Charles Lamb		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+envy	Envy	Charles Lamb		poem	ambleside	lamb	lamb-works-lucas-books-for-children	lines:^[^A-Za-z0-9]*ENVY(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+REAPER[^A-Za-z0-9]+S[^A-Za-z0-9]+CHILD(?![A-Za-z0-9])	ok	
 epic-of-gilgamesh	Epic of Gilgamesh	Anonymous (Mesopotamian)	c. 2100-1200 BC	poem	omnibus;pudewa				todo	PD; not yet found in a shelved collection
 epigram	Epigram	Samuel Taylor Coleridge		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 epistle-to-diognetus	Epistle to Diognetus	Anonymous	2nd c. AD	letter	callihan				held	held as a whole work: diognetus-lake, diognetus-lightfoot
-essay-aesthetics	Essay: Aesthetics	Gene Edward Veith		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-anthropology	Essay: Anthropology	David Ayers		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-architecture	Essay: Architecture	Karen Mulder		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-business	Essay: Business	Marlin Detweiler		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-dramatic-arts	Essay: Dramatic Arts	Brian Godawa		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-economics	Essay: Economics	David Bahnsen		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-engineering	Essay: Engineering	Mike Bright		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-law	Essay: Law	John Warwick Montgomery		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-mathematics	Essay: Mathematics	Mitch Stokes		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-media	Essay: Media	Roy Atwood		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-music	Essay: Music	Greg Wilbur		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-natural-sciences	Essay: Natural Sciences	Gordon Wilson		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
+essay-aesthetics	Essay: Aesthetics	Gene Edward Veith		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-anthropology	Essay: Anthropology	David Ayers		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-architecture	Essay: Architecture	Karen Mulder		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-business	Essay: Business	Marlin Detweiler		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-dramatic-arts	Essay: Dramatic Arts	Brian Godawa		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-economics	Essay: Economics	David Bahnsen		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-engineering	Essay: Engineering	Mike Bright		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-law	Essay: Law	John Warwick Montgomery		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-mathematics	Essay: Mathematics	Mitch Stokes		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-media	Essay: Media	Roy Atwood		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-music	Essay: Music	Greg Wilbur		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-natural-sciences	Essay: Natural Sciences	Gordon Wilson		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
 essay-on-education	"Essay on education (""Reflections on the Right Use of School Studies with a View to the Love of God"")"	Simone Weil	1942	essay	stanford				notpd	published after 1930
-essay-philosophy	Essay: Philosophy	Douglas Wilson		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-poetry	Essay: Poetry	Robert Siegel		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-politics	Essay: Politics	Frank Guliuzza		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-psychology	Essay: Psychology	C. Eric Jones and Eric L. Johnson		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-sociology	Essay: Sociology	David Ayers		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
-essay-sport-and-recreation	Essay: Sport and Recreation	Robert Spinney		essay	omnibus				todo	date not recorded by the list; not found in a shelved collection
+essay-philosophy	Essay: Philosophy	Douglas Wilson		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-poetry	Essay: Poetry	Robert Siegel		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-politics	Essay: Politics	Frank Guliuzza		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-psychology	Essay: Psychology	C. Eric Jones and Eric L. Johnson		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-sociology	Essay: Sociology	David Ayers		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
+essay-sport-and-recreation	Essay: Sport and Recreation	Robert Spinney		essay	omnibus				notpd	a modern essay in the Omnibus volumes (2000s); in copyright
 euclid-s-elements	Euclid's Elements	Euclid	c. 300 BC	excerpt	omnibus				held	held as a whole work: euclid-heath-v1, euclid-heath-v2, euclid-heath-v3
-evening	Evening	Emily Dickinson		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+evening	Evening	Emily Dickinson		poem	ambleside	emily-dickinson	dickinson-poems	lines:^[^A-Za-z0-9]*EVENING(?![A-Za-z0-9])|^[^A-Za-z0-9]*XXV(?![A-Za-z0-9])	ok	
 exsurge-domine	Exsurge Domine	Leo X	1520	document	callihan				todo	PD; not yet found in a shelved collection
-fable	Fable	Ralph Waldo Emerson	1846	poem	ambleside				todo	not found in a shelved collection
+fable	Fable	Ralph Waldo Emerson	1846	poem	ambleside	rwemerson	emerson-poems	lines:^[^A-Za-z0-9]*FABLE(?![A-Za-z0-9])|^[^A-Za-z0-9]*ODE(?![A-Za-z0-9])|2	ok	
 fairest-lord-jesus-beautiful-saviour	Fairest Lord Jesus/Beautiful Saviour	German (Münster Gesangbuch); tr. anon.	1677; tr. 1850	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 fairy-tales	Fairy Tales (selection)	various		fairy_tale	stanford				held	held as a whole work: andersen-fairy-tales-braekstad, andersen-fairy-tales-craigie, andersen-fairy-tales-paull
 farewell-address	Farewell Address	George Washington	1796	speech	elson;cc				todo	PD; not yet found in a shelved collection
 father-brown-stories	Father Brown stories	G. K. Chesterton	1910-1935	short_story	kern;white				todo	PD; not yet found in a shelved collection
 father-damien-and-the-lepers	Father Damien and the Lepers	unknown		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 father-zossima-s-brother	Father Zossima's Brother	Fyodor Dostoevsky	1880	excerpt	cc				todo	PD; not yet found in a shelved collection
-felicia-and-the-pot-of-pinks	Felicia and the Pot of Pinks	Mme d'Aulnoy; in Lang 1889	1889 (Lang)	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+felicia-and-the-pot-of-pinks	Felicia and the Pot of Pinks	Mme d'Aulnoy; in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*FELICIA[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+POT[^A-Za-z0-9]+OF[^A-Za-z0-9]+PINKS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+WHITE[^A-Za-z0-9]+CAT(?![A-Za-z0-9])|2	ok	
 find-a-way-or-make-it	Find a Way or Make It	John G. Saxe	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
 first-epistle-of-clement	First Epistle of Clement	Clement of Rome	c. AD 96	letter	callihan				held	held as a whole work: 1clement-lake, 1clement-lightfoot
 first-oration-against-catiline	First Oration Against Catiline	Cicero	-63	excerpt	pudewa				todo	PD; not yet found in a shelved collection
 five-kernels-of-corn	Five Kernels of Corn	Hezekiah Butterworth		poem	cc				todo	date not recorded by the list; not found in a shelved collection
-fly-away-fly-away-over-the-sea	Fly away, fly away over the sea	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+fly-away-fly-away-over-the-sea	Fly away, fly away over the sea	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*Fly[^A-Za-z0-9]+away[^A-Za-z0-9]+fly[^A-Za-z0-9]+away[^A-Za-z0-9]+over[^A-Za-z0-9]+the[^A-Za-z0-9]+sea(?![A-Za-z0-9])|^[^A-Za-z0-9]*Minnie[^A-Za-z0-9]+bakes[^A-Za-z0-9]+oaten[^A-Za-z0-9]+cakes(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
 fog	Fog	Carl Sandburg	1916	poem	pudewa				todo	PD; not yet found in a shelved collection
 for-all-the-saints-who-from-their-labours-rest	For All the Saints who from their Labours Rest	William Walsham How	1864	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 for-the-beauty-of-the-earth	For the Beauty of the Earth	Folliott S. Pierpoint	1864	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
@@ -943,7 +943,7 @@ for-we-let-our-young-men-and-women-go-out-unarmed	For We Let Our Young Men and W
 foundational-american-documents	Foundational American Documents	Various	18th c.	document	omnibus				todo	PD; not yet found in a shelved collection
 fourteen-points	Fourteen Points	Woodrow Wilson	1918	speech	omnibus				todo	PD; not yet found in a shelved collection
 foxe-s-book-of-martyrs-the-martyrdom-of-thomas-cranmer	Foxe's Book of Martyrs: The Martyrdom of Thomas Cranmer	John Foxe	1563	excerpt	callihan				todo	PD; not yet found in a shelved collection
-fra-lippo-lippi	Fra Lippo Lippi	Robert Browning	1855	poem	callihan				todo	PD; not yet found in a shelved collection
+fra-lippo-lippi	Fra Lippo Lippi	Robert Browning	1855	poem	callihan	robert-browning	browning-complete-poetic-dramatic-works	lines:^[^A-Za-z0-9]*FRA[^A-Za-z0-9]+LIPPO[^A-Za-z0-9]+LIPPI(?![A-Za-z0-9])|^[^A-Za-z0-9]*ANDREA[^A-Za-z0-9]+DEL[^A-Za-z0-9]+SARTO(?![A-Za-z0-9])|2	ok	
 freedom-from-fear-speech	Freedom from Fear Speech	Aung San Suu Kyi	1990	speech	pudewa				notpd	published after 1930
 frequens	Frequens	Council of Constance	1417	document	callihan				todo	PD; not yet found in a shelved collection
 friends-romans-countrymen	Friends, Romans, Countrymen	William Shakespeare	1599	excerpt	pudewa				held	held as a whole work: shakespeare
@@ -954,37 +954,37 @@ galahad-and-the-grail	Galahad and the Grail	Malcolm Guite		poem	stanford				todo
 genghis-khan-and-his-hawk	Genghis Khan and His Hawk	folk tale (retold by James Baldwin, Fifty Famous People)		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
 genghis-khan-and-the-hawk	Genghis Khan and the Hawk	folk tale (James Baldwin retelling inferred)		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
 george-herbert-s-complete-english-poems	George Herbert's Complete English Poems	George Herbert	1633	poem	omnibus				todo	PD; not yet found in a shelved collection
-george-washington-and-his-hatchet	George Washington and his Hatchet	James Baldwin (reteller)	1896	short_story	baldwin;ambleside				todo	PD; not yet found in a shelved collection
+george-washington-and-his-hatchet	George Washington and his Hatchet	James Baldwin (reteller)	1896	short_story	baldwin;ambleside	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*GEORGE[^A-Za-z0-9]+WASHINGTON[^A-Za-z0-9]+AND[^A-Za-z0-9]+HIS[^A-Za-z0-9]+HATCHET(?![A-Za-z0-9])|^[^A-Za-z0-9]*GRACE[^A-Za-z0-9]+DARLING(?![A-Za-z0-9])	ok	
 give-me-liberty-or-give-me-death	Give Me Liberty or Give Me Death	Patrick Henry	1775	speech	pudewa				held	held as a whole work: founding-liberty-or-death
-glorious-things-of-thee-are-spoken	Glorious Things of Thee Are Spoken	John Newton	1779	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-goblin-market	Goblin Market	Christina Rossetti	1862	poem	stanford				todo	PD; not yet found in a shelved collection
+glorious-things-of-thee-are-spoken	Glorious Things of Thee Are Spoken	John Newton	1779	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^443\b|^444\b	ok	
+goblin-market	Goblin Market	Christina Rossetti	1862	poem	stanford	christina-rossetti	rossetti-poems	lines:^[^A-Za-z0-9]*GOBLIN[^A-Za-z0-9]+MARKET(?![A-Za-z0-9])|^[^A-Za-z0-9]*IN[^A-Za-z0-9]+THE[^A-Za-z0-9]+ROUND[^A-Za-z0-9]+TOWER[^A-Za-z0-9]+AT[^A-Za-z0-9]+JHANSI(?![A-Za-z0-9])|2	ok	
 god-and-the-soldier	God and the Soldier	author unknown		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 god-lives	God Lives	Hans Christian Andersen		short_story	cc				todo	date not recorded by the list; not found in a shelved collection
-god-moves-in-mysterious-ways	God Moves in Mysterious Ways	William Cowper	1773	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+god-moves-in-mysterious-ways	God Moves in Mysterious Ways	William Cowper	1773	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^81\b|^82\b	ok	
 god-of-our-fathers	God of Our Fathers	Daniel C. Roberts	1876	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-god-s-grandeur	God's Grandeur	Gerard Manley Hopkins	1877	poem	callihan				todo	PD; not yet found in a shelved collection
-god-save-the-flag	God Save the Flag	Oliver Wendell Holmes		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-godfrey-gordon-gustavus-gore	Godfrey Gordon Gustavus Gore	William Brighty Rands		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-good-night-and-good-morning	Good Night and Good Morning	Richard Monckton Milnes, Lord Houghton		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+god-s-grandeur	God's Grandeur	Gerard Manley Hopkins	1877	poem	callihan	gerard-manley-hopkins	hopkins-poems-gerard-now-first	lines:^[^A-Za-z0-9]*God[^A-Za-z0-9]+s[^A-Za-z0-9]+Grandeur(?![A-Za-z0-9])|^_\d+\s*$	ok	
+god-save-the-flag	God Save the Flag	Oliver Wendell Holmes		poem	pudewa	oliver-wendell-holmes	owholmes-poetical-works-of-oliver-wendell-holmes-complete	lines:^[^A-Za-z0-9]*GOD[^A-Za-z0-9]+SAVE[^A-Za-z0-9]+THE[^A-Za-z0-9]+FLAG(?![A-Za-z0-9])|^[^A-Za-z0-9]*1865(?![A-Za-z0-9])|3	ok	
+godfrey-gordon-gustavus-gore	Godfrey Gordon Gustavus Gore	William Brighty Rands		poem	pudewa	storytellers-tail-43	wbrands-lilliput-lyrics	lines:^[^A-Za-z0-9]*Godfrey[^A-Za-z0-9]+Gordon[^A-Za-z0-9]+Gustavus[^A-Za-z0-9]+Gore(?![A-Za-z0-9])|^[^A-Za-z0-9]*IV(?![A-Za-z0-9])	ok	cut from its first line; the book prints no title above it
+good-night-and-good-morning	Good Night and Good Morning	Richard Monckton Milnes, Lord Houghton		poem	ambleside	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*Good[^A-Za-z0-9]+Night[^A-Za-z0-9]+and[^A-Za-z0-9]+Good[^A-Za-z0-9]+Morning(?![A-Za-z0-9])|^[^A-Za-z0-9]*Lady[^A-Za-z0-9]+Moon(?![A-Za-z0-9])|2	ok	
 good-night-good-night	Good Night! Good Night!	Victor Hugo		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 good-night-parley	Good Night	Peter Parley	by 1879 (in reader)	poem	mcguffey				held	same cut as good-night
-grace-tis-a-charming-sound	Grace, 'Tis a Charming Sound	Philip Doddridge	1755	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-gradatim	Gradatim	J. G. Holland	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
-grand-chorus	Grand Chorus	John Dryden		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-grandfather-s-clock	Grandfather's Clock	Henry Clay Work	1876	poem	pudewa				todo	PD; not yet found in a shelved collection
+grace-tis-a-charming-sound	Grace, 'Tis a Charming Sound	Philip Doddridge	1755	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^336\b|^337\b	ok	
+gradatim	Gradatim	J. G. Holland	by 1911 (in reader)	poem	elson	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*Gradatim(?![A-Za-z0-9])|^[^A-Za-z0-9]*Mr[^A-Za-z0-9]+Finney[^A-Za-z0-9]+s[^A-Za-z0-9]+Turnip(?![A-Za-z0-9])|2	ok	
+grand-chorus	Grand Chorus	John Dryden		excerpt	pudewa	dryden	dryden-poetical-works-2	lines:^[^A-Za-z0-9]*GRAND[^A-Za-z0-9]+CHORUS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SECULAR[^A-Za-z0-9]+MASQUE[^A-Za-z0-9]+45(?![A-Za-z0-9])|2	ok	
+grandfather-s-clock	Grandfather's Clock	Henry Clay Work	1876	poem	pudewa	short-pieces-poems	anthology-teachers-ask-two	lines:^[^A-Za-z0-9]*Grandfather[^A-Za-z0-9]+s[^A-Za-z0-9]+Clock(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+Cradle[^A-Za-z0-9]+Hymn(?![A-Za-z0-9])|2	ok	
 great-is-thy-faithfulness	Great is Thy Faithfulness	Thomas O. Chisholm	1923	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 greek-myths	Greek Myths (selection)	various		excerpt	stanford				todo	date not recorded by the list; not found in a shelved collection
-guide-me-o-thou-great-jehovah	Guide Me, O Thou Great Jehovah	William Williams; tr. Peter Williams	1745; tr. 1771	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+guide-me-o-thou-great-jehovah	Guide Me, O Thou Great Jehovah	William Williams; tr. Peter Williams	1745; tr. 1771	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^362\b|^363\b	ok	
 hannah-and-the-baker	Hannah and the Baker	folk tale (Solomon legend)		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
-hansel-and-gretel	Hansel and Gretel	Brothers Grimm	1812	fairy_tale	stanford				todo	PD; not yet found in a shelved collection
-hansel-and-grettel	Hansel and Grettel	Brothers Grimm (1812); in Lang 1889	1812	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
-happy-thought	Happy Thought	Robert Louis Stevenson	1885	poem	memoria				todo	PD; not yet found in a shelved collection
+hansel-and-gretel	Hansel and Gretel	Brothers Grimm	1812	fairy_tale	stanford	grimm	grimm-hunt-household-tales	lines:^[^A-Za-z0-9]*15[^A-Za-z0-9]+Hansel[^A-Za-z0-9]+and[^A-Za-z0-9]+Grethel(?![A-Za-z0-9])|^[^A-Za-z0-9]*16[^A-Za-z0-9]+The[^A-Za-z0-9]+Three[^A-Za-z0-9]+Snake[^A-Za-z0-9]+Leaves(?![A-Za-z0-9])	ok	"Hunt's ""Hansel and Grethel"""
+hansel-and-grettel	Hansel and Grettel	Brothers Grimm (1812); in Lang 1889	1812	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*HANSEL[^A-Za-z0-9]+AND[^A-Za-z0-9]+GRETTEL(?![A-Za-z0-9])|^[^A-Za-z0-9]*SNOW[^A-Za-z0-9]+WHITE[^A-Za-z0-9]+AND[^A-Za-z0-9]+ROSE[^A-Za-z0-9]+RED(?![A-Za-z0-9])|2	ok	
+happy-thought	Happy Thought	Robert Louis Stevenson	1885	poem	memoria	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*HAPPY[^A-Za-z0-9]+THOUGHT(?![A-Za-z0-9])|^[^A-Za-z0-9]*WHOLE[^A-Za-z0-9]+DUTY[^A-Za-z0-9]+OF[^A-Za-z0-9]+CHILDREN(?![A-Za-z0-9])	ok	
 harry-and-his-dog	Harry and his Dog	Mary Russell Mitford	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
-he-ate-and-drank-the-precious-words	He Ate and Drank the Precious Words	Emily Dickinson		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+he-ate-and-drank-the-precious-words	He Ate and Drank the Precious Words	Emily Dickinson		poem	ambleside	emily-dickinson	dickinson-poems	lines:^[^A-Za-z0-9]*A[^A-Za-z0-9]+BOOK(?![A-Za-z0-9])|^[IVXLC]+\.\s*$	ok	titled 'A Book' in the 1890s editions
 he-giveth-his-beloved-sleep	He Giveth His Beloved Sleep.	Elizabeth B. Browning	1838	poem	mcguffey				todo	PD; not yet found in a shelved collection
 he-hideth-my-soul	He Hideth My Soul	Fanny Crosby	1890	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 he-is-able-to-deliver-thee	He is Able to Deliver Thee	William A. Ogden	1887	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-he-leadeth-me	He Leadeth Me	Joseph H. Gilmore	1862	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+he-leadeth-me	He Leadeth Me	Joseph H. Gilmore	1862	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^371\b|^372\b	ok	
 he-prayeth-well-who-loveth-well	He Prayeth Well, Who Loveth Well	Samuel Taylor Coleridge		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 he-who-would-valiant-be	He Who Would Valiant Be	John Bunyan (adapt. Percy Dearmer 1906)	1684	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 he-wishes-for-the-cloths-of-heaven	He Wishes for the Cloths of Heaven	W. B. Yeats	1899	poem	pudewa				todo	PD; not yet found in a shelved collection
@@ -992,38 +992,38 @@ heidelberg-catechism	Heidelberg Catechism	Zacharias Ursinus et al.	1563	document
 henry-iv-part-1	Henry IV, Part 1	William Shakespeare	1597	play	white				held	held as a whole work: shakespeare
 henry-iv-part-2	Henry IV, Part 2	William Shakespeare	1599	play	white				held	held as a whole work: shakespeare
 henry-v	Henry V	William Shakespeare	1599	play	kern;omnibus;white				held	held as a whole work: shakespeare
-herv-riel	Hervé Riel	Robert Browning	1871	poem	elson				todo	PD; not yet found in a shelved collection
+herv-riel	Hervé Riel	Robert Browning	1871	poem	elson	robert-browning	browning-complete-poetic-dramatic-works	lines:^[^A-Za-z0-9]*HERV[^A-Za-z0-9]+RIEL(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+FORGIVENESS(?![A-Za-z0-9])	ok	
 hippolytus	Hippolytus	Euripides	-428	play	white				held	held as a whole work: euripides-buckley-v1, euripides-fitzgerald-hippolytus-1867, euripides-hippolytus-coleridge
-holding-the-fort	Holding the Fort		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
-holy-ghost-with-light-divine	Holy Ghost, With Light Divine	Andrew Reed	1817	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-holy-holy-holy	Holy, Holy, Holy	Reginald Heber	1826	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+holding-the-fort	Holding the Fort		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*HOLDING[^A-Za-z0-9]+THE[^A-Za-z0-9]+FORT(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
+holy-ghost-with-light-divine	Holy Ghost, With Light Divine	Andrew Reed	1817	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^259\b|^260\b	ok	
+holy-holy-holy	Holy, Holy, Holy	Reginald Heber	1826	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^18\b|^19\b	ok	
 holy-sonnet-x	Holy Sonnet X (Death, be not proud)	John Donne	1633	poem	callihan				todo	PD; not yet found in a shelved collection
 holy-sonnet-xiv	Holy Sonnet XIV (Batter my heart)	John Donne	1633	poem	callihan				todo	PD; not yet found in a shelved collection
-horatius-at-the-bridge	Horatius at the Bridge	James Baldwin (reteller)	1896	short_story	baldwin;ambleside				todo	PD; not yet found in a shelved collection
+horatius-at-the-bridge	Horatius at the Bridge	James Baldwin (reteller)	1896	short_story	baldwin;ambleside	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*HORATIUS[^A-Za-z0-9]+AT[^A-Za-z0-9]+THE[^A-Za-z0-9]+BRIDGE(?![A-Za-z0-9])|^[^A-Za-z0-9]*JULIUS[^A-Za-z0-9]+CAESAR(?![A-Za-z0-9])	ok	
 how-decius-mus-saved-rome	How Decius Mus saved Rome	James Baldwin (reteller)	1905	short_story	baldwin				todo	PD; not yet found in a shelved collection
 how-doth-the-little-crocodile	How Doth the Little Crocodile	Lewis Carroll	1865	poem	pudewa				todo	PD; not yet found in a shelved collection
-how-firm-a-foundation	How Firm a Foundation	'K' in Rippon's Selection	1787	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-how-great-thou-art	How Great Thou Art	Carl Boberg; Eng. Stuart K. Hine	1885; Eng. 1949	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-how-napoleon-crossed-the-alps	How Napoleon crossed the Alps	James Baldwin (reteller)	1896	short_story	baldwin;ambleside				todo	PD; not yet found in a shelved collection
+how-firm-a-foundation	How Firm a Foundation	'K' in Rippon's Selection	1787	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^369\b|^370\b	ok	
+how-great-thou-art	How Great Thou Art	Carl Boberg; Eng. Stuart K. Hine	1885; Eng. 1949	hymn	ambleside				notpd	English text by Stuart K. Hine, 1949
+how-napoleon-crossed-the-alps	How Napoleon crossed the Alps	James Baldwin (reteller)	1896	short_story	baldwin;ambleside	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*HOW[^A-Za-z0-9]+NAPOLEON[^A-Za-z0-9]+CROSSED[^A-Za-z0-9]+THE[^A-Za-z0-9]+ALPS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+STORY[^A-Za-z0-9]+OF[^A-Za-z0-9]+CINCINNATUS(?![A-Za-z0-9])	ok	
 how-rome-was-founded	How Rome was Founded	James Baldwin (reteller)	1905	short_story	baldwin				todo	PD; not yet found in a shelved collection
-how-sweet-the-name-of-jesus-sounds	How Sweet The Name of Jesus Sounds	John Newton	1779	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+how-sweet-the-name-of-jesus-sounds	How Sweet The Name of Jesus Sounds	John Newton	1779	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^295\b|^296\b	ok	
 hunter-s-song	Hunter's Song	Sir Walter Scott		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-hurt-no-living-thing	Hurt No Living Thing	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+hurt-no-living-thing	Hurt No Living Thing	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*Hurt[^A-Za-z0-9]+no[^A-Za-z0-9]+living[^A-Za-z0-9]+thing(?![A-Za-z0-9])|^[^A-Za-z0-9]*I[^A-Za-z0-9]+caught[^A-Za-z0-9]+a[^A-Za-z0-9]+little[^A-Za-z0-9]+ladybird(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
 i-am-resolved	I Am Resolved	Palmer Hartsough	1896	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-am-thine-o-lord	I Am Thine, O Lord (Draw Me Nearer)	Fanny Crosby	1875	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+i-am-thine-o-lord	I Am Thine, O Lord (Draw Me Nearer)	Fanny Crosby	1875	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^280\b|^281\b	ok	
 i-bind-unto-myself-today	I Bind Unto Myself Today (St. Patrick's Breastplate)	attrib. St. Patrick; tr. Cecil Frances Alexander	1889 (tr.)	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-dug-and-dug-amongst-the-snow	I dug and dug amongst the snow	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+i-dug-and-dug-amongst-the-snow	I dug and dug amongst the snow	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*I[^A-Za-z0-9]+dug[^A-Za-z0-9]+and[^A-Za-z0-9]+dug[^A-Za-z0-9]+amongst[^A-Za-z0-9]+the[^A-Za-z0-9]+snow(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+city[^A-Za-z0-9]+plum[^A-Za-z0-9]+is[^A-Za-z0-9]+not[^A-Za-z0-9]+a[^A-Za-z0-9]+plum(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
 i-go-among-trees	I Go Among Trees	Wendell Berry	c.1979 (post-1930)	poem	memoria				notpd	published after 1930
-i-know-whom-i-have-believed	I Know Whom I Have Believed	Daniel W. Whittle	1883	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-ll-praise-my-maker-while-i-ve-breath	I'll Praise My Maker While I've Breath	Isaac Watts (alt. John Wesley)	1719	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-love-to-tell-the-story	I Love To Tell the Story	A. Katherine Hankey	1866	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-m-not-ashamed-to-own-my-lord	I'm Not Ashamed to Own My Lord	Isaac Watts	1709	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-need-thee-every-hour	I Need Thee Every Hour	Annie S. Hawks	1872	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-never-saw-a-moor	I Never Saw a Moor	Emily Dickinson	c.1865	poem	memoria				todo	PD; not yet found in a shelved collection
+i-know-whom-i-have-believed	I Know Whom I Have Believed	Daniel W. Whittle	1883	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^272\b|^273\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
+i-ll-praise-my-maker-while-i-ve-breath	I'll Praise My Maker While I've Breath	Isaac Watts (alt. John Wesley)	1719	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^73\b|^74\b	ok	
+i-love-to-tell-the-story	I Love To Tell the Story	A. Katherine Hankey	1866	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^419\b|^420\b	ok	
+i-m-not-ashamed-to-own-my-lord	I'm Not Ashamed to Own My Lord	Isaac Watts	1709	hymn	ambleside	short-pieces-hymns	campbell-christian-hymn	lines:^865\b|^866\b	ok	
+i-need-thee-every-hour	I Need Thee Every Hour	Annie S. Hawks	1872	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^326\b|^327\b	ok	
+i-never-saw-a-moor	I Never Saw a Moor	Emily Dickinson	c.1865	poem	memoria	emily-dickinson	dickinson-poems	lines:^[^A-Za-z0-9]*I[^A-Za-z0-9]+never[^A-Za-z0-9]+saw[^A-Za-z0-9]+a[^A-Za-z0-9]+moor(?![A-Za-z0-9])|^[^A-Za-z0-9]*XVIII(?![A-Za-z0-9])	ok	
 i-pity-them	I Pity Them		by 1879 (in reader)	essay	mcguffey				todo	PD; not yet found in a shelved collection
-i-sing-the-mighty-power-of-god	I Sing the Mighty Power of God	Isaac Watts	1715	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+i-sing-the-mighty-power-of-god	I Sing the Mighty Power of God	Isaac Watts	1715	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^79\b|^80\b	ok	
 i-stand-amazed-in-the-presence	I Stand Amazed in the Presence	Charles H. Gabriel	1905	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-i-will-sing-of-my-redeemer	I Will Sing Of My Redeemer	Philip P. Bliss	1876	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+i-will-sing-of-my-redeemer	I Will Sing Of My Redeemer	Philip P. Bliss	1876	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^577\b|^578\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
 iago-s-intentions	Iago's intentions (Othello)	William Shakespeare	c.1603	excerpt	cc				held	held as a whole work: shakespeare
 idylls	Idylls (I, VI, VII, XI)	Theocritus	3rd c. BC	poem	callihan				held	held as a whole work: theocritus-bion-moschus-banks, theocritus-hallard-1901
 idylls-of-the-king	Idylls of the King	Alfred, Lord Tennyson	1859-1885	poem	omnibus				held	held as a whole work: tennyson-idylls-of-the-king
@@ -1031,21 +1031,21 @@ if-no-one-ever-marries-me	If No One Ever Marries Me	Laurence Alma-Tadema		poem	a
 if-you-see-a-tiny-faery	If You See a Tiny Faery	William Shakespeare		poem	ambleside				held	held as a whole work: shakespeare
 immortal-invisible-god-only-wise	Immortal, Invisible, God Only Wise	Walter Chalmers Smith	1867	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 in-favor-of-the-federal-constitution	In Favor of the Federal Constitution (excerpts)	James Madison	1788	speech	cc				todo	PD; not yet found in a shelved collection
-in-flanders-fields	In Flanders Fields	John McCrae	1915	poem	pudewa				todo	PD; not yet found in a shelved collection
+in-flanders-fields	In Flanders Fields	John McCrae	1915	poem	pudewa	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*In[^A-Za-z0-9]+Flanders[^A-Za-z0-9]+Fields(?![A-Za-z0-9])|^[^A-Za-z0-9]*John[^A-Za-z0-9]+McCrae(?![A-Za-z0-9])|3	ok	
 in-memoriam-a-h-h	In Memoriam A.H.H.	Alfred, Lord Tennyson	1850	poem	callihan				todo	PD; not yet found in a shelved collection
-in-the-sweet-by-and-by	In the Sweet By and By	Sanford F. Bennett	1868	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+in-the-sweet-by-and-by	In the Sweet By and By	Sanford F. Bennett	1868	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^518\b|^519\b	ok	
 inaugural-address	Inaugural Address	Jefferson Davis	1861	speech	cc				held	held as a whole work: hovey-inaugural-address
 inaugural-address-kennedy	Inaugural Address	John F. Kennedy	1961 (post-1930)	speech	cc				notpd	published after 1930
 institutes-of-the-christian-religion	Institutes of the Christian Religion	John Calvin	1536/1559	excerpt	omnibus				held	held as a whole work: calvin-allen-institutes-1, calvin-allen-institutes-2, calvin-allen-institutes-3
 institutes-of-the-christian-religion-book-i-chs-1-6	Institutes of the Christian Religion, Book I chs. 1-6	John Calvin	1559	excerpt	callihan				todo	PD; not yet found in a shelved collection
 institutes-of-the-christian-religion-prefatory-address-to-ki	Institutes of the Christian Religion: Prefatory Address to King Francis I	John Calvin	1536	excerpt	callihan				todo	PD; not yet found in a shelved collection
-it-is-not-growing-like-a-tree	It Is Not Growing Like a Tree	Ben Jonson	1640	poem	memoria				todo	PD; not yet found in a shelved collection
-it-is-well-with-my-soul	It Is Well With My Soul	Horatio G. Spafford	1873	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+it-is-not-growing-like-a-tree	It Is Not Growing Like a Tree	Ben Jonson	1640	poem	memoria	short-pieces-poems	wiggin-golden-numbers-youth	lines:^[^A-Za-z0-9]*(?![A-Za-z0-9])|^_\w|18146	ok	printed as 'The Noble Nature' in the anthology
+it-is-well-with-my-soul	It Is Well With My Soul	Horatio G. Spafford	1873	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^251\b|^252\b	ok	
 jesu-joy-of-man-s-desiring	Jesu, Joy of Man's Desiring	Martin Jahn; Eng. Robert Bridges	1661; Eng. c.1899	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-jesus-lover-of-my-soul	Jesus, Lover of My Soul	Charles Wesley	1740	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-jesus-paid-it-all	Jesus Paid it All	Elvina M. Hall	1865	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-jesus-shall-reign	Jesus Shall Reign	Isaac Watts	1719	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-jesus-the-very-thought-of-thee	Jesus, The Very Thought of Thee	attrib. Bernard of Clairvaux; tr. Edward Caswall	1849 (tr.)	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+jesus-lover-of-my-soul	Jesus, Lover of My Soul	Charles Wesley	1740	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^340\b|^341\b	ok	
+jesus-paid-it-all	Jesus Paid it All	Elvina M. Hall	1865	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^197\b|^198\b	ok	
+jesus-shall-reign	Jesus Shall Reign	Isaac Watts	1719	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^437\b|^438\b	ok	
+jesus-the-very-thought-of-thee	Jesus, The Very Thought of Thee	attrib. Bernard of Clairvaux; tr. Edward Caswall	1849 (tr.)	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^291\b|^292\b	ok	
 jesus-what-a-friend-for-sinners	Jesus, What a Friend For Sinners	J. Wilbur Chapman	1910	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 john-gutenberg-and-the-voices	John Gutenberg and the Voices	James Baldwin (reteller)	1905	short_story	baldwin				todo	PD; not yet found in a shelved collection
 jonah	Jonah	Bible		excerpt	pudewa				held	held as a whole work: calvin-com28, calvin-com28, fairbairn-jonah-1849
@@ -1054,20 +1054,20 @@ joyful-joyful-we-adore-thee	Joyful, Joyful We Adore Thee	Henry van Dyke	1907	hym
 julius-c-sar	Julius Cæsar	James Baldwin (reteller)	1896	short_story	baldwin				todo	PD; not yet found in a shelved collection
 julius-caesar	Julius Caesar	William Shakespeare	1599	play	kern;omnibus;pudewa				held	held as a whole work: caesar-golding-1565, capes-early-empire-1876, rice-holmes-ancient-britain-caesar
 july	July	Susan Hartley Swett		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-just-as-i-am-without-one-plea	Just As I Am, Without One Plea	Charlotte Elliott	1835	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+just-as-i-am-without-one-plea	Just As I Am, Without One Plea	Charlotte Elliott	1835	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^235\b|^236\b	ok	
 king-lear	King Lear	William Shakespeare	c. 1606	play	callihan				held	held as a whole work: shakespeare
 king-midas	King Midas	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-king-phillip-to-the-white-settler	King Phillip to the White Settler	Edward Everett	by 1912 (in reader)	speech	elson				todo	PD; not yet found in a shelved collection
-lady-moon	Lady Moon	Richard Monckton Milnes		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-laughing-song	Laughing Song	William Blake	1789	poem	ambleside				todo	PD; not yet found in a shelved collection
+king-phillip-to-the-white-settler	King Phillip to the White Settler	Edward Everett	by 1912 (in reader)	speech	elson	elson-readers	elson-grammar-school-literature-4	lines:^[^A-Za-z0-9]*KING[^A-Za-z0-9]+PHILIP[^A-Za-z0-9]+TO[^A-Za-z0-9]+THE[^A-Za-z0-9]+WHITE[^A-Za-z0-9]+SETTLER(?![A-Za-z0-9])|^ +\* +\* +\* +\* +\*|2	ok	Elson Grammar School Literature, Book Four
+lady-moon	Lady Moon	Richard Monckton Milnes		poem	ambleside	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*Lady[^A-Za-z0-9]+Moon(?![A-Za-z0-9])|^Breathes There the Man|2	ok	cut from an anthology; attribution line included
+laughing-song	Laughing Song	William Blake	1789	poem	ambleside	mason-poetry	blake-songs-innocence	lines:^[^A-Za-z0-9]*LAUGHING[^A-Za-z0-9]+SONG(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+CRADLE[^A-Za-z0-9]+SONG(?![A-Za-z0-9])	ok	
 lazy-ned-anonymous	Lazy Ned	anonymous		poem	memoria				held	same cut as lazy-ned
 leaf-by-niggle	Leaf by Niggle	J. R. R. Tolkien	1945	short_story	white;stanford				notpd	published after 1930
 league-of-nations-speech	League of Nations Speech (excerpt)	Henry Cabot Lodge	1919	speech	cc				todo	PD; not yet found in a shelved collection
 leaning-on-the-everlasting-arms	Leaning on the Everlasting Arms	Elisha A. Hoffman	1887	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 leaves-of-grass	Leaves of Grass	Walt Whitman	1855-1892	poem	omnibus				held	held as a whole work: whitman-leaves-of-grass
-lend-a-hand	Lend a Hand		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+lend-a-hand	Lend a Hand		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*LEND[^A-Za-z0-9]+A[^A-Za-z0-9]+HAND(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 let-all-mortal-flesh-keep-silence	Let All Mortal Flesh Keep Silence	Liturgy of St. James; tr. Gerard Moultrie	4th c.; tr. 1864	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-let-us-with-a-gladsome-mind	Let Us With a Gladsome Mind	John Milton	1623	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+let-us-with-a-gladsome-mind	Let Us With a Gladsome Mind	John Milton	1623	hymn	ambleside	short-pieces-hymns	adams-hymns-christian-devotion	lines:^153\b|^154\b	ok	
 letter-from-birmingham-jail	Letter from Birmingham Jail	Martin Luther King Jr.	1963	letter	omnibus				notpd	published after 1930
 letter-to-benedetto-castelli	Letter to Benedetto Castelli	Galileo Galilei	1613	letter	callihan				todo	PD; not yet found in a shelved collection
 letter-to-the-grand-duchess-christina	Letter to the Grand Duchess Christina	Galileo Galilei	1615	letter	callihan				todo	PD; not yet found in a shelved collection
@@ -1080,71 +1080,71 @@ like-a-river-glorious	Like A River Glorious	Frances Ridley Havergal	1876	hymn	am
 lincoln-s-speeches	Lincoln's Speeches	Abraham Lincoln	1838-1865	speech	omnibus				todo	PD; not yet found in a shelved collection
 little-ditties-i	Little Ditties I	William Brighty Rands		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 little-pussy	Little Pussy	Jane Taylor		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-little-raindrops	Little Raindrops	Jane Euphemia Browne		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-little-red-riding-hood	Little Red Riding Hood	folk tale (Perrault/Grimm)	1697	fairy_tale	stanford				todo	PD; not yet found in a shelved collection
-lo-he-comes-with-clouds-descending	Lo! He Comes With Clouds Descending	Charles Wesley (after John Cennick)	1758	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-lord-i-believe-thy-power-i-own	Lord, I Believe Thy Power I Own	John R. Wreford		hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-love-divine-all-loves-excelling	Love Divine All Loves Excelling	Charles Wesley	1747	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-love-of-country	Love of Country	Sir Walter Scott	1805	poem	elson				todo	PD; not yet found in a shelved collection
+little-raindrops	Little Raindrops	Jane Euphemia Browne		poem	ambleside	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*LITTLE[^A-Za-z0-9]+RAINDROPS(?![A-Za-z0-9])|^[^A-Za-z0-9]*MOON[^A-Za-z0-9]+SO[^A-Za-z0-9]+ROUND[^A-Za-z0-9]+AND[^A-Za-z0-9]+YELLOW(?![A-Za-z0-9])	ok	unattributed in the anthology
+little-red-riding-hood	Little Red Riding Hood	folk tale (Perrault/Grimm)	1697	fairy_tale	stanford	short-pieces-prose	perrault-tales-passed-times	lines:^[^A-Za-z0-9]*LITTLE[^A-Za-z0-9]+RED[^A-Za-z0-9]+RIDING[^A-Za-z0-9]+HOOD(?![A-Za-z0-9])|^BLUE BEARD\s*$|2	ok	
+lo-he-comes-with-clouds-descending	Lo! He Comes With Clouds Descending	Charles Wesley (after John Cennick)	1758	hymn	ambleside	short-pieces-hymns	campbell-christian-hymn	lines:^1104\b|^1105\b	ok	
+lord-i-believe-thy-power-i-own	Lord, I Believe Thy Power I Own	John R. Wreford		hymn	ambleside	short-pieces-hymns	longfellow-hymns-public-private-devotion	lines:^207\b|^208\b	ok	
+love-divine-all-loves-excelling	Love Divine All Loves Excelling	Charles Wesley	1747	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^267\b|^268\b	ok	
+love-of-country	Love of Country	Sir Walter Scott	1805	poem	elson	short-pieces-poems	anthology-graded-memory-selections	lines:^[^A-Za-z0-9]*LOVE[^A-Za-z0-9]+OF[^A-Za-z0-9]+COUNTRY(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+DAFFODILS(?![A-Za-z0-9])	ok	
 lucy-forrester	Lucy Forrester	John Wilson	by 1879 (in reader)	excerpt	mcguffey				todo	PD; not yet found in a shelved collection
 lullaby-to-an-infant-chief	Lullaby to an Infant Chief	Sir Walter Scott	1815	poem	ambleside				todo	PD; not yet found in a shelved collection
 macbeth	Macbeth	William Shakespeare	1606	play	omnibus;pudewa;stanford				held	held as a whole work: shakespeare
 maker-of-heaven-and-earth	Maker of Heaven and Earth	Cecil Frances Alexander		hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 man	Man	William Shakespeare (Hamlet)	c.1600	excerpt	elson				held	held as a whole work: shakespeare
-man-of-sorrows-what-a-name	Man of Sorrows, What a Name (Hallelujah What a Savior)	Philip P. Bliss	1875	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-march	March	William Wordsworth	1802	poem	elson				todo	PD; not yet found in a shelved collection
-march-bryant	March	William Cullen Bryant	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
-marching-to-zion	Marching To Zion	Isaac Watts (refrain Robert Lowry)	1707	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-mary-dow	Mary Dow		by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
+man-of-sorrows-what-a-name	Man of Sorrows, What a Name (Hallelujah What a Savior)	Philip P. Bliss	1875	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^645\b|^646\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
+march	March	William Wordsworth	1802	poem	elson	verse-anthologies	home-book-of-verse-3	lines:^[^A-Za-z0-9]*WRITTEN[^A-Za-z0-9]+IN[^A-Za-z0-9]+MARCH(?![A-Za-z0-9])|^William Wordsworth \[	ok	
+march-bryant	March	William Cullen Bryant	by 1911 (in reader)	poem	elson	william-cullen-bryant	bryant-poetical-works	lines:^[^A-Za-z0-9]*MARCH(?![A-Za-z0-9])|^[^A-Za-z0-9]*CONSUMPTION(?![A-Za-z0-9])	ok	
+marching-to-zion	Marching To Zion	Isaac Watts (refrain Robert Lowry)	1707	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^415\b|^416\b	ok	
+mary-dow	Mary Dow		by 1879 (in reader)	poem	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*MARY[^A-Za-z0-9]+DOW(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 matilda-who-told-lies-and-was-burned-to-death	Matilda, Who Told Lies, and Was Burned to Death	Hilaire Belloc	1907	poem	pudewa				todo	PD; not yet found in a shelved collection
 maui-and-the-giant-fish	Maui and the Giant Fish	Maori legend		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 medea	Medea	Euripides	431 BC	play	callihan				held	held as a whole work: euripides-buckley-v1, euripides-medea-coleridge, euripides-medea-coleridge
 meditation-xvii	Meditation XVII (No man is an island)	John Donne	1624	excerpt	callihan				todo	PD; not yet found in a shelved collection
-meg-merrilies	Meg Merrilies	John Keats	1818	poem	ambleside				todo	PD; not yet found in a shelved collection
+meg-merrilies	Meg Merrilies	John Keats	1818	poem	ambleside	short-pieces-poems	wiggin-posy-ring-children	lines:^[^A-Za-z0-9]*Meg[^A-Za-z0-9]+Merrilies(?![A-Za-z0-9])|^[^A-Za-z0-9]*Romance(?![A-Za-z0-9])|2	ok	
 mein-kampf	Mein Kampf	Adolf Hitler	1925-1926	excerpt	omnibus				todo	PD; not yet found in a shelved collection
 metamorphoses	Metamorphoses (Books I, VIII, X, XI, XV)	Ovid	AD 8	excerpt	callihan;omnibus;stanford				held	held as a whole work: apuleius-adlington-gaselee, apuleius-bohn-works-1914, apuleius-butler-v1
 metaphysical-poets-unit	Metaphysical Poets unit (poems provided)	various (Donne, Herbert, et al.)		poem	stanford				todo	date not recorded by the list; not found in a shelved collection
-metaphysics	Metaphysics	Oliver Herford		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
+metaphysics	Metaphysics	Oliver Herford		poem	pudewa	short-pieces-poems	herford-bashful-earthquake-fables	lines:^[^A-Za-z0-9]*METAPHYSICS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+FUGITIVE[^A-Za-z0-9]+THOUGHT(?![A-Za-z0-9])|2	ok	
 metaphysics-aristotle	Metaphysics (Books I, XII)	Aristotle	4th c. BC	excerpt	callihan				held	held as a whole work: aristotle-mcmahon-metaphysics-1857, aristotle-taylor-metaphysics-1801
 miss-hinch	Miss Hinch	Henry Sydnor Harrison		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
 modern-short-stories	Modern Short Stories	Various (Milton Crane ed.)	19th-20th c.	short_story	omnibus				notpd	published after 1930
-moon-song	Moon Song	Hilda Conkling	1920	poem	memoria				todo	PD; not yet found in a shelved collection
-more-love-to-thee-o-christ	More Love To Thee, O Christ	Elizabeth Prentiss	1856	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+moon-song	Moon Song	Hilda Conkling	1920	poem	memoria	short-pieces-poems	conkling-little-girl	lines:^[^A-Za-z0-9]*MOON[^A-Za-z0-9]+SONG(?![A-Za-z0-9])|^[^A-Za-z0-9]*SUNSET(?![A-Za-z0-9])|2	ok	
+more-love-to-thee-o-christ	More Love To Thee, O Christ	Elizabeth Prentiss	1856	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^310\b|^311\b	ok	
 mountains-howitt	Mountains	William Howitt	by 1879 (in reader)	essay	mcguffey				held	same cut as mountains
 mr-meant-to	Mr. Meant-To	anonymous		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
 much-ado-about-nothing	Much Ado About Nothing	William Shakespeare	1599	play	white;stanford				held	held as a whole work: shakespeare
 murder-in-the-cathedral	Murder in the Cathedral	T. S. Eliot	1935	play	pudewa				notpd	published after 1930
 my-arrival-in-philadelphia	My Arrival in Philadelphia	Benjamin Franklin	1771 (written)	excerpt	elson				todo	PD; not yet found in a shelved collection
 my-faith-has-found-a-resting-place	My Faith Has Found a Resting Place	Lidie H. Edmunds (Eliza E. Hewitt)	1891	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-my-faith-looks-up-to-thee	My Faith Looks Up To Thee	Ray Palmer	1830	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+my-faith-looks-up-to-thee	My Faith Looks Up To Thee	Ray Palmer	1830	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^307\b|^308\b	ok	
 my-gift	My Gift	Christina Rossetti	1872	poem	pudewa				todo	PD; not yet found in a shelved collection
-my-heart-leaps-up	My Heart Leaps Up	William Wordsworth	1802	poem	elson				todo	PD; not yet found in a shelved collection
+my-heart-leaps-up	My Heart Leaps Up	William Wordsworth	1802	poem	elson	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+RAINBOW(?![A-Za-z0-9])|^William Wordsworth \[	ok	
 my-jesus-i-love-thee	My Jesus I Love Thee	William R. Featherston	c.1864	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-my-mother-s-bible	My Mother's Bible	G. P. Morris	by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
-my-pretty-rose-tree	My Pretty Rose Tree	William Blake	1794	poem	ambleside				todo	PD; not yet found in a shelved collection
+my-mother-s-bible	My Mother's Bible	G. P. Morris	by 1879 (in reader)	poem	mcguffey	mcguffey	mcguffey-fifth-reader	lines:^[^A-Za-z0-9]*CXVII[^A-Za-z0-9]+MY[^A-Za-z0-9]+MOTHER[^A-Za-z0-9]+S[^A-Za-z0-9]+BIBLE(?![A-Za-z0-9])|^\*\*\* END OF THE PROJECT	ok	McGuffey's Fifth Reader, with its headnote; runs to the end of the book
+my-pretty-rose-tree	My Pretty Rose Tree	William Blake	1794	poem	ambleside	mason-poetry	blake-songs-innocence	lines:^[^A-Za-z0-9]*MY[^A-Za-z0-9]+PRETTY[^A-Za-z0-9]+ROSE[^A-Za-z0-9]+TREE(?![A-Za-z0-9])|^[^A-Za-z0-9]*AH[^A-Za-z0-9]+SUNFLOWER(?![A-Za-z0-9])	ok	
 my-snowman	My Snowman			poem	memoria				todo	date not recorded by the list; not found in a shelved collection
 my-song-is-love-unknown	My Song is Love Unknown	Samuel Crossman	1664	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-my-visit-to-niagara	My Visit to Niagara	Nathaniel Hawthorne	1835	essay	elson				todo	PD; not yet found in a shelved collection
+my-visit-to-niagara	My Visit to Niagara	Nathaniel Hawthorne	1835	essay	elson	elson-readers	elson-grammar-school-literature-4	lines:^[^A-Za-z0-9]*MY[^A-Za-z0-9]+VISIT[^A-Za-z0-9]+TO[^A-Za-z0-9]+NIAGARA(?![A-Za-z0-9])|^ +\* +\* +\* +\* +\*|3	ok	Elson Grammar School Literature, Book Four
 myths	Myths (selection)	various		excerpt	stanford				held	held as a whole work: baring-gould-curious-myths-of-the-middle-ages, berens-myths-and-legends-greece-rome, busk-household-stories-from-the-land-of-hofer
-nathan-hale	Nathan Hale	Francis M. Finch		poem	cc				todo	date not recorded by the list; not found in a shelved collection
-nearer-my-god-to-thee	Nearer, My God, To Thee	Sarah Flower Adams	1841	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+nathan-hale	Nathan Hale	Francis M. Finch		poem	cc	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*Nathan[^A-Za-z0-9]+Hale(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Lips[^A-Za-z0-9]+That[^A-Za-z0-9]+Touch[^A-Za-z0-9]+Liquor[^A-Za-z0-9]+Must[^A-Za-z0-9]+Never[^A-Za-z0-9]+Touch[^A-Za-z0-9]+Mine(?![A-Za-z0-9])|2	ok	
+nearer-my-god-to-thee	Nearer, My God, To Thee	Sarah Flower Adams	1841	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^311\b|^312\b	ok	
 neo-classical-poets-unit	Neo-classical Poets unit (poems provided)	various		poem	stanford				todo	date not recorded by the list; not found in a shelved collection
 new-year-snow	New Year Snow	Edith Nesbit		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 nicene-creed	Nicene Creed	Council of Nicaea / Constantinople	AD 325/381	document	omnibus				held	held as a whole work: bull-defensio-english-1, bull-defensio-english-2
 nicomachean-ethics	Nicomachean Ethics (Books I, VIII)	Aristotle	4th c. BC	excerpt	callihan;omnibus;white				held	held as a whole work: aristotle-browne-ethics-1850, aristotle-ethics, aristotle-perseus-rackham-nicomachean-ethics
-ninety-five-theses	Ninety-Five Theses	Martin Luther	1517	document	callihan				todo	PD; not yet found in a shelved collection
-no-crown-for-me	No Crown for Me		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+ninety-five-theses	Ninety-Five Theses	Martin Luther	1517	document	callihan	martin-luther	luther-works-1	lines:^[^A-Za-z0-9]*DISPUTATION[^A-Za-z0-9]+OF[^A-Za-z0-9]+DOCTOR[^A-Za-z0-9]+MARTIN[^A-Za-z0-9]+LUTHER[^A-Za-z0-9]+ON[^A-Za-z0-9]+THE[^A-Za-z0-9]+POWER[^A-Za-z0-9]+AND[^A-Za-z0-9]+EFFICACY[^A-Za-z0-9]+OF(?![A-Za-z0-9])|^FOOTNOTES	ok	Works of Martin Luther (Philadelphia, 1915), vol. 1
+no-crown-for-me	No Crown for Me		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*NO[^A-Za-z0-9]+CROWN[^A-Za-z0-9]+FOR[^A-Za-z0-9]+ME(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 noah-and-the-flood	Noah and the Flood (Genesis 6-8)	Bible		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 nolan-s-speech	Nolan's Speech	Edward Everett Hale	by 1911 (in reader)	excerpt	elson				todo	PD; not yet found in a shelved collection
-nothing-but-the-blood	Nothing But The Blood	Robert Lowry	1876	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-now-thank-we-all-our-god	Now Thank We All Our God	Martin Rinkart; tr. Catherine Winkworth	c.1636; tr. 1858	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-o-for-a-thousand-tongues-to-sing	O For a Thousand Tongues to Sing	Charles Wesley	1739	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-o-god-our-help-in-ages-past	O God, Our Help In Ages Past	Isaac Watts	1719	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+nothing-but-the-blood	Nothing But The Blood	Robert Lowry	1876	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^195\b|^196\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
+now-thank-we-all-our-god	Now Thank We All Our God	Martin Rinkart; tr. Catherine Winkworth	c.1636; tr. 1858	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^64\b|^65\b	ok	
+o-for-a-thousand-tongues-to-sing	O For a Thousand Tongues to Sing	Charles Wesley	1739	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^288\b|^289\b	ok	
+o-god-our-help-in-ages-past	O God, Our Help In Ages Past	Isaac Watts	1719	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^78\b|^79\b	ok	
 o-love-that-will-not-let-me-go	O Love That Will Not Let Me Go	George Matheson	1882	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-o-thou-in-whose-presence	O Thou In Whose Presence	Joseph Swain	1791	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+o-thou-in-whose-presence	O Thou In Whose Presence	Joseph Swain	1791	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^323\b|^324\b	ok	
 o-thou-who-camest-from-above	O Thou Who Camest From Above	Charles Wesley	1762	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-o-worship-the-king	O Worship the King	Robert Grant	1833	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-ode-intimations-of-immortality	Ode: Intimations of Immortality	William Wordsworth	1807	poem	callihan				todo	PD; not yet found in a shelved collection
+o-worship-the-king	O Worship the King	Robert Grant	1833	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^28\b|^29\b	ok	
+ode-intimations-of-immortality	Ode: Intimations of Immortality	William Wordsworth	1807	poem	callihan	short-pieces-poems	wordsworth-two-volumes	lines:^[^A-Za-z0-9]*ODE(?![A-Za-z0-9])|^_?NOTES_?\.?\s*$|2	ok	the 1807 text, printed under the title 'Ode'
 ode-to-mt-blanc	Ode to Mt. Blanc	Samuel Taylor Coleridge	1802	poem	mcguffey				todo	PD; not yet found in a shelved collection
 odes-of-pindar	Odes of Pindar	Pindar	5th c. BC	poem	callihan				held	held as a whole work: pindar-laurent-prose-1824, pindar-myers, pindar-paley-1868
 odysseus-and-the-cyclops	Odysseus and the Cyclops	Homer; via Padraic Colum, The Adventures of Odysseus and the Tale of Troy		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
@@ -1152,14 +1152,14 @@ oedipus-at-colonus	Oedipus at Colonus	Sophocles	401 BC	play	callihan				held	hel
 oedipus-rex	Oedipus Rex	Sophocles	-429	play	stanford				todo	PD; not yet found in a shelved collection
 oedipus-the-king	Oedipus the King	Sophocles	c. 429 BC	play	callihan				held	held as a whole work: sophocles-doyle-oedipus-1849, sophocles-murray-oedipus, sophocles-storr-theban
 of-the-laws-of-ecclesiastical-polity	Of the Laws of Ecclesiastical Polity	Richard Hooker	1594-1597	excerpt	callihan				todo	PD; not yet found in a shelved collection
-on-another-s-sorrow	On Another's Sorrow	William Blake	1789	poem	ambleside				todo	PD; not yet found in a shelved collection
+on-another-s-sorrow	On Another's Sorrow	William Blake	1789	poem	ambleside	mason-poetry	blake-songs-innocence	lines:^[^A-Za-z0-9]*ON[^A-Za-z0-9]+ANOTHER[^A-Za-z0-9]+S[^A-Za-z0-9]+SORROW(?![A-Za-z0-9])|^[^A-Za-z0-9]*SONGS[^A-Za-z0-9]+OF[^A-Za-z0-9]+EXPERIENCE(?![A-Za-z0-9])	ok	
 on-fairy-stories	On Fairy-Stories	J. R. R. Tolkien	1947	essay	callihan;stanford				notpd	published after 1930
-on-jordan-s-stormy-banks-i-stand	On Jordan's Stormy Banks I Stand	Samuel Stennett	1787	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-on-shakespeare-1630	On Shakespeare. 1630	John Milton	1630	poem	callihan				todo	PD; not yet found in a shelved collection
-on-the-bridge	On the Bridge	Kate Greenaway		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+on-jordan-s-stormy-banks-i-stand	On Jordan's Stormy Banks I Stand	Samuel Stennett	1787	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^528\b|^529\b	ok	
+on-shakespeare-1630	On Shakespeare. 1630	John Milton	1630	poem	callihan	short-pieces-poems	milton-milton-minor	lines:^[^A-Za-z0-9]*ON[^A-Za-z0-9]+SHAKESPEARE[^A-Za-z0-9]+1630(?![A-Za-z0-9])|^[^A-Za-z0-9]*L[^A-Za-z0-9]+ALLEGRO(?![A-Za-z0-9])	ok	
+on-the-bridge	On the Bridge	Kate Greenaway		poem	ambleside	kate-greenaway	greenaway-marigold-garden	lines:^[^A-Za-z0-9]*ON[^A-Za-z0-9]+THE[^A-Za-z0-9]+BRIDGE(?![A-Za-z0-9])|^[^A-Za-z0-9]*BALL(?![A-Za-z0-9])	ok	
 on-the-eve-of-the-battle-with-the-spanish-armada	On the Eve of the Battle with the Spanish Armada (Speech to the Troops at Tilbury)	Elizabeth I	1588	speech	pudewa				todo	PD; not yet found in a shelved collection
-on-the-late-massacre-in-piedmont	On the Late Massacre in Piedmont (Sonnet 15)	John Milton	1655	poem	callihan				todo	PD; not yet found in a shelved collection
-on-the-morning-of-christ-s-nativity	On the Morning of Christ's Nativity (incl. The Hymn)	John Milton	1629	poem	callihan				todo	PD; not yet found in a shelved collection
+on-the-late-massacre-in-piedmont	On the Late Massacre in Piedmont (Sonnet 15)	John Milton	1655	poem	callihan	short-pieces-poems	milton-milton-minor	lines:^[^A-Za-z0-9]*ON[^A-Za-z0-9]+THE[^A-Za-z0-9]+LATE[^A-Za-z0-9]+MASSACRE[^A-Za-z0-9]+IN[^A-Za-z0-9]+PIEDMONT(?![A-Za-z0-9])|^[^A-Za-z0-9]*XIX(?![A-Za-z0-9])	ok	
+on-the-morning-of-christ-s-nativity	On the Morning of Christ's Nativity (incl. The Hymn)	John Milton	1629	poem	callihan	mason-poetry	milton-comus	lines:^[^A-Za-z0-9]*ON[^A-Za-z0-9]+THE[^A-Za-z0-9]+MORNING[^A-Za-z0-9]+OF[^A-Za-z0-9]+CHRISTS[^A-Za-z0-9]+NATIVITY(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+PASSION(?![A-Za-z0-9])	ok	
 on-the-nature-of-things	On the Nature of Things	Lucretius	c. 55 BC	poem	omnibus				held	held as a whole work: lucretius-anon-prose-1743-v1, lucretius-bailey-1910, lucretius-creech-v1
 on-the-slavery-question	On the Slavery Question	John C. Calhoun	1850	speech	cc				todo	PD; not yet found in a shelved collection
 ooey-gooey	Ooey Gooey	author unknown		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
@@ -1168,58 +1168,58 @@ opticks-queries-28-and-31	Opticks: Queries 28 and 31 (selections)	Isaac Newton	1
 othello	Othello	William Shakespeare	1603	play	omnibus;stanford				held	held as a whole work: shakespeare
 our-country	Our Country	(author unknown)	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
 our-house	Our House			poem	memoria				held	held as a whole work: scf-33878, singles-continental-fiction-heyse-at-the-ghost-hour-the-house-of-the-unbel
-out-in-the-fields-with-god	Out in the Fields With God	attrib. Elizabeth Barrett Browning (also credited to Louise Imogen Guiney)		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
+out-in-the-fields-with-god	Out in the Fields With God	attrib. Elizabeth Barrett Browning (also credited to Louise Imogen Guiney)		poem	memoria	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*Out[^A-Za-z0-9]+in[^A-Za-z0-9]+the[^A-Za-z0-9]+Fields(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Bluebird[^A-Za-z0-9]+s[^A-Za-z0-9]+Song(?![A-Za-z0-9])|2	ok	the anthology credits E. B. Browning
 over-hill-over-dale	Over Hill, Over Dale	William Shakespeare	c.1595	poem	elson				held	held as a whole work: shakespeare
 panama	Panama	James Roche		poem	cc				todo	date not recorded by the list; not found in a shelved collection
 paradise-lost	Paradise Lost	John Milton	1667	poem	callihan;omnibus;pudewa;stanford				held	held as a whole work: paradise_lost, paradise_lost
 paradise-lost-book-1	Paradise Lost, Book 1	John Milton	1667	excerpt	cc				todo	PD; not yet found in a shelved collection
 paschal-homily	Paschal (Easter) Homily	John Chrysostom	c. 400	sermon	callihan				todo	PD; not yet found in a shelved collection
-pass-me-not-o-gentle-savior	Pass Me Not, O Gentle Savior	Fanny Crosby	1868	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+pass-me-not-o-gentle-savior	Pass Me Not, O Gentle Savior	Fanny Crosby	1868	hymn	ambleside	short-pieces-hymns	sankey-gospel-hymns-1-6	lines:^585\b|^586\b	ok	cut from Gospel Hymns Nos. 1 to 6 (1895), an unproofread OCR scan
 pearl-harbor-address	Pearl Harbor Address	Franklin D. Roosevelt	1941 (post-1930)	speech	cc				notpd	published after 1930
 perseverance	Perseverance	Charlotte Elizabeth	by 1879 (in reader)	short_story	mcguffey				held	held as a whole work: owen-perseverance
 persevere-anon	Persevere		by 1879 (in reader)	poem	mcguffey				held	same cut as persevere
 personal-selection	Personal selection	(student choice)		poem	pudewa				held	held as a whole work: blaikie-livingstone, owinslow-personal-declension-1847, parker-paraclete
 peter-klaus-the-goatherd	Peter Klaus the Goatherd	James Baldwin (reteller)	1905	short_story	baldwin				todo	PD; not yet found in a shelved collection
-pied-beauty	Pied Beauty	Gerard Manley Hopkins	1877	poem	callihan				todo	PD; not yet found in a shelved collection
-piping-down-the-valleys-wild	Piping Down the Valleys Wild	William Blake	1789	poem	elson				todo	PD; not yet found in a shelved collection
-pippa-s-song	Pippa's Song	Robert Browning	1841	poem	ambleside				todo	PD; not yet found in a shelved collection
+pied-beauty	Pied Beauty	Gerard Manley Hopkins	1877	poem	callihan	gerard-manley-hopkins	hopkins-poems-gerard-now-first	lines:^[^A-Za-z0-9]*Pied[^A-Za-z0-9]+Beauty(?![A-Za-z0-9])|^_\d+\s*$	ok	
+piping-down-the-valleys-wild	Piping Down the Valleys Wild	William Blake	1789	poem	elson	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*Piping[^A-Za-z0-9]+down[^A-Za-z0-9]+the[^A-Za-z0-9]+valleys[^A-Za-z0-9]+wild(?![A-Za-z0-9])|^[^A-Za-z0-9]*William[^A-Za-z0-9]+Blake[^A-Za-z0-9]+1757[^A-Za-z0-9]+1827(?![A-Za-z0-9])	ok	
+pippa-s-song	Pippa's Song	Robert Browning	1841	poem	ambleside	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*Pippa[^A-Za-z0-9]+s[^A-Za-z0-9]+Song(?![A-Za-z0-9])|^[^A-Za-z0-9]*Twinkle[^A-Za-z0-9]+Twinkle[^A-Za-z0-9]+Little[^A-Za-z0-9]+Star(?![A-Za-z0-9])|2	ok	
 plant-a-tree	Plant a Tree	Lucy Larcom		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
 plutarch-s-lives-volume-1	Plutarch's Lives, Volume 1	Plutarch	c. AD 100	excerpt	omnibus				held	held as a whole work: plutarch-stewart-long-lives-v1
 plutarch-s-lives-volume-2	Plutarch's Lives, Volume 2	Plutarch	c. AD 100	excerpt	omnibus				held	held as a whole work: plutarch-stewart-long-lives-v2
-pocahontas-thackeray	Pocahontas	William M. Thackeray		poem	cc				todo	date not recorded by the list; not found in a shelved collection
+pocahontas-thackeray	Pocahontas	William M. Thackeray		poem	cc	thackeray	thackeray-ballads	lines:^[^A-Za-z0-9]*POCAHONTAS(?![A-Za-z0-9])|^[^A-Za-z0-9]*FROM[^A-Za-z0-9]+POCAHONTAS(?![A-Za-z0-9])	ok	
 poetry-of-t-s-eliot	Poetry of T.S. Eliot	T.S. Eliot	1909-1962	poem	omnibus				todo	PD; not yet found in a shelved collection
 polonius-s-advice	Polonius's Advice	William Shakespeare (Hamlet)	c.1600	excerpt	elson				held	held as a whole work: shakespeare
-praise-god-from-whom-all-blessings-flow	Praise God From Whom All Blessings Flow	Thomas Ken	1674	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-praise-my-soul-the-king-of-heaven	Praise, My Soul, The King of Heaven	Henry F. Lyte	1834	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-praise-to-the-lord-the-almighty	Praise to the Lord, the Almighty	Joachim Neander; tr. Catherine Winkworth	1680; tr. 1863	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+praise-god-from-whom-all-blessings-flow	Praise God From Whom All Blessings Flow	Thomas Ken	1674	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^6\b|^7\b	ok	
+praise-my-soul-the-king-of-heaven	Praise, My Soul, The King of Heaven	Henry F. Lyte	1834	hymn	ambleside	short-pieces-hymns	campbell-christian-hymn	lines:^101\b|^102\b	ok	
+praise-to-the-lord-the-almighty	Praise to the Lord, the Almighty	Joachim Neander; tr. Catherine Winkworth	1680; tr. 1863	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^63\b|^64\b	ok	
 preamble-to-the-constitution-of-the-united-states-of-america	Preamble to the Constitution of the United States of America	Constitutional Convention	1787	document	pudewa				todo	PD; not yet found in a shelved collection
-prince-darling	Prince Darling	Mme d'Aulnoy tradition / French; in Lang 1889	1889 (Lang)	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
-prince-hyacinth-and-the-dear-little-princess	Prince Hyacinth and the Dear Little Princess	Mme Leprince de Beaumont; in Lang 1889	1889 (Lang)	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+prince-darling	Prince Darling	Mme d'Aulnoy tradition / French; in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*PRINCE[^A-Za-z0-9]+DARLING(?![A-Za-z0-9])|^[^A-Za-z0-9]*BLUE[^A-Za-z0-9]+BEARD(?![A-Za-z0-9])|2	ok	
+prince-hyacinth-and-the-dear-little-princess	Prince Hyacinth and the Dear Little Princess	Mme Leprince de Beaumont; in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*PRINCE[^A-Za-z0-9]+HYACINTH[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+DEAR[^A-Za-z0-9]+LITTLE[^A-Za-z0-9]+PRINCESS(?![A-Za-z0-9])|^[^A-Za-z0-9]*EAST[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+SUN[^A-Za-z0-9]+AND[^A-Za-z0-9]+WEST[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+MOON(?![A-Za-z0-9])|2	ok	
 principia-general-scholium	Principia: General Scholium (selection)	Isaac Newton	1713	excerpt	callihan				todo	PD; not yet found in a shelved collection
 principia-laws-of-motion-and-gravity	Principia: Laws of Motion and Gravity	Isaac Newton	1687	excerpt	callihan				todo	PD; not yet found in a shelved collection
 project	Project	Mary Fabyan Windeatt		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 purer-in-heart-o-god	Purer In Heart, O God	Fannie E. Davison	1877	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 pygmalion	Pygmalion	George Bernard Shaw	1913	play	white				todo	PD; not yet found in a shelved collection
-rain	Rain	Robert Louis Stevenson	1885	poem	ambleside;memoria				todo	PD; not yet found in a shelved collection
+rain	Rain	Robert Louis Stevenson	1885	poem	ambleside;memoria	stevenson	stevenson-a-childs-garden-of-verses	lines:^[^A-Za-z0-9]*RAIN(?![A-Za-z0-9])|^[^A-Za-z0-9]*PIRATE[^A-Za-z0-9]+STORY(?![A-Za-z0-9])|2	ok	
 rain-music	Rain Music	Joseph S. Cotter, Jr.		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 rebecca-who-slammed-doors-for-fun-and-perished-miserably	Rebecca, Who Slammed Doors for Fun and Perished Miserably	Hilaire Belloc	1907	poem	pudewa				todo	PD; not yet found in a shelved collection
-recessional-a-victorian	Recessional--a Victorian	Rudyard Kipling	1897	poem	elson				todo	PD; not yet found in a shelved collection
+recessional-a-victorian	Recessional--a Victorian	Rudyard Kipling	1897	poem	elson	short-pieces-poems	kipling-works-rudyard-kipling-one	lines:^[^A-Za-z0-9]*RECESSIONAL(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+VAMPIRE(?![A-Za-z0-9])	ok	
 redeemed-how-i-love-to-proclaim-it	Redeemed, How I Love To Proclaim It	Fanny Crosby	1882	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-rejoice-the-lord-is-king	Rejoice, the Lord is King	Charles Wesley	1744	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+rejoice-the-lord-is-king	Rejoice, the Lord is King	Charles Wesley	1744	hymn	ambleside	short-pieces-hymns	adams-hymns-christian-devotion	lines:^854\b|^855\b	ok	
 renzi-s-address-to-the-romans	Renzi's Address to the Romans	Mary Russell Mitford	1828	excerpt	mcguffey				todo	PD; not yet found in a shelved collection
 republic	Republic (Books I, II, VII, VIII, IX, X)	Plato	c. 375 BC	excerpt	callihan;kern;omnibus;white				held	held as a whole work: plato-bohn-v2, plato-davies-vaughan-republic-1892, plato-lindsay-republic-1923
 reputation	Reputation	William Shakespeare (Othello)	c.1603	excerpt	elson				held	held as a whole work: shakespeare
-revive-us-again	Revive Us Again	William P. Mackay	1863	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+revive-us-again	Revive Us Again	William P. Mackay	1863	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^315\b|^316\b	ok	
 richard-ii	Richard II	William Shakespeare	1595	play	white				held	held as a whole work: shakespeare
 richard-iii	Richard III	William Shakespeare	c. 1593	play	callihan;omnibus				held	held as a whole work: shakespeare
-ring-out-wild-bells	Ring Out, Wild Bells	Alfred Lord Tennyson	1850	poem	elson				todo	PD; not yet found in a shelved collection
+ring-out-wild-bells	Ring Out, Wild Bells	Alfred Lord Tennyson	1850	poem	elson	short-pieces-poems	tennyson-beauties-tennyson	lines:^[^A-Za-z0-9]*RING[^A-Za-z0-9]+OUT[^A-Za-z0-9]+WILD[^A-Za-z0-9]+BELLS(?![A-Za-z0-9])|^[^A-Za-z0-9]*FROM[^A-Za-z0-9]+THE[^A-Za-z0-9]+PRINCESS(?![A-Za-z0-9])	ok	
 robin-hood	Robin Hood	(traditional; adapted)	by 1911 (in reader)	excerpt	elson				held	held as a whole work: pyle-robin-hood
 robin-hood-and-the-ranger	Robin Hood and the Ranger	traditional ballad		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
-rock-of-ages	Rock of Ages	Augustus M. Toplady	1776	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+rock-of-ages	Rock of Ages	Augustus M. Toplady	1776	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^129\b|^130\b	ok	
 romantic-poets-unit	Romantic Poets unit (poems provided)	various		poem	stanford				todo	date not recorded by the list; not found in a shelved collection
 romeo-and-juliet	Romeo and Juliet	William Shakespeare	c. 1595	play	kern;omnibus				held	held as a whole work: shakespeare
-rumpelstiltskin	Rumpelstiltskin	Brothers Grimm	1812	fairy_tale	stanford				todo	PD; not yet found in a shelved collection
-rumpelstiltzkin	Rumpelstiltzkin	Brothers Grimm (1812); in Lang 1889	1812	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+rumpelstiltskin	Rumpelstiltskin	Brothers Grimm	1812	fairy_tale	stanford	grimm	grimm-hunt-household-tales	lines:^[^A-Za-z0-9]*55[^A-Za-z0-9]+Rumpelstiltskin(?![A-Za-z0-9])|^[^A-Za-z0-9]*56[^A-Za-z0-9]+Sweetheart[^A-Za-z0-9]+Roland(?![A-Za-z0-9])|2	ok	Hunt's translation
+rumpelstiltzkin	Rumpelstiltzkin	Brothers Grimm (1812); in Lang 1889	1812	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*RUMPELSTILTZKIN(?![A-Za-z0-9])|^[^A-Za-z0-9]*BEAUTY[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+BEAST(?![A-Za-z0-9])|2	ok	
 ruth	Ruth	Bible		excerpt	pudewa				held	held as a whole work: ab-lindsay-nozhin-the-truth-about-port-arthur, abl-59972, abonar-ed-rutherford-communion-sermons
 sacrosancta	Sacrosancta	Council of Constance	1415	document	callihan				todo	PD; not yet found in a shelved collection
 sappho-s-poems	Sappho's Poems	Sappho	c. 600 BC	poem	callihan				todo	PD; not yet found in a shelved collection
@@ -1229,27 +1229,27 @@ scintillate-scintillate-globule-vivific	Scintillate, Scintillate, Globule Vivifi
 selected-letters-and-speeches	Selected Letters and Speeches	Edmund Burke	18th c.	speech	callihan				todo	PD; not yet found in a shelved collection
 selected-parables	Selected parables (Gospels)	Jesus / Gospel writers	1st c.	excerpt	kern				todo	PD; not yet found in a shelved collection
 selections-of-poetry-and-short-stories	Selections of poetry and short stories	various		excerpt	stanford				todo	date not recorded by the list; not found in a shelved collection
-self-reliance	Self-Reliance	Ralph Waldo Emerson	1841	essay	omnibus				todo	PD; not yet found in a shelved collection
+self-reliance	Self-Reliance	Ralph Waldo Emerson	1841	essay	omnibus	short-pieces-prose	emerson-essays-ralph-waldo-emerson	lines:^[^A-Za-z0-9]*SELF[^A-Za-z0-9]+RELIANCE(?![A-Za-z0-9])|^[^A-Za-z0-9]*FRIENDSHIP[^A-Za-z0-9]+278(?![A-Za-z0-9])|2	ok	
 seneca-falls-declaration-of-sentiments	Seneca Falls Declaration of Sentiments	Elizabeth Cady Stanton	1848	document	cc				todo	PD; not yet found in a shelved collection
-seven-times-one	Seven Times One	Jean Ingelow	1863	poem	ambleside				todo	PD; not yet found in a shelved collection
+seven-times-one	Seven Times One	Jean Ingelow	1863	poem	ambleside	short-pieces-poems	ward-songs-little-ones-at	lines:^[^A-Za-z0-9]*SEVEN[^A-Za-z0-9]+TIMES[^A-Za-z0-9]+ONE(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SETTING[^A-Za-z0-9]+SUN(?![A-Za-z0-9])	ok	
 shaker-poem	Shaker Poem	Shaker (anonymous)		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
 shoes	Shoes	Louis Untermeyer		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 short-stories	Short stories (unspecified)	Edgar Allan Poe		short_story	pudewa				held	held as a whole work: cws-64808, edna-underwood-short-stories-from-the-balkans, eun-73663
-singing-time	Singing Time	Rose Fyleman		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
+singing-time	Singing Time	Rose Fyleman		poem	pudewa	short-pieces-poems	fyleman-fairy-green	lines:^[^A-Za-z0-9]*SINGING[^A-Za-z0-9]+TIME(?![A-Za-z0-9])|^[^A-Za-z0-9]*THERE[^A-Za-z0-9]+ARE[^A-Za-z0-9]+NO[^A-Za-z0-9]+WOLVES[^A-Za-z0-9]+IN[^A-Za-z0-9]+ENGLAND[^A-Za-z0-9]+NOW(?![A-Za-z0-9])	ok	
 sir-gawain-and-the-green-knight	Sir Gawain and the Green Knight	Anonymous (Pearl Poet)	late 14th c.	poem	omnibus;pudewa;stanford				held	held as a whole work: weston-gawain-and-the-green-knight
-sir-humphrey-gilbert	Sir Humphrey Gilbert	James Baldwin (reteller)	1896	short_story	baldwin				todo	PD; not yet found in a shelved collection
+sir-humphrey-gilbert	Sir Humphrey Gilbert	James Baldwin (reteller)	1896	short_story	baldwin	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*SIR[^A-Za-z0-9]+HUMPHREY[^A-Za-z0-9]+GILBERT(?![A-Za-z0-9])|^[^A-Za-z0-9]*SIR[^A-Za-z0-9]+WALTER[^A-Za-z0-9]+RALEIGH(?![A-Za-z0-9])	ok	
 sir-orfeo	Sir Orfeo	anonymous (Middle English)	1330	poem	stanford				todo	PD; not yet found in a shelved collection
 slave-narratives	Slave Narratives	Various	19th c.	excerpt	omnibus				todo	PD; not yet found in a shelved collection
-sleeping-beauty	Sleeping Beauty	folk tale (Perrault/Grimm)	1697	fairy_tale	stanford				todo	PD; not yet found in a shelved collection
-snow-white	Snow White	Brothers Grimm	1812	fairy_tale	stanford				todo	PD; not yet found in a shelved collection
-snow-white-and-rose-red	Snow-White and Rose-Red	Brothers Grimm	1833	fairy_tale	stanford;ambleside				todo	PD; not yet found in a shelved collection
-socrates-and-his-house	Socrates and his House	James Baldwin (reteller)	1896	short_story	baldwin				todo	PD; not yet found in a shelved collection
-soliloquy-of-the-spanish-cloister	Soliloquy of the Spanish Cloister	Robert Browning	1842	poem	callihan				todo	PD; not yet found in a shelved collection
-some-one	Some One	Walter de la Mare	1913	poem	pudewa				todo	PD; not yet found in a shelved collection
+sleeping-beauty	Sleeping Beauty	folk tale (Perrault/Grimm)	1697	fairy_tale	stanford	short-pieces-prose	perrault-tales-passed-times	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SLEEPING[^A-Za-z0-9]+BEAUTY[^A-Za-z0-9]+IN[^A-Za-z0-9]+THE[^A-Za-z0-9]+WOOD(?![A-Za-z0-9])|^LITTLE RED RIDING-HOOD\s*$|2	ok	
+snow-white	Snow White	Brothers Grimm	1812	fairy_tale	stanford	grimm	grimm-hunt-household-tales	lines:^[^A-Za-z0-9]*53[^A-Za-z0-9]+Little[^A-Za-z0-9]+Snow[^A-Za-z0-9]+white(?![A-Za-z0-9])|^[^A-Za-z0-9]*54[^A-Za-z0-9]+The[^A-Za-z0-9]+Knapsack[^A-Za-z0-9]+the[^A-Za-z0-9]+Hat[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Horn(?![A-Za-z0-9])	ok	"Grimm's ""Little Snow-white"" (Hunt)"
+snow-white-and-rose-red	Snow-White and Rose-Red	Brothers Grimm	1833	fairy_tale	stanford;ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*SNOW[^A-Za-z0-9]+WHITE[^A-Za-z0-9]+AND[^A-Za-z0-9]+ROSE[^A-Za-z0-9]+RED(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+GOOSE[^A-Za-z0-9]+GIRL(?![A-Za-z0-9])|2	ok	
+socrates-and-his-house	Socrates and his House	James Baldwin (reteller)	1896	short_story	baldwin	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*SOCRATES[^A-Za-z0-9]+AND[^A-Za-z0-9]+HIS[^A-Za-z0-9]+HOUSE(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+KING[^A-Za-z0-9]+AND[^A-Za-z0-9]+HIS[^A-Za-z0-9]+HAWK(?![A-Za-z0-9])	ok	
+soliloquy-of-the-spanish-cloister	Soliloquy of the Spanish Cloister	Robert Browning	1842	poem	callihan	robert-browning	browning-complete-poetic-dramatic-works	lines:^[^A-Za-z0-9]*SOLILOQUY[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+SPANISH[^A-Za-z0-9]+CLOISTER(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LABORATORY(?![A-Za-z0-9])|2	ok	
+some-one	Some One	Walter de la Mare	1913	poem	pudewa	short-pieces-poems	de-la-mare-down-adown-derry	lines:^[^A-Za-z0-9]*SOME[^A-Za-z0-9]+ONE(?![A-Za-z0-9])|^[^A-Za-z0-9]*MUSIC(?![A-Za-z0-9])	ok	
 sometimes-fairy-stories-may-say-best-what-s-to-be-said	Sometimes Fairy Stories May Say Best What's to Be Said	C. S. Lewis	1956	essay	stanford				notpd	published after 1930
-song-of-marion-s-men	Song of Marion's Men	William Cullen Bryant	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
+song-of-marion-s-men	Song of Marion's Men	William Cullen Bryant	by 1911 (in reader)	poem	elson	william-cullen-bryant	bryant-poetical-works	lines:^[^A-Za-z0-9]*SONG[^A-Za-z0-9]+OF[^A-Za-z0-9]+MARION[^A-Za-z0-9]+S[^A-Za-z0-9]+MEN(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ARCTIC[^A-Za-z0-9]+LOVER(?![A-Za-z0-9])	ok	
 song-of-the-holly	Song of the Holly	William Shakespeare		poem	ambleside				held	held as a whole work: shakespeare
-song-rossetti	Song (When I am dead, my dearest)	Christina Rossetti	1862	poem	callihan				todo	PD; not yet found in a shelved collection
+song-rossetti	Song (When I am dead, my dearest)	Christina Rossetti	1862	poem	callihan	christina-rossetti	rossetti-poems	lines:^[^A-Za-z0-9]*SONG(?![A-Za-z0-9])|^[^A-Za-z0-9]*DEAD[^A-Za-z0-9]+BEFORE[^A-Za-z0-9]+DEATH(?![A-Za-z0-9])|4	ok	
 sonnet-103	Sonnet 103	William Shakespeare	1609	poem	callihan				held	held as a whole work: shakespeare
 sonnet-106	Sonnet 106	William Shakespeare	1609	poem	callihan				held	held as a whole work: shakespeare
 sonnet-3	Sonnet 3	William Shakespeare	1609	poem	callihan				held	held as a whole work: shakespeare
@@ -1258,37 +1258,37 @@ sonnet-60	Sonnet 60	William Shakespeare	1609	poem	callihan				held	held as a who
 sonnet-73	Sonnet 73	William Shakespeare	1609	poem	callihan				held	held as a whole work: shakespeare
 spirit-of-god-descend-upon-my-heart	Spirit of God, Descend Upon My Heart	George Croly	1854	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 spiritual-exercises	Spiritual Exercises	Ignatius of Loyola	1548	excerpt	callihan				todo	PD; not yet found in a shelved collection
-spring-blake	Spring	William Blake	1789	poem	ambleside				todo	PD; not yet found in a shelved collection
+spring-blake	Spring	William Blake	1789	poem	ambleside	mason-poetry	blake-songs-innocence	lines:^[^A-Za-z0-9]*(?![A-Za-z0-9])|^[^A-Za-z0-9]*Section[^A-Za-z0-9]+2[^A-Za-z0-9]+Information[^A-Za-z0-9]+about[^A-Za-z0-9]+the[^A-Za-z0-9]+Mission[^A-Za-z0-9]+of[^A-Za-z0-9]+Project[^A-Za-z0-9]+Gutenberg(?![A-Za-z0-9])|240	ok	
 st-crispin-s-day-speech	St. Crispin's Day Speech	William Shakespeare	1599	excerpt	pudewa				held	held as a whole work: shakespeare
 st-matthew-passion	St. Matthew Passion	Johann Sebastian Bach (libretto Picander)	1727	document	omnibus				todo	PD; not yet found in a shelved collection
-star-in-the-east	Star in the East (Brightest and Best)	Reginald Heber	1811	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+star-in-the-east	Star in the East (Brightest and Best)	Reginald Heber	1811	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^181\b|^182\b	ok	
 stolen-fruit	Stolen Fruit (Confessions II)	Saint Augustine	c.397-400	excerpt	cc				todo	PD; not yet found in a shelved collection
-stopping-by-woods-on-a-snowy-evening	Stopping by Woods on a Snowy Evening	Robert Frost	1923	poem	pudewa				todo	PD; not yet found in a shelved collection
-stories-essays-and-letters	Stories, essays and letters (selection)	Flannery O'Connor		short_story	stanford				todo	date not recorded by the list; not found in a shelved collection
+stopping-by-woods-on-a-snowy-evening	Stopping by Woods on a Snowy Evening	Robert Frost	1923	poem	pudewa	robert-frost	frost-collected-poems	lines:^[^A-Za-z0-9]*Stopping[^A-Za-z0-9]+by[^A-Za-z0-9]+Woods[^A-Za-z0-9]+on[^A-Za-z0-9]+a[^A-Za-z0-9]+Snowy[^A-Za-z0-9]+Evening(?![A-Za-z0-9])|^[^A-Za-z0-9]*For[^A-Za-z0-9]+Once[^A-Za-z0-9]+Then[^A-Za-z0-9]+Something(?![A-Za-z0-9])|2	ok	
+stories-essays-and-letters	Stories, essays and letters (selection)	Flannery O'Connor		short_story	stanford				notpd	Flannery O'Connor (1925-1964): her work is in copyright
 summa-theologica	Summa Theologica	Thomas Aquinas	1265-1274	excerpt	omnibus;white				held	held as a whole work: aquinas-summa, aquinas-summa-1-2, aquinas-summa-2-2
-summer-days	Summer Days	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-sun-of-my-soul-thou-saviour-dear	Sun of My Soul, Thou Saviour Dear	John Keble	1827	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+summer-days	Summer Days	Christina Rossetti		poem	ambleside	short-pieces-poems	wiggin-posy-ring-children	lines:^[^A-Za-z0-9]*Summer[^A-Za-z0-9]+Days(?![A-Za-z0-9])|^[^A-Za-z0-9]*September(?![A-Za-z0-9])|2	ok	
+sun-of-my-soul-thou-saviour-dear	Sun of My Soul, Thou Saviour Dear	John Keble	1827	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^55\b|^56\b	ok	
 sunset	Sunset		by 1879 (in reader)	short_story	mcguffey				held	held as a whole work: carroll-three-sunsets
-sweet-hour-of-prayer	Sweet Hour of Prayer	William W. Walford	1845	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-take-my-life-and-let-it-be	Take My Life and Let It Be	Frances Ridley Havergal	1874	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+sweet-hour-of-prayer	Sweet Hour of Prayer	William W. Walford	1845	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^387\b|^388\b	ok	
+take-my-life-and-let-it-be	Take My Life and Let It Be	Frances Ridley Havergal	1874	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^277\b|^278\b	ok	
 tales-of-a-grandfather-sir-william-wallace-robert-the-bruce	Tales of a Grandfather: Sir William Wallace; Robert the Bruce; Bannockburn; Douglas and Randolph	Sir Walter Scott	by 1911 (in reader)	excerpt	elson				todo	PD; not yet found in a shelved collection
 taliessin-through-logres-the-region-of-the-summer-stars	Taliessin through Logres; The Region of the Summer Stars	Charles Williams	1938/1944	poem	callihan				notpd	published after 1930
 tartuffe	Tartuffe	Moliere	1664	play	omnibus;stanford				held	held as a whole work: moliere-plays
 tell-me-the-story-of-jesus	Tell Me The Story Of Jesus	Fanny Crosby	1880	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 the-adventures-of-a-shilling	The Adventures of a Shilling	Joseph Addison	1710	essay	stanford				todo	PD; not yet found in a shelved collection
-the-alarm-clock	The Alarm Clock		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+the-alarm-clock	The Alarm Clock		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ALARM[^A-Za-z0-9]+CLOCK(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 the-american-language	The American Language (excerpt)	H. L. Mencken	1919	excerpt	cc				held	held as a whole work: mencken-american-language-1919
-the-ant-and-the-grasshopper	The Ant and the Grasshopper	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-ant-and-the-grasshopper	The Ant and the Grasshopper	Aesop (attrib.)		fable	pudewa	aesop	aesop-jacobs	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Ant[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Grasshopper(?![A-Za-z0-9])|^The Tree and the Reed|2	ok	
 the-anti-federalist-papers	The Anti-Federalist Papers	Various (Brutus, Cato, et al.)	1787-1788	excerpt	omnibus				todo	PD; not yet found in a shelved collection
 the-apocrypha	The Apocrypha	(Deuterocanonical books)	c. 3rd c. BC-1st c. AD	excerpt	omnibus				held	held as a whole work: kjv-apocrypha, kjv-apocrypha, kjva
 the-apostle-paul-on-love	The Apostle Paul on Love (1 Corinthians 13)	Bible		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-babylonian-captivity-of-the-church	The Babylonian Captivity of the Church	Martin Luther	1520	essay	callihan				todo	PD; not yet found in a shelved collection
+the-babylonian-captivity-of-the-church	The Babylonian Captivity of the Church	Martin Luther	1520	essay	callihan	martin-luther	luther-works-2	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BABYLONIAN[^A-Za-z0-9]+CAPTIVITY[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+CHURCH(?![A-Za-z0-9])|^[^A-Za-z0-9]*A[^A-Za-z0-9]+TREATISE[^A-Za-z0-9]+ON[^A-Za-z0-9]+CHRISTIAN[^A-Za-z0-9]+LIBERTY[^A-Za-z0-9]+WITH[^A-Za-z0-9]+A[^A-Za-z0-9]+LETTER[^A-Za-z0-9]+TO[^A-Za-z0-9]+POPE[^A-Za-z0-9]+LEO[^A-Za-z0-9]+X(?![A-Za-z0-9])|2	ok	Works of Martin Luther (Philadelphia, 1915), vol. 2; the translator's footnotes run at the end of the cut
 the-bacchae	The Bacchae	Euripides	405 BC	play	omnibus				held	held as a whole work: euripides-bacchae-buckley, euripides-bacchae-buckley, euripides-murray-hippolytus-bacchae
-the-bald-man-and-the-fly	The Bald Man and the Fly	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-bet	The Bet	Anton Chekhov	1889	short_story	callihan				todo	PD; not yet found in a shelved collection
-the-blind-men-and-the-elephant-a-hindu-fable	The Blind Men and the Elephant--A Hindu fable	John Godfrey Saxe	1872	poem	ambleside				todo	PD; not yet found in a shelved collection
+the-bald-man-and-the-fly	The Bald Man and the Fly	Aesop (attrib.)		fable	pudewa	short-pieces-prose	aesop-aesop-s-fables-new	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BALD[^A-Za-z0-9]+MAN[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+FLY(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ASS[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+WOLF(?![A-Za-z0-9])|3	ok	
+the-bet	The Bet	Anton Chekhov	1889	short_story	callihan	garnett	garnett-chekhov-schoolmistress	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BET(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+HEAD[^A-Za-z0-9]+GARDENER[^A-Za-z0-9]+S[^A-Za-z0-9]+STORY(?![A-Za-z0-9])|2	ok	Constance Garnett's translation
+the-blind-men-and-the-elephant-a-hindu-fable	The Blind Men and the Elephant--A Hindu fable	John Godfrey Saxe	1872	poem	ambleside	verse-anthologies	home-book-of-verse-4	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BLIND[^A-Za-z0-9]+MEN[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+ELEPHANT(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+PHILOSOPHER[^A-Za-z0-9]+S[^A-Za-z0-9]+SCALES(?![A-Za-z0-9])	ok	
 the-brothers-karamazov	The Brothers Karamazov (selections from Book V)	Fyodor Dostoevsky	1880	excerpt	callihan				held	held as a whole work: dostoevsky-karamazov
-the-canary	The Canary	Elizabeth Turner		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+the-canary	The Canary	Elizabeth Turner		poem	ambleside	short-pieces-poems	turner-daisy-cautionary-stories	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Canary(?![A-Za-z0-9])|^[^A-Za-z0-9]*XXII(?![A-Za-z0-9])	ok	
 the-canterbury-tales	The Canterbury Tales	Geoffrey Chaucer	c. 1387-1400	poem	kern;omnibus;pudewa;stanford				held	held as a whole work: chaucer-canterbury
 the-canterbury-tales-general-prologue	The Canterbury Tales: General Prologue	Geoffrey Chaucer	c. 1387-1400	excerpt	callihan				todo	PD; not yet found in a shelved collection
 the-canterbury-tales-nun-s-priest-s-tale	The Canterbury Tales: Nun's Priest's Tale	Geoffrey Chaucer	c. 1387-1400	excerpt	callihan				todo	PD; not yet found in a shelved collection
@@ -1299,29 +1299,29 @@ the-canterbury-tales-the-knight-s-tale	The Canterbury Tales: The Knight's Tale	G
 the-capture-of-quebec	The Capture of Quebec	Francis Parkman	1884	excerpt	elson				todo	PD; not yet found in a shelved collection
 the-casket-scenes	The Casket Scenes (The Merchant of Venice)	William Shakespeare	c.1597	excerpt	cc				held	held as a whole work: shakespeare
 the-cat-of-cats	The Cat of Cats	William Brighty Rands		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-the-celestial-omnibus	The Celestial Omnibus	E. M. Forster	1908	short_story	stanford				todo	PD; not yet found in a shelved collection
+the-celestial-omnibus	The Celestial Omnibus	E. M. Forster	1908	short_story	stanford	forster-works	emforster-celestial-omnibus-and-other-stories	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+CELESTIAL[^A-Za-z0-9]+OMNIBUS(?![A-Za-z0-9])|^OTHER KINGDOM|2	ok	
 the-celestial-railroad	The Celestial Railroad	Nathaniel Hawthorne	1843	short_story	cc				todo	PD; not yet found in a shelved collection
-the-christmas-child	The Christmas Child	George MacDonald		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-the-city-mouse-lives-in-a-house	The city mouse lives in a house	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-the-cloud	The Cloud	John Wilson	by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
+the-christmas-child	The Christmas Child	George MacDonald		poem	ambleside	short-pieces-poems	hyett-fifty-christmas-children	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+CHRISTMAS[^A-Za-z0-9]+CHILD(?![A-Za-z0-9])|^[^A-Za-z0-9]*GEORGE[^A-Za-z0-9]+MACDONALD(?![A-Za-z0-9])	ok	
+the-city-mouse-lives-in-a-house	The city mouse lives in a house	Christina Rossetti		poem	ambleside	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+city[^A-Za-z0-9]+mouse[^A-Za-z0-9]+lives[^A-Za-z0-9]+in[^A-Za-z0-9]+a[^A-Za-z0-9]+house(?![A-Za-z0-9])|^[^A-Za-z0-9]*Christina[^A-Za-z0-9]+Georgina[^A-Za-z0-9]+Rossetti[^A-Za-z0-9]+1830[^A-Za-z0-9]+1894(?![A-Za-z0-9])	ok	
+the-cloud	The Cloud	John Wilson	by 1879 (in reader)	poem	mcguffey	mcguffey	mcguffey-sixth-reader	lines:^[^A-Za-z0-9]*1[^A-Za-z0-9]+THE[^A-Za-z0-9]+CLOUD(?![A-Za-z0-9])|^II\. MY MIND	ok	McGuffey's Sixth Reader, signed John Wilson
 the-clouds	The Clouds	Aristophanes	423 BC	play	callihan;omnibus				held	held as a whole work: aristophanes-athenian-v1, aristophanes-clouds-hickie, aristophanes-clouds-hickie
-the-coming-of-arthur	The Coming of Arthur	(retold)	by 1911 (in reader)	short_story	elson				todo	PD; not yet found in a shelved collection
-the-coming-of-arthur-tennyson	The Coming of Arthur (Tennyson selections)	Alfred Lord Tennyson	1869	excerpt	elson				todo	PD; not yet found in a shelved collection
+the-coming-of-arthur	The Coming of Arthur	(retold)	by 1911 (in reader)	short_story	elson	tennyson	tennyson-idylls-of-the-king	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Coming[^A-Za-z0-9]+of[^A-Za-z0-9]+Arthur(?![A-Za-z0-9])|^[^A-Za-z0-9]*Gareth[^A-Za-z0-9]+and[^A-Za-z0-9]+Lynette(?![A-Za-z0-9])|2	ok	
+the-coming-of-arthur-tennyson	The Coming of Arthur (Tennyson selections)	Alfred Lord Tennyson	1869	excerpt	elson				held	same text as the-coming-of-arthur
 the-communist-manifesto	The Communist Manifesto	Karl Marx and Friedrich Engels	1848	document	omnibus				held	held as a whole work: marx-manifesto
 the-constitution	The Constitution	Constitutional Convention	1787	document	cc				held	held whole as founding-constitution on american-founding
 the-cop-and-the-anthem	The Cop and the Anthem	O. Henry	1904	short_story	cc				todo	PD; not yet found in a shelved collection
 the-courtship-of-miles-standish	The Courtship of Miles Standish	Henry Wadsworth Longfellow	1858	poem	elson				held	held whole in longfellow-poetical-works; a heading cut takes only part I
 the-curse-of-the-sphinx	The Curse of the Sphinx	unknown		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-devil-and-daniel-webster	The Devil and Daniel Webster	Stephen Vincent Benet		short_story	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-devil-and-daniel-webster	The Devil and Daniel Webster	Stephen Vincent Benet		short_story	pudewa				notpd	Benét, Saturday Evening Post 1936: after 1930, and its renewal has not been checked; the non-renewal sweep could reopen it
 the-didache	The Didache	Anonymous	c. AD 100	document	callihan				held	held as a whole work: didache-lake, didache-lightfoot
 the-divine-comedy	The Divine Comedy	Dante Alighieri	c. 1308-1320	poem	omnibus;pudewa;white				held	held as a whole work: divine_comedy, divine_comedy, longfellow-inferno
-the-dog-and-the-shadow	The Dog and the Shadow	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-dog-and-the-shadow	The Dog and the Shadow	Aesop (attrib.)		fable	pudewa	aesop	aesop-jacobs	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Dog[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Shadow(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Lion[^A-Za-z0-9]+s[^A-Za-z0-9]+Share(?![A-Za-z0-9])|2	ok	
 the-donkey-and-the-load-of-salt	The Donkey and the Load of Salt	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-duke-of-plaza-toro	The Duke of Plaza-Toro	W. S. Gilbert	1889	excerpt	pudewa				todo	PD; not yet found in a shelved collection
+the-duke-of-plaza-toro	The Duke of Plaza-Toro	W. S. Gilbert	1889	excerpt	pudewa	short-pieces-prose	gilbert-bab-ballads	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+DUKE[^A-Za-z0-9]+OF[^A-Za-z0-9]+PLAZA[^A-Za-z0-9]+TORO(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BABY[^A-Za-z0-9]+S[^A-Za-z0-9]+VENGEANCE(?![A-Za-z0-9])|2	ok	
 the-dwarves-song	The Dwarves' Song	J. R. R. Tolkien	1937 (post-1930)	poem	memoria				notpd	published after 1930
-the-eagle-and-the-jackdaw	The Eagle and the Jackdaw	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-eagle-and-the-jackdaw	The Eagle and the Jackdaw	Aesop (attrib.)		fable	pudewa	aesop	aesop-townsend	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Eagle[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Jackdaw(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Eagle[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Fox(?![A-Za-z0-9])|2	ok	
 the-early-history-of-rome	The Early History of Rome	Livy	c. 27-9 BC	excerpt	omnibus				todo	PD; not yet found in a shelved collection
-the-elves-and-the-shoemaker	The Elves and the Shoemaker	Brothers Grimm		fairy_tale	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-elves-and-the-shoemaker	The Elves and the Shoemaker	Brothers Grimm		fairy_tale	pudewa	grimm	grimm-hunt-household-tales	lines:^[^A-Za-z0-9]*39[^A-Za-z0-9]+The[^A-Za-z0-9]+Elves(?![A-Za-z0-9])|^[^A-Za-z0-9]*40[^A-Za-z0-9]+The[^A-Za-z0-9]+Robber[^A-Za-z0-9]+Bridegroom(?![A-Za-z0-9])|2	ok	"Grimm's ""The Elves"" (Hunt), whose first of three tales is the shoemaker's"
 the-elves-and-the-shoemaker-galdone	The Elves and the Shoemaker (retold)	Paul Galdone	1984	fairy_tale	pudewa				notpd	published after 1930
 the-emancipation-proclamation	The Emancipation Proclamation	Abraham Lincoln	1863	document	cc				todo	PD; not yet found in a shelved collection
 the-embarrassing-episode-of-little-miss-muffet	The Embarrassing Episode of Little Miss Muffet	Guy Wetmore Carryl	1902	poem	pudewa				todo	PD; not yet found in a shelved collection
@@ -1336,34 +1336,34 @@ the-federalist-number-30	The Federalist: Number 30	Alexander Hamilton	1787	essay
 the-federalist-number-47	The Federalist: Number 47	James Madison	1788	essay	cc				todo	PD; not yet found in a shelved collection
 the-federalist-papers	The Federalist Papers	Alexander Hamilton, James Madison, John Jay	1787-1788	excerpt	omnibus				held	held as a whole work: federalist
 the-first-snowfall	The First Snowfall	James Russell Lowell	1849	poem	ambleside				todo	PD; not yet found in a shelved collection
-the-flower-of-liberty	The Flower of Liberty	Oliver Wendell Holmes	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
-the-fly	The Fly	William Blake	1794	poem	ambleside				todo	PD; not yet found in a shelved collection
+the-flower-of-liberty	The Flower of Liberty	Oliver Wendell Holmes	by 1911 (in reader)	poem	elson	oliver-wendell-holmes	owholmes-poetical-works-of-oliver-wendell-holmes-complete	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+FLOWER[^A-Za-z0-9]+OF[^A-Za-z0-9]+LIBERTY(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SWEET[^A-Za-z0-9]+LITTLE[^A-Za-z0-9]+MAN(?![A-Za-z0-9])|3	ok	
+the-fly	The Fly	William Blake	1794	poem	ambleside	mason-poetry	blake-songs-innocence	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+FLY(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+ANGEL(?![A-Za-z0-9])	ok	
 the-fool-s-prayer	The Fool's Prayer	Edward Rowland Sill	1879	poem	pudewa				todo	PD; not yet found in a shelved collection
-the-forty-thieves	The Forty Thieves	Arabian Nights (Galland); in Lang 1889	c.1717	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
-the-four-oxen-and-the-lion	The Four Oxen and the Lion	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-forty-thieves	The Forty Thieves	Arabian Nights (Galland); in Lang 1889	c.1717	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+FORTY[^A-Za-z0-9]+THIEVES(?![A-Za-z0-9])|^[^A-Za-z0-9]*HANSEL[^A-Za-z0-9]+AND[^A-Za-z0-9]+GRETTEL(?![A-Za-z0-9])|2	ok	
+the-four-oxen-and-the-lion	The Four Oxen and the Lion	Aesop (attrib.)		fable	pudewa	aesop	aesop-jacobs	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Four[^A-Za-z0-9]+Oxen[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Lion(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Fisher[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Little[^A-Za-z0-9]+Fish(?![A-Za-z0-9])|2	ok	
 the-freedom-of-a-christian	The Freedom of a Christian	Martin Luther	1520	essay	callihan				todo	PD; not yet found in a shelved collection
 the-frogs	The Frogs	Aristophanes	405 BC	play	callihan				held	held as a whole work: aristophanes-athenian-v2, aristophanes-frere-frogs-everyman-1911, aristophanes-hickie-1853-v2
 the-garden-party	The Garden Party	Katherine Mansfield	1922	short_story	white;stanford				todo	PD; not yet found in a shelved collection
-the-gettysburg-address	The Gettysburg Address	Abraham Lincoln	1863	speech	pudewa;cc				todo	PD; not yet found in a shelved collection
-the-gift-of-the-magi	The Gift of the Magi	O. Henry	1905	short_story	kern;pudewa				todo	PD; not yet found in a shelved collection
+the-gettysburg-address	The Gettysburg Address	Abraham Lincoln	1863	speech	pudewa;cc	lincoln	lincoln-papers-7	lines:^[^A-Za-z0-9]*ADDRESS[^A-Za-z0-9]+AT[^A-Za-z0-9]+GETTYSBURG(?![A-Za-z0-9])|^TELEGRAM TO GENERAL MEADE	ok	from Lincoln's Papers and Writings, vol. 7
+the-gift-of-the-magi	The Gift of the Magi	O. Henry	1905	short_story	kern;pudewa	o-henry-works	ohenry-gift-of-the-magi	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Gift[^A-Za-z0-9]+of[^A-Za-z0-9]+the[^A-Za-z0-9]+Magi(?![A-Za-z0-9])|END OF TH[EI]S? ?PROJECT GUTENBERG	ok	the whole book (PG 7256); runs to the end of the text
 the-giraffe	The Giraffe		by 1879 (in reader)	essay	mcguffey				todo	PD; not yet found in a shelved collection
 the-glass-menagerie	The Glass Menagerie	Tennessee Williams	1944	play	kern;white				notpd	published after 1930
-the-glass-slipper	The Glass Slipper	Charles Perrault (Cinderella, 1697); in Lang 1889	1697	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+the-glass-slipper	The Glass Slipper	Charles Perrault (Cinderella, 1697); in Lang 1889	1697	fairy_tale	ambleside	perrault	perrault-mother-goose-welsh	lines:^[^A-Za-z0-9]*CINDERELLA[^A-Za-z0-9]+OR[^A-Za-z0-9]+THE[^A-Za-z0-9]+LITTLE[^A-Za-z0-9]+GLASS[^A-Za-z0-9]+SLIPPER(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SLEEPING[^A-Za-z0-9]+BEAUTY[^A-Za-z0-9]+IN[^A-Za-z0-9]+THE[^A-Za-z0-9]+WOODS(?![A-Za-z0-9])|2	ok	
 the-golden-calf	The Golden Calf (Exodus 32)	Bible		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-golden-rule	The Golden Rule	Emma C. Embury	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
-the-good-reader	The Good Reader		by 1879 (in reader)	essay	mcguffey				todo	PD; not yet found in a shelved collection
+the-good-reader	The Good Reader		by 1879 (in reader)	essay	mcguffey	mcguffey	mcguffey-fifth-reader	lines:^[^A-Za-z0-9]*1[^A-Za-z0-9]+THE[^A-Za-z0-9]+GOOD[^A-Za-z0-9]+READER(?![A-Za-z0-9])|^[IVXLC0-9]+\. [A-Z][A-Z]	ok	
 the-good-samaritan	The Good Samaritan (Luke 10)	Bible		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-hammer-of-god	The Hammer of God	G. K. Chesterton	1911	short_story	cc				todo	PD; not yet found in a shelved collection
+the-hammer-of-god	The Hammer of God	G. K. Chesterton	1911	short_story	cc	chesterton	chesterton-innocence-of-father-brown	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Hammer[^A-Za-z0-9]+of[^A-Za-z0-9]+God(?![A-Za-z0-9])|^The Eye of Apollo|2	ok	from The Innocence of Father Brown
 the-hand-that-rocks-the-cradle-is-the-hand-that-rules-the-wo	The Hand That Rocks the Cradle Is the Hand That Rules the World	William Ross Wallace	1865	poem	pudewa				todo	PD; not yet found in a shelved collection
 the-happy-farmer	The Happy Farmer			poem	memoria				todo	date not recorded by the list; not found in a shelved collection
-the-hart-in-the-ox-stall	The Hart in the Ox-Stall	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-hart-in-the-ox-stall	The Hart in the Ox-Stall	Aesop (attrib.)		fable	pudewa	aesop	aesop-jacobs	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Hart[^A-Za-z0-9]+in[^A-Za-z0-9]+the[^A-Za-z0-9]+Ox[^A-Za-z0-9]+Stall(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Fox[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Grapes(?![A-Za-z0-9])|2	ok	
 the-hen	The Hen	Oliver Herford		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-hiltons-holiday	The Hiltons' Holiday	Sarah Orne Jewett	1893	short_story	cc				todo	PD; not yet found in a shelved collection
+the-hiltons-holiday	The Hiltons' Holiday	Sarah Orne Jewett	1893	short_story	cc	short-pieces-prose	jewett-best-stories-2	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+HILTONS[^A-Za-z0-9]+HOLIDAY(?![A-Za-z0-9])|^[^A-Za-z0-9]*AUNT[^A-Za-z0-9]+CYNTHY[^A-Za-z0-9]+DALLETT(?![A-Za-z0-9])	ok	
 the-hippocratic-oath	The Hippocratic Oath	Hippocrates (attrib.)	c. 5th-4th c. BC	document	omnibus				todo	PD; not yet found in a shelved collection
 the-horse	The Horse	William Bingley	by 1879 (in reader)	essay	mcguffey				todo	PD; not yet found in a shelved collection
 the-hunter-home-from-the-hill	The Hunter Home from the Hill (Requiem)	Robert Louis Stevenson		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-hunting-of-the-dragon	The Hunting of the Dragon	G. K. Chesterton		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-huskers	The Huskers	John Greenleaf Whittier	1847	poem	elson				todo	PD; not yet found in a shelved collection
+the-huskers	The Huskers	John Greenleaf Whittier	1847	poem	elson	john-greenleaf-whittier	whittier-works	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+HUSKERS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+CORN[^A-Za-z0-9]+SONG(?![A-Za-z0-9])|2	ok	
 the-importance-of-being-earnest	The Importance of Being Earnest	Oscar Wilde	1895	play	stanford				todo	PD; not yet found in a shelved collection
 the-ingenious-little-old-man	The Ingenious Little Old Man	John Bennett		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-jewish-war	The Jewish War	Flavius Josephus	c. AD 75	excerpt	omnibus				held	held as a whole work: josephus-war-niese, josephus-war-whiston
@@ -1372,52 +1372,52 @@ the-king-and-the-ant	The King and the Ant	folk tale		fable	pudewa				todo	date n
 the-king-of-love-my-shepherd-is	The King of Love My Shepherd Is	Henry W. Baker	1868	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 the-king-of-the-golden-river	The King of the Golden River	John Ruskin	1851	fairy_tale	elson				held	held as a whole work: ruskin-king-of-the-golden-river
 the-king-s-speech	The King's Speech (1939 declaration of war broadcast)	King George VI	1939	speech	pudewa				notpd	published after 1930
-the-kitten-and-the-falling-leaves	The Kitten and The Falling Leaves	William Wordsworth	1807	poem	ambleside				todo	PD; not yet found in a shelved collection
-the-lady-of-shalott	The Lady of Shalott	Alfred, Lord Tennyson	1832	poem	callihan				todo	PD; not yet found in a shelved collection
-the-lady-of-shalott-tennyson	The Lady of Shalott	Alfred Tennyson	1842	poem	memoria				todo	PD; not yet found in a shelved collection
+the-kitten-and-the-falling-leaves	The Kitten and The Falling Leaves	William Wordsworth	1807	poem	ambleside	mason-poetry	wordsworth-ode-duty	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+KITTEN[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+FALLING[^A-Za-z0-9]+LEAVES(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SEVEN[^A-Za-z0-9]+SISTERS(?![A-Za-z0-9])	ok	
+the-lady-of-shalott	The Lady of Shalott	Alfred, Lord Tennyson	1832	poem	callihan	short-pieces-poems	grahame-cambridge-poetry-children	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LADY[^A-Za-z0-9]+OF[^A-Za-z0-9]+SHALOTT(?![A-Za-z0-9])|^[^A-Za-z0-9]*ALFRED[^A-Za-z0-9]+LORD[^A-Za-z0-9]+TENNYSON(?![A-Za-z0-9])	ok	
+the-lady-of-shalott-tennyson	The Lady of Shalott	Alfred Tennyson	1842	poem	memoria				held	same text as the-lady-of-shalott
 the-lady-with-the-dog	The Lady with the Dog	Anton Chekhov	1899	short_story	white				held	held as a whole work: garnett-chekhov-lady-with-the-dog, garnett-chekhov-lady-with-the-dog
-the-lark-and-the-rook	The Lark and the Rook	(author unknown)	by 1911 (in reader)	fable	elson				todo	PD; not yet found in a shelved collection
-the-legend-of-sleepy-hollow	The Legend of Sleepy Hollow	Washington Irving	1820	short_story	omnibus;pudewa;elson				todo	PD; not yet found in a shelved collection
+the-lark-and-the-rook	The Lark and the Rook	(author unknown)	by 1911 (in reader)	fable	elson	short-pieces-poems	mabie-childhood-s-favorites-fairy	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LARK[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+ROOK(?![A-Za-z0-9])|^[^A-Za-z0-9]*UNKNOWN(?![A-Za-z0-9])	ok	a verse fable, unattributed in the anthology
+the-legend-of-sleepy-hollow	The Legend of Sleepy Hollow	Washington Irving	1820	short_story	omnibus;pudewa;elson	irving	irving-legend-of-sleepy-hollow	lines:^[^A-Za-z0-9]*(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+END(?![A-Za-z0-9])|17	ok	the whole book (PG 41)
 the-letters-of-ignatius	The Letters of Ignatius	Ignatius of Antioch	c. AD 110	letter	callihan				held	held as a whole work: ignatius-lake, ignatius-lightfoot
 the-libation-bearers	The Libation Bearers	Aeschylus	458 BC	play	callihan				held	held as a whole work: aeschylus-libation-bearers-smyth, aeschylus-libation-bearers-smyth, aeschylus-morshead-atreus
 the-life-you-save-may-be-your-own	The Life You Save May Be Your Own	Flannery O'Connor	1953	short_story	white				notpd	published after 1930
 the-light-princess	The Light Princess	George MacDonald	1864	short_story	kern				held	held as a whole work: macdonald-light-princess, macdonald-light-princess-other-stories
-the-lily	The Lily	William Blake	1794	poem	ambleside				todo	PD; not yet found in a shelved collection
-the-little-artist	The Little Artist	anonymous		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+the-lily	The Lily	William Blake	1794	poem	ambleside	mason-poetry	blake-songs-innocence	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LILY(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+GARDEN[^A-Za-z0-9]+OF[^A-Za-z0-9]+LOVE(?![A-Za-z0-9])	ok	
+the-little-artist	The Little Artist	anonymous		poem	ambleside	short-pieces-poems	smith-christmas-child	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LITTLE[^A-Za-z0-9]+ARTIST(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+FEAST[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+DOLL(?![A-Za-z0-9])|2	ok	the anthology prints it as from the German of Froebel
 the-little-gingerbread-man	The Little Gingerbread Man	folk tale		fairy_tale	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-little-loaf	The Little Loaf		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+the-little-loaf	The Little Loaf		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+LITTLE[^A-Za-z0-9]+LOAF(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 the-little-man-who-wasn-t-there	The Little Man Who Wasn't There	Hughes Mearns	1899	poem	pudewa				todo	PD; not yet found in a shelved collection
-the-little-red-hen	The Little Red Hen	folk tale		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-little-red-hen	The Little Red Hen	folk tale		fable	pudewa	short-pieces-poems	mabie-childhood-s-favorites-fairy	lines:^[^A-Za-z0-9]*LITTLE[^A-Za-z0-9]+RED[^A-Za-z0-9]+HEN(?![A-Za-z0-9])|^[^A-Za-z0-9]*IN[^A-Za-z0-9]+SEARCH[^A-Za-z0-9]+OF[^A-Za-z0-9]+A[^A-Za-z0-9]+BABY(?![A-Za-z0-9])	ok	
 the-little-sea-horse	The Little Sea Horse			poem	memoria				todo	date not recorded by the list; not found in a shelved collection
 the-lost-child	The Lost Child	Jacob Abbott	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
 the-lost-tools-of-learning	The Lost Tools of Learning	Dorothy L. Sayers	1947	essay	kern				notpd	published after 1930
 the-lottery	The Lottery	Shirley Jackson	1948	short_story	white				notpd	published after 1930
 the-love-of-god	The Love of God	Frederick M. Lehman	1917	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-the-machine-stops	The Machine Stops	E. M. Forster	1909	short_story	stanford				todo	PD; not yet found in a shelved collection
+the-machine-stops	The Machine Stops	E. M. Forster	1909	short_story	stanford	forster-works	emforster-eternal-moment-and-other-stories	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MACHINE[^A-Za-z0-9]+STOPS(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+POINT[^A-Za-z0-9]+OF[^A-Za-z0-9]+IT(?![A-Za-z0-9])|2	ok	
 the-magic-lamp	The Magic Lamp	Arabian Nights (Aladdin)		fairy_tale	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-maldive-shark	The Maldive Shark	Herman Melville	1888	poem	pudewa				todo	PD; not yet found in a shelved collection
+the-maldive-shark	The Maldive Shark	Herman Melville	1888	poem	pudewa	melville	melville-john-marr-and-other-poems	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MALDIVE[^A-Za-z0-9]+SHARK(?![A-Za-z0-9])|^[^A-Za-z0-9]*TO[^A-Za-z0-9]+NED(?![A-Za-z0-9])|2	ok	
 the-man-with-the-muck-rake	The Man with the Muck-Rake	Theodore Roosevelt	1906	speech	cc				todo	PD; not yet found in a shelved collection
-the-mansion	The Mansion	Henry Van Dyke	1911	short_story	cc				todo	PD; not yet found in a shelved collection
+the-mansion	The Mansion	Henry Van Dyke	1911	short_story	cc	short-pieces-prose	van-dyke-mansion	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Mansion(?![A-Za-z0-9])|END OF TH[EI]S? ?PROJECT GUTENBERG|2	ok	the whole book (PG 38312); runs to the end of the text
 the-marshall-plan	The Marshall Plan	George C. Marshall	1947 (post-1930)	speech	cc				notpd	published after 1930
-the-master-maid	The Master Maid	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+the-master-maid	The Master Maid	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MASTER[^A-Za-z0-9]+MAID(?![A-Za-z0-9])|^[^A-Za-z0-9]*WHY[^A-Za-z0-9]+THE[^A-Za-z0-9]+SEA[^A-Za-z0-9]+IS[^A-Za-z0-9]+SALT(?![A-Za-z0-9])|2	ok	
 the-mayflower-compact	The Mayflower Compact	Pilgrim signers	1620	document	cc				held	held as a whole work: founding-mayflower-compact
 the-men-of-the-maine	The Men of the Maine	Clinton Scollard	1898	poem	cc				todo	PD; not yet found in a shelved collection
 the-merchant-of-venice	The Merchant of Venice	William Shakespeare	c. 1597	play	callihan;pudewa;white				held	held as a whole work: shakespeare
-the-milkmaid-and-her-pail	The Milkmaid and Her Pail	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-milkmaid-and-her-pail	The Milkmaid and Her Pail	Aesop (attrib.)		fable	pudewa	aesop	aesop-jacobs	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Milkmaid[^A-Za-z0-9]+and[^A-Za-z0-9]+Her[^A-Za-z0-9]+Pail(?![A-Za-z0-9])|^The Horse and the Ass|2	ok	
 the-miracle-at-cana	The Miracle at Cana (John 2)	Bible		excerpt	pudewa				held	held as a whole work: strong-miracle-cana
 the-missouri-compromise	The Missouri Compromise	Henry Clay	1820	document	cc				todo	PD; not yet found in a shelved collection
 the-money-amy-didn-t-earn	The Money Amy didn't Earn		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
 the-monroe-doctrine	The Monroe Doctrine	James Monroe	1823	speech	cc				todo	PD; not yet found in a shelved collection
 the-moon-on-the-lake	The Moon on the Lake	Albery Whitman		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 the-most-dangerous-game	The Most Dangerous Game	Richard Connell	1924	short_story	pudewa;white				todo	PD; not yet found in a shelved collection
-the-mountain-sister	The Mountain Sister		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+the-mountain-sister	The Mountain Sister		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MOUNTAIN[^A-Za-z0-9]+SISTER(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 the-mule-and-his-buyer	The Mule and His Buyer	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-mutabilitie-cantos	The Mutabilitie Cantos	Edmund Spenser	1609	excerpt	callihan				todo	PD; not yet found in a shelved collection
 the-nettle	The Nettle	Dr. Walsh	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
-the-new-colossus	The New Colossus	Emma Lazarus	1883	poem	cc				todo	PD; not yet found in a shelved collection
+the-new-colossus	The New Colossus	Emma Lazarus	1883	poem	cc	short-pieces-poems	lazarus-emma-lazarus	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+NEW[^A-Za-z0-9]+COLOSSUS(?![A-Za-z0-9])|^[^A-Za-z0-9]*VENUS[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+LOUVRE(?![A-Za-z0-9])	ok	
 the-nightingale	The Nightingale	William Cowper		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 the-northwest-ordinance	The Northwest Ordinance	Confederation Congress	1787	document	cc				todo	PD; not yet found in a shelved collection
-the-notorious-jumping-frog-of-calaveras-county	The Notorious Jumping Frog of Calaveras County	Mark Twain	1865	short_story	cc				todo	PD; not yet found in a shelved collection
+the-notorious-jumping-frog-of-calaveras-county	The Notorious Jumping Frog of Calaveras County	Mark Twain	1865	short_story	cc	twain-rl	twain-sketches-new-and-old	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+NOTORIOUS[^A-Za-z0-9]+JUMPING[^A-Za-z0-9]+FROG[^A-Za-z0-9]+OF[^A-Za-z0-9]+CALAVERAS[^A-Za-z0-9]+COUNTY[^A-Za-z0-9]+Pronounced[^A-Za-z0-9]+Cal[^A-Za-z0-9]+e[^A-Za-z0-9]+va[^A-Za-z0-9]+ras(?![A-Za-z0-9])|^[^A-Za-z0-9]*Now[^A-Za-z0-9]+let[^A-Za-z0-9]+the[^A-Za-z0-9]+learned[^A-Za-z0-9]+look[^A-Za-z0-9]+upon[^A-Za-z0-9]+this[^A-Za-z0-9]+picture[^A-Za-z0-9]+and[^A-Za-z0-9]+say[^A-Za-z0-9]+if[^A-Za-z0-9]+iconoclasm[^A-Za-z0-9]+can(?![A-Za-z0-9])	ok	the English text only, not Twain's French and back-translation that follow it in Sketches New and Old
 the-old-eagle-tree	The Old Eagle Tree	Dr. John Todd	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
 the-optimist	The Optimist	author unknown		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-oresteia	The Oresteia	Aeschylus	458 BC	play	omnibus				held	held as a whole work: aeschylus-campbell-oresteia-prose-1893, aeschylus-warr-oresteia-1900
@@ -1427,21 +1427,21 @@ the-parable-of-the-talents	The Parable of the Talents (Matthew 25)	Bible		excerp
 the-pardoner-s-tale	The Pardoner's Tale	Geoffrey Chaucer	c.1390s	excerpt	cc				todo	PD; not yet found in a shelved collection
 the-passing-of-arthur-tennyson	The Passing of Arthur (Tennyson selections)	Alfred Lord Tennyson	1869	excerpt	elson				held	same cut as the-passing-of-arthur
 the-peerless-knight-lancelot	The Peerless Knight Lancelot	(retold)	by 1911 (in reader)	short_story	elson				todo	PD; not yet found in a shelved collection
-the-pert-chicken	The Pert Chicken		by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
-the-pessimist	The Pessimist	Ben King		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-pert-chicken	The Pert Chicken		by 1879 (in reader)	poem	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+PERT[^A-Za-z0-9]+CHICKEN(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
+the-pessimist	The Pessimist	Ben King		poem	pudewa	short-pieces-poems	wells-humorous	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+PESSIMIST(?![A-Za-z0-9])|^[^A-Za-z0-9]*WITHOUT[^A-Za-z0-9]+AND[^A-Za-z0-9]+WITHIN(?![A-Za-z0-9])	ok	
 the-pet-fawn	The Pet Fawn	Miss S. F. Cooper	by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
 the-pledge-of-allegiance	The Pledge of Allegiance	Francis Bellamy	1892	document	cc				todo	PD; not yet found in a shelved collection
-the-pleiades	The Pleiades	Amy Lowell		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
+the-pleiades	The Pleiades	Amy Lowell		poem	memoria	short-pieces-poems	lowell-dome-many-coloured-glass	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Pleiades(?![A-Za-z0-9])|^\s+THE END\s*$|2	ok	the last poem in the book; cut to the book's end
 the-prayer-perfect	The Prayer Perfect	James Whitcomb Riley		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-the-princess-on-the-glass-hill	The Princess on the Glass Hill	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+the-princess-on-the-glass-hill	The Princess on the Glass Hill	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+PRINCESS[^A-Za-z0-9]+ON[^A-Za-z0-9]+THE[^A-Za-z0-9]+GLASS[^A-Za-z0-9]+HILL(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+STORY[^A-Za-z0-9]+OF[^A-Za-z0-9]+PRINCE[^A-Za-z0-9]+AHMED[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+FAIRY[^A-Za-z0-9]+PARIBANOU(?![A-Za-z0-9])|2	ok	
 the-prodigal-son	The Prodigal Son (Luke 15)	Bible		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-puritan-fathers-of-new-england	The Puritan Fathers of New England	F. W. P. Greenwood	by 1879 (in reader)	sermon	mcguffey				todo	PD; not yet found in a shelved collection
 the-quality-of-mercy	The Quality of Mercy	William Shakespeare	1598	excerpt	pudewa				held	held as a whole work: shakespeare
-the-rainbow-rossetti	The Rainbow	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-the-rape-of-the-lock	The Rape of the Lock	Alexander Pope	1712	poem	stanford				todo	PD; not yet found in a shelved collection
-the-red-angel	The Red Angel (in Tremendous Trifles)	G. K. Chesterton	1909	essay	stanford				todo	PD; not yet found in a shelved collection
-the-rime-of-the-ancient-mariner	The Rime of the Ancient Mariner	Samuel Taylor Coleridge	1798	poem	callihan;stanford				todo	PD; not yet found in a shelved collection
-the-road-not-taken	The Road Not Taken	Robert Frost	1916	poem	pudewa				todo	PD; not yet found in a shelved collection
+the-rainbow-rossetti	The Rainbow	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*Boats[^A-Za-z0-9]+sail[^A-Za-z0-9]+on[^A-Za-z0-9]+the[^A-Za-z0-9]+rivers(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+lily[^A-Za-z0-9]+has[^A-Za-z0-9]+a[^A-Za-z0-9]+smooth[^A-Za-z0-9]+stalk(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line, 'Boats sail on the rivers'
+the-rape-of-the-lock	The Rape of the Lock	Alexander Pope	1712	poem	stanford	mason-poetry	pope-rape-lock	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+RAPE[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+LOCK(?![A-Za-z0-9])|^AN ESSAY ON CRITICISM\s*$|4	ok	the editor's introduction and notes are elsewhere in the book; this is the poem
+the-red-angel	The Red Angel (in Tremendous Trifles)	G. K. Chesterton	1909	essay	stanford	chesterton	chesterton-tremendous-trifles	lines:^[^A-Za-z0-9]*XVII[^A-Za-z0-9]+The[^A-Za-z0-9]+Red[^A-Za-z0-9]+Angel(?![A-Za-z0-9])|^\.\.\.\.\.$|2	ok	
+the-rime-of-the-ancient-mariner	The Rime of the Ancient Mariner	Samuel Taylor Coleridge	1798	poem	callihan;stanford	short-pieces-poems	coleridge-rime-ancient-mariner	lines:^[^A-Za-z0-9]*(?![A-Za-z0-9])|END OF THE PROJECT GUTENBERG|22	ok	the whole book (PG 151); runs to the end of the text
+the-road-not-taken	The Road Not Taken	Robert Frost	1916	poem	pudewa	robert-frost	frost-collected-poems	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Road[^A-Za-z0-9]+Not[^A-Za-z0-9]+Taken(?![A-Za-z0-9])|^[^A-Za-z0-9]*Christmas[^A-Za-z0-9]+Trees(?![A-Za-z0-9])|2	ok	
 the-rock-that-is-higher-than-i	The Rock That Is Higher Than I	Erastus Johnson	1871	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 the-rocking-horse-winner	The Rocking-Horse Winner	D. H. Lawrence	1926	short_story	stanford				todo	PD; not yet found in a shelved collection
 the-rooks	The Rooks	Jane Euphemia Browne		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
@@ -1449,32 +1449,32 @@ the-rule-of-saint-benedict	The Rule of Saint Benedict	Benedict of Nursia	c. 530	
 the-rule-of-st-benedict	The Rule of St. Benedict	Benedict of Nursia	c. AD 530	document	omnibus				held	held as a whole work: benedict-rule-hunter-blair-1907
 the-schleitheim-articles	The Schleitheim Articles	Michael Sattler	1527	document	callihan				todo	PD; not yet found in a shelved collection
 the-schoolboy-s-story	The Schoolboy's Story	Charles Dickens	1853	short_story	cc				todo	PD; not yet found in a shelved collection
-the-sea-gypsy	The Sea Gypsy	Richard Hovey		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+the-sea-gypsy	The Sea Gypsy	Richard Hovey		poem	ambleside	short-pieces-poems	carman-more-songs-from-vagabondia	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SEA[^A-Za-z0-9]+GYPSY(?![A-Za-z0-9])|^[^A-Za-z0-9]*SPEECH[^A-Za-z0-9]+AND[^A-Za-z0-9]+SILENCE(?![A-Za-z0-9])|2	ok	
 the-seasons-spring	The Seasons: Spring	H. G. Adams	by 1879 (in reader)	poem	mcguffey				held	same cut as the-seasons-autumn
 the-seasons-summer	The Seasons: Summer	James Russell Lowell	1848	poem	mcguffey				todo	PD; not yet found in a shelved collection
 the-seasons-winter	The Seasons: Winter	C. T. Brooks	by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
 the-seven-ages-of-man	The Seven Ages of Man	William Shakespeare (As You Like It)	c.1599	excerpt	elson				held	held as a whole work: shakespeare
-the-shepherd-boy	The Shepherd Boy		by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
+the-shepherd-boy	The Shepherd Boy		by 1879 (in reader)	poem	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SHEPHERD[^A-Za-z0-9]+BOY(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 the-shortest-month	The Shortest Month	Adeline Whitney		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-the-snowbird-s-song	The Snowbird's Song		by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
-the-solid-rock	The Solid Rock (My Hope is Built on Nothing Less)	Edward Mote	c.1834	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+the-snowbird-s-song	The Snowbird's Song		by 1879 (in reader)	poem	mcguffey	short-pieces-poems	mabie-childhood-s-favorites-fairy	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SNOWBIRD[^A-Za-z0-9]+S[^A-Za-z0-9]+SONG(?![A-Za-z0-9])|^[^A-Za-z0-9]*FRANCIS[^A-Za-z0-9]+C[^A-Za-z0-9]+WOODWORTH(?![A-Za-z0-9])	ok	the anthology credits Francis C. Woodworth
+the-solid-rock	The Solid Rock (My Hope is Built on Nothing Less)	Edward Mote	c.1834	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^321\b|^322\b	ok	
 the-song-of-roland	The Song of Roland	Anonymous (Old French)	c. 1100	poem	omnibus				held	held as a whole work: moncrieff-roland, moncrieff-song-of-roland
-the-spacious-firmament	The Spacious Firmament	Joseph Addison	1712	hymn	elson				todo	hymn: needs a PD hymnal shelf
+the-spacious-firmament	The Spacious Firmament	Joseph Addison	1712	hymn	elson	short-pieces-hymns	campbell-christian-hymn	lines:^43\b|^44\b	ok	
 the-startling-painting	The Startling Painting	Fyodor Dostoevsky		excerpt	cc				todo	date not recorded by the list; not found in a shelved collection
-the-steadfast-tin-soldier	The Steadfast Tin Soldier	Hans Christian Andersen	1838	fairy_tale	pudewa				todo	PD; not yet found in a shelved collection
+the-steadfast-tin-soldier	The Steadfast Tin Soldier	Hans Christian Andersen	1838	fairy_tale	pudewa	short-pieces-prose	andersen-fairy-tales-first-series	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+STEADFAST[^A-Za-z0-9]+TIN[^A-Za-z0-9]+SOLDIER(?![A-Za-z0-9])|^[^A-Za-z0-9]*LITTLE[^A-Za-z0-9]+THUMBELINA(?![A-Za-z0-9])|2	ok	J. H. Stickney's edition of Andersen
 the-story-of-aeneas	The Story of Aeneas	(retold)	by 1911 (in reader)	short_story	elson				todo	PD; not yet found in a shelved collection
 the-story-of-gareth	The Story of Gareth	(retold)	by 1911 (in reader)	short_story	elson				todo	PD; not yet found in a shelved collection
 the-story-of-splendid-sun	The Story of Splendid Sun	James Baldwin (reteller)	1895	short_story	baldwin				todo	PD; not yet found in a shelved collection
 the-story-of-ulysses	The Story of Ulysses	(retold)	by 1911 (in reader)	short_story	elson				todo	PD; not yet found in a shelved collection
 the-strenuous-life	The Strenuous Life (excerpts)	Theodore Roosevelt	1899	excerpt	pudewa				todo	PD; not yet found in a shelved collection
-the-sunshine	The Sunshine	Mary Howitt		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+the-sunshine	The Sunshine	Mary Howitt		poem	ambleside	short-pieces-poems	howitt-mary-howitt	lines:^[^A-Za-z0-9]*SUNSHINE(?![A-Za-z0-9])|^[^A-Za-z0-9]*SUMMER(?![A-Za-z0-9])	ok	
 the-swan-and-the-goose	The Swan and the Goose	William Ellery Leonard		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-sword-in-the-stone	The Sword in the Stone	Arthurian legend		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-sword-of-damocles-legend	The Sword of Damocles	Greek legend (Cicero, Tusculan Disputations)		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
+the-sword-of-damocles-legend	The Sword of Damocles	Greek legend (Cicero, Tusculan Disputations)		excerpt	pudewa	baldwin	baldwin-fifty-famous-stories	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+SWORD[^A-Za-z0-9]+OF[^A-Za-z0-9]+DAMOCLES(?![A-Za-z0-9])|^[^A-Za-z0-9]*DAMON[^A-Za-z0-9]+AND[^A-Za-z0-9]+PYTHIAS(?![A-Za-z0-9])	ok	
 the-tale-of-mr-jeremy-fisher	The Tale of Mr. Jeremy Fisher	Beatrix Potter		short_story	pudewa				held	held as a whole work: potter-mr-jeremy-fisher
 the-taming-of-bucephalus	The Taming of Bucephalus	Plutarch (Life of Alexander)		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-taming-of-the-shrew	The Taming of the Shrew	William Shakespeare	1592	play	pudewa;stanford				held	held as a whole work: shakespeare
-the-teapot	The Teapot	Hans Christian Andersen	1863	short_story	cc				todo	PD; not yet found in a shelved collection
+the-teapot	The Teapot	Hans Christian Andersen	1863	short_story	cc	short-pieces-prose	andersen-fairy-tales-second-series	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+TEAPOT(?![A-Za-z0-9])|^[^A-Za-z0-9]*SOUP[^A-Za-z0-9]+FROM[^A-Za-z0-9]+A[^A-Za-z0-9]+SAUSAGE[^A-Za-z0-9]+SKEWER(?![A-Za-z0-9])|2	ok	J. H. Stickney's edition of Andersen
 the-tempest	The Tempest	William Shakespeare	1611	play	kern				held	held as a whole work: shakespeare
 the-theban-trilogy	The Theban Trilogy (Antigone, Oedipus the King, Oedipus at Colonus)	Sophocles	c. 441-401 BC	play	omnibus				todo	PD; not yet found in a shelved collection
 the-tide-rises	The Tide Rises	Henry Wadsworth Longfellow	1880	poem	ambleside				todo	PD; not yet found in a shelved collection
@@ -1483,54 +1483,54 @@ the-touch-of-the-master-s-hand	The Touch of the Master's Hand	Myra Brooks Welch	
 the-tragedy-of-hamlet	The Tragedy of Hamlet	William Shakespeare		excerpt	pudewa				held	held as a whole work: shakespeare
 the-trojan-horse	The Trojan Horse	Greek legend (Virgil, Aeneid 2)		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-trojan-women	The Trojan Women	Euripides	415 BC	play	callihan;stanford				held	held as a whole work: euripides-murray-trojan-women, euripides-trojan-women-coleridge, euripides-trojan-women-coleridge
-the-trumpeter-taken-prisoner	The Trumpeter Taken Prisoner	Aesop (attrib.)		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
-the-tyger	The Tyger	William Blake	1794	poem	ambleside				todo	PD; not yet found in a shelved collection
+the-trumpeter-taken-prisoner	The Trumpeter Taken Prisoner	Aesop (attrib.)		fable	pudewa	short-pieces-prose	aesop-fables-new-revised	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Trumpeter[^A-Za-z0-9]+taken[^A-Za-z0-9]+Prisoner(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Fatal[^A-Za-z0-9]+Marriage(?![A-Za-z0-9])	ok	
+the-tyger	The Tyger	William Blake	1794	poem	ambleside	short-pieces-poems	blake-william-blake	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+TYGER(?![A-Za-z0-9])|^[^A-Za-z0-9]*MY[^A-Za-z0-9]+PRETTY[^A-Za-z0-9]+ROSE[^A-Za-z0-9]+TREE(?![A-Za-z0-9])	ok	
 the-ugliest-pilgrim	The Ugliest Pilgrim	Doris Betts	1973	short_story	white				notpd	published after 1930
 the-unknown-soldier	The Unknown Soldier	Billy Rose		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
 the-veldt	The Veldt	Ray Bradbury	1950	short_story	white				notpd	published after 1930
-the-voice-of-spring-howitt	The Voice of Spring	Mary Howitt	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
-the-vulture	The Vulture	Hilaire Belloc	1897	poem	pudewa;memoria				todo	PD; not yet found in a shelved collection
+the-voice-of-spring-howitt	The Voice of Spring	Mary Howitt	by 1911 (in reader)	poem	elson	short-pieces-poems	wiggin-posy-ring-children	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Voice[^A-Za-z0-9]+of[^A-Za-z0-9]+Spring(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Coming[^A-Za-z0-9]+of[^A-Za-z0-9]+Spring(?![A-Za-z0-9])|2	ok	
+the-vulture	The Vulture	Hilaire Belloc	1897	poem	pudewa;memoria	short-pieces-poems	belloc-more-beasts-worse-children	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Vulture(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Bison(?![A-Za-z0-9])	ok	
 the-vulture-johnson	The Vulture	Samuel Johnson	1758	essay	stanford				todo	PD; not yet found in a shelved collection
-the-walrus-and-the-carpenter	The Walrus and the Carpenter	Lewis Carroll	1871	poem	ambleside				todo	PD; not yet found in a shelved collection
+the-walrus-and-the-carpenter	The Walrus and the Carpenter	Lewis Carroll	1871	poem	ambleside	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Walrus[^A-Za-z0-9]+and[^A-Za-z0-9]+the[^A-Za-z0-9]+Carpenter(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Teacher[^A-Za-z0-9]+s[^A-Za-z0-9]+Dream(?![A-Za-z0-9])|3	ok	
 the-war-with-hannibal	The War with Hannibal	Livy	c. 27-9 BC	excerpt	omnibus				todo	PD; not yet found in a shelved collection
-the-waves	The Waves		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+the-waves	The Waves		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+WAVES(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 the-westminster-confession-of-faith	The Westminster Confession of Faith	Westminster Assembly	1646	document	omnibus				held	held as a whole work: beattie-presbyterian-standards
-the-white-cat	The White Cat	Mme d'Aulnoy (1698); in Lang 1889	1698	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+the-white-cat	The White Cat	Mme d'Aulnoy (1698); in Lang 1889	1698	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+WHITE[^A-Za-z0-9]+CAT(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+WATER[^A-Za-z0-9]+LILY[^A-Za-z0-9]+THE[^A-Za-z0-9]+GOLD[^A-Za-z0-9]+SPINNERS(?![A-Za-z0-9])|2	ok	
 the-wind-and-the-sun-anon	The Wind and the Sun		6th c. BC (Aesop, trad.)	fable	mcguffey				held	same cut as the-wind-and-the-sun
-the-wind-in-a-frolic	The Wind in a Frolic	William Howitt		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-the-windhover	The Windhover	Gerard Manley Hopkins	1877	poem	callihan				todo	PD; not yet found in a shelved collection
+the-wind-in-a-frolic	The Wind in a Frolic	William Howitt		poem	ambleside	short-pieces-poems	mabie-childhood-s-favorites-fairy	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+WIND[^A-Za-z0-9]+IN[^A-Za-z0-9]+A[^A-Za-z0-9]+FROLIC(?![A-Za-z0-9])|^[^A-Za-z0-9]*WILLIAM[^A-Za-z0-9]+HOWITT(?![A-Za-z0-9])	ok	
+the-windhover	The Windhover	Gerard Manley Hopkins	1877	poem	callihan	gerard-manley-hopkins	hopkins-poems-gerard-now-first	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Windhover(?![A-Za-z0-9])|^_\d+\s*$	ok	
 the-wings-of-the-child	The Wings of the Child	E. Nesbit	1913	essay	stanford				held	held as a whole work: nesbit-wings-and-the-child
 the-winter-king	The Winter King	Hannah Flagg Gould	by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
 the-winter-s-tale	The Winter's Tale	William Shakespeare	1611	play	stanford				held	held as a whole work: shakespeare
 the-wooing-of-sir-keith	The Wooing of Sir Keith			poem	memoria				todo	date not recorded by the list; not found in a shelved collection
-the-yak	The Yak	Hilaire Belloc	1896	poem	pudewa				todo	PD; not yet found in a shelved collection
-there-is-a-fountain	There Is A Fountain	William Cowper	1772	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+the-yak	The Yak	Hilaire Belloc	1896	poem	pudewa	short-pieces-poems	belloc-bad-child-s-beasts	lines:^[^A-Za-z0-9]*The[^A-Za-z0-9]+Yak(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+Polar[^A-Za-z0-9]+Bear(?![A-Za-z0-9])	ok	
+there-is-a-fountain	There Is A Fountain	William Cowper	1772	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^186\b|^187\b	ok	
 there-is-a-happy-land	There Is a Happy Land	Andrew Young	1838	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-there-is-but-one-may-in-the-year	There is but one May in the year	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+there-is-but-one-may-in-the-year	There is but one May in the year	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*There[^A-Za-z0-9]+is[^A-Za-z0-9]+but[^A-Za-z0-9]+one[^A-Za-z0-9]+May[^A-Za-z0-9]+in[^A-Za-z0-9]+the[^A-Za-z0-9]+year(?![A-Za-z0-9])|^[^A-Za-z0-9]*The[^A-Za-z0-9]+summer[^A-Za-z0-9]+nights[^A-Za-z0-9]+are[^A-Za-z0-9]+short(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
 there-is-no-frigate-like-a-book	There is No Frigate Like a Book	Emily Dickinson	c.1873	poem	memoria				todo	PD; not yet found in a shelved collection
-there-s-snow-on-the-fields	There's snow on the fields	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-there-was-an-old-person-whose-habits	There Was an Old Person Whose Habits	Edward Lear	1872	poem	pudewa				todo	PD; not yet found in a shelved collection
+there-s-snow-on-the-fields	There's snow on the fields	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*There[^A-Za-z0-9]+s[^A-Za-z0-9]+snow[^A-Za-z0-9]+on[^A-Za-z0-9]+the[^A-Za-z0-9]+fields(?![A-Za-z0-9])|^[^A-Za-z0-9]*Dead[^A-Za-z0-9]+in[^A-Za-z0-9]+the[^A-Za-z0-9]+cold[^A-Za-z0-9]+a[^A-Za-z0-9]+song[^A-Za-z0-9]+singing[^A-Za-z0-9]+thrush(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
+there-was-an-old-person-whose-habits	There Was an Old Person Whose Habits	Edward Lear	1872	poem	pudewa	short-pieces-poems	lear-nonsense	lines:^[^A-Za-z0-9]*There[^A-Za-z0-9]+was[^A-Za-z0-9]+an[^A-Za-z0-9]+Old[^A-Za-z0-9]+Person[^A-Za-z0-9]+whose[^A-Za-z0-9]+habits(?![A-Za-z0-9])|^[^A-Za-z0-9]*34(?![A-Za-z0-9])	ok	
 theseus-and-the-minotaur	Theseus and the Minotaur	Greek myth		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
-thirty-days-hath-september	Thirty Days Hath September	traditional		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
+thirty-days-hath-september	Thirty Days Hath September	traditional		poem	memoria	verse-anthologies	home-book-of-verse-1	lines:^[^A-Za-z0-9]*(?![A-Za-z0-9])|^THE GARDEN YEAR|3406	ok	printed as 'Days of the Month' in the anthology
 this-is-my-father-s-world	This is My Father's World	Maltbie D. Babcock	1901	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-thus-far-the-lord-has-led-me-on	Thus Far The Lord Has Led Me On	Isaac Watts	1709	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+thus-far-the-lord-has-led-me-on	Thus Far The Lord Has Led Me On	Isaac Watts	1709	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^39\b|^40\b	ok	
 time-you-old-gypsy-man	Time, You Old Gypsy Man	Ralph Hodgson	1917	poem	memoria				todo	PD; not yet found in a shelved collection
 tired-of-play	Tired of Play	Nathaniel Parker Willis	by 1911 (in reader)	poem	elson				todo	PD; not yet found in a shelved collection
 tis-so-sweet-to-trust-in-jesus	'Tis So Sweet To Trust in Jesus	Louisa M. R. Stead	1882	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 to-build-a-fire	To Build a Fire	Jack London	1908	short_story	pudewa				todo	PD; not yet found in a shelved collection
 to-god-be-the-glory	To God Be The Glory	Fanny Crosby	1875	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-to-helen	To Helen	Edgar Allan Poe	1831	poem	callihan				todo	the heading found is a quotation in the memoir, not the poem
-to-march	To March	Emily Dickinson		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-to-the-christian-nobility-of-the-german-nation	To the Christian Nobility of the German Nation	Martin Luther	1520	essay	callihan				todo	PD; not yet found in a shelved collection
+to-helen	To Helen	Edgar Allan Poe	1831	poem	callihan	poe-works	poe-complete-poetical-works-of-edgar-allan-poe-including-ess	lines:^[^A-Za-z0-9]*TO[^A-Za-z0-9]+HELEN(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+VALLEY[^A-Za-z0-9]+OF[^A-Za-z0-9]+UNREST(?![A-Za-z0-9])|2	ok	
+to-march	To March	Emily Dickinson		poem	ambleside	emily-dickinson	dickinson-poems	lines:^[^A-Za-z0-9]*TO[^A-Za-z0-9]+MARCH(?![A-Za-z0-9])|^[^A-Za-z0-9]*VI(?![A-Za-z0-9])	ok	
+to-the-christian-nobility-of-the-german-nation	To the Christian Nobility of the German Nation	Martin Luther	1520	essay	callihan	martin-luther	luther-works-2	lines:^[^A-Za-z0-9]*AN[^A-Za-z0-9]+OPEN[^A-Za-z0-9]+LETTER[^A-Za-z0-9]+TO[^A-Za-z0-9]+THE[^A-Za-z0-9]+CHRISTIAN[^A-Za-z0-9]+NOBILITY[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+GERMAN[^A-Za-z0-9]+NATION(?![A-Za-z0-9])|^A PRELUDE ON THE BABYLONIAN|2	ok	Works of Martin Luther (Philadelphia, 1915), vol. 2; the translator's footnotes run at the end of the cut
 to-think	To Think			poem	memoria				todo	date not recorded by the list; not found in a shelved collection
-toads-and-diamonds	Toads and Diamonds	Charles Perrault (1697); in Lang 1889	1697	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+toads-and-diamonds	Toads and Diamonds	Charles Perrault (1697); in Lang 1889	1697	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*TOADS[^A-Za-z0-9]+AND[^A-Za-z0-9]+DIAMONDS(?![A-Za-z0-9])|^[^A-Za-z0-9]*PRINCE[^A-Za-z0-9]+DARLING(?![A-Za-z0-9])|2	ok	
 topsy-turvy-world	Topsy-Turvy World	William Brighty Rands		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 treaty-of-versailles	Treaty of Versailles	Allied Powers and Germany	1919	document	omnibus				todo	PD; not yet found in a shelved collection
 trees-coleridge	Trees	Sara Coleridge		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 troilus-and-cressida	Troilus and Cressida	William Shakespeare	c. 1602	play	omnibus				held	held as a whole work: shakespeare
-true-courage	True Courage		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
+true-courage	True Courage		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*TRUE[^A-Za-z0-9]+COURAGE(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 trust-and-obey	Trust and Obey	John H. Sammis	1887	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-try-try-again	Try, Try Again	T. H. Palmer	c.1840	poem	mcguffey;memoria				todo	PD; not yet found in a shelved collection
+try-try-again	Try, Try Again	T. H. Palmer	c.1840	poem	mcguffey;memoria	short-pieces-poems	anthology-teachers-ask-two	lines:^[^A-Za-z0-9]*Try[^A-Za-z0-9]+Try[^A-Za-z0-9]+Again(?![A-Za-z0-9])|^[^A-Za-z0-9]*Indian[^A-Za-z0-9]+Names(?![A-Za-z0-9])|2	ok	unattributed in the anthology
 tumbling	Tumbling	anonymous		poem	ambleside				held	held as a whole work: pierson-stumbling-stones
 turn-your-eyes-upon-jesus	Turn Your Eyes Upon Jesus	Helen H. Lemmel	1922	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 unam-sanctam	Unam Sanctam	Boniface VIII	1302	document	callihan				todo	PD; not yet found in a shelved collection
@@ -1540,30 +1540,30 @@ valley-forge	Valley Forge (excerpt)	Thomas B. Read	1862	poem	cc				todo	PD; not 
 war-message	War Message	Woodrow Wilson	1917	speech	cc				todo	PD; not yet found in a shelved collection
 we-shall-fight-on-the-beaches	We Shall Fight on the Beaches	Winston Churchill	1940	speech	pudewa				notpd	published after 1930
 we-thank-thee	We Thank Thee	Ralph Waldo Emerson		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-what-a-friend-we-have-in-jesus	What A Friend We Have In Jesus	Joseph M. Scriven	1855	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-what-do-the-stars-do	What do the stars do	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-what-i-live-for	What I Live For	George Linnaeus Banks		poem	pudewa				todo	date not recorded by the list; not found in a shelved collection
+what-a-friend-we-have-in-jesus	What A Friend We Have In Jesus	Joseph M. Scriven	1855	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^395\b|^396\b	ok	
+what-do-the-stars-do	What do the stars do	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*What[^A-Za-z0-9]+do[^A-Za-z0-9]+the[^A-Za-z0-9]+stars[^A-Za-z0-9]+do(?![A-Za-z0-9])|^[^A-Za-z0-9]*Motherless[^A-Za-z0-9]+baby[^A-Za-z0-9]+and[^A-Za-z0-9]+babyless[^A-Za-z0-9]+mother(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
+what-i-live-for	What I Live For	George Linnaeus Banks		poem	pudewa	short-pieces-poems	anthology-teachers-ask	lines:^[^A-Za-z0-9]*What[^A-Za-z0-9]+I[^A-Za-z0-9]+Live[^A-Za-z0-9]+For(?![A-Za-z0-9])|^[^A-Za-z0-9]*My[^A-Za-z0-9]+Love[^A-Za-z0-9]+Ship(?![A-Za-z0-9])|2	ok	
 what-is-enlightenment	What Is Enlightenment?	Immanuel Kant	1784	essay	callihan				todo	PD; not yet found in a shelved collection
-what-is-pink	What Is Pink?	Christina Rossetti		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-what-to-the-slave-is-the-fourth-of-july	What to the Slave Is the Fourth of July?	Frederick Douglass	1852	speech	pudewa				todo	PD; not yet found in a shelved collection
+what-is-pink	What Is Pink?	Christina Rossetti		poem	ambleside	short-pieces-poems	rossetti-sing-song	lines:^[^A-Za-z0-9]*What[^A-Za-z0-9]+is[^A-Za-z0-9]+pink[^A-Za-z0-9]+a[^A-Za-z0-9]+rose[^A-Za-z0-9]+is[^A-Za-z0-9]+pink(?![A-Za-z0-9])|^[^A-Za-z0-9]*Mother[^A-Za-z0-9]+shake[^A-Za-z0-9]+the[^A-Za-z0-9]+cherry[^A-Za-z0-9]+tree(?![A-Za-z0-9])|2	ok	untitled in Sing-Song (1893); cut by its first line
+what-to-the-slave-is-the-fourth-of-july	What to the Slave Is the Fourth of July?	Frederick Douglass	1852	speech	pudewa	short-pieces-prose	douglass-my-bondage-my-freedom	lines:^[^A-Za-z0-9]*WHAT[^A-Za-z0-9]+TO[^A-Za-z0-9]+THE[^A-Za-z0-9]+SLAVE[^A-Za-z0-9]+IS[^A-Za-z0-9]+THE[^A-Za-z0-9]+FOURTH[^A-Za-z0-9]+OF[^A-Za-z0-9]+JULY[^A-Za-z0-9]+Extract[^A-Za-z0-9]+from[^A-Za-z0-9]+an[^A-Za-z0-9]+Oration[^A-Za-z0-9]+at(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+INTERNAL[^A-Za-z0-9]+SLAVE[^A-Za-z0-9]+TRADE[^A-Za-z0-9]+Extract[^A-Za-z0-9]+from[^A-Za-z0-9]+an[^A-Za-z0-9]+Oration[^A-Za-z0-9]+at[^A-Za-z0-9]+Rochester[^A-Za-z0-9]+July(?![A-Za-z0-9])|2	ok	the extract Douglass printed in the appendix of My Bondage and My Freedom, not the whole oration
 what-wondrous-love	What Wondrous Love	American folk hymn	c.1811	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-when-i-heard-the-learn-d-astronomer	When I Heard the Learn'd Astronomer	Walt Whitman	1865	poem	pudewa				todo	PD; not yet found in a shelved collection
-when-i-survey-the-wondrous-cross	When I Survey the Wondrous Cross	Isaac Watts	1707	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+when-i-heard-the-learn-d-astronomer	When I Heard the Learn'd Astronomer	Walt Whitman	1865	poem	pudewa	whitman	whitman-leaves-of-grass	lines:^[^A-Za-z0-9]*When[^A-Za-z0-9]+I[^A-Za-z0-9]+Heard[^A-Za-z0-9]+the[^A-Za-z0-9]+Learn[^A-Za-z0-9]+d[^A-Za-z0-9]+Astronomer(?![A-Za-z0-9])|^[^A-Za-z0-9]*Perfections(?![A-Za-z0-9])	ok	
+when-i-survey-the-wondrous-cross	When I Survey the Wondrous Cross	Isaac Watts	1707	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^119\b|^120\b	ok	
 when-icicles-hang-by-the-wall	When Icicles Hang by the Wall	William Shakespeare	c.1595	poem	elson				held	held as a whole work: shakespeare
-when-morning-gilds-the-skies	When Morning Gilds the Skies	German anon.; tr. Edward Caswall	1854 (tr.)	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
+when-morning-gilds-the-skies	When Morning Gilds the Skies	German anon.; tr. Edward Caswall	1854 (tr.)	hymn	ambleside	short-pieces-hymns	montani-st-gregory-hymnal-catholic	lines:^1\b|^2\b|41	ok	
 when-we-all-get-to-heaven	When We All Get to Heaven	Eliza E. Hewitt	1898	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
-which-is-the-favourite	Which Is The Favourite?	Charles Lamb		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
-which-loved-best	Which Loved Best?		by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
+which-is-the-favourite	Which Is The Favourite?	Charles Lamb		poem	ambleside	lamb	lamb-works-lucas-books-for-children	lines:^[^A-Za-z0-9]*WHICH[^A-Za-z0-9]+IS[^A-Za-z0-9]+THE[^A-Za-z0-9]+FAVOURITE(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+BEGGAR[^A-Za-z0-9]+MAN(?![A-Za-z0-9])	ok	
+which-loved-best	Which Loved Best?		by 1879 (in reader)	poem	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*WHICH[^A-Za-z0-9]+LOVED[^A-Za-z0-9]+BEST(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 white-fields	White Fields	James Stephens		poem	ambleside				held	held as a whole work: hbonar-white-fields-france
-who-made-the-stars	Who Made the Stars?		by 1879 (in reader)	poem	mcguffey				todo	PD; not yet found in a shelved collection
+who-made-the-stars	Who Made the Stars?		by 1879 (in reader)	poem	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*WHO[^A-Za-z0-9]+MADE[^A-Za-z0-9]+THE[^A-Za-z0-9]+STARS(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
 why-alexander-wept	Why Alexander Wept	James Baldwin (reteller)	1905	short_story	baldwin				todo	PD; not yet found in a shelved collection
 why-i-live-at-the-p-o	Why I Live at the P.O.	Eudora Welty	1941	short_story	white				notpd	published after 1930
 why-i-write	Why I Write	George Orwell	1946	essay	stanford				notpd	published after 1930
 why-opossum-has-a-bare-tail	Why Opossum Has a Bare Tail	Cherokee folk tale		fable	pudewa				todo	date not recorded by the list; not found in a shelved collection
-why-the-sea-is-salt-norwegian	Why the Sea is Salt	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside				todo	PD; not yet found in a shelved collection
+why-the-sea-is-salt-norwegian	Why the Sea is Salt	Norwegian (Asbjørnsen & Moe); in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*WHY[^A-Za-z0-9]+THE[^A-Za-z0-9]+SEA[^A-Za-z0-9]+IS[^A-Za-z0-9]+SALT(?![A-Za-z0-9])|^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MASTER[^A-Za-z0-9]+CAT[^A-Za-z0-9]+OR[^A-Za-z0-9]+PUSS[^A-Za-z0-9]+IN[^A-Za-z0-9]+BOOTS(?![A-Za-z0-9])|2	ok	
 wise-old-owl	Wise Old Owl	anonymous (nursery rhyme)		poem	memoria				todo	date not recorded by the list; not found in a shelved collection
-wishing-wilcox	Wishing	Ella Wheeler Wilcox		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+wishing-wilcox	Wishing	Ella Wheeler Wilcox		poem	ambleside	short-pieces-poems	wilcox-power	lines:^[^A-Za-z0-9]*WISHING(?![A-Za-z0-9])|^[^A-Za-z0-9]*WE[^A-Za-z0-9]+TWO(?![A-Za-z0-9])	ok	
 with-brains-sir	With Brains, Sir	John Brown	by 1879 (in reader)	essay	mcguffey				todo	PD; not yet found in a shelved collection
 wolsey-and-cromwell	Wolsey and Cromwell	William Shakespeare (King Henry VIII)	1613	excerpt	elson				held	held as a whole work: shakespeare
 works-and-days	Works and Days	Hesiod	c. 700 BC	poem	callihan				todo	PD; not yet found in a shelved collection
-you-never-can-tell	You Never Can Tell	Ella Wheeler Wilcox		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
+you-never-can-tell	You Never Can Tell	Ella Wheeler Wilcox		poem	ambleside	short-pieces-poems	wilcox-custer	lines:^[^A-Za-z0-9]*You[^A-Za-z0-9]+Never[^A-Za-z0-9]+Can[^A-Za-z0-9]+Tell(?![A-Za-z0-9])|^[^A-Za-z0-9]*Here[^A-Za-z0-9]+And[^A-Za-z0-9]+Now(?![A-Za-z0-9])|2	ok	
