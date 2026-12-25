@@ -420,6 +420,22 @@ matched to the American novelist's shelf. Seven are new and shelved:
   (Abingdon, 1933; Mott's foreword), and Lewisohn, *What Is This Jewish
   Heritage?* (Hillel, 1954).
 
+## Batch 16 (2026-12-25): the Loeb Moralia
+
+Lane B is closed, so the coordinator passed the Moralia here. All 17 archive.org
+volumes were read (their metadata dates every volume 1957; that date is wrong).
+NYPL's data holds one Moralia renewal: vol. IX (Minar, Sandbach, Helmbold,
+1961, RE440151). Shelved on plutarch, `plutarch-loeb-moralia-v*`: vols III
+(Babbitt, 1931), IV and V (Babbitt, 1936), VI (Helmbold, 1939), VII (De Lacy
+and Einarson, 1959), X (H. N. Fowler, 1936) and XII (Cherniss and Helmbold,
+1957). London and the US issued Loebs together (Putnam, New York, then Harvard
+from 1934), and every translator of these seven was American, so URAA could
+not restore any of them even if London printed first. Not taken: IX
+(renewed), VIII, XI, XIII-XV and the 2004 index (1965 and later: renewal was
+automatic). Vols I-II (1927-28) are free by date, but Perseus's 14 Babbitt
+texts on the shelf come from them; the complete scans (with the Greek) wait on
+Adam.
+
 ## Resume point
 
 Next, in order:

@@ -159,6 +159,34 @@
    "greeklivesfrompl00plutuoft",
    "Greek Lives from Plutarch, newly translated (London: Edward Arnold, 1907): Theseus, Lycurgus, Aristides, Themistocles, Pericles, Alcibiades, Dion, Demosthenes, Alexander",
    "tr. C. E. Byles"
+  ],
+  "plutarch-loeb-moralia-v3": [
+   "moraliainfifteen03plutuoft",
+   "Moralia, vol. III, tr. Frank Cole Babbitt (Loeb, first printed 1931; this scan the 1961 reprint)"
+  ],
+  "plutarch-loeb-moralia-v4": [
+   "moraliainfifteen04plutuoft",
+   "Moralia, vol. IV, tr. Frank Cole Babbitt (Loeb, first printed 1936; this scan the 1962 reprint)"
+  ],
+  "plutarch-loeb-moralia-v5": [
+   "moraliainfiftee05plut",
+   "Moralia, vol. V, tr. Frank Cole Babbitt (Loeb, first published 1936; this scan a 2003 reprint)"
+  ],
+  "plutarch-loeb-moralia-v6": [
+   "moraliainfifteen06plutuoft",
+   "Moralia, vol. VI, tr. W. C. Helmbold (Loeb, first printed 1939; this scan the 1962 reprint)"
+  ],
+  "plutarch-loeb-moralia-v7": [
+   "moraliainfiftee07plut",
+   "Moralia, vol. VII, tr. Phillip H. De Lacy and Benedict Einarson (Loeb, 1959)"
+  ],
+  "plutarch-loeb-moralia-v10": [
+   "moraliainfifteen10plutuoft",
+   "Moralia, vol. X, tr. Harold North Fowler (Loeb, first printed 1936; reprint)"
+  ],
+  "plutarch-loeb-moralia-v12": [
+   "moraliainfifteen12plutuoft",
+   "Moralia, vol. XII, tr. Harold Cherniss and William C. Helmbold (Loeb, 1957)"
   ]
  },
  "_cross_ref": {
@@ -168,7 +196,7 @@
   "pg3052": "Complete Works of Plutarch vol. 3, Essays and Miscellanies: an older Gutenberg text of the Goodwin edition, superseded by the 5-vol. set",
   "pg2484": "The Boys' and Girls' Plutarch: adaptation",
   "Shakespeare's Plutarch (Skeat 1875; Tucker Brooke 1909)": "selections from North; the full North kept",
-  "Bernadotte Perrin and F. C. Babbitt, Loeb": "held from Perseus, English only: Perrin's Lives complete as Perseus has them (66 texts, Loeb 1914-26; plutarch-perseus-perrin-*) and 14 of Babbitt's Moralia (plutarch-perseus-babbitt-*). Babbitt's later Moralia volumes (after 1930) are not public domain",
+  "Bernadotte Perrin and F. C. Babbitt, Loeb": "held from Perseus, English only: Perrin's Lives complete as Perseus has them (66 texts, Loeb 1914-26; plutarch-perseus-perrin-*) and 14 of Babbitt's Moralia (plutarch-perseus-babbitt-*). The later Moralia volumes: III, IV, V, VI, VII, X and XII (1931-59) were never renewed and are shelved as plutarch-loeb-moralia-v* (non-renewal sweep 2026-12-25). Not taken: vol. IX (1961, renewed RE440151) and vols. VIII, XI, XIII-XV and the index (1965-2004: renewal was automatic for 1964 and later). Vols. I-II (1927-28) are free by date, but Perseus's 14 Babbitt texts already come from them; their complete scans (Greek included) wait on Adam",
   "plutarchslivesn05accigoog": "a second scan of North vol. 5, worse OCR (clean-word 0.74 against 0.95 for plutarchslivesn06accigoog, which is kept)"
  },
  "_surname": [
@@ -278,7 +306,14 @@
   "plutarch-perseus-perrin-tiberius-and-caius-gracchus": "Bernadotte Perrin",
   "plutarch-perseus-perrin-timoleon": "Bernadotte Perrin",
   "plutarch-perseus-perrin-titus-flamininus": "Bernadotte Perrin",
-  "plutarch-byles-greek-lives-1907": "c. e. byles"
+  "plutarch-byles-greek-lives-1907": "c. e. byles",
+  "plutarch-loeb-moralia-v3": "Frank Cole Babbitt",
+  "plutarch-loeb-moralia-v4": "Frank Cole Babbitt",
+  "plutarch-loeb-moralia-v5": "Frank Cole Babbitt",
+  "plutarch-loeb-moralia-v6": "W. C. Helmbold",
+  "plutarch-loeb-moralia-v7": "Phillip H. De Lacy",
+  "plutarch-loeb-moralia-v10": "Harold North Fowler",
+  "plutarch-loeb-moralia-v12": "Harold Cherniss"
  },
  "_translator_unchecked": {
   "plutarch-goodwin-moralia-v1": "no single translator to check: several hands, ed. William W. Goodwin (1870)",
@@ -295,7 +330,7 @@
  "_checks": {
   "plutarch-stewart-long-lives-v1": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Aubrey Stewart",
@@ -307,7 +342,7 @@
   },
   "plutarch-stewart-long-lives-v2": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Aubrey Stewart",
@@ -319,7 +354,7 @@
   },
   "plutarch-stewart-long-lives-v3": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Aubrey Stewart",
@@ -331,7 +366,7 @@
   },
   "plutarch-stewart-long-lives-v4": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Aubrey Stewart",
@@ -343,7 +378,7 @@
   },
   "plutarch-goodwin-moralia-v1": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "identity": "ok",
@@ -352,7 +387,7 @@
   },
   "plutarch-goodwin-moralia-v2": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "identity": "ok",
@@ -361,7 +396,7 @@
   },
   "plutarch-goodwin-moralia-v3": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "identity": "ok",
@@ -370,7 +405,7 @@
   },
   "plutarch-goodwin-moralia-v4": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "identity": "ok",
@@ -379,7 +414,7 @@
   },
   "plutarch-goodwin-moralia-v5": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "identity": "ok",
@@ -388,7 +423,7 @@
   },
   "plutarch-shilleto-morals": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "A. R. Shilleto",
@@ -400,7 +435,7 @@
   },
   "plutarch-holland-roman-questions": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Philemon Holland",
@@ -412,7 +447,7 @@
   },
   "plutarch-peabody-delay": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Andrew P. Peabody",
@@ -424,7 +459,7 @@
   },
   "plutarch-tucker-essays": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "T. G. Tucker",
@@ -436,7 +471,7 @@
   },
   "plutarch-prickard-essays": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "A. O. Prickard",
@@ -448,7 +483,7 @@
   },
   "plutarch-north-lives-v1": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Thomas North",
@@ -461,7 +496,7 @@
   },
   "plutarch-north-lives-v2": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Thomas North",
@@ -474,7 +509,7 @@
   },
   "plutarch-north-lives-v3": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarke",
    "identity": "ok",
@@ -485,7 +520,7 @@
   },
   "plutarch-north-lives-v4": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarke",
    "translator_claimed": "Thomas North",
@@ -498,7 +533,7 @@
   },
   "plutarch-north-lives-v5": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Thomas North",
@@ -511,7 +546,7 @@
   },
   "plutarch-north-lives-v6": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "Thomas North",
@@ -524,7 +559,7 @@
   },
   "plutarch-langhorne-lives-v1": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "William Langhorne",
@@ -537,7 +572,7 @@
   },
   "plutarch-langhorne-lives-v2": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "langhorne",
@@ -550,7 +585,7 @@
   },
   "plutarch-langhorne-lives-v3": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "William Langhorne",
@@ -563,7 +598,7 @@
   },
   "plutarch-langhorne-lives-v4": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "William Langhorne",
@@ -576,7 +611,7 @@
   },
   "plutarch-langhorne-lives-v5": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "William Langhorne",
@@ -589,7 +624,7 @@
   },
   "plutarch-langhorne-lives-v6": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "William Langhorne",
@@ -602,7 +637,7 @@
   },
   "plutarch-holland-morals-1603-part1": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "philémon holland",
@@ -616,7 +651,7 @@
   },
   "plutarch-holland-morals-1603-part2": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "title_weak": true,
@@ -628,7 +663,7 @@
   },
   "plutarch-byles-greek-lives-1907": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "plutarch",
    "translator_claimed": "c. e. byles",
@@ -638,6 +673,104 @@
    "ia_date": "[1907]",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "plutarch-loeb-moralia-v3": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Frank Cole Babbitt",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": "Permission Granted to Digitize Item",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-25: first printed 1931, reprinted 1949, 1961; Cambridge, Mass., Harvard University Press; London, Heinemann. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
+  },
+  "plutarch-loeb-moralia-v4": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Frank Cole Babbitt",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": "Permission Granted to Digitize Item",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-25: first printed 1936, reprinted 1957, 1962; Harvard University Press and Heinemann; Babbitt died September 1935, before it appeared. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
+  },
+  "plutarch-loeb-moralia-v5": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Frank Cole Babbitt",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-25: first published 1936, reprinted 1957-2003, no revision stated; Harvard University Press, Cambridge, Mass. and London. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
+  },
+  "plutarch-loeb-moralia-v6": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "W. C. Helmbold",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": "Permission Granted to Digitize Item",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-25: first printed 1939, reprinted 1957, 1962; Harvard University Press and Heinemann. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
+  },
+  "plutarch-loeb-moralia-v7": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Phillip H. De Lacy",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-25: Cambridge, Massachusetts, Harvard University Press; London, Heinemann; copyright the President and Fellows of Harvard College (date line damaged in the OCR; the preface cites work of 1958, and the volume is of 1959). The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
+  },
+  "plutarch-loeb-moralia-v10": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Harold North Fowler",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": "Permission Granted to Digitize Item",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-25: first printed 1936 (reprint line damaged in the OCR); Harvard University Press and Heinemann; Fowler (1859-1955) taught at Western Reserve. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
+  },
+  "plutarch-loeb-moralia-v12": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "plutarch",
+   "translator_claimed": "Harold Cherniss",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": "Permission Granted to Digitize Item",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-25: Cambridge, Mass., Harvard University Press; London, Heinemann; 1957 (renewal would have fallen due in 1985). The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
   }
  },
  "_perseus_checks": {
@@ -2806,5 +2939,23 @@
     "tlg0007.tlg028.perseus-eng2"
    ]
   ]
+ },
+ "_nonrenewal": {
+  "plutarch-loeb-moralia-v3": "Non-renewal sweep 2026-12-25 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal naming Plutarch or Moralia, and every renewal under each translator (Babbitt, Helmbold, Fowler, De Lacy, Einarson, Cherniss). The only Loeb Moralia renewal is vol. IX (Minar, Sandbach, Helmbold, 1961; RE440151), which is NOT taken. Loebs were issued in London (Heinemann) and the US together (G. P. Putnam's Sons, New York, then Harvard University Press, Cambridge, Mass., from 1934). Every translator of this volume was an American, so URAA could not restore it even if London printed first: it is public domain in the US either way, by non-renewal or for want of US formalities. Public domain in the US: published 1931, never renewed.",
+  "plutarch-loeb-moralia-v4": "Non-renewal sweep 2026-12-25 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal naming Plutarch or Moralia, and every renewal under each translator (Babbitt, Helmbold, Fowler, De Lacy, Einarson, Cherniss). The only Loeb Moralia renewal is vol. IX (Minar, Sandbach, Helmbold, 1961; RE440151), which is NOT taken. Loebs were issued in London (Heinemann) and the US together (G. P. Putnam's Sons, New York, then Harvard University Press, Cambridge, Mass., from 1934). Every translator of this volume was an American, so URAA could not restore it even if London printed first: it is public domain in the US either way, by non-renewal or for want of US formalities. Public domain in the US: published 1936, never renewed.",
+  "plutarch-loeb-moralia-v5": "Non-renewal sweep 2026-12-25 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal naming Plutarch or Moralia, and every renewal under each translator (Babbitt, Helmbold, Fowler, De Lacy, Einarson, Cherniss). The only Loeb Moralia renewal is vol. IX (Minar, Sandbach, Helmbold, 1961; RE440151), which is NOT taken. Loebs were issued in London (Heinemann) and the US together (G. P. Putnam's Sons, New York, then Harvard University Press, Cambridge, Mass., from 1934). Every translator of this volume was an American, so URAA could not restore it even if London printed first: it is public domain in the US either way, by non-renewal or for want of US formalities. Public domain in the US: published 1936, never renewed.",
+  "plutarch-loeb-moralia-v6": "Non-renewal sweep 2026-12-25 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal naming Plutarch or Moralia, and every renewal under each translator (Babbitt, Helmbold, Fowler, De Lacy, Einarson, Cherniss). The only Loeb Moralia renewal is vol. IX (Minar, Sandbach, Helmbold, 1961; RE440151), which is NOT taken. Loebs were issued in London (Heinemann) and the US together (G. P. Putnam's Sons, New York, then Harvard University Press, Cambridge, Mass., from 1934). Every translator of this volume was an American, so URAA could not restore it even if London printed first: it is public domain in the US either way, by non-renewal or for want of US formalities. Public domain in the US: published 1939, never renewed.",
+  "plutarch-loeb-moralia-v7": "Non-renewal sweep 2026-12-25 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal naming Plutarch or Moralia, and every renewal under each translator (Babbitt, Helmbold, Fowler, De Lacy, Einarson, Cherniss). The only Loeb Moralia renewal is vol. IX (Minar, Sandbach, Helmbold, 1961; RE440151), which is NOT taken. Loebs were issued in London (Heinemann) and the US together (G. P. Putnam's Sons, New York, then Harvard University Press, Cambridge, Mass., from 1934). Every translator of this volume was an American, so URAA could not restore it even if London printed first: it is public domain in the US either way, by non-renewal or for want of US formalities. Public domain in the US: published 1959, never renewed.",
+  "plutarch-loeb-moralia-v10": "Non-renewal sweep 2026-12-25 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal naming Plutarch or Moralia, and every renewal under each translator (Babbitt, Helmbold, Fowler, De Lacy, Einarson, Cherniss). The only Loeb Moralia renewal is vol. IX (Minar, Sandbach, Helmbold, 1961; RE440151), which is NOT taken. Loebs were issued in London (Heinemann) and the US together (G. P. Putnam's Sons, New York, then Harvard University Press, Cambridge, Mass., from 1934). Every translator of this volume was an American, so URAA could not restore it even if London printed first: it is public domain in the US either way, by non-renewal or for want of US formalities. Public domain in the US: published 1936, never renewed.",
+  "plutarch-loeb-moralia-v12": "Non-renewal sweep 2026-12-25 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal naming Plutarch or Moralia, and every renewal under each translator (Babbitt, Helmbold, Fowler, De Lacy, Einarson, Cherniss). The only Loeb Moralia renewal is vol. IX (Minar, Sandbach, Helmbold, 1961; RE440151), which is NOT taken. Loebs were issued in London (Heinemann) and the US together (G. P. Putnam's Sons, New York, then Harvard University Press, Cambridge, Mass., from 1934). Every translator of this volume was an American, so URAA could not restore it even if London printed first: it is public domain in the US either way, by non-renewal or for want of US formalities. Public domain in the US: published 1957, never renewed."
+ },
+ "_rights_checked": {
+  "plutarch-loeb-moralia-v3": "Title page and verso read 2026-12-25: first printed 1931, reprinted 1949, 1961; Cambridge, Mass., Harvard University Press; London, Heinemann. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
+  "plutarch-loeb-moralia-v4": "Title page and verso read 2026-12-25: first printed 1936, reprinted 1957, 1962; Harvard University Press and Heinemann; Babbitt died September 1935, before it appeared. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
+  "plutarch-loeb-moralia-v5": "Title page and verso read 2026-12-25: first published 1936, reprinted 1957-2003, no revision stated; Harvard University Press, Cambridge, Mass. and London. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
+  "plutarch-loeb-moralia-v6": "Title page and verso read 2026-12-25: first printed 1939, reprinted 1957, 1962; Harvard University Press and Heinemann. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
+  "plutarch-loeb-moralia-v7": "Title page and verso read 2026-12-25: Cambridge, Massachusetts, Harvard University Press; London, Heinemann; copyright the President and Fellows of Harvard College (date line damaged in the OCR; the preface cites work of 1958, and the volume is of 1959). The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
+  "plutarch-loeb-moralia-v10": "Title page and verso read 2026-12-25: first printed 1936 (reprint line damaged in the OCR); Harvard University Press and Heinemann; Fowler (1859-1955) taught at Western Reserve. The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal).",
+  "plutarch-loeb-moralia-v12": "Title page and verso read 2026-12-25: Cambridge, Mass., Harvard University Press; London, Heinemann; 1957 (renewal would have fallen due in 1985). The archive.org item (Toronto) says \"Permission Granted to Digitize Item\"; that is the library's scanning permission, not a US copyright. Never renewed (see _nonrenewal)."
  }
 }
