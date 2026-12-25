@@ -926,7 +926,7 @@ exsurge-domine	Exsurge Domine	Leo X	1520	document	callihan				todo	PD; not yet f
 fable	Fable	Ralph Waldo Emerson	1846	poem	ambleside	rwemerson	emerson-poems	lines:^[^A-Za-z0-9]*FABLE(?![A-Za-z0-9])|^[^A-Za-z0-9]*ODE(?![A-Za-z0-9])|2	ok	
 fairest-lord-jesus-beautiful-saviour	Fairest Lord Jesus/Beautiful Saviour	German (Münster Gesangbuch); tr. anon.	1677; tr. 1850	hymn	ambleside				todo	hymn: needs a PD hymnal shelf
 fairy-tales	Fairy Tales (selection)	various		fairy_tale	stanford				held	held as a whole work: andersen-fairy-tales-braekstad, andersen-fairy-tales-craigie, andersen-fairy-tales-paull
-farewell-address	Farewell Address	George Washington	1796	speech	elson;cc				todo	PD; not yet found in a shelved collection
+farewell-address	Farewell Address	George Washington	1796	speech	elson;cc	short-pieces-prose	richardson-messages-papers-washington	lines:^[^A-Za-z0-9]*FAREWELL[^A-Za-z0-9]+ADDRESS(?![A-Za-z0-9])|^GEORGE WASHINGTON\.\s*$	ok	Richardson's Messages and Papers of the Presidents, vol. 1 (PG 11314); signature line left out
 father-brown-stories	Father Brown stories	G. K. Chesterton	1910-1935	short_story	kern;white				held	held as whole works: chesterton-innocence-of-father-brown and the other Father Brown books on the chesterton shelf; The Scandal of Father Brown (1935) is not PD
 father-damien-and-the-lepers	Father Damien and the Lepers	unknown		excerpt	pudewa				todo	date not recorded by the list; not found in a shelved collection
 father-zossima-s-brother	Father Zossima's Brother	Fyodor Dostoevsky	1880	excerpt	cc				held	held in dostoevsky-karamazov (Book VI, ch. 2)
@@ -1192,7 +1192,7 @@ polonius-s-advice	Polonius's Advice	William Shakespeare (Hamlet)	c.1600	excerpt	
 praise-god-from-whom-all-blessings-flow	Praise God From Whom All Blessings Flow	Thomas Ken	1674	hymn	ambleside	short-pieces-hymns	lorenz-otterbein-hymnal	lines:^6\b|^7\b	ok	
 praise-my-soul-the-king-of-heaven	Praise, My Soul, The King of Heaven	Henry F. Lyte	1834	hymn	ambleside	short-pieces-hymns	campbell-christian-hymn	lines:^101\b|^102\b	ok	
 praise-to-the-lord-the-almighty	Praise to the Lord, the Almighty	Joachim Neander; tr. Catherine Winkworth	1680; tr. 1863	hymn	ambleside	short-pieces-hymns	missouri-synod-lutheran-hymn-book	lines:^63\b|^64\b	ok	
-preamble-to-the-constitution-of-the-united-states-of-america	Preamble to the Constitution of the United States of America	Constitutional Convention	1787	document	pudewa				todo	PD; not yet found in a shelved collection
+preamble-to-the-constitution-of-the-united-states-of-america	Preamble to the Constitution of the United States of America	Constitutional Convention	1787	document	pudewa	american-founding	founding-constitution	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+CONSTITUTION[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+UNITED[^A-Za-z0-9]+STATES[^A-Za-z0-9]+OF[^A-Za-z0-9]+AMERICA[^A-Za-z0-9]+1787(?![A-Za-z0-9])|^Article 1\s*$	ok	the heading and preamble of PG 5
 prince-darling	Prince Darling	Mme d'Aulnoy tradition / French; in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*PRINCE[^A-Za-z0-9]+DARLING(?![A-Za-z0-9])|^[^A-Za-z0-9]*BLUE[^A-Za-z0-9]+BEARD(?![A-Za-z0-9])|2	ok	
 prince-hyacinth-and-the-dear-little-princess	Prince Hyacinth and the Dear Little Princess	Mme Leprince de Beaumont; in Lang 1889	1889 (Lang)	fairy_tale	ambleside	lang	lang-blue-fairy-book	lines:^[^A-Za-z0-9]*PRINCE[^A-Za-z0-9]+HYACINTH[^A-Za-z0-9]+AND[^A-Za-z0-9]+THE[^A-Za-z0-9]+DEAR[^A-Za-z0-9]+LITTLE[^A-Za-z0-9]+PRINCESS(?![A-Za-z0-9])|^[^A-Za-z0-9]*EAST[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+SUN[^A-Za-z0-9]+AND[^A-Za-z0-9]+WEST[^A-Za-z0-9]+OF[^A-Za-z0-9]+THE[^A-Za-z0-9]+MOON(?![A-Za-z0-9])|2	ok	
 principia-general-scholium	Principia: General Scholium (selection)	Isaac Newton	1713	excerpt	callihan				todo	PD; not yet found in a shelved collection
@@ -1407,7 +1407,7 @@ the-milkmaid-and-her-pail	The Milkmaid and Her Pail	Aesop (attrib.)		fable	pudew
 the-miracle-at-cana	The Miracle at Cana (John 2)	Bible		excerpt	pudewa				held	held as a whole work: strong-miracle-cana
 the-missouri-compromise	The Missouri Compromise	Henry Clay	1820	document	cc				todo	PD; not yet found in a shelved collection
 the-money-amy-didn-t-earn	The Money Amy didn't Earn		by 1879 (in reader)	short_story	mcguffey				todo	PD; not yet found in a shelved collection
-the-monroe-doctrine	The Monroe Doctrine	James Monroe	1823	speech	cc				todo	PD; not yet found in a shelved collection
+the-monroe-doctrine	The Monroe Doctrine	James Monroe	1823	speech	cc	short-pieces-prose	richardson-messages-papers-monroe	lines:^[^A-Za-z0-9]*SEVENTH[^A-Za-z0-9]+ANNUAL[^A-Za-z0-9]+MESSAGE(?![A-Za-z0-9])|^JAMES MONROE\.\s*$	ok	the whole Seventh Annual Message (2 December 1823), which holds the doctrine's two passages; Richardson, vol. 2 (PG 10919)
 the-moon-on-the-lake	The Moon on the Lake	Albery Whitman		poem	ambleside				todo	date not recorded by the list; not found in a shelved collection
 the-most-dangerous-game	The Most Dangerous Game	Richard Connell	1924	short_story	pudewa;white				todo	PD; not yet found in a shelved collection
 the-mountain-sister	The Mountain Sister		by 1879 (in reader)	short_story	mcguffey	mcguffey	mcguffey-third-reader	lines:^[^A-Za-z0-9]*THE[^A-Za-z0-9]+MOUNTAIN[^A-Za-z0-9]+SISTER(?![A-Za-z0-9])|^LESSON [IVXLC]+\.	ok	
