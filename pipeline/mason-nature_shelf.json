@@ -500,7 +500,7 @@
  "_checks": {
   "brightwen-wild-nature-won": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "brightwen",
    "identity": "ok",
@@ -509,16 +509,34 @@
   },
   "selous-tommy-smith-s": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "selous",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "stopes-study-plant-life": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "stopes",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "buckley-winners-life-s": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "buckley",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "proctor-half-hours-stars": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "proctor",
    "identity": "ok",
@@ -527,7 +545,7 @@
   },
   "ball-story-heavens": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ball",
    "identity": "ok",
@@ -536,7 +554,7 @@
   },
   "buckley-fairy-land-science": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "buckley",
    "identity": "ok",
@@ -545,7 +563,7 @@
   },
   "johns-british-birds-haunts": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "johns",
    "identity": "ok",
@@ -554,7 +572,7 @@
   },
   "wj-long-little-brother-bear": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william j. long",
    "identity": "ok",
@@ -563,7 +581,7 @@
   },
   "white-natural-history-selborne": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gilbert white",
    "identity": "ok",
@@ -572,7 +590,7 @@
   },
   "brightwen-more-about-wild": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "brightwen",
    "identity": "ok",
@@ -583,7 +601,7 @@
   },
   "gibson-scientific-ideas-day": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gibson",
    "identity": "ok",
@@ -594,7 +612,7 @@
   },
   "hartwig-tropical-world": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hartwig",
    "identity": "ok",
@@ -605,7 +623,7 @@
   },
   "huxley-physiography": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -616,7 +634,7 @@
   },
   "wj-long-school-woods": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william j. long",
    "identity": "ok",
@@ -627,7 +645,7 @@
   },
   "turner-voyage-space": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "turner",
    "identity": "ok",
@@ -638,7 +656,7 @@
   },
   "mckay-easy-experiments-science": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mckay",
    "identity": "ok",
@@ -649,7 +667,7 @@
   },
   "buckley-life-her-children": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "buckley",
    "identity": "ok",
@@ -660,7 +678,7 @@
   },
   "clifford-seeing-thinking": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "clifford",
    "identity": "ok",
@@ -671,7 +689,7 @@
   },
   "geikie-geology-science-primer": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "geikie",
    "identity": "ok",
@@ -682,7 +700,7 @@
   },
   "holden-sciences-reading-book": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "holden",
    "identity": "ok",
@@ -693,7 +711,7 @@
   },
   "jeans-mysterious-universe": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jeans",
    "identity": "ok",
@@ -705,7 +723,7 @@
   },
   "kearton-wild-nature-s": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "kearton",
    "identity": "ok",
@@ -716,7 +734,7 @@
   },
   "buckley-plant-life-field": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "buckley",
    "identity": "ok",
@@ -727,7 +745,7 @@
   },
   "lockyer-elementary-lessons-astronomy": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lockyer",
    "identity": "ok",
@@ -738,7 +756,7 @@
   },
   "fo-morris-history-british-birds-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -749,7 +767,7 @@
   },
   "fo-morris-history-british-birds-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "f. o. morris",
    "identity": "ok",
@@ -760,7 +778,7 @@
   },
   "fo-morris-history-british-birds-3": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "f. o. morris",
    "identity": "ok",
@@ -771,7 +789,7 @@
   },
   "fo-morris-history-british-birds-4": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "f. o. morris",
    "identity": "ok",
@@ -782,7 +800,7 @@
   },
   "fo-morris-history-british-birds-5": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "f. o. morris",
    "identity": "ok",
@@ -793,7 +811,7 @@
   },
   "fo-morris-history-british-birds-6": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "f. o. morris",
    "identity": "ok",
@@ -804,7 +822,7 @@
   },
   "fo-morris-history-british-birds-7": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "morris, b.a",
    "identity": "ok",
@@ -815,7 +833,7 @@
   },
   "pitt-wild-creatures-garden": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pitt",
    "identity": "ok",
@@ -826,7 +844,7 @@
   },
   "pratt-wild-flowers-i": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pratt",
    "identity": "ok",
@@ -837,7 +855,7 @@
   },
   "pratt-wild-flowers-ii": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pratt",
    "identity": "ok",
@@ -848,7 +866,7 @@
   },
   "thoday-botany": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thoday",
    "identity": "ok",
@@ -859,7 +877,7 @@
   },
   "thomson-study-animal-life": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomson",
    "identity": "ok",
@@ -870,7 +888,7 @@
   },
   "wilson-five-gateways-knowledge": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wilson",
    "identity": "ok",
@@ -881,7 +899,7 @@
   },
   "hoskyns-abrahall-health-reader": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hoskyns-abrahall",
    "identity": "ok",
@@ -892,7 +910,7 @@
   },
   "bert-first-year-scientific": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "bert",
    "identity": "ok",
@@ -903,7 +921,7 @@
   },
   "brightwen-glimpses-into-plant": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "brightwen",
    "identity": "ok",
@@ -914,7 +932,7 @@
   },
   "gatty-parables-nature-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gatty",
    "identity": "ok",
@@ -925,7 +943,7 @@
   },
   "gatty-parables-nature-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gatty",
    "identity": "ok",
@@ -936,7 +954,7 @@
   },
   "giberne-our-wonderful-universe": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "giberne",
    "identity": "ok",
@@ -947,7 +965,7 @@
   },
   "joyce-scientific-dialogues": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "joyce",
    "identity": "ok",
@@ -958,7 +976,7 @@
   },
   "oliver-lessons-elementary-botany": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "oliver",
    "identity": "ok",
@@ -969,7 +987,7 @@
   },
   "fritsch-introduction-study-plants": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fritsch",
    "identity": "ok",
@@ -980,7 +998,7 @@
   },
   "selous-jack-s-insects": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "selous",
    "identity": "ok",
@@ -991,7 +1009,7 @@
   },
   "selous-tommy-smith-s-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "selous",
    "identity": "ok",
@@ -1002,7 +1020,7 @@
   },
   "webb-life-beginnings": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "webb",
    "identity": "ok",

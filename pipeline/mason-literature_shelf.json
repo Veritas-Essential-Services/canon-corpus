@@ -561,7 +561,7 @@
  "_checks": {
   "carlyle-past-present": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
@@ -570,7 +570,7 @@
   },
   "coleridge-letters-my-grandson": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "coleridge",
    "identity": "ok",
@@ -579,7 +579,7 @@
   },
   "johnson-rasselas": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "johnson",
    "identity": "ok",
@@ -588,7 +588,7 @@
   },
   "osborne-letters-dorothy-osborne": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "osborne",
    "identity": "ok",
@@ -597,7 +597,7 @@
   },
   "carlyle-sartor-resartus": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
@@ -606,7 +606,7 @@
   },
   "charles-chronicles-schonberg-cotta": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "charles",
    "identity": "ok",
@@ -615,7 +615,7 @@
   },
   "marshall-history-english-literature": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marshall",
    "identity": "ok",
@@ -624,7 +624,7 @@
   },
   "milton-areopagitica": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "milton",
    "identity": "ok",
@@ -633,7 +633,7 @@
   },
   "piozzi-anecdotes-late-samuel": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "piozzi",
    "identity": "ok",
@@ -642,7 +642,7 @@
   },
   "smiles-self-help": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "smiles",
    "identity": "ok",
@@ -651,7 +651,7 @@
   },
   "wiggin-fairy-ring": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wiggin",
    "title_weak": true,
@@ -661,7 +661,7 @@
   },
   "froude-short-studies-great": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "froude",
    "identity": "ok",
@@ -670,7 +670,7 @@
   },
   "hare-story-my-life-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hare",
    "identity": "ok",
@@ -679,7 +679,7 @@
   },
   "hare-story-my-life-4": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hare",
    "identity": "ok",
@@ -688,7 +688,7 @@
   },
   "jefferies-bevis": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jefferies",
    "identity": "ok",
@@ -697,7 +697,7 @@
   },
   "macaulay-critical-historical-essays-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "macaulay",
    "identity": "ok",
@@ -706,7 +706,7 @@
   },
   "macaulay-critical-historical-essays-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "macaulay",
    "identity": "ok",
@@ -715,7 +715,7 @@
   },
   "martineau-feats-fiord": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "martineau",
    "identity": "ok",
@@ -724,25 +724,43 @@
   },
   "addison-spectator-sir-roger": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "addison",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "john-brown-marjorie-fleming-pet": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "john brown",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "butler-erewhon": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "samuel butler",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "charles-attila-his-conquerors": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "charles",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "evelyn-diary-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "evelyn",
    "identity": "ok",
@@ -751,7 +769,7 @@
   },
   "evelyn-diary-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "evelyn",
    "identity": "ok",
@@ -760,16 +778,16 @@
   },
   "fouque-sintram-his-companions": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
-   "author_seen": "fouque",
+   "author_seen": "fouqué",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
   "mackenzie-man-feeling": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mackenzie",
    "identity": "ok",
@@ -778,16 +796,16 @@
   },
   "pepys-diary": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pepys",
    "identity": "ok",
    "pg_copyrighted": false,
-   "pg_translator": null
+   "pg_translator": "Mynors Bright"
   },
   "swift-battle-books": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jonathan swift",
    "identity": "ok",
@@ -796,7 +814,7 @@
   },
   "wallace-ben-hur": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wallace",
    "identity": "ok",
@@ -805,7 +823,7 @@
   },
   "caldecott-babes-wood-snow": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "caldecott",
    "identity": "ok",
@@ -814,7 +832,7 @@
   },
   "howitt-autobiography-mary-howitt-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "howitt",
    "identity": "ok",
@@ -825,7 +843,7 @@
   },
   "howitt-autobiography-mary-howitt-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "howitt",
    "identity": "ok",
@@ -836,7 +854,7 @@
   },
   "judd-wigwam-stories-told": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "judd",
    "identity": "ok",
@@ -847,7 +865,7 @@
   },
   "baskerville-flame-tree": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "baskerville",
    "identity": "ok",
@@ -858,7 +876,7 @@
   },
   "hare-memorials-quiet-life-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hare",
    "identity": "ok",
@@ -869,7 +887,7 @@
   },
   "hare-memorials-quiet-life-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hare",
    "identity": "ok",
@@ -880,7 +898,7 @@
   },
   "household-hellas-forerunner": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "household",
    "identity": "ok",
@@ -891,7 +909,7 @@
   },
   "ruskin-praeterita-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruskin",
    "identity": "ok",
@@ -902,7 +920,7 @@
   },
   "ruskin-praeterita-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruskin",
    "identity": "ok",
@@ -913,7 +931,7 @@
   },
   "ruskin-praeterita-3": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruskin",
    "identity": "ok",
@@ -924,7 +942,7 @@
   },
   "snedeker-theras-story-athenian": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "snedeker",
    "identity": "ok",
@@ -935,7 +953,7 @@
   },
   "baden-powell-scouting-boys": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "baden-powell",
    "identity": "ok",
@@ -946,7 +964,7 @@
   },
   "batley-bengali-schooldays": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "batley",
    "identity": "ok",
@@ -957,7 +975,7 @@
   },
   "bremer-neighbours": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "bremer",
    "identity": "ok",
@@ -968,7 +986,7 @@
   },
   "brooke-history-early-english": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "brooke",
    "identity": "ok",
@@ -979,7 +997,7 @@
   },
   "canton-invisible-playmate": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "canton",
    "identity": "ok",
@@ -990,7 +1008,7 @@
   },
   "deland-story-child": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "deland",
    "identity": "ok",
@@ -1001,7 +1019,7 @@
   },
   "newbolt-book-long-trail": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "newbolt",
    "identity": "ok",
@@ -1012,7 +1030,7 @@
   },
   "quiller-couch-roll-call-honour": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "quiller-couch",
    "identity": "ok",
@@ -1023,7 +1041,7 @@
   },
   "treves-other-side-lantern": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "treves",
    "identity": "ok",
@@ -1034,7 +1052,7 @@
   },
   "baskerville-king-snakes": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "baskerville",
    "identity": "ok",
@@ -1045,7 +1063,7 @@
   },
   "ewing-story-short-life": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ewing",
    "identity": "ok",
@@ -1056,7 +1074,7 @@
   },
   "aj-church-heroes-chivalry-romance": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "a. j. church",
    "identity": "ok",
@@ -1067,7 +1085,7 @@
   },
   "goldsmith-citizen-world": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "goldsmith",
    "identity": "ok",
@@ -1078,7 +1096,7 @@
   },
   "quincey-autobiographic-sketches": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "quincey",
    "identity": "ok",
@@ -1089,7 +1107,7 @@
   },
   "edgeworth-purple-jar-parent": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edgeworth",
    "identity": "ok",

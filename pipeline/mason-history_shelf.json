@@ -702,9 +702,18 @@
   "mackenzie-ancient-egypt": "wrong book: the scan is Sewell and Lynch, The Story of Egypt (1960)"
  },
  "_checks": {
+  "frewen-lord-tales-westminster-abbey": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "frewen lord",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "wilton-hall-social-life-england": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wilton hall",
    "identity": "ok",
@@ -713,7 +722,7 @@
   },
   "van-loon-story-mankind": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "van loon",
    "identity": "ok",
@@ -722,7 +731,7 @@
   },
   "trevelyan-life-letters-lord-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "trevelyan",
    "identity": "ok",
@@ -731,7 +740,7 @@
   },
   "carlyle-french-revolution-essay": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
@@ -740,7 +749,7 @@
   },
   "carlyle-french-revolution-essay-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
@@ -749,7 +758,7 @@
   },
   "smollett-history-england": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "smollett",
    "identity": "ok",
@@ -758,16 +767,52 @@
   },
   "carlyle-heroes-hero-worship": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "prescott-history-conquest-mexico-1": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "prescott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "prescott-history-conquest-mexico-2": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "prescott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "prescott-history-conquest-mexico-3": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "prescott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "prescott-history-conquest-mexico-4": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "prescott",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "golding-story-stanley": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "golding",
    "identity": "ok",
@@ -778,7 +823,7 @@
   },
   "carlyle-oliver-cromwell-s-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
@@ -789,7 +834,7 @@
   },
   "carlyle-oliver-cromwell-s-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
@@ -800,7 +845,7 @@
   },
   "carlyle-oliver-cromwell-s-3": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carlyle",
    "identity": "ok",
@@ -811,7 +856,7 @@
   },
   "boyle-man-before-history": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "boyle",
    "identity": "ok",
@@ -822,7 +867,7 @@
   },
   "creighton-first-history-france": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "creighton",
    "identity": "ok",
@@ -833,7 +878,7 @@
   },
   "freeman-old-english-history": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "freeman",
    "identity": "ok",
@@ -844,7 +889,7 @@
   },
   "household-fighting-sea-power": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "household",
    "identity": "ok",
@@ -855,7 +900,7 @@
   },
   "macgregor-story-france": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "macgregor",
    "identity": "ok",
@@ -866,7 +911,7 @@
   },
   "mackenzie-heroes-heroic-deeds": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mackenzie",
    "identity": "ok",
@@ -877,7 +922,7 @@
   },
   "mackenzie-story-great-war": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mackenzie",
    "identity": "ok",
@@ -889,7 +934,7 @@
   },
   "marshall-our-island-story": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marshall",
    "identity": "ok",
@@ -901,7 +946,7 @@
   },
   "neale-theodora-phranza-fall": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "neale",
    "identity": "ok",
@@ -912,7 +957,7 @@
   },
   "powell-old-stories-british": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "powell",
    "identity": "ok",
@@ -923,7 +968,7 @@
   },
   "ec-price-stories-french-history": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "eleanor c. price",
    "identity": "ok",
@@ -934,7 +979,7 @@
   },
   "rosebery-napoleon-last-phase": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rosebery",
    "identity": "ok",
@@ -945,7 +990,7 @@
   },
   "thayer-abraham-lincoln-pioneer": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thayer",
    "identity": "ok",
@@ -956,7 +1001,7 @@
   },
   "trevelyan-history-england": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "trevelyan",
    "identity": "ok",
@@ -967,7 +1012,7 @@
   },
   "villari-life-times-girolamo": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "villari",
    "identity": "ok",
@@ -978,7 +1023,7 @@
   },
   "beesly-stories-history-rome": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "beesly",
    "identity": "ok",
@@ -989,7 +1034,7 @@
   },
   "breasted-ancient-times-history": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "breasted",
    "identity": "ok",
@@ -1000,7 +1045,7 @@
   },
   "burgh-legacy-ancient-world": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "burgh",
    "identity": "ok",
@@ -1011,7 +1056,7 @@
   },
   "gardiner-student-s-history": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gardiner",
    "identity": "ok",
@@ -1022,7 +1067,7 @@
   },
   "jr-green-short-history-english": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. r. green",
    "identity": "ok",
@@ -1033,7 +1078,7 @@
   },
   "knight-popular-history-england-i": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1044,7 +1089,7 @@
   },
   "knight-popular-history-england-ii": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1055,7 +1100,7 @@
   },
   "knight-popular-history-england-iii": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1066,7 +1111,7 @@
   },
   "knight-popular-history-england-iv": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1077,7 +1122,7 @@
   },
   "knight-popular-history-england-v": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1088,7 +1133,7 @@
   },
   "knight-popular-history-england-vi": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1099,7 +1144,7 @@
   },
   "knight-popular-history-england-vii": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1110,7 +1155,7 @@
   },
   "knight-popular-history-england-viii": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knight",
    "identity": "ok",
@@ -1121,7 +1166,7 @@
   },
   "mackenzie-ancient-crete-myths": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mackenzie",
    "identity": "ok",
@@ -1132,7 +1177,7 @@
   },
   "mowat-short-history-great": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mowat",
    "identity": "ok",
@@ -1143,7 +1188,7 @@
   },
   "priestley-lectures-history": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "priestley",
    "identity": "ok",
@@ -1154,7 +1199,7 @@
   },
   "quennell-history-everyday-things": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "quennell",
    "identity": "ok",
@@ -1165,7 +1210,7 @@
   },
   "thayer-log-cabin-white": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thayer",
    "identity": "ok",
@@ -1176,7 +1221,7 @@
   },
   "trevelyan-life-letters-lord-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "trevelyan",
    "identity": "ok",
@@ -1187,7 +1232,7 @@
   },
   "gw-morris-golden-fleece": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "g. w. morris",
    "identity": "ok",
@@ -1198,7 +1243,7 @@
   },
   "arnold-forster-history-england": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "arnold-forster",
    "identity": "ok",
@@ -1209,7 +1254,7 @@
   },
   "epps-british-museum-children": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "epps",
    "identity": "ok",
@@ -1220,7 +1265,7 @@
   },
   "holinshed-morte-d-arthur": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "holinshed",
    "identity": "ok",
@@ -1231,7 +1276,7 @@
   },
   "lord-modern-europe": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "john lord",
    "identity": "ok",
@@ -1242,7 +1287,7 @@
   },
   "mackenzie-lord-kitchener": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mackenzie",
    "identity": "ok",
@@ -1253,7 +1298,7 @@
   },
   "pauli-pictures-old-england": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pauli",
    "identity": "ok",
@@ -1264,7 +1309,7 @@
   },
   "robinson-history-england-i": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robinson",
    "identity": "ok",
@@ -1275,7 +1320,7 @@
   },
   "robinson-history-england": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robinson",
    "identity": "ok",
@@ -1286,7 +1331,7 @@
   },
   "woodward-expansion-british-empire": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "woodward",
    "identity": "ok",
@@ -1297,7 +1342,7 @@
   },
   "joinville-chronicles-crusades-joinville": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "joinville",
    "identity": "ok",
@@ -1308,7 +1353,7 @@
   },
   "baikie-ancient-jerusalem": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "baikie",
    "identity": "ok",
@@ -1320,7 +1365,7 @@
   },
   "sykes-readings-indian-history": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sykes",
    "identity": "ok",
@@ -1331,7 +1376,7 @@
   },
   "gw-morris-english-speaking-nations": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "g. w. morris",
    "identity": "ok",
@@ -1342,7 +1387,7 @@
   },
   "wheeler-story-lord-roberts": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wheeler",
    "identity": "ok",
@@ -1353,7 +1398,7 @@
   },
   "budge-dwellers-nile": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "budge",
    "identity": "ok",
@@ -1364,7 +1409,7 @@
   },
   "collingwood-roman-britain": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "collingwood",
    "identity": "ok",
@@ -1375,7 +1420,7 @@
   },
   "duruy-history-modern-times": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "duruy",
    "identity": "ok",
@@ -1386,7 +1431,7 @@
   },
   "fletcher-great-war": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fletcher",
    "identity": "ok",
@@ -1397,7 +1442,7 @@
   },
   "household-our-sea-power": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "household",
    "identity": "ok",
@@ -1408,7 +1453,7 @@
   },
   "brooke-hunt-prisoners-tower": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "brooke-hunt",
    "identity": "ok",
@@ -1419,7 +1464,7 @@
   },
   "mackenzie-footprints-early-man": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mackenzie",
    "identity": "ok",
@@ -1431,7 +1476,7 @@
   },
   "robinson-medieval-modern-times": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robinson",
    "identity": "ok",
@@ -1442,7 +1487,7 @@
   },
   "scott-tales-grandfather": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "scott",
    "identity": "ok",

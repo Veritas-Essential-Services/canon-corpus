@@ -205,7 +205,7 @@
  "_checks": {
   "segur-general-dourakine": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ségur",
    "identity": "ok",
@@ -214,7 +214,7 @@
   },
   "souvestre-serf": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "souvestre",
    "identity": "ok",
@@ -223,7 +223,7 @@
   },
   "fenelon-aventures-telemaque": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fénelon",
    "title_weak": true,
@@ -233,7 +233,7 @@
   },
   "segur-malheurs-sophie": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ségur",
    "identity": "ok",
@@ -242,16 +242,34 @@
   },
   "sevigne-lettres": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sévigné",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "stael-l-allemagne-1": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "staël",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "stael-l-allemagne-2": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "staël",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "beaumarchais-barbier-seville": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "beaumarchais",
    "identity": "ok",
@@ -260,7 +278,7 @@
   },
   "daudet-petit-chose": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "daudet",
    "identity": "ok",
@@ -269,7 +287,7 @@
   },
   "vigny-cinq-mars-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "vigny",
    "identity": "ok",
@@ -278,7 +296,7 @@
   },
   "vigny-cinq-mars-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "vigny",
    "identity": "ok",
@@ -287,7 +305,7 @@
   },
   "thierry-histoire-france-recits": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thierry",
    "identity": "ok",
@@ -298,7 +316,7 @@
   },
   "lucas-oxford-book-french": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lucas",
    "identity": "ok",
@@ -309,7 +327,7 @@
   },
   "niebuhr-griechische-heroengeschichten": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "niebuhr",
    "identity": "identity_override",
@@ -320,7 +338,7 @@
   },
   "schiller-der-geisterseher": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "schiller",
    "identity": "ok",
@@ -331,7 +349,7 @@
   },
   "meyer-gustav-adolfs-page": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "meyer",
    "identity": "ok",
@@ -342,7 +360,7 @@
   },
   "fucini-all-aria-aperta": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fucini",
    "identity": "ok",
@@ -353,7 +371,7 @@
   },
   "musset-poems-musset": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "musset",
    "identity": "ok",
@@ -364,7 +382,7 @@
   },
   "scribe-verre-d-eau": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "scribe",
    "identity": "ok",
@@ -375,7 +393,7 @@
   },
   "pathelin-farce-maitre-pathelin": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pathelin",
    "identity": "ok",

@@ -457,7 +457,7 @@
  "_checks": {
   "browning-abt-vogler-dramatis": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "browning",
    "identity": "ok",
@@ -466,7 +466,7 @@
   },
   "byron-mazeppa": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "byron",
    "identity": "ok",
@@ -475,7 +475,7 @@
   },
   "tennyson-harold-drama": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "tennyson",
    "identity": "ok",
@@ -484,7 +484,7 @@
   },
   "wordsworth-ode-duty": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wordsworth",
    "identity": "ok",
@@ -493,16 +493,25 @@
   },
   "arnold-poems-matthew-arnold": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "matthew arnold",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "aytoun-edinburgh-after-flodden": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "aytoun",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "browning-aurora-leigh": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "browning",
    "identity": "ok",
@@ -511,7 +520,7 @@
   },
   "cowper-poems-cowper": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "cowper",
    "identity": "ok",
@@ -520,7 +529,7 @@
   },
   "kipling-poems-kipling-seven": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "kipling",
    "identity": "ok",
@@ -529,7 +538,7 @@
   },
   "kipling-poems-kipling-seven-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "kipling",
    "identity": "ok",
@@ -538,7 +547,7 @@
   },
   "southey-thalaba-destroyer-curse": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "southey",
    "identity": "ok",
@@ -547,7 +556,7 @@
   },
   "southey-thalaba-destroyer-curse-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "southey",
    "identity": "ok",
@@ -556,7 +565,7 @@
   },
   "southey-thalaba-destroyer-curse-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "southey",
    "identity": "ok",
@@ -565,16 +574,34 @@
   },
   "browning-men-women-fra": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "browning",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "kipling-five-nations-i": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "kipling",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "kipling-five-nations-ii": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "kipling",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "milton-comus": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "milton",
    "identity": "ok",
@@ -583,7 +610,7 @@
   },
   "pope-essay-man": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alexander pope",
    "identity": "ok",
@@ -592,7 +619,7 @@
   },
   "henley-lyra-heroica": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "henley",
    "identity": "ok",
@@ -601,7 +628,7 @@
   },
   "blake-songs-innocence": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "blake",
    "identity": "ok",
@@ -610,16 +637,25 @@
   },
   "coleridge-kubla-khan-christabel": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "coleridge",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "fyleman-fairy-flute": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "fyleman",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "marlowe-edward-ii": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marlowe",
    "identity": "ok",
@@ -628,7 +664,7 @@
   },
   "pope-rape-lock": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alexander pope",
    "identity": "ok",
@@ -637,7 +673,7 @@
   },
   "tennyson-princess": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "tennyson",
    "identity": "ok",
@@ -646,7 +682,7 @@
   },
   "edgar-treasury-verse": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edgar",
    "identity": "ok",
@@ -657,7 +693,7 @@
   },
   "chisholm-golden-staircase": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "chisholm",
    "identity": "ok",
@@ -668,7 +704,7 @@
   },
   "davidson-fleet-street-eclogues": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "davidson",
    "identity": "ok",
@@ -679,7 +715,7 @@
   },
   "fyleman-fairy-green": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fyleman",
    "identity": "ok",
@@ -690,7 +726,7 @@
   },
   "klopstock-der-messias": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "klopstock",
    "identity": "ok",
@@ -701,7 +737,7 @@
   },
   "rogers-italy-illustrated-by": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rogers",
    "title_weak": true,
@@ -713,7 +749,7 @@
   },
   "scott-lay-last-minstrel": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "scott",
    "identity": "ok",
@@ -724,7 +760,7 @@
   },
   "southey-southey-s-ballads": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "southey",
    "identity": "ok",
@@ -735,7 +771,7 @@
   },
   "jones-golden-book-children": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "frank jones",
    "identity": "ok",
@@ -746,7 +782,7 @@
   },
   "methuen-anthology-english-lyrics": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "methuen",
    "identity": "ok",
@@ -757,7 +793,7 @@
   },
   "methuen-anthology-modern-verse": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "methuen",
    "identity": "ok",
@@ -768,7 +804,7 @@
   },
   "tennyson-poems-tennyson-sir": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "tennyson",
    "identity": "ok",
@@ -779,7 +815,7 @@
   },
   "vaughan-poems-silex-scintillans": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "vaughan",
    "identity": "ok",
@@ -790,7 +826,7 @@
   },
   "jc-smith-book-verse-boys": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. c. smith",
    "identity": "ok",
@@ -801,7 +837,7 @@
   },
   "sidgwick-poems-day-series": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sidgwick",
    "identity": "ok",
@@ -812,7 +848,7 @@
   },
   "sidgwick-poems-day-series-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sidgwick",
    "identity": "ok",
@@ -823,7 +859,7 @@
   },
   "de-la-mare-come-hither": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "de la mare",
    "identity": "ok",
@@ -834,7 +870,7 @@
   },
   "fyleman-fairies-friends": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fyleman",
    "identity": "ok",
@@ -846,7 +882,7 @@
   },
   "tennyson-foresters": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "tennyson",
    "identity": "ok",
@@ -857,7 +893,7 @@
   },
   "burrell-recitation-handbook-book": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "burrell",
    "identity": "ok",
@@ -868,7 +904,7 @@
   },
   "woods-first-poetry-book": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "woods",
    "identity": "ok",
@@ -879,7 +915,7 @@
   },
   "browning-paracelsus": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "browning",
    "identity": "ok",
@@ -890,7 +926,7 @@
   },
   "langland-piers-plowman": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "langland",
    "identity": "ok",
@@ -901,7 +937,7 @@
   },
   "trench-poems-sonnets-trench": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "chenevix trench",
    "identity": "ok",
