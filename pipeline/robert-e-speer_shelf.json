@@ -189,6 +189,11 @@
   "speer-one-century-past": [
    "onecenturypastan00spee",
    "One Century Past, Another to Come (address to the General Assembly, Columbus, 1937)"
+  ],
+  "speer-john-j-eagan-1939": [
+   "in.ernet.dli.2015.350235",
+   "John J. Eagan: A Memoir of an Adventurer for the Kingdom of God on Earth (privately printed, American Cast Iron Pipe Company, Birmingham, Alabama, 1939)",
+   "2015.350235.A-Memoir_djvu.txt"
   ]
  },
  "_alternates": {},
@@ -198,7 +203,8 @@
  "_rights_checked": {
   "speer-george-bowen-of-bombay": "Title page and verso read 2026-12-24: 1938; the book itself says it is not copyrighted (copies from the Missionary Review of the World, 156 Fifth Ave., New York). Never renewed (see _nonrenewal).",
   "speer-foreign-missionary-appraisal-1937": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church, U.S.A., 156 Fifth Avenue, New York; reprinted from the Missionary Review of the World, January 1937. Never renewed (see _nonrenewal).",
-  "speer-one-century-past": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church in the U.S.A., 156 Fifth Avenue, New York; address of 2 June 1937. Never renewed (see _nonrenewal)."
+  "speer-one-century-past": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church in the U.S.A., 156 Fifth Avenue, New York; address of 2 June 1937. Never renewed (see _nonrenewal).",
+  "speer-john-j-eagan-1939": "Title page read 2026-12-24: '1939, Privately Printed, American Cast Iron Pipe Company, Birmingham, Alabama'; no copyright notice read."
  },
  "_identity_checked": {
   "speer-paul-all-around-man": "title page: 'PAUL, THE ALL-ROUND MAN By ROBERT E. SPEER'; IA catalogues it 'all around'; the ad leaf lists his books through 1912, so this printing is about 1912"
@@ -208,7 +214,8 @@
  "_nonrenewal": {
   "speer-george-bowen-of-bombay": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Robert E. Speer renewal dated 1931-63, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946); the 'Robert K. Speer' school tests are another man: none of this book. Published in the US in 1938; public domain in the US by non-renewal.",
   "speer-foreign-missionary-appraisal-1937": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Robert E. Speer renewal dated 1931-63, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946); the 'Robert K. Speer' school tests are another man: none of this book. Published in the US in 1937; public domain in the US by non-renewal.",
-  "speer-one-century-past": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Robert E. Speer renewal dated 1931-63, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946); the 'Robert K. Speer' school tests are another man: none of this book. Published in the US in 1937; public domain in the US by non-renewal."
+  "speer-one-century-past": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Robert E. Speer renewal dated 1931-63, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946); the 'Robert K. Speer' school tests are another man: none of this book. Published in the US in 1937; public domain in the US by non-renewal.",
+  "speer-john-j-eagan-1939": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946): none of this book."
  },
  "_checks": {
   "speer-acts-studies": {
@@ -697,6 +704,18 @@
    "ia_possible_copyright_status": null,
    "ia_lending": null,
    "rights_override": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church in the U.S.A., 156 Fifth Avenue, New York; address of 2 June 1937. Never renewed (see _nonrenewal)."
+  },
+  "speer-john-j-eagan-1939": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "speer",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1939",
+   "ia_date": "1939",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page read 2026-12-24: '1939, Privately Printed, American Cast Iron Pipe Company, Birmingham, Alabama'; no copyright notice read."
   }
  }
 }

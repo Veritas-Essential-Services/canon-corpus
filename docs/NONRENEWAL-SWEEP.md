@@ -400,6 +400,26 @@ shelves the 53 whose title page and verso were read and give a US imprint.
   Jones's later books, Gaebelein 1939-45, Chappell's sermon series, Lane
   Cooper's 1932-52 books, Stidger's story books, Hayes's textbooks.
 
+## Batch 15 (2026-12-24): the rest of the batch 14 list
+
+The other ~100 no-renewal hits were read. Most were not new: duplicate scans of
+batch 14 books, later reprints of books already free by date (Taylor's
+Mediaeval Mind, Ryder's Panchatantra, Graves, Zane Grey, Burgess), works by
+other people who share a name (wind-tunnel tests, soil studies, yearbooks),
+translations of foreign works, Loebs (Babbitt's Moralia, Miller's
+Cyropaedia: Lanes B/C) and Winston Churchill the British statesman, wrongly
+matched to the American novelist's shelf. Seven are new and shelved:
+
+- Fosdick, *Dare We Break the Vicious Circle* (Riverside Church sermon, 1939, no notice).
+- Rufus M. Jones, *Addresses about South China* (talks 1942-47, printed 1955, no notice).
+- Speer, *John J. Eagan: A Memoir* (privately printed, Birmingham, 1939).
+- Lane Cooper, *Methods and Aims in the Study of Literature* (Cornell, 1940 reissue).
+- Smyth, *Greek Grammar*, revised by Gordon M. Messing (Harvard, 1956): no
+  renewal by Harvard, Messing or under the title through 1991.
+- nonrenewal-singles: J. Waskom Pickett, *Christian Mass Movements in India*
+  (Abingdon, 1933; Mott's foreword), and Lewisohn, *What Is This Jewish
+  Heritage?* (Hillel, 1954).
+
 ## Resume point
 
 Next, in order:
@@ -423,8 +443,8 @@ Next, in order:
    London (a simultaneous US publication is not restorable): Lanes B and C
    own those shelves; send them the list, do not shelve directly.
 5. Bloom-list candidates go to Lane B's staging area only (Adam, 10/27).
-6. Batch 14's IA pass: about 210 more no-renewal hits wait for a title-page
-   read (lists in the batch 14 session; rebuild them with an IA advancedsearch
+6. Batch 14-15's IA pass over shelved authors is done. Next: US religious and
+   classical-education authors not yet shelved (rebuild candidate lists with an IA advancedsearch
    per shelf name form, `date:[1931-01-01 TO 1963-12-31]`,
    `-access-restricted-item:true`, then renewal_check plus a hand read of the
    author's whole renewal list). British authors (URAA), translations of

@@ -18,19 +18,26 @@
    "in.ernet.dli.2015.59618",
    "Aristotle, Galileo, and the Tower of Pisa (Ithaca: Cornell University Press, 1935)",
    "2015.59618.Aristotle-Galileo-And-The-Tower-Of-Pisa_djvu.txt"
+  ],
+  "cooper-methods-and-aims-1940": [
+   "in.ernet.dli.2015.225611",
+   "Methods and Aims in the Study of Literature (Cornell Studies in English 31; Ithaca: Cornell University Press, 1940 reissue of the 1915 book)",
+   "2015.225611.Method-And_djvu.txt"
   ]
  },
  "_excluded": {},
  "_nonrenewal": {
-  "cooper-aristotle-galileo-tower-of-pisa": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Lane Cooper renewal dated 1931-63, read by hand. His renewals are The Rhetoric of Aristotle (1932), Aristotelian Papers (1939), Plato on the Trial and Death of Socrates (1941), Experiments in Education and Fifteen Greek Plays (1943), Louis Agassiz as a Teacher (1945) and three 1952 books: none of this book. Published in the US in 1935; public domain in the US by non-renewal."
+  "cooper-aristotle-galileo-tower-of-pisa": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Lane Cooper renewal dated 1931-63, read by hand. His renewals are The Rhetoric of Aristotle (1932), Aristotelian Papers (1939), Plato on the Trial and Death of Socrates (1941), Experiments in Education and Fifteen Greek Plays (1943), Louis Agassiz as a Teacher (1945) and three 1952 books: none of this book. Published in the US in 1935; public domain in the US by non-renewal.",
+  "cooper-methods-and-aims-1940": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. His renewals are The Rhetoric of Aristotle (1932), Aristotelian Papers (1939), Plato on the Trial and Death of Socrates (1941), Experiments in Education and Fifteen Greek Plays (1943), Louis Agassiz as a Teacher (1945) and three 1952 books: none of this one. The 1915 text is free by date and the 1940 additions by non-renewal."
  },
  "_rights_checked": {
-  "cooper-aristotle-galileo-tower-of-pisa": "Title page and verso read 2026-12-24: Ithaca, New York, Cornell University Press, 1935 (London: Humphrey Milford as agent). Never renewed (see _nonrenewal)."
+  "cooper-aristotle-galileo-tower-of-pisa": "Title page and verso read 2026-12-24: Ithaca, New York, Cornell University Press, 1935 (London: Humphrey Milford as agent). Never renewed (see _nonrenewal).",
+  "cooper-methods-and-aims-1940": "Title page and verso read 2026-12-24: Ithaca, New York, Cornell University Press (London: Humphrey Milford), 1940; copyright 1940 by Lane Cooper; printed in the United States. His 1940 note says the book was first issued in 1915 by Ginn."
  },
  "_checks": {
   "lane-cooper-aristotelian-theory-of-comedy-1922": {
    "kind": "ia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lane cooper",
    "identity": "ok",
@@ -41,7 +48,7 @@
   },
   "cooper-aristotle-galileo-tower-of-pisa": {
    "kind": "ia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lane cooper",
    "identity": "ok",
@@ -50,6 +57,18 @@
    "ia_possible_copyright_status": null,
    "ia_lending": null,
    "rights_override": "Title page and verso read 2026-12-24: Ithaca, New York, Cornell University Press, 1935 (London: Humphrey Milford as agent). Never renewed (see _nonrenewal)."
+  },
+  "cooper-methods-and-aims-1940": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "lane cooper",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1940",
+   "ia_date": "1940",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Ithaca, New York, Cornell University Press (London: Humphrey Milford), 1940; copyright 1940 by Lane Cooper; printed in the United States. His 1940 note says the book was first issued in 1915 by Ginn."
   }
  }
 }

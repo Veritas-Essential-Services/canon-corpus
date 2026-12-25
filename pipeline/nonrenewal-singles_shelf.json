@@ -255,6 +255,7 @@
   "j. j. thornber",
   "j. malcolm smith",
   "j. manning potts",
+  "j. waskom pickett",
   "jack johnson",
   "james",
   "james d. bales",
@@ -302,6 +303,7 @@
   "legette blythe",
   "lester hostetler",
   "leta stetter hollingworth",
+  "lewisohn",
   "licht",
   "liere",
   "lilian baker carlisle",
@@ -311,6 +313,7 @@
   "london",
   "louis biancolli",
   "louis wiltz kemp",
+  "ludwig lewisohn",
   "lyman carrier",
   "mabel williamson",
   "macgowan",
@@ -381,6 +384,7 @@
   "peter burchard",
   "pfeiffer",
   "philip hale",
+  "pickett",
   "pocahontas wight edmunds",
   "potts",
   "poul anderson",
@@ -1598,6 +1602,14 @@
   "smith-men-called-him-master": [
    "elwyn a. smith",
    "elwyn smith"
+  ],
+  "pickett-christian-mass-movements-india-1933": [
+   "j. waskom pickett",
+   "pickett"
+  ],
+  "lewisohn-what-is-this-jewish-heritage-1954": [
+   "ludwig lewisohn",
+   "lewisohn"
   ]
  },
  "_surname_note": "Per title: the author's name forms.",
@@ -2700,7 +2712,17 @@
    "Elwyn A. Smith, Men Called Him Master (1948)"
   ]
  },
- "internet_archive": {},
+ "internet_archive": {
+  "pickett-christian-mass-movements-india-1933": [
+   "dli.ernet.236592",
+   "J. Waskom Pickett, Christian Mass Movements in India: A Study with Recommendations, foreword by John R. Mott (New York: Abingdon Press, 1933)",
+   "236592-Christian Mass Movements In India (1933)_djvu.txt"
+  ],
+  "lewisohn-what-is-this-jewish-heritage-1954": [
+   "whatisthisjewish00lewi",
+   "Ludwig Lewisohn, What Is This Jewish Heritage? (Washington: B'nai B'rith Hillel Foundations, Hillel Little Books, 1954)"
+  ]
+ },
  "_nonrenewal": {
   "weaver-ethics-of-rhetoric": "Non-renewal sweep batch 6, 2026-11-15. Chicago: Henry Regnery, 1953 (Gutenberg's 'Original publication' line). American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1980-81): author plus title words, the title's key words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "brinton-anatomy-of-revolution-1938": "Non-renewal sweep batch 6, 2026-11-15. New York: W. W. Norton, 1938 (Gutenberg's 'Original publication' line). American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1965-66): author plus title words, the title's key words under any name, and every renewal under the surname for 1931-63 works: none for this book. The revised edition of 1952 was renewed (A67492, RE47335); the 1938 first edition, the text here, was not. Only the 1938 text is taken. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
@@ -2975,16 +2997,22 @@
   "ormsbee-if-you-re-going-to-live-in-the-country": "Non-renewal sweep batch 11, 2026-12-24. The Gutenberg text's own copyright line: 'COPYRIGHT, 1937'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1964-65): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. His renewals are of other books (The Story of American Furniture, Collecting Antiques in America, the Field Guides). US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "weschcke-growing-nuts-in-the-north": "Non-renewal sweep batch 11, 2026-12-24. The Gutenberg text's own copyright line: 'Copyright 1954'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1981-82): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "norton-ralestone-luck": "Non-renewal sweep batch 11, 2026-12-24. The Gutenberg text's own copyright line: 'Copyright, 1938'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1965-66): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
-  "smith-men-called-him-master": "Non-renewal sweep batch 11, 2026-12-24. The Gutenberg text's own copyright line: 'COPYRIGHT, MCMXLVIII, BY W. L. JENKINS (Westminster Press, Philadelphia)'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1975-76): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading."
+  "smith-men-called-him-master": "Non-renewal sweep batch 11, 2026-12-24. The Gutenberg text's own copyright line: 'COPYRIGHT, MCMXLVIII, BY W. L. JENKINS (Westminster Press, Philadelphia)'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1975-76): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
+  "pickett-christian-mass-movements-india-1933": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. Pickett's only renewal is The Dynamics of Church Growth (1963); none under the title. Published in New York in 1933; public domain in the US by non-renewal.",
+  "lewisohn-what-is-this-jewish-heritage-1954": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. Lewisohn's 33 renewals for 1931-63 (Expression in America, This People, Trumpet of Jubilee, The Answer, The American Jew, In a Summer Season and others) do not include it, and none was made under the title or by the Hillel Foundations. Published in Washington in 1954 (renewal due 1982); public domain in the US by non-renewal."
  },
  "_excluded": {
   "pg-72716": "Ellsberg, Hell on Ice (1938): RENEWED, A114312 -> R355571 (1965), though Gutenberg released it. Not taken.",
   "pg-75237": "Shirley Graham, There Was Once a Slave (1947): RENEWED, R574012 (1974). Not taken."
  },
+ "_rights_checked": {
+  "pickett-christian-mass-movements-india-1933": "Title page and verso read 2026-12-24: New York, Cincinnati, Chicago, The Abingdon Press; copyright 1933 by J. Waskom Pickett. Pickett was an American Methodist missionary (born Kentucky).",
+  "lewisohn-what-is-this-jewish-heritage-1954": "Read 2026-12-24: 'Copyright 1954 by B'nai B'rith Hillel Foundations, Inc.', Washington, D.C. (Hillel Little Books)."
+ },
  "_checks": {
   "weaver-ethics-of-rhetoric": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "richard m. weaver",
    "identity": "ok",
@@ -2993,7 +3021,7 @@
   },
   "brinton-anatomy-of-revolution-1938": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "crane brinton",
    "identity": "ok",
@@ -3002,7 +3030,7 @@
   },
   "buck-the-mother": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pearl s. buck",
    "identity": "ok",
@@ -3011,7 +3039,7 @@
   },
   "lengle-and-both-were-young": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "madeleine l'engle",
    "identity": "ok",
@@ -3020,7 +3048,7 @@
   },
   "enright-return-to-gone-away": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "elizabeth enright",
    "identity": "ok",
@@ -3029,7 +3057,7 @@
   },
   "mhenry-stormy-mistys-foal": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marguerite henry",
    "identity": "ok",
@@ -3038,7 +3066,7 @@
   },
   "mhenry-gaudenzia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marguerite henry",
    "identity": "ok",
@@ -3047,7 +3075,7 @@
   },
   "kirk-old-house-of-fear": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "russell kirk",
    "identity": "ok",
@@ -3056,7 +3084,7 @@
   },
   "neihardt-when-the-tree-flowered": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "john g. neihardt",
    "identity": "ok",
@@ -3065,7 +3093,7 @@
   },
   "styron-the-long-march": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william styron",
    "identity": "ok",
@@ -3074,7 +3102,7 @@
   },
   "muste-of-holy-disobedience": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "a. j. muste",
    "identity": "ok",
@@ -3083,7 +3111,7 @@
   },
   "fckelly-wright-brothers": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fred c. kelly",
    "identity": "ok",
@@ -3092,7 +3120,7 @@
   },
   "kalashnikoff-the-defender": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "nicholas kalashnikoff",
    "identity": "ok",
@@ -3101,7 +3129,7 @@
   },
   "wilhelmsen-hilaire-belloc": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "frederick d. wilhelmsen",
    "identity": "ok",
@@ -3110,7 +3138,7 @@
   },
   "kallen-college-prolongs-infancy": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "horace m. kallen",
    "identity": "ok",
@@ -3119,7 +3147,7 @@
   },
   "goldwater-conscience-of-a-conservative": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "barry goldwater",
    "identity": "ok",
@@ -3128,7 +3156,7 @@
   },
   "stefansson-adventures-in-error": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "vilhjalmur stefansson",
    "identity": "ok",
@@ -3137,7 +3165,7 @@
   },
   "csbaldwin-renaissance-literary-theory": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "charles sears baldwin",
    "identity": "ok",
@@ -3146,7 +3174,7 @@
   },
   "hazlitt-free-mans-library": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "henry hazlitt",
    "identity": "ok",
@@ -3155,7 +3183,7 @@
   },
   "howe-salt-mines-and-castles": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomas carr howe",
    "identity": "ok",
@@ -3164,7 +3192,7 @@
   },
   "berkeley-giant-brains": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edmund callis berkeley",
    "identity": "ok",
@@ -3173,7 +3201,7 @@
   },
   "blotner-the-political-novel": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "joseph blotner",
    "identity": "ok",
@@ -3182,7 +3210,7 @@
   },
   "menzel-the-world-of-flying-saucers": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "donald h. menzel",
    "identity": "ok",
@@ -3191,7 +3219,7 @@
   },
   "barker-the-road-to-bunker-hill": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "shirley barker",
    "identity": "ok",
@@ -3200,7 +3228,7 @@
   },
   "russell-tragedy-in-dedham": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "francis russell",
    "identity": "ok",
@@ -3209,7 +3237,7 @@
   },
   "brown-the-negro-in-american-fiction": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sterling a. brown",
    "identity": "ok",
@@ -3218,7 +3246,7 @@
   },
   "dobie-stories-of-christmas-and-the-bowie-knife": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. frank dobie",
    "identity": "ok",
@@ -3227,7 +3255,7 @@
   },
   "hay-the-great-beach": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "john hay",
    "identity": "ok",
@@ -3236,7 +3264,7 @@
   },
   "hay-nature-s-year": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "john hay",
    "identity": "ok",
@@ -3245,7 +3273,7 @@
   },
   "hay-the-run": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "john hay",
    "identity": "ok",
@@ -3254,7 +3282,7 @@
   },
   "derleth-arkham-house": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "august derleth",
    "identity": "ok",
@@ -3263,7 +3291,7 @@
   },
   "crane-the-letters-of-hart-crane-1916-1932": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hart crane",
    "identity": "ok",
@@ -3272,7 +3300,7 @@
   },
   "sandburg-the-wheel-of-earth": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "helga sandburg",
    "identity": "ok",
@@ -3281,7 +3309,7 @@
   },
   "sessions-reflections-on-the-music-life-in-the-united-states": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "roger sessions",
    "identity": "ok",
@@ -3290,7 +3318,7 @@
   },
   "hurok-s-hurok-presents": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sol hurok",
    "identity": "ok",
@@ -3299,7 +3327,7 @@
   },
   "burchard-north-by-night": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "peter burchard",
    "identity": "ok",
@@ -3308,7 +3336,7 @@
   },
   "briand-daughter-of-the-sky": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "briand",
    "identity": "ok",
@@ -3317,7 +3345,7 @@
   },
   "frank-in-the-american-jungle-1925-1936": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "waldo david frank",
    "identity": "ok",
@@ -3326,7 +3354,7 @@
   },
   "hull-with-the-one-coin-for-fee": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "helen r. hull",
    "identity": "ok",
@@ -3335,7 +3363,7 @@
   },
   "hull-and-life-is-better": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "helen r. hull",
    "identity": "ok",
@@ -3344,7 +3372,7 @@
   },
   "hull-the-debt": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "helen r. hull",
    "identity": "ok",
@@ -3353,7 +3381,7 @@
   },
   "chubb-the-byzantines": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomas caldecot chubb",
    "identity": "ok",
@@ -3362,7 +3390,7 @@
   },
   "mirsky-thirty-one-brothers-and-sisters": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "reba paeff mirsky",
    "identity": "ok",
@@ -3371,7 +3399,7 @@
   },
   "halacy-computers-the-machines-we-think-with": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "d. s. halacy",
    "identity": "ok",
@@ -3380,7 +3408,7 @@
   },
   "ferguson-pride-and-passion": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. de lancey ferguson",
    "identity": "ok",
@@ -3389,7 +3417,7 @@
   },
   "friedman-stern": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "bruce jay friedman",
    "identity": "ok",
@@ -3398,7 +3426,7 @@
   },
   "brown-knock-three-one-two": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fredric brown",
    "identity": "ok",
@@ -3407,7 +3435,7 @@
   },
   "coxe-mission-of-fear": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "george harmon coxe",
    "identity": "ok",
@@ -3416,7 +3444,7 @@
   },
   "bester-who-he": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alfred bester",
    "identity": "ok",
@@ -3425,7 +3453,7 @@
   },
   "lefevre-anarchy": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robert lefevre",
    "identity": "ok",
@@ -3434,7 +3462,7 @@
   },
   "hurst-no-food-with-my-meals": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fannie hurst",
    "identity": "ok",
@@ -3443,7 +3471,7 @@
   },
   "crossfield-always-another-dawn": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "a. scott crossfield",
    "identity": "ok",
@@ -3452,7 +3480,7 @@
   },
   "bisson-shadow-over-asia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "t. a. bisson",
    "identity": "ok",
@@ -3461,7 +3489,7 @@
   },
   "fleischer-50-years-at-ringside": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "nat fleischer",
    "identity": "ok",
@@ -3470,7 +3498,7 @@
   },
   "breckinridge-sword-play-based-upon-the-french-school-of-the": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "scott dudley breckinridge",
    "identity": "ok",
@@ -3479,7 +3507,7 @@
   },
   "hackett-60-years-of-best-sellers-1895-1955": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alice payne hackett",
    "identity": "ok",
@@ -3488,7 +3516,7 @@
   },
   "mollenhoff-washington-cover-up": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "clark r. mollenhoff",
    "identity": "ok",
@@ -3497,7 +3525,7 @@
   },
   "wilson-slipstream": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "eugene e. wilson",
    "identity": "ok",
@@ -3506,7 +3534,7 @@
   },
   "casey-give-the-man-room": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robert j. casey",
    "identity": "ok",
@@ -3515,7 +3543,7 @@
   },
   "reynolds-all-in-the-same-boat": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "earle l. reynolds",
    "identity": "ok",
@@ -3524,7 +3552,7 @@
   },
   "laurence-the-hell-bomb": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william l. laurence",
    "identity": "ok",
@@ -3533,7 +3561,7 @@
   },
   "hoover-masters-of-deceit": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. edgar hoover",
    "identity": "ok",
@@ -3542,7 +3570,7 @@
   },
   "liere-a-doctor-enjoys-sherlock-holmes": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edward j. van liere",
    "identity": "ok",
@@ -3551,7 +3579,7 @@
   },
   "graham-great-bands-of-america": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alberta powell graham",
    "identity": "ok",
@@ -3560,7 +3588,7 @@
   },
   "whitehead-border-guard": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "don whitehead",
    "identity": "ok",
@@ -3569,7 +3597,7 @@
   },
   "coblentz-my-life-in-poetry": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "stanton a. coblentz",
    "identity": "ok",
@@ -3578,7 +3606,7 @@
   },
   "ganoe-soldiers-unmasked": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william addleman ganoe",
    "identity": "ok",
@@ -3587,7 +3615,7 @@
   },
   "kunstler-and-justice-for-all": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william m. kunstler",
    "identity": "ok",
@@ -3596,7 +3624,7 @@
   },
   "goldsmith-double-jeopardy": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "martin m. goldsmith",
    "identity": "ok",
@@ -3605,7 +3633,7 @@
   },
   "o-connor-the-black-tiger": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "patrick o'connor",
    "identity": "ok",
@@ -3614,7 +3642,7 @@
   },
   "risteen-black-hawk-s-warpath": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "herbert l. risteen",
    "identity": "ok",
@@ -3623,7 +3651,7 @@
   },
   "brent-the-seven-stairs": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "stuart brent",
    "identity": "ok",
@@ -3632,7 +3660,7 @@
   },
   "knight-red-blight": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mary knight",
    "identity": "ok",
@@ -3641,7 +3669,7 @@
   },
   "smith-anastasia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "eugenia smith",
    "identity": "ok",
@@ -3650,7 +3678,7 @@
   },
   "adams-how-to-pick-a-mate": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "clifford r. adams",
    "identity": "ok",
@@ -3659,7 +3687,7 @@
   },
   "marion-the-free-press": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "george marion",
    "identity": "ok",
@@ -3668,7 +3696,7 @@
   },
   "michaud-our-coming-world": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alfred charles michaud",
    "identity": "ok",
@@ -3677,7 +3705,7 @@
   },
   "berge-cartels": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wendell berge",
    "identity": "ok",
@@ -3686,7 +3714,7 @@
   },
   "swanstrom-pilgrims-of-the-night": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edward ernest swanstrom",
    "identity": "ok",
@@ -3695,7 +3723,7 @@
   },
   "bales-senator-fulbright-s-secret-memorandum": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "james d. bales",
    "identity": "ok",
@@ -3704,7 +3732,7 @@
   },
   "smith-powers-of-the-president-during-crises": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. malcolm smith",
    "identity": "ok",
@@ -3713,7 +3741,7 @@
   },
   "quint-profile-in-black-and-white": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "howard h. quint",
    "identity": "ok",
@@ -3722,7 +3750,7 @@
   },
   "pennypacker-general-washington-s-spies-on-long-island-and-in": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "morton pennypacker",
    "identity": "ok",
@@ -3731,7 +3759,7 @@
   },
   "howe-herein-is-love": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "reuel l. howe",
    "identity": "ok",
@@ -3740,7 +3768,7 @@
   },
   "smoot-the-invisible-government": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "dan smoot",
    "identity": "ok",
@@ -3749,7 +3777,7 @@
   },
   "bigelow-the-good-housekeeping-marriage-book": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william f. bigelow",
    "identity": "ok",
@@ -3758,7 +3786,7 @@
   },
   "spivak-secret-armies": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "john l. spivak",
    "identity": "ok",
@@ -3767,7 +3795,7 @@
   },
   "norton-ride-proud-rebel": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "andre norton",
    "identity": "ok",
@@ -3776,7 +3804,7 @@
   },
   "toomer-an-interpretation-of-friends-worship": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jean toomer",
    "identity": "ok",
@@ -3785,7 +3813,7 @@
   },
   "neville-it-s-like-this-cat": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "emily neville",
    "identity": "ok",
@@ -3794,7 +3822,7 @@
   },
   "thomas-blue-ridge-country": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jean thomas",
    "identity": "ok",
@@ -3803,7 +3831,7 @@
   },
   "wilson-jerry-s-charge-account": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hazel hutchins wilson",
    "identity": "ok",
@@ -3812,7 +3840,7 @@
   },
   "peter-a-portrait-of-old-george-town": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "grace dunlop peter",
    "identity": "ok",
@@ -3821,7 +3849,7 @@
   },
   "brydon-religious-life-of-virginia-in-the-seventeenth-century": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "g. maclaren brydon",
    "identity": "ok",
@@ -3830,7 +3858,7 @@
   },
   "craven-the-virginia-company-of-london-1606-1624": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wesley frank craven",
    "identity": "ok",
@@ -3839,7 +3867,7 @@
   },
   "carrier-agriculture-in-virginia-1607-1699": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lyman carrier",
    "identity": "ok",
@@ -3848,7 +3876,7 @@
   },
   "sherman-interference-and-other-football-stories": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harold m. sherman",
    "identity": "ok",
@@ -3857,7 +3885,7 @@
   },
   "sherman-tahara-among-african-tribes": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harold m. sherman",
    "identity": "ok",
@@ -3866,7 +3894,7 @@
   },
   "aaberg-hymns-and-hymnwriters-of-denmark": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. c. aaberg",
    "identity": "ok",
@@ -3875,7 +3903,7 @@
   },
   "edholm-the-merriweather-girls-and-the-mystery-of-the-queen-s": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lizette m. edholm",
    "identity": "ok",
@@ -3884,7 +3912,7 @@
   },
   "goodwin-the-golden-skull": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harold l. goodwin",
    "identity": "ok",
@@ -3893,7 +3921,7 @@
   },
   "duryee-a-living-from-the-land": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william b. duryee",
    "identity": "ok",
@@ -3902,7 +3930,7 @@
   },
   "messenger-christian-hymns-of-the-first-three-centuries": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruth ellis messenger",
    "identity": "ok",
@@ -3911,7 +3939,7 @@
   },
   "messenger-the-medieval-latin-hymn": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruth ellis messenger",
    "identity": "ok",
@@ -3920,7 +3948,7 @@
   },
   "cory-hawk-eye": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "david cory",
    "identity": "ok",
@@ -3929,7 +3957,7 @@
   },
   "franklin-benjamin-franklin": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "benjamin franklin",
    "identity": "ok",
@@ -3938,7 +3966,7 @@
   },
   "edmunds-the-pocahontas-john-smith-story": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "pocahontas wight edmunds",
    "identity": "ok",
@@ -3947,7 +3975,7 @@
   },
   "corporation-the-three-charters-of-the-virginia-company-of-lo": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "virginia 350th anniversary celebration corporation",
    "identity": "ok",
@@ -3956,7 +3984,7 @@
   },
   "forman-virginia-architecture-in-the-seventeenth-century": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "henry chandlee forman",
    "identity": "ok",
@@ -3965,7 +3993,7 @@
   },
   "work-the-tomato": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "paul work",
    "identity": "ok",
@@ -3974,7 +4002,7 @@
   },
   "hiden-how-justice-grew": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "martha w. hiden",
    "identity": "ok",
@@ -3983,7 +4011,7 @@
   },
   "pangborn-the-trial-of-callista-blake": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edgar pangborn",
    "identity": "ok",
@@ -3992,7 +4020,7 @@
   },
   "pangborn-wilderness-of-spring": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edgar pangborn",
    "identity": "ok",
@@ -4001,7 +4029,7 @@
   },
   "garis-missing-at-marshlands": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "cleo f. garis",
    "identity": "ok",
@@ -4010,7 +4038,7 @@
   },
   "garis-the-mystery-of-jockey-hollow": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "cleo f. garis",
    "identity": "ok",
@@ -4019,7 +4047,7 @@
   },
   "garis-the-orchard-secret": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "cleo f. garis",
    "identity": "ok",
@@ -4028,7 +4056,7 @@
   },
   "bailey-little-greta-of-denmark": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "bernadine bailey",
    "identity": "ok",
@@ -4037,7 +4065,7 @@
   },
   "north-plowing-on-sunday": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sterling north",
    "identity": "ok",
@@ -4046,7 +4074,7 @@
   },
   "thornber-the-fantastic-clan": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. j. thornber",
    "identity": "ok",
@@ -4055,7 +4083,7 @@
   },
   "davis-mimi-at-sheridan-school": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "anne pence davis",
    "identity": "ok",
@@ -4064,7 +4092,7 @@
   },
   "taylor-a-history-of-bibliographies-of-bibliographies": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "archer taylor",
    "identity": "ok",
@@ -4073,7 +4101,7 @@
   },
   "evans-some-notes-on-shipbuilding-and-shipping-in-colonial-vi": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "cerinda w. evans",
    "identity": "ok",
@@ -4082,7 +4110,7 @@
   },
   "evans-french-painting-of-the-19th-century-in-the-national-ga": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "grose evans",
    "identity": "ok",
@@ -4091,7 +4119,7 @@
   },
   "haight-essays-on-the-greek-romances": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "elizabeth hazelton haight",
    "identity": "ok",
@@ -4100,7 +4128,7 @@
   },
   "radford-nancy-dale-army-nurse": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruby lorraine radford",
    "identity": "ok",
@@ -4109,7 +4137,7 @@
   },
   "radford-kitty-carter-canteen-girl": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruby lorraine radford",
    "identity": "ok",
@@ -4118,7 +4146,7 @@
   },
   "hollingworth-children-above-180-iq-stanford-binet": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "leta stetter hollingworth",
    "identity": "ok",
@@ -4127,7 +4155,7 @@
   },
   "bois-barry-blake-of-the-flying-fortress": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gaylord du bois",
    "identity": "ok",
@@ -4136,7 +4164,7 @@
   },
   "sutton-the-yellow-phantom": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "margaret sutton",
    "identity": "ok",
@@ -4145,7 +4173,7 @@
   },
   "sutton-the-magic-makers-and-the-bramble-bush-man": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "margaret sutton",
    "identity": "ok",
@@ -4154,7 +4182,7 @@
   },
   "mckee-ancient-landscapes-of-the-grand-canyon-region": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwin d. mckee",
    "identity": "ok",
@@ -4163,7 +4191,7 @@
   },
   "mcclintock-dick-donnelly-of-the-paratroops": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marshall mcclintock",
    "identity": "ok",
@@ -4172,7 +4200,7 @@
   },
   "mcclintock-march-anson-and-scoot-bailey-of-the-u-s-navy": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marshall mcclintock",
    "identity": "ok",
@@ -4181,7 +4209,7 @@
   },
   "garrison-an-american-religious-movement": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "winfred ernest garrison",
    "identity": "ok",
@@ -4190,7 +4218,7 @@
   },
   "bagar-wagner-and-his-music-dramas": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robert c. bagar",
    "identity": "ok",
@@ -4199,7 +4227,7 @@
   },
   "brewster-the-first-book-of-eskimos": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "benjamin brewster",
    "identity": "ok",
@@ -4208,7 +4236,7 @@
   },
   "rawlings-historical-guide-to-old-charlottesville": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mary rawlings",
    "identity": "ok",
@@ -4217,7 +4245,7 @@
   },
   "biancolli-serge-prokofieff-and-his-orchestral-music": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "louis biancolli",
    "identity": "ok",
@@ -4226,7 +4254,7 @@
   },
   "biancolli-tschaikowsky-and-his-orchestral-music": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "louis biancolli",
    "identity": "ok",
@@ -4235,7 +4263,7 @@
   },
   "caruthers-loafing-along-death-valley-trails": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william caruthers",
    "identity": "ok",
@@ -4244,7 +4272,7 @@
   },
   "bancroft-silver-queen": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "caroline bancroft",
    "identity": "ok",
@@ -4253,7 +4281,7 @@
   },
   "aniol-san-antonio": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "claude b. aniol",
    "identity": "ok",
@@ -4262,7 +4290,7 @@
   },
   "eliot-green-doors": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ethel cook eliot",
    "identity": "ok",
@@ -4271,7 +4299,7 @@
   },
   "eliot-ariel-dances": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ethel cook eliot",
    "identity": "ok",
@@ -4280,7 +4308,7 @@
   },
   "braidwood-prehistoric-men": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robert j. braidwood",
    "identity": "ok",
@@ -4289,7 +4317,7 @@
   },
   "blythe-hear-me-pilate": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "legette blythe",
    "identity": "ok",
@@ -4298,7 +4326,7 @@
   },
   "lapaz-space-nomads": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lincoln lapaz",
    "identity": "ok",
@@ -4307,7 +4335,7 @@
   },
   "berry-cynthia-steps-out": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "erick berry",
    "identity": "ok",
@@ -4316,7 +4344,7 @@
   },
   "whitehouse-texas-flowers-in-natural-colors": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "eula whitehouse",
    "identity": "ok",
@@ -4325,7 +4353,7 @@
   },
   "swem-a-selected-bibliography-of-virginia-1607-1699": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "e. g. swem",
    "identity": "ok",
@@ -4334,7 +4362,7 @@
   },
   "white-life-in-the-shifting-dunes": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "laurence b. white",
    "identity": "ok",
@@ -4343,7 +4371,7 @@
   },
   "elam-young-stowaways-in-space": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "richard m. elam",
    "identity": "ok",
@@ -4352,7 +4380,7 @@
   },
   "macgowan-early-man-in-the-new-world": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "kenneth macgowan",
    "identity": "ok",
@@ -4361,7 +4389,7 @@
   },
   "jepson-wild-flowers-of-zion-and-bryce-canyon-national-parks": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carl e. jepson",
    "identity": "ok",
@@ -4370,7 +4398,7 @@
   },
   "bell-flash-evans-and-the-darkroom-mystery": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "frank bell",
    "identity": "ok",
@@ -4379,7 +4407,7 @@
   },
   "bell-flash-evans-camera-news-hawk": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "frank bell",
    "identity": "ok",
@@ -4388,7 +4416,7 @@
   },
   "brown-california-missions": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "karl f. brown",
    "identity": "ok",
@@ -4397,7 +4425,7 @@
   },
   "beirne-shout-treason": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "francis f. beirne",
    "identity": "ok",
@@ -4406,7 +4434,7 @@
   },
   "hale-philip-hale-s-boston-symphony-programme-notes": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "philip hale",
    "identity": "ok",
@@ -4415,7 +4443,7 @@
   },
   "sanger-margaret-sanger": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "margaret sanger",
    "identity": "ok",
@@ -4424,7 +4452,7 @@
   },
   "heyliger-you-re-on-the-air": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william heyliger",
    "identity": "ok",
@@ -4433,7 +4461,7 @@
   },
   "horn-the-hermitage-home-of-old-hickory": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "stanley f. horn",
    "identity": "ok",
@@ -4442,7 +4470,7 @@
   },
   "mackendrick-the-mute-stones-speak": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "paul lachlan mackendrick",
    "identity": "ok",
@@ -4451,7 +4479,7 @@
   },
   "chamberlain-lexington-and-concord": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "samuel chamberlain",
    "identity": "ok",
@@ -4460,7 +4488,7 @@
   },
   "bain-the-flow-of-time-in-the-connecticut-valley": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "george w. bain",
    "identity": "ok",
@@ -4469,7 +4497,7 @@
   },
   "francis-crystal-river-saga": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "theresa v. francis",
    "identity": "ok",
@@ -4478,7 +4506,7 @@
   },
   "kemp-the-battle-of-san-jacinto-and-the-san-jacinto-campaign": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "louis wiltz kemp",
    "identity": "ok",
@@ -4487,7 +4515,7 @@
   },
   "tannehill-the-hurricane-hunters": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ivan ray tannehill",
    "identity": "ok",
@@ -4496,7 +4524,7 @@
   },
   "pfeiffer-tell-el-amarna-and-the-bible": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "charles f. pfeiffer",
    "identity": "ok",
@@ -4505,7 +4533,7 @@
   },
   "ray-the-story-of-american-aviation": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jim ray",
    "identity": "ok",
@@ -4514,7 +4542,7 @@
   },
   "caldwell-andrew-jackson-s-hermitage": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mary french caldwell",
    "identity": "ok",
@@ -4523,7 +4551,7 @@
   },
   "russell-one-hundred-years-in-yosemite": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carl parcher russell",
    "identity": "ok",
@@ -4532,7 +4560,7 @@
   },
   "peattie-trees-you-want-to-know": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "donald culross peattie",
    "identity": "ok",
@@ -4541,7 +4569,7 @@
   },
   "sawyer-bird-houses-baths-and-feeding-shelters": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edmund j. sawyer",
    "identity": "ok",
@@ -4550,7 +4578,7 @@
   },
   "fuermann-houston": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "george fuermann",
    "identity": "ok",
@@ -4559,7 +4587,7 @@
   },
   "beal-the-story-of-man-in-yellowstone": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "merrill d. beal",
    "identity": "ok",
@@ -4568,7 +4596,7 @@
   },
   "anderson-the-golden-slave": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "poul anderson",
    "identity": "ok",
@@ -4577,7 +4605,7 @@
   },
   "hume-the-lion-of-poland": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruth fox hume",
    "identity": "ok",
@@ -4586,7 +4614,7 @@
   },
   "jelks-the-harroun-site": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edward b. jelks",
    "identity": "ok",
@@ -4595,7 +4623,7 @@
   },
   "james-three-visitors-to-early-plymouth": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sydney v. james",
    "identity": "ok",
@@ -4604,7 +4632,7 @@
   },
   "nodier-the-book-collector": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "charles nodier",
    "identity": "ok",
@@ -4613,7 +4641,7 @@
   },
   "murdock-constantino-brumidi-michelangelo-of-the-united-state": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "myrtle cheney murdock",
    "identity": "ok",
@@ -4622,7 +4650,7 @@
   },
   "licht-music-in-medicine": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sidney licht",
    "identity": "ok",
@@ -4631,7 +4659,7 @@
   },
   "bryant-building-a-championship-football-team": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "paul w. bryant",
    "identity": "ok",
@@ -4640,7 +4668,7 @@
   },
   "hogan-nappy-has-a-new-friend": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "inez hogan",
    "identity": "ok",
@@ -4649,7 +4677,7 @@
   },
   "pratt-the-mayflower-society-house": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "walter merriam pratt",
    "identity": "ok",
@@ -4658,7 +4686,7 @@
   },
   "london-bishop-joseph-blount-cheshire": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lawrence foushee london",
    "identity": "ok",
@@ -4667,7 +4695,7 @@
   },
   "ostier-jewels-and-the-woman": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marianne ostier",
    "identity": "ok",
@@ -4676,7 +4704,7 @@
   },
   "irwin-excavations-at-the-lodaiska-site-in-the-denver-colorad": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "h. t.  irwin",
    "identity": "ok",
@@ -4685,7 +4713,7 @@
   },
   "bittinger-tall-tales-of-cape-cod": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "marillis bittinger",
    "identity": "ok",
@@ -4694,7 +4722,7 @@
   },
   "carlisle-the-carriages-at-shelburne-museum": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lilian baker carlisle",
    "identity": "ok",
@@ -4703,7 +4731,7 @@
   },
   "briggs-a-guide-to-plymouth-and-its-history": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "helen t. briggs",
    "identity": "ok",
@@ -4712,7 +4740,7 @@
   },
   "sheehy-sherwood-anderson": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "eugene p. sheehy",
    "identity": "ok",
@@ -4721,7 +4749,7 @@
   },
   "boatright-tall-tales-from-texas": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mody c. boatright",
    "identity": "ok",
@@ -4730,7 +4758,7 @@
   },
   "walker-the-chickamauga-dam-and-its-environs": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "robert sparks walker",
    "identity": "ok",
@@ -4739,7 +4767,7 @@
   },
   "cameron-of-yankee-granite": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edward herbert cameron",
    "identity": "ok",
@@ -4748,7 +4776,7 @@
   },
   "castonguay-two-men-on-a-mill": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "a. harold castonguay",
    "identity": "ok",
@@ -4757,7 +4785,7 @@
   },
   "brennan-h-p-lovecraft-an-evaluation": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "joseph payne brennan",
    "identity": "ok",
@@ -4766,7 +4794,7 @@
   },
   "howe-early-explorers-of-plymouth-harbor-1525-1619": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "henry f. howe",
    "identity": "ok",
@@ -4775,7 +4803,7 @@
   },
   "warren-observations-on-the-new-constitution-and-on-the-feder": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mercy otis warren",
    "identity": "ok",
@@ -4784,7 +4812,7 @@
   },
   "duellman-type-specimens-of-amphibians-and-reptiles-in-the-mu": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william edward duellman",
    "identity": "ok",
@@ -4793,7 +4821,7 @@
   },
   "neal-cape-cod-is-a-number-of-things": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "allan neal",
    "identity": "ok",
@@ -4802,7 +4830,7 @@
   },
   "crosby-95-perfect": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "everett uberto crosby",
    "identity": "ok",
@@ -4811,7 +4839,7 @@
   },
   "grant-greasy-luck": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gordon grant",
    "identity": "ok",
@@ -4820,7 +4848,7 @@
   },
   "clemens-chesterton-as-seen-by-his-contemporaries": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "cyril clemens",
    "identity": "ok",
@@ -4829,7 +4857,7 @@
   },
   "moody-edaville-railroad": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "linwood w. moody",
    "identity": "ok",
@@ -4838,7 +4866,7 @@
   },
   "johnson-stories-of-cape-cod": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jack johnson",
    "identity": "ok",
@@ -4847,7 +4875,7 @@
   },
   "lane-on-old-cape-cod": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ferdinand c. lane",
    "identity": "ok",
@@ -4856,7 +4884,7 @@
   },
   "brayton-trading-in-scrabbletown": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alice brayton",
    "identity": "ok",
@@ -4865,7 +4893,7 @@
   },
   "mccue-joe-lincoln-of-cape-cod": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "james westaway mccue",
    "identity": "ok",
@@ -4874,7 +4902,7 @@
   },
   "winthrop-john-winthrop-jr-on-indian-corn": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "john winthrop",
    "identity": "ok",
@@ -4883,7 +4911,7 @@
   },
   "williamson-have-we-no-rights": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mabel williamson",
    "identity": "ok",
@@ -4892,7 +4920,7 @@
   },
   "wilkie-daniel-boone-taming-the-wilds": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "katharine elliott wilkie",
    "identity": "ok",
@@ -4901,7 +4929,7 @@
   },
   "wharton-the-bounty-of-the-chesapeake": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "james wharton",
    "identity": "ok",
@@ -4910,7 +4938,7 @@
   },
   "herrick-frank-h-nelson-of-cincinnati": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "warren crocker herrick",
    "identity": "ok",
@@ -4919,7 +4947,7 @@
   },
   "herndon-tobacco-in-colonial-virginia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "g. melvin herndon",
    "identity": "ok",
@@ -4928,7 +4956,7 @@
   },
   "jester-domestic-life-in-virginia-in-the-seventeenth-century": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "annie lash jester",
    "identity": "ok",
@@ -4937,7 +4965,7 @@
   },
   "savage-bandit-love": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "juanita savage",
    "identity": "ok",
@@ -4946,7 +4974,7 @@
   },
   "ormondroyd-david-and-the-phoenix": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edward ormondroyd",
    "identity": "ok",
@@ -4955,7 +4983,7 @@
   },
   "hughes-medicine-in-virginia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomas proctor hughes",
    "identity": "ok",
@@ -4964,7 +4992,7 @@
   },
   "robinson-mother-earth-land-grants-in-virginia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "walter stitt robinson",
    "identity": "ok",
@@ -4973,7 +5001,7 @@
   },
   "dawson-mr-wicker-s-window": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carley dawson",
    "identity": "ok",
@@ -4982,7 +5010,7 @@
   },
   "washburn-virginia-under-charles-i-and-cromwell": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wilcomb e. washburn",
    "identity": "ok",
@@ -4991,7 +5019,7 @@
   },
   "gannett-my-father-s-dragon": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruth stiles gannett",
    "identity": "ok",
@@ -5000,7 +5028,7 @@
   },
   "hatch-the-first-seventeen-years-virginia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "charles e. hatch",
    "identity": "ok",
@@ -5009,7 +5037,7 @@
   },
   "moore-seaport-in-virginia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gay montague moore",
    "identity": "ok",
@@ -5018,7 +5046,7 @@
   },
   "willis-legends-of-the-skyline-drive": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carrie hunter willis",
    "identity": "ok",
@@ -5027,7 +5055,7 @@
   },
   "price-the-civil-war-centennial-handbook": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william h. price",
    "identity": "ok",
@@ -5036,7 +5064,7 @@
   },
   "foster-the-forest-of-mystery": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "james h. foster",
    "identity": "ok",
@@ -5045,7 +5073,7 @@
   },
   "foster-captured-by-the-arabs": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "james h. foster",
    "identity": "ok",
@@ -5054,7 +5082,7 @@
   },
   "torpey-hallowed-heritage": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "dorothy margaret torpey",
    "identity": "ok",
@@ -5063,7 +5091,7 @@
   },
   "randolph-crossed-trails-in-mexico": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "helen randolph",
    "identity": "ok",
@@ -5072,7 +5100,7 @@
   },
   "robertson-ticktock-and-jim": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "keith robertson",
    "identity": "ok",
@@ -5081,7 +5109,7 @@
   },
   "craine-airplane-boys-in-the-black-woods": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "e. j. craine",
    "identity": "ok",
@@ -5090,7 +5118,7 @@
   },
   "craine-airplane-boys-at-platinum-river": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "e. j. craine",
    "identity": "ok",
@@ -5099,7 +5127,7 @@
   },
   "martinek-don-winslow-of-the-navy": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "frank v. martinek",
    "identity": "ok",
@@ -5108,7 +5136,7 @@
   },
   "moore-near-the-top-of-the-world": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "nelle e. moore",
    "identity": "ok",
@@ -5117,7 +5145,7 @@
   },
   "newcomb-flying-the-coast-skyways": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ambrose newcomb",
    "identity": "ok",
@@ -5126,7 +5154,7 @@
   },
   "newcomb-trackers-of-the-fog-pack": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ambrose newcomb",
    "identity": "ok",
@@ -5135,7 +5163,7 @@
   },
   "moyer-gypsies-of-the-air": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "bess moyer",
    "identity": "ok",
@@ -5144,7 +5172,7 @@
   },
   "moyer-on-adventure-island": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "bess moyer",
    "identity": "ok",
@@ -5153,7 +5181,7 @@
   },
   "cumming-the-assyrian-and-hebrew-hymns-of-praise": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "charles gordon cumming",
    "identity": "ok",
@@ -5162,7 +5190,7 @@
   },
   "potts-prayers-of-the-early-church": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. manning potts",
    "identity": "ok",
@@ -5171,7 +5199,7 @@
   },
   "potts-prayers-of-the-middle-ages": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "j. manning potts",
    "identity": "ok",
@@ -5180,7 +5208,7 @@
   },
   "storrick-the-battle-of-gettysburg": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "w. c. storrick",
    "identity": "ok",
@@ -5189,7 +5217,7 @@
   },
   "ripley-minute-mysteries": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "h. a. ripley",
    "identity": "ok",
@@ -5198,7 +5226,7 @@
   },
   "warren-the-banner-boy-scouts-in-the-air": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "george a. warren",
    "identity": "ok",
@@ -5207,7 +5235,7 @@
   },
   "koppenhaver-martin-luther": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carl e. koppenhaver",
    "identity": "ok",
@@ -5216,7 +5244,7 @@
   },
   "swiggett-james-oliver-curwood-disciple-of-the-wilds": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hobart donald swiggett",
    "identity": "ok",
@@ -5225,7 +5253,7 @@
   },
   "lamers-cottage-on-the-curve": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mary lamers",
    "identity": "ok",
@@ -5234,7 +5262,7 @@
   },
   "hostetler-handbook-to-the-mennonite-hymnary": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lester hostetler",
    "identity": "ok",
@@ -5243,7 +5271,7 @@
   },
   "gillette-leonardo-da-vinci-pathfinder-of-science": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "henry s. gillette",
    "identity": "ok",
@@ -5252,7 +5280,7 @@
   },
   "bardwell-the-mystery-of-seal-islands": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harrison bardwell",
    "identity": "ok",
@@ -5261,7 +5289,7 @@
   },
   "may-the-doctor-s-secret-journal": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "george s. may",
    "identity": "ok",
@@ -5270,7 +5298,7 @@
   },
   "hammond-la-reunion-a-french-settlement-in-texas": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william jackson hammond",
    "identity": "ok",
@@ -5279,7 +5307,7 @@
   },
   "murie-mammals-of-mount-mckinley-national-park": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "adolph murie",
    "identity": "ok",
@@ -5288,7 +5316,7 @@
   },
   "rogers-the-civil-war-battles-of-chickamauga-and-chattanooga": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "jesse littleton rogers",
    "identity": "ok",
@@ -5297,7 +5325,7 @@
   },
   "taylor-jim-long-knife": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "florance walton taylor",
    "identity": "ok",
@@ -5306,7 +5334,7 @@
   },
   "hoppenstedt-the-mystery-of-the-deserted-village": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "elbert m. hoppenstedt",
    "identity": "ok",
@@ -5315,7 +5343,7 @@
   },
   "heath-a-journal-of-the-pilgrims-at-plymouth": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "dwight b. heath",
    "identity": "ok",
@@ -5324,7 +5352,7 @@
   },
   "teller-our-nuclear-future": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edward teller",
    "identity": "ok",
@@ -5333,7 +5361,7 @@
   },
   "henry-the-strangest-things-in-the-world": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomas r. henry",
    "identity": "ok",
@@ -5342,7 +5370,7 @@
   },
   "gekle-arthur-machen-weaver-of-fantasy": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "william f. gekle",
    "identity": "ok",
@@ -5351,7 +5379,7 @@
   },
   "seymour-arne-and-the-christmas-star": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "alta halverson seymour",
    "identity": "ok",
@@ -5360,7 +5388,7 @@
   },
   "kohn-the-peaceful-atom": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "bernice kohn",
    "identity": "ok",
@@ -5369,7 +5397,7 @@
   },
   "mcintyre-debts-hopeful-and-desperate": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "ruth a. mcintyre",
    "identity": "ok",
@@ -5378,7 +5406,7 @@
   },
   "robinson-the-g-man-s-son-at-porpoise-island": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "warren f. robinson",
    "identity": "ok",
@@ -5387,7 +5415,7 @@
   },
   "hurston-poker": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "zora neale hurston",
    "identity": "ok",
@@ -5396,7 +5424,7 @@
   },
   "lashin-class-of-29": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "orrie lashin",
    "identity": "ok",
@@ -5405,7 +5433,7 @@
   },
   "cavanah-abe-lincoln-gets-his-chance": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "frances cavanah",
    "identity": "ok",
@@ -5414,7 +5442,7 @@
   },
   "ormsbee-if-you-re-going-to-live-in-the-country": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomas h. ormsbee",
    "identity": "ok",
@@ -5423,7 +5451,7 @@
   },
   "weschcke-growing-nuts-in-the-north": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carl weschcke",
    "identity": "ok",
@@ -5432,7 +5460,7 @@
   },
   "norton-ralestone-luck": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "andre norton",
    "identity": "ok",
@@ -5441,12 +5469,36 @@
   },
   "smith-men-called-him-master": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "elwyn a. smith",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "pickett-christian-mass-movements-india-1933": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "j. waskom pickett",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1933",
+   "ia_date": "1933",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Cincinnati, Chicago, The Abingdon Press; copyright 1933 by J. Waskom Pickett. Pickett was an American Methodist missionary (born Kentucky)."
+  },
+  "lewisohn-what-is-this-jewish-heritage-1954": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "ludwig lewisohn",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1954",
+   "ia_date": "1954",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Read 2026-12-24: 'Copyright 1954 by B'nai B'rith Hillel Foundations, Inc.', Washington, D.C. (Hillel Little Books)."
   }
  }
 }
