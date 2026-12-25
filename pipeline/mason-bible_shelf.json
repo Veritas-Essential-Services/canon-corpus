@@ -269,6 +269,9 @@
   "crum-what-mean-ye": [
    "crum",
    "j. m. c. crum"
+  ],
+  "latham-pastor-pastorum": [
+   "latham"
   ]
  },
  "ccel": {},
@@ -276,6 +279,10 @@
   "glover-jesus-history": [
    13335,
    "T. R. Glover, The Jesus of History (London: SCM, 1917)"
+  ],
+  "latham-pastor-pastorum": [
+   36828,
+   "Henry Latham, Pastor Pastorum; or, The Schooling of the Apostles by Our Lord (1890)"
   ]
  },
  "internet_archive": {
@@ -489,16 +496,25 @@
  "_checks": {
   "glover-jesus-history": {
    "kind": "gutenberg",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "glover",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "latham-pastor-pastorum": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "latham",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "campbell-prayer-book-church": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hume campbell",
    "identity": "ok",
@@ -509,7 +525,7 @@
   },
   "barbauld-hymns-prose-children": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -520,7 +536,7 @@
   },
   "hardwich-old-testament-history-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hardwich",
    "identity": "ok",
@@ -531,7 +547,7 @@
   },
   "hardwich-old-testament-history-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hardwich",
    "identity": "ok",
@@ -542,7 +558,7 @@
   },
   "hardwich-old-testament-history-3": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hardwich",
    "identity": "ok",
@@ -553,7 +569,7 @@
   },
   "hardwich-old-testament-history-4": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hardwich",
    "identity": "ok",
@@ -564,7 +580,7 @@
   },
   "hardwich-old-testament-history-5": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hardwich",
    "identity": "ok",
@@ -575,7 +591,7 @@
   },
   "hollis-land-incarnation": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hollis",
    "identity": "ok",
@@ -586,7 +602,7 @@
   },
   "masterman-sunday-collects-sunday": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "masterman",
    "identity": "ok",
@@ -597,7 +613,7 @@
   },
   "masterman-sunday-collects-sunday-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "masterman",
    "identity": "ok",
@@ -608,7 +624,7 @@
   },
   "moulton-bible-stories-old": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "moulton",
    "identity": "ok",
@@ -619,7 +635,7 @@
   },
   "seth-smith-firebrand-indies-francis": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "seth-smith",
    "identity": "ok",
@@ -630,7 +646,7 @@
   },
   "shipley-english-church-history-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "shipley",
    "identity": "ok",
@@ -641,7 +657,7 @@
   },
   "shipley-english-church-history-3": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "shipley",
    "identity": "ok",
@@ -652,7 +668,7 @@
   },
   "smyth-how-we-got": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "smyth",
    "identity": "ok",
@@ -663,7 +679,7 @@
   },
   "smyth-story-st-paul": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "smyth",
    "identity": "ok",
@@ -674,7 +690,7 @@
   },
   "stanley-sinai-palestine": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "stanley",
    "identity": "ok",
@@ -685,7 +701,7 @@
   },
   "stock-lessons-life-our": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "stock",
    "identity": "ok",
@@ -696,7 +712,7 @@
   },
   "westcott-essays-history-religious": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "westcott",
    "identity": "ok",
@@ -707,7 +723,7 @@
   },
   "mackay-story-life-mackay": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mackay",
    "identity": "ok",
@@ -718,7 +734,7 @@
   },
   "ae-baker-christianity-science-twentieth": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "a. e. baker",
    "identity": "ok",
@@ -730,7 +746,7 @@
   },
   "dawson-lion-hearted": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "dawson",
    "identity": "ok",
@@ -741,7 +757,7 @@
   },
   "canton-st-elizabeth-hungary": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "canton",
    "identity": "ok",
@@ -752,7 +768,7 @@
   },
   "dummelow-one-volume-bible": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "dummelow",
    "identity": "ok",
@@ -763,7 +779,7 @@
   },
   "lloyd-dayspring-uganda": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lloyd",
    "identity": "ok",
@@ -774,7 +790,7 @@
   },
   "montefiore-bible-home-reading": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "montefiore",
    "identity": "ok",
@@ -785,7 +801,7 @@
   },
   "montefiore-bible-home-reading-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "montefiore",
    "identity": "ok",
@@ -796,7 +812,7 @@
   },
   "neil-everyday-life-holy": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "neil",
    "identity": "ok",
@@ -807,7 +823,7 @@
   },
   "padwick-mackay-great-lake": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "padwick",
    "identity": "ok",
@@ -818,7 +834,7 @@
   },
   "romanes-how-use-prayer": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "romanes",
    "identity": "ok",
@@ -829,7 +845,7 @@
   },
   "smyth-how-read-bible": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "smyth",
    "identity": "ok",
@@ -840,7 +856,7 @@
   },
   "thomson-land-book-1": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomson",
    "identity": "ok",
@@ -851,7 +867,7 @@
   },
   "thomson-land-book-2": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "thomson",
    "identity": "ok",
@@ -862,7 +878,7 @@
   },
   "waddy-homes-psalms": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "waddy",
    "identity": "ok",
@@ -873,7 +889,7 @@
   },
   "dearmer-lessons-way": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "dearmer",
    "identity": "ok",
@@ -884,7 +900,7 @@
   },
   "duncan-accuracy-old-testament": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "duncan",
    "identity": "ok",
@@ -896,7 +912,7 @@
   },
   "grierson-northumbrian-saints": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "grierson",
    "identity": "ok",
@@ -907,7 +923,7 @@
   },
   "knox-acts-apostles-notes": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "knox",
    "identity": "ok",
@@ -918,7 +934,7 @@
   },
   "merrill-galilee-time-christ": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "merrill",
    "identity": "ok",
@@ -929,7 +945,7 @@
   },
   "selfe-work-prophets": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "selfe",
    "identity": "ok",
@@ -940,7 +956,7 @@
   },
   "smyth-bible-young-bible": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "smyth",
    "identity": "ok",
@@ -951,7 +967,7 @@
   },
   "somervell-short-history-our": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "somervell",
    "identity": "ok",
@@ -962,7 +978,7 @@
   },
   "southey-life-wesley": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "southey",
    "identity": "ok",
@@ -973,7 +989,7 @@
   },
   "walker-africa-her-peoples": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "walker",
    "identity": "ok",
@@ -984,7 +1000,7 @@
   },
   "abbott-bible-lessons": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "abbott",
    "identity": "ok",
@@ -995,7 +1011,7 @@
   },
   "cowper-olney-hymns-cowper": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "cowper",
    "identity": "ok",
@@ -1006,7 +1022,7 @@
   },
   "smyth-old-documents-new": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "smyth",
    "identity": "ok",
@@ -1017,7 +1033,7 @@
   },
   "stephen-essays-ecclesiastical-biography": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "stephen",
    "identity": "ok",
@@ -1028,7 +1044,7 @@
   },
   "crum-what-mean-ye": {
    "kind": "ia",
-   "checked": "2026-10-30",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "crum",
    "identity": "ok",

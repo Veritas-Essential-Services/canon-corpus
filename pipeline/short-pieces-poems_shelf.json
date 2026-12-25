@@ -5,15 +5,20 @@
   "alfred",
   "amy",
   "archibald",
+  "baldwin",
   "belloc",
   "blake",
   "bliss",
+  "butler",
   "carman",
   "carolyn",
+  "carryl",
+  "charles",
   "christina",
   "coleridge",
   "conkling",
   "douglas",
+  "dudley",
   "edmund",
   "edward",
   "elizabeth",
@@ -24,6 +29,7 @@
   "georgina",
   "grahame",
   "grantland",
+  "guy",
   "hamilton",
   "herford",
   "hilaire",
@@ -31,6 +37,7 @@
   "howitt",
   "hyett",
   "isaac",
+  "james",
   "john",
   "kate",
   "kenneth",
@@ -57,19 +64,31 @@
   "taylor",
   "tennyson",
   "turner",
+  "untermeyer",
   "walter",
   "ward",
+  "warner",
   "watts",
   "wells",
+  "wetmore",
   "wheeler",
   "wiggin",
   "wilcox",
   "william",
   "wordsworth",
-  "wright"
+  "wright",
+  "yeats"
  ],
  "_surname_by_slug": {
+  "baldwin-eighth-reader": [
+   "baldwin",
+   "james baldwin"
+  ],
   "belloc-bad-child-s-beasts": [
+   "belloc",
+   "hilaire belloc"
+  ],
+  "belloc-cautionary-tales-children": [
    "belloc",
    "hilaire belloc"
   ],
@@ -85,6 +104,10 @@
    "carman",
    "bliss carman"
   ],
+  "carryl-mother-goose-grown-ups": [
+   "carryl",
+   "guy carryl"
+  ],
   "coleridge-rime-ancient-mariner": [
    "coleridge",
    "samuel coleridge"
@@ -92,6 +115,10 @@
   "conkling-little-girl": [
    "conkling",
    "hilda conkling"
+  ],
+  "de-la-mare-come-hither-collection-rhymes": [
+   "de la mare",
+   "walter de la mare"
   ],
   "de-la-mare-down-adown-derry": [
    "de la mare",
@@ -171,8 +198,16 @@
   "turner-daisy-cautionary-stories": [
    "turner"
   ],
+  "untermeyer-modern-american-poetry": [
+   "untermeyer",
+   "louis untermeyer"
+  ],
   "ward-songs-little-ones-at": [
    "mary o. ward"
+  ],
+  "warner-library-world-s-best": [
+   "warner",
+   "charles warner"
   ],
   "watts-watt-s-songs-against": [
    "watts",
@@ -182,6 +217,10 @@
    "carolyn wells"
   ],
   "wiggin-golden-numbers-youth": [
+   "wiggin",
+   "kate wiggin"
+  ],
+  "wiggin-pinafore-palace": [
    "wiggin",
    "kate wiggin"
   ],
@@ -200,6 +239,10 @@
   "wordsworth-two-volumes": [
    "wordsworth",
    "william wordsworth"
+  ],
+  "yeats-wind-among-reeds": [
+   "yeats",
+   "w. yeats"
   ]
  },
  "gutenberg": {
@@ -223,9 +266,17 @@
    19469,
    "Poems Teachers Ask For, Book Two (PG 19469)"
   ],
+  "baldwin-eighth-reader": [
+   30559,
+   "James Baldwin (ed.), Eighth Reader (PG 30559)"
+  ],
   "belloc-bad-child-s-beasts": [
    27175,
    "Hilaire Belloc, The Bad Child's Book of Beasts (PG 27175)"
+  ],
+  "belloc-cautionary-tales-children": [
+   27424,
+   "Hilaire Belloc, Cautionary Tales for Children (PG 27424)"
   ],
   "belloc-more-beasts-worse-children": [
    27176,
@@ -239,6 +290,10 @@
    18007,
    "Bliss Carman, More Songs From Vagabondia (PG 18007)"
   ],
+  "carryl-mother-goose-grown-ups": [
+   50310,
+   "Guy Wetmore Carryl, Mother Goose for Grown-ups (PG 50310)"
+  ],
   "coleridge-rime-ancient-mariner": [
    151,
    "Samuel Taylor Coleridge, The Rime of the Ancient Mariner (PG 151)"
@@ -246,6 +301,10 @@
   "conkling-little-girl": [
    1612,
    "Hilda Conkling, Poems By a Little Girl (PG 1612)"
+  ],
+  "de-la-mare-come-hither-collection-rhymes": [
+   62119,
+   "Walter De la Mare (ed.), Come Hither: A Collection of Rhymes and Poems for the Young of All Ages (PG 62119)"
   ],
   "de-la-mare-down-adown-derry": [
    32091,
@@ -327,9 +386,17 @@
    45082,
    "Mrs. (Elizabeth) Turner, The Daisy, or, Cautionary Stories in Verse. Adapted to the Ideas of Children from Four to Eight Years Old. (PG 45082)"
   ],
+  "untermeyer-modern-american-poetry": [
+   58992,
+   "Louis Untermeyer (ed.), Modern American Poetry (PG 58992)"
+  ],
   "ward-songs-little-ones-at": [
    54732,
    "Mary O. Ward (ed.), Songs for the Little Ones at Home (PG 54732)"
+  ],
+  "warner-library-world-s-best": [
+   12369,
+   "Charles Dudley Warner (ed.), Library of the World's Best Literature, Ancient and Modern — Volume 01 (PG 12369)"
   ],
   "watts-watt-s-songs-against": [
    37543,
@@ -342,6 +409,10 @@
   "wiggin-golden-numbers-youth": [
    34237,
    "Kate Douglas Smith Wiggin (ed.), Golden Numbers: A Book of Verse for Youth (PG 34237)"
+  ],
+  "wiggin-pinafore-palace": [
+   29378,
+   "Kate Douglas Smith Wiggin (ed.), Pinafore Palace (PG 29378)"
   ],
   "wiggin-posy-ring-children": [
    22922,
@@ -358,13 +429,17 @@
   "wordsworth-two-volumes": [
    8824,
    "William Wordsworth, Poems in Two Volumes, Volume 2 (PG 8824)"
+  ],
+  "yeats-wind-among-reeds": [
+   32233,
+   "W. B. (William Butler) Yeats, The Wind Among the Reeds (PG 32233)"
   ]
  },
  "internet_archive": {},
  "_checks": {
   "anthology-gems-poetry-girls-boys": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "legacy: any _name_words substring",
    "author_seen": true,
    "identity": "ok",
@@ -373,7 +448,7 @@
   },
   "anthology-graded-memory-selections": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "legacy: any _name_words substring",
    "author_seen": true,
    "identity": "ok",
@@ -382,7 +457,7 @@
   },
   "anthology-required-reading-memorizing": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "legacy: any _name_words substring",
    "author_seen": true,
    "identity": "ok",
@@ -391,7 +466,7 @@
   },
   "anthology-teachers-ask": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "legacy: any _name_words substring",
    "author_seen": true,
    "identity": "ok",
@@ -400,16 +475,34 @@
   },
   "anthology-teachers-ask-two": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "legacy: any _name_words substring",
    "author_seen": true,
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "baldwin-eighth-reader": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "baldwin",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "belloc-bad-child-s-beasts": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "belloc",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "belloc-cautionary-tales-children": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "belloc",
    "identity": "ok",
@@ -418,7 +511,7 @@
   },
   "belloc-more-beasts-worse-children": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "belloc",
    "identity": "ok",
@@ -427,7 +520,7 @@
   },
   "blake-william-blake": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "blake",
    "identity": "ok",
@@ -436,16 +529,25 @@
   },
   "carman-more-songs-from-vagabondia": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carman",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "carryl-mother-goose-grown-ups": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "carryl",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "coleridge-rime-ancient-mariner": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "coleridge",
    "identity": "ok",
@@ -454,16 +556,25 @@
   },
   "conkling-little-girl": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "conkling",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "de-la-mare-come-hither-collection-rhymes": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "de la mare",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "de-la-mare-down-adown-derry": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "de la mare",
    "identity": "ok",
@@ -472,7 +583,7 @@
   },
   "fyleman-fairy-green": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "fyleman",
    "identity": "ok",
@@ -481,7 +592,7 @@
   },
   "grahame-cambridge-poetry-children": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "grahame",
    "identity": "ok",
@@ -490,7 +601,7 @@
   },
   "herford-bashful-earthquake-fables": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "herford",
    "identity": "ok",
@@ -499,7 +610,7 @@
   },
   "howitt-mary-howitt": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "howitt",
    "identity": "ok",
@@ -508,7 +619,7 @@
   },
   "hyett-fifty-christmas-children": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "hyett",
    "identity": "ok",
@@ -517,7 +628,7 @@
   },
   "kipling-works-rudyard-kipling-one": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "kipling",
    "identity": "ok",
@@ -526,7 +637,7 @@
   },
   "lazarus-emma-lazarus": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lazarus",
    "identity": "ok",
@@ -535,7 +646,7 @@
   },
   "lear-nonsense": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lear",
    "identity": "ok",
@@ -544,7 +655,7 @@
   },
   "lowell-dome-many-coloured-glass": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lowell",
    "identity": "ok",
@@ -553,7 +664,7 @@
   },
   "mabie-childhood-s-favorites-fairy": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mabie",
    "identity": "ok",
@@ -562,7 +673,7 @@
   },
   "milton-milton-minor": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "milton",
    "identity": "ok",
@@ -571,7 +682,7 @@
   },
   "rice-base-ball-ballads": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rice",
    "identity": "ok",
@@ -580,7 +691,7 @@
   },
   "rossetti-sing-song": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rossetti",
    "identity": "ok",
@@ -589,7 +700,7 @@
   },
   "rossetti-verses": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "rossetti",
    "identity": "ok",
@@ -598,7 +709,7 @@
   },
   "smith-christmas-child": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "nora archibald smith",
    "identity": "ok",
@@ -607,7 +718,7 @@
   },
   "spenser-poetical-works-edmund-spenser": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "spenser",
    "identity": "ok",
@@ -616,7 +727,7 @@
   },
   "stevenson-child-s-garden": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "stevenson",
    "identity": "ok",
@@ -625,7 +736,7 @@
   },
   "tennyson-beauties-tennyson": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "tennyson",
    "identity": "ok",
@@ -634,25 +745,43 @@
   },
   "turner-daisy-cautionary-stories": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "turner",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "untermeyer-modern-american-poetry": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "untermeyer",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "ward-songs-little-ones-at": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "mary o. ward",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "warner-library-world-s-best": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "warner",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "watts-watt-s-songs-against": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "watts",
    "identity": "ok",
@@ -661,7 +790,7 @@
   },
   "wells-humorous": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "carolyn wells",
    "identity": "ok",
@@ -670,7 +799,16 @@
   },
   "wiggin-golden-numbers-youth": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "wiggin",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "wiggin-pinafore-palace": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wiggin",
    "identity": "ok",
@@ -679,7 +817,7 @@
   },
   "wiggin-posy-ring-children": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wiggin",
    "identity": "ok",
@@ -688,7 +826,7 @@
   },
   "wilcox-custer": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wilcox",
    "identity": "ok",
@@ -697,7 +835,7 @@
   },
   "wilcox-power": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wilcox",
    "identity": "ok",
@@ -706,9 +844,18 @@
   },
   "wordsworth-two-volumes": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "wordsworth",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "yeats-wind-among-reeds": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "yeats",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null

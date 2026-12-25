@@ -1,0 +1,99 @@
+{
+ "_about": "Short pieces from the classical reading lists (docs/short-pieces/SHORT-PIECES.tsv) whose only digital transcription is an EEBO-TCP text, keyed by hand from the first edition's page images. Spelling is the printing's own; TCP marks every unread letter as a <gap>. The Admonition to the Parliament (1572) is the whole piece; Marshall's 1535 English of Marsilius's Defensor Pacis is held whole for the lists' excerpt, and so is the 1604 printing of Hooker's Lawes of Ecclesiasticall Politie.",
+ "_author": "various",
+ "_name_words": [
+  "admonition",
+  "marsilius",
+  "hooker"
+ ],
+ "_surname_by_slug": {
+  "field-wilcox-admonition-parliament-1572": [
+   "admonition to the parliament",
+   "parliament"
+  ],
+  "marsilius-defence-of-peace-1535": [
+   "defence of peace",
+   "marsilius"
+  ],
+  "hooker-lawes-ecclesiasticall-politie-1604": [
+   "richard hooker",
+   "hooker"
+  ]
+ },
+ "ccel": {},
+ "gutenberg": {},
+ "internet_archive": {},
+ "tcp": {
+  "field-wilcox-admonition-parliament-1572": [
+   "A00718",
+   "An Admonition to the Parliament (1572)"
+  ],
+  "marsilius-defence-of-peace-1535": [
+   "A07430",
+   "The Defence of Peace, translated out of Latin into English (1535)"
+  ],
+  "hooker-lawes-ecclesiasticall-politie-1604": [
+   "A03590",
+   "Of the Lawes of Ecclesiasticall Politie, eight bookes (1604)"
+  ]
+ },
+ "_checks": {
+  "field-wilcox-admonition-parliament-1572": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "admonition to the parliament",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Fielde, John, d. 1588.",
+    "Gwalther, Rudolf, 1519-1586.",
+    "Bèze, Théodore de, 1519-1605."
+   ],
+   "tcp_dates": [
+    "1572",
+    "1572]"
+   ],
+   "tcp_gaps": 130,
+   "tcp_gaps_illegible": 125
+  },
+  "marsilius-defence-of-peace-1535": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "defence of peace",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Marsilius, of Padua, d. 1342?",
+    "Marsilius, of Padua, d. 1342?",
+    "Marshall, William, fl. 1535."
+   ],
+   "tcp_dates": [
+    "1535",
+    "and fynysshed in the moneth of Iuly in the yere of our Lorde god a. M.CCCCC.xxxv. [1535]]"
+   ],
+   "tcp_gaps": 37,
+   "tcp_gaps_illegible": 31
+  },
+  "hooker-lawes-ecclesiasticall-politie-1604": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "richard hooker",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Hooker, Richard, 1553 or 4-1600.",
+    "Hooker, Richard, 1553 or 4-1600.",
+    "Spenser, John, 1559-1614."
+   ],
+   "tcp_dates": [
+    "1604",
+    "1604."
+   ],
+   "tcp_gaps": 634,
+   "tcp_gaps_illegible": 580
+  }
+ }
+}

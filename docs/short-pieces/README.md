@@ -71,11 +71,77 @@ A second pass by hand added 16 more: the Gettysburg Address, Douglass's "What to
 
 A third pass searched the school readers the reading lists drew from (McGuffey's Third, Fifth and Sixth, Elson's Book Four) and the Grimm and Perrault books already held: 29 more cut, among them fifteen McGuffey lessons, Hansel and Gretel, Rumpelstiltskin, Snow-white, The Elves and the Shoemaker, Perrault's Sleeping Beauty and Little Red Riding-Hood, and Baldwin's Damon and Pythias and Sword of Damocles. Two Cinderella rows are `held` as the same text as the-glass-slipper. Twenty rows are now `notpd`: the Omnibus volumes' modern essays, Flannery O'Connor, and Benét's The Devil and Daniel Webster (1936, renewal not checked).
 
+## Batch 5: documents, speeches and renewals (2026-12-25)
+
+17 more cut: the Emancipation Proclamation, the House Divided speech, the Atlanta Exposition Address, Taney's opinion in Dred Scott, Kennedy's inaugural, Federalist 30 and 47, the Code of Hammurabi (Johns), Luther's Freedom of a Christian, Tatler 249 (Addison's Adventures of a Shilling), Idler 22 (Johnson's vultures), and six stories from books already shelved (The Cop and the Anthem, A Retrieved Reformation, To Build a Fire, Désirée's Baby, The Celestial Railroad, Dickens's The Schoolboy's Story).
+
+The rows marked `notpd` for being after 1930 were checked against the copyright renewal records (`pipeline/renewal_check.py`). Every US story, play and essay of 1931 to 1963 on the list was renewed, and each row's note now gives its renewal number. Benét's Devil and Daniel Webster is one of them (R330268, 1964). Five rows went back to `todo`. Four are works of the US government, which are public domain whatever their date: Kennedy's inaugural (now cut), the Pearl Harbor address, the Marshall Plan speech and Brown v. Board. The fifth is Beatrice Curtis Brown's Jonathan Bing, which the 1956 renewal shows was first printed in Child Life in May 1929. Skoog's 1931 Day by Day has no renewal on record and is back to `todo` until a text turns up. The tools that made these cuts are in `tools/short-pieces/`.
+
 Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, Douglass, the Treaty of Versailles, Kant), which sit inside larger books under headings the title search cannot match, so they need locating by hand.
 
 | Status | Rows |
 |---|---|
-| `ok` | 1015 |
+| `ok` | 1032 |
 | `held` | 141 |
-| `todo` | 350 |
-| `notpd` | 62 |
+| `todo` | 339 |
+| `notpd` | 56 |
+
+## Batch 6: held works and poems (2026-12-25)
+
+30 rows are now `held`, because a shelf already carries the whole work they name or come from: the Divine Comedy (Longfellow), the Faerie Queene (Smith) for Book I and the Mutabilitie Cantos, Wilde's two comedies, Oedipus and the Theban plays (Storr, Jebb), Livy's early books and the Hannibal books (Bohn), Calvin's Institutes (Beveridge), the Father Brown books, two passages from the Confessions, Donne's Meditation XVII, Scott's Tales of a Grandfather, Chesterton's Defence of Penny Dreadfuls, a chapter of The Brothers Karamazov, the seven Canterbury Tales rows (Purves's edition, already on the adler shelf), and In Memoriam with its section XXVIII.
+
+15 poems were cut: Donne's Holy Sonnets X and XIV (Grierson), Byron's Eve before Waterloo and Apostrophe to the Ocean (Childe Harold), The Owl and the Pussy-Cat, two Dickinson poems, Lowell's First Snow-Fall, Scott's Lullaby of an Infant Chief, Coleridge's Hymn before Sun-rise (the list's "Ode to Mt. Blanc") and the "He prayeth well" stanzas, Emerson's The Titmouse (the list's "Chickadee"), Rands's Cat of Cats, and Belloc's Matilda and Rebecca from Cautionary Tales (PG 27424, added to `short-pieces-poems`). Every text is a Gutenberg transcription.
+
+| Status | Rows |
+|---|---|
+A second pass held 33 more rows in shelved works: Paradise Lost Book I, the Mowgli stories, Pygmalion, Molière's Don Juan, the Rule of St Benedict, the Spiritual Exercises, Ursinus's Commentary, Lincoln's and Burke's speeches, Foxe on Cranmer, the Chalcedonian Creed and Trent's decree on justification (Schaff's Creeds, vol. II), Franklin's arrival in Philadelphia, the opening of A Tale of Two Cities, the First Catilinarian, Gentz, Nolan's speech, Bucephalus (Plutarch), the Trojan Horse (Aeneid II), Aladdin (Lang), the capture of Quebec (Parkman), Reid's Inquiry, and eleven Bible passages (KJV, with the chapter in each note). Some of these held books are archive.org scans, and their notes say so. Two Baldwin stories were cut from Fifty Famous Stories Retold. The seven stories from his Thirty More Famous Stories (1905) stay `todo`, because the only copy is a scan.
+
+Three documents were cut: Washington's Farewell Address and Monroe's Seventh Annual Message (the Monroe Doctrine) from Richardson's Messages and Papers of the Presidents (PG 11314 and 10919, added to `short-pieces-prose`), and the Preamble from the Constitution already on the american-founding shelf.
+
+| `ok` | 1052 |
+| `held` | 205 |
+| `todo` | 255 |
+
+## Batch 7: documents and McGuffey's Fourth Reader (2026-12-25)
+
+21 more cut. Documents: Wilson's War Message and Fourteen Points (Harper's edition of his addresses, PG 17427), the Seneca Falls Declaration with its resolutions (History of Woman Suffrage, vol. 1), the Hippocratic Oath (Harvard Classics vol. 38), Melanchthon's Apology (Bente and Dau), the Articles of Confederation (Richardson, vol. 1), and Roosevelt's The Strenuous Life. McGuffey: eleven lessons from the Fourth Reader, whose headings ("XXX. THE OLD EAGLE TREE. (86)") the title search had missed, and Lucy Forester (Fifth), the Puritan Fathers, Rienzi's Address and "With Brains, Sir" (Sixth). Five Gutenberg books were added to `short-pieces-prose`.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1073 |
+| `held` | 205 |
+| `todo` | 234 |
+| `notpd` | 56 |
+
+## Batches 8 and 9: poems and hymns found by first line (2026-12-25)
+
+20 more cut and 1 held. The remaining titles were searched by their first lines across every cached Gutenberg text, which found pieces printed under another heading: Stevenson's Requiem for "The Hunter Home from the Hill", Rossetti's "A Birthday Gift" for "My Gift", Dekker's "Golden Slumbers" for "A Cradle Song", van Dyke's Hymn of Joy for "Joyful, Joyful", and Alexander's All Things Bright and Beautiful for "Maker of Heaven and Earth". Also Sandburg's Fog, Hodgson's Time, You Old Gipsy Man, Carryl's Miss Muffet, Riley's Prayer Perfect, Wells's Overworked Elocutionist and Mansfield's The Garden Party. Carroll's How Doth the Little Crocodile is held in the Alice shelf. Seven Gutenberg books were added to `short-pieces-poems` and `short-pieces-hymns`.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1093 |
+| `held` | 206 |
+| `todo` | 213 |
+| `notpd` | 56 |
+
+## Batches 10 to 12: speeches, stories, and pieces already on the shelves (2026-12-25)
+
+14 more cut and 10 held. Cut: Madison's speech for the Constitution (Virginia convention, 1788) and Calhoun's speech on the slavery question (1850), both from Johnston's American Eloquence; Glaspell's A Jury of Her Peers (Best Short Stories of 1917); Amendments I to XV (Richardson); Newton's Opticks, Queries 28 to 31 in one cut; Elizabeth's Tilbury speech; Putnam's Little Gingerbread Man; Baldwin's Cincinnatus; McGuffey's The Money Amy Didn't Earn; Yeats, Willis and Rands; There Is a Happy Land and Ken's Evening Hymn. Held: King Midas, Bellerophon and the Minotaur in Hawthorne, Daedalus in Guerber, the possum's tail in Mooney, two Aesop fables, the sword in the stone in Pyle, the Cyclops in Colum, and Valiant-for-Truth's song in The Pilgrim's Progress.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1107 |
+| `held` | 216 |
+| `todo` | 189 |
+| `notpd` | 56 |
+
+## Batches 13 and 14: Ryden's hymn stories, documents on the shelves, two EEBO-TCP texts (2026-12-25)
+
+Three hymns were cut from Ryden's *The Story of Our Hymns* (1930), which prints them whole: Break Thou the Bread of Life, O Love That Wilt Not Let Me Go, and Ah, Holy Jesus in Bridges's translation. Nine rows were marked held. Three of them point at archive.org scans already on the shelves, because no digital transcription was found, and their notes say so: the Northwest Ordinance and the Missouri Compromise in MacDonald's *Select Documents*, and Patrick's *Confession* in Hamilton's translation. Newton's General Scholium and Laws of Motion are held in the Motte scan; Gutenberg has Motte's text only as HTML (PG 76404), a candidate for the text-only plan. A new shelf, `pipeline/short-pieces-tcp_shelf.json`, holds three EEBO-TCP transcriptions: Hooker's *Lawes of Ecclesiasticall Politie* (1604), the 1572 *Admonition to the Parliament* (the whole piece) and Marshall's 1535 English *Defence of Peace* (Marsilius). MacDonald's Baby-Sermon is Diamond's song in *At the Back of the North Wind*.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1110 |
+| `held` | 225 |
+| `todo` | 177 |
+| `notpd` | 56 |
