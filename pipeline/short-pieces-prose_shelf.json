@@ -3,28 +3,42 @@
  "_author": "various",
  "_name_words": [
   "abbott",
+  "abraham",
   "aesop",
   "allan",
   "andersen",
   "cabot",
   "charles",
   "christian",
+  "court",
   "douglass",
   "dyke",
   "edgar",
   "emerson",
+  "fitzgerald",
   "frederick",
   "gilbert",
   "hans",
   "henry",
   "jewett",
   "john",
+  "johnson",
+  "kennedy",
+  "lincoln",
+  "luther",
+  "martin",
   "orne",
   "perrault",
   "poe",
   "ralph",
+  "richard",
+  "samuel",
   "sarah",
+  "states",
+  "steele",
   "stevens",
+  "supreme",
+  "united",
   "van",
   "waldo"
  ],
@@ -61,6 +75,22 @@
    "jewett",
    "sarah jewett"
   ],
+  "johnson-works-samuel-johnson-ll": [
+   "johnson",
+   "samuel johnson"
+  ],
+  "kennedy-john-f-kennedy-s": [
+   "kennedy",
+   "john kennedy"
+  ],
+  "lincoln-emancipation-proclamation": [
+   "lincoln",
+   "abraham lincoln"
+  ],
+  "luther-concerning-christian-liberty-letter": [
+   "luther",
+   "martin luther"
+  ],
   "perrault-tales-passed-times": [
    "perrault",
    "charles perrault"
@@ -68,6 +98,13 @@
   "poe-selections-from-poe": [
    "poe",
    "edgar poe"
+  ],
+  "steele-tatler": [
+   "steele",
+   "richard steele"
+  ],
+  "united-states-supreme-court-report-decision-supreme-court": [
+   "supreme court"
   ],
   "van-dyke-mansion": [
    "van dyke",
@@ -111,6 +148,22 @@
    74980,
    "Sarah Orne Jewett, The best stories of Sarah Orne Jewett, Volume 2 (of 2) (PG 74980)"
   ],
+  "johnson-works-samuel-johnson-ll": [
+   12050,
+   "Samuel Johnson, The Works of Samuel Johnson, LL.D. in Nine Volumes, Volume 04 The Adventurer; The Idler (PG 12050)"
+  ],
+  "kennedy-john-f-kennedy-s": [
+   3,
+   "John F. (John Fitzgerald) Kennedy, John F. Kennedy's Inaugural Address (PG 3)"
+  ],
+  "lincoln-emancipation-proclamation": [
+   22082,
+   "Abraham Lincoln, The Emancipation Proclamation (PG 22082)"
+  ],
+  "luther-concerning-christian-liberty-letter": [
+   1911,
+   "Martin Luther, Concerning Christian Liberty; with Letter of Martin Luther to Pope Leo X. (PG 1911)"
+  ],
   "perrault-tales-passed-times": [
    33511,
    "Charles Perrault, Tales of Passed Times (PG 33511)"
@@ -118,6 +171,14 @@
   "poe-selections-from-poe": [
    8893,
    "Edgar Allan Poe, Selections from Poe (PG 8893)"
+  ],
+  "steele-tatler": [
+   49009,
+   "Richard Steele, The Tatler, Volume 4 (PG 49009)"
+  ],
+  "united-states-supreme-court-report-decision-supreme-court": [
+   31425,
+   "United States. Supreme Court, Report of the Decision of the Supreme Court of the United States, and the Opinions of the Judges Thereof, in the Case of Dred Scott versus John F. A. Sandford December Term, 1856. (PG 31425)"
   ],
   "van-dyke-mansion": [
    38312,
@@ -207,6 +268,42 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "johnson-works-samuel-johnson-ll": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "johnson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "kennedy-john-f-kennedy-s": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "kennedy",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "lincoln-emancipation-proclamation": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "lincoln",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "luther-concerning-christian-liberty-letter": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "luther",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "perrault-tales-passed-times": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -221,6 +318,24 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "poe",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "steele-tatler": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "steele",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "united-states-supreme-court-report-decision-supreme-court": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "supreme court",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null

@@ -71,11 +71,17 @@ A second pass by hand added 16 more: the Gettysburg Address, Douglass's "What to
 
 A third pass searched the school readers the reading lists drew from (McGuffey's Third, Fifth and Sixth, Elson's Book Four) and the Grimm and Perrault books already held: 29 more cut, among them fifteen McGuffey lessons, Hansel and Gretel, Rumpelstiltskin, Snow-white, The Elves and the Shoemaker, Perrault's Sleeping Beauty and Little Red Riding-Hood, and Baldwin's Damon and Pythias and Sword of Damocles. Two Cinderella rows are `held` as the same text as the-glass-slipper. Twenty rows are now `notpd`: the Omnibus volumes' modern essays, Flannery O'Connor, and Benét's The Devil and Daniel Webster (1936, renewal not checked).
 
+## Batch 5: documents, speeches and renewals (2026-12-25)
+
+17 more cut: the Emancipation Proclamation, the House Divided speech, the Atlanta Exposition Address, Taney's opinion in Dred Scott, Kennedy's inaugural, Federalist 30 and 47, the Code of Hammurabi (Johns), Luther's Freedom of a Christian, Tatler 249 (Addison's Adventures of a Shilling), Idler 22 (Johnson's vultures), and six stories from books already shelved (The Cop and the Anthem, A Retrieved Reformation, To Build a Fire, Désirée's Baby, The Celestial Railroad, Dickens's The Schoolboy's Story).
+
+The rows marked `notpd` for being after 1930 were checked against the copyright renewal records (`pipeline/renewal_check.py`). Every US story, play and essay of 1931 to 1963 on the list was renewed, and each row's note now gives its renewal number. Benét's Devil and Daniel Webster is one of them (R330268, 1964). Five rows went back to `todo`. Four are works of the US government, which are public domain whatever their date: Kennedy's inaugural (now cut), the Pearl Harbor address, the Marshall Plan speech and Brown v. Board. The fifth is Beatrice Curtis Brown's Jonathan Bing, which the 1956 renewal shows was first printed in Child Life in May 1929. Skoog's 1931 Day by Day has no renewal on record and is back to `todo` until a text turns up. The tools that made these cuts are in `tools/short-pieces/`.
+
 Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, Douglass, the Treaty of Versailles, Kant), which sit inside larger books under headings the title search cannot match, so they need locating by hand.
 
 | Status | Rows |
 |---|---|
-| `ok` | 1015 |
+| `ok` | 1032 |
 | `held` | 141 |
-| `todo` | 350 |
-| `notpd` | 62 |
+| `todo` | 339 |
+| `notpd` | 56 |
