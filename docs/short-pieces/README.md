@@ -85,3 +85,20 @@ Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, D
 | `held` | 141 |
 | `todo` | 339 |
 | `notpd` | 56 |
+
+## Batch 6: held works and poems (2026-12-25)
+
+30 rows are now `held`, because a shelf already carries the whole work they name or come from: the Divine Comedy (Longfellow), the Faerie Queene (Smith) for Book I and the Mutabilitie Cantos, Wilde's two comedies, Oedipus and the Theban plays (Storr, Jebb), Livy's early books and the Hannibal books (Bohn), Calvin's Institutes (Beveridge), the Father Brown books, two passages from the Confessions, Donne's Meditation XVII, Scott's Tales of a Grandfather, Chesterton's Defence of Penny Dreadfuls, a chapter of The Brothers Karamazov, the seven Canterbury Tales rows (Purves's edition, already on the adler shelf), and In Memoriam with its section XXVIII.
+
+15 poems were cut: Donne's Holy Sonnets X and XIV (Grierson), Byron's Eve before Waterloo and Apostrophe to the Ocean (Childe Harold), The Owl and the Pussy-Cat, two Dickinson poems, Lowell's First Snow-Fall, Scott's Lullaby of an Infant Chief, Coleridge's Hymn before Sun-rise (the list's "Ode to Mt. Blanc") and the "He prayeth well" stanzas, Emerson's The Titmouse (the list's "Chickadee"), Rands's Cat of Cats, and Belloc's Matilda and Rebecca from Cautionary Tales (PG 27424, added to `short-pieces-poems`). Every text is a Gutenberg transcription.
+
+| Status | Rows |
+|---|---|
+A second pass held 33 more rows in shelved works: Paradise Lost Book I, the Mowgli stories, Pygmalion, Molière's Don Juan, the Rule of St Benedict, the Spiritual Exercises, Ursinus's Commentary, Lincoln's and Burke's speeches, Foxe on Cranmer, the Chalcedonian Creed and Trent's decree on justification (Schaff's Creeds, vol. II), Franklin's arrival in Philadelphia, the opening of A Tale of Two Cities, the First Catilinarian, Gentz, Nolan's speech, Bucephalus (Plutarch), the Trojan Horse (Aeneid II), Aladdin (Lang), the capture of Quebec (Parkman), Reid's Inquiry, and eleven Bible passages (KJV, with the chapter in each note). Some of these held books are archive.org scans, and their notes say so. Two Baldwin stories were cut from Fifty Famous Stories Retold. The seven stories from his Thirty More Famous Stories (1905) stay `todo`, because the only copy is a scan.
+
+Three documents were cut: Washington's Farewell Address and Monroe's Seventh Annual Message (the Monroe Doctrine) from Richardson's Messages and Papers of the Presidents (PG 11314 and 10919, added to `short-pieces-prose`), and the Preamble from the Constitution already on the american-founding shelf.
+
+| `ok` | 1052 |
+| `held` | 205 |
+| `todo` | 255 |
+| `notpd` | 56 |

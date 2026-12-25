@@ -11,6 +11,7 @@
   "charles",
   "christian",
   "court",
+  "daniel",
   "douglass",
   "dyke",
   "edgar",
@@ -20,6 +21,7 @@
   "gilbert",
   "hans",
   "henry",
+  "james",
   "jewett",
   "john",
   "johnson",
@@ -32,6 +34,7 @@
   "poe",
   "ralph",
   "richard",
+  "richardson",
   "samuel",
   "sarah",
   "states",
@@ -98,6 +101,14 @@
   "poe-selections-from-poe": [
    "poe",
    "edgar poe"
+  ],
+  "richardson-messages-papers-monroe": [
+   "richardson",
+   "james richardson"
+  ],
+  "richardson-messages-papers-washington": [
+   "richardson",
+   "james richardson"
   ],
   "steele-tatler": [
    "steele",
@@ -171,6 +182,14 @@
   "poe-selections-from-poe": [
    8893,
    "Edgar Allan Poe, Selections from Poe (PG 8893)"
+  ],
+  "richardson-messages-papers-monroe": [
+   10919,
+   "James D. Richardson (ed.), A Compilation of the Messages and Papers of the Presidents. Volume 2, part 1: James Monroe (PG 10919)"
+  ],
+  "richardson-messages-papers-washington": [
+   11314,
+   "James D. Richardson (ed.), A Compilation of the Messages and Papers of the Presidents. Volume 1, part 1: George Washington (PG 11314)"
   ],
   "steele-tatler": [
    49009,
@@ -318,6 +337,24 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "poe",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "richardson-messages-papers-monroe": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "richardson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "richardson-messages-papers-washington": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "richardson",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
