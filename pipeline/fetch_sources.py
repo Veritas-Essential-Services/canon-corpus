@@ -1634,6 +1634,19 @@ GITENBERG = {
                     "32980ce0f795d24502dd46a36fcd5fe9e64428f5", "21765-0.txt"),
                    ("The-Metamorphoses-of-Ovid-Books-VIII-XV_26073",
                     "3cb226269600e0d797374388d202328e58e76fdf", "26073-0.txt")],
+    # The children's classics (2026-12-24): books with a reading companion, brought in for their plates.
+    # Slugs are the ones the author shelves already name (carroll_shelf.json, baum_shelf.json, ...).
+    "carroll-alice-wonderland": [("Alice-s-Adventures-in-Wonderland_11",
+                                  "7f18748e114b994d5d9454d5793581bc0b9cf9d7", "11-0.txt")],
+    "carroll-looking-glass": [("Through-the-Looking-Glass_12",
+                               "46dc9d18c6a61f94f15e9fb8977416c167fb3415", "12-0.txt")],
+    "baum-wonderful-wizard-of-oz": [("The-Wonderful-Wizard-of-Oz_55",
+                                     "d19a4315b7c6f4471de8840a1a81609b34841dff", "55.txt")],
+    "pyle-king-arthur": [("The-Story-of-King-Arthur-and-his-Knights_60184",
+                          "c8782cad7daef9092ef9d063b485bab4e63d3888", "60184-0.txt")],
+    "stevenson-kidnapped": [("Kidnapped_421", "9c8d81a8c5a780094821215c578e9ec0f33461fa", "421-0.txt")],
+    "defoe-robinson-crusoe": [("The-Life-and-Adventures-of-Robinson-Crusoe_521",
+                               "8de290556fe8c5c6d41e5547bead2a5032722f44", "521-0.txt")],
 }
 GITENBERG_RAW = "https://raw.githubusercontent.com/GITenberg/{repo}/{commit}/{fn}"
 
@@ -2574,6 +2587,15 @@ def se_books():
     for who, shelf in author_shelves()["shelves"].items():
         for slug, row in shelf.get("standard_ebooks", {}).items():
             out[slug] = dict(row, author=row.get("author") or shelf["author"])
+    # The books a Public Domain Day opened (2026-12-24): pd<year>_shelf.json, pinned by pipeline/pin_se.py on the
+    # day and never before it. Empty until then.
+    import glob, json
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(AUTHOR_SHELVES), "pd2???_shelf.json"))):
+        with open(path, encoding="utf-8") as f:
+            for slug, row in json.load(f).get("_se_pins", {}).items():
+                if slug in out:
+                    raise ValueError(f"{slug} is pinned twice: author_shelves.json and {os.path.basename(path)}")
+                out[slug] = row
     return out
 
 def archive_gutenberg_books():
@@ -2598,17 +2620,13 @@ def se_gate(joined):
                            ("no US public-domain line", "believed to be in the united states public domain" in flat)) if not ok]
     return "; ".join(why)
 
-def fetch_se(slug, row, corpus=None, get=None):
-    """One Standard Ebooks book, joined from its pinned repository. Present: left alone."""
-    import hashlib
-    corpus = corpus or CORPUS
-    dest = os.path.join(corpus, "standardebooks", slug + ".xhtml")
-    if os.path.exists(dest) and os.path.getsize(dest) > 1000:
-        return "skip"
-    def _get(url):
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-            return r.read().decode("utf-8")
-    get = get or _get
+def _se_get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+        return r.read().decode("utf-8")
+
+def se_join(row, get=None):
+    """(the joined text of a Standard Ebooks book at row's commit, how many files), past the rights gate."""
+    get = get or _se_get
     url = lambda fn: SE_RAW.format(repo=row["repo"], commit=row["commit"], fn=fn)
     spine = se_spine(get(url("content.opf")))
     pre = row.get("files")
@@ -2620,6 +2638,16 @@ def fetch_se(slug, row, corpus=None, get=None):
     why = se_gate(joined)
     if why:
         raise RuntimeError(f"rights gate: {why}; refused")
+    return joined, len(take)
+
+def fetch_se(slug, row, corpus=None, get=None):
+    """One Standard Ebooks book, joined from its pinned repository. Present: left alone."""
+    import hashlib
+    corpus = corpus or CORPUS
+    dest = os.path.join(corpus, "standardebooks", slug + ".xhtml")
+    if os.path.exists(dest) and os.path.getsize(dest) > 1000:
+        return "skip"
+    joined, n = se_join(row, get)
     got = hashlib.sha256(joined.encode("utf-8")).hexdigest()
     if got != row["sha256"]:
         raise RuntimeError(f"sha256 {got[:12]}... is not the ledger's {str(row['sha256'])[:12]}...; refused")
@@ -2627,7 +2655,7 @@ def fetch_se(slug, row, corpus=None, get=None):
     with open(dest + ".tmp", "w", encoding="utf-8") as f:      # atomic, rule 5
         f.write(joined)
     os.replace(dest + ".tmp", dest)
-    return f"{len(take)} files, {len(joined):,} chars (sha256 checked)"
+    return f"{n} files, {len(joined):,} chars (sha256 checked)"
 
 def fetch_archive_gutenberg(slug, row, corpus=None):
     import hashlib

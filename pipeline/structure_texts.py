@@ -6591,6 +6591,9 @@ def convert_gutenberg_prose(path, slug, title, author, chapre):
 #             as two paragraphs);
 #   where     optional (paragraph, state) -> the finer place a paragraph names for itself: Hesiod's
 #             "(ll. 1-10)" and "Fragment #2", carried into the ref of it and of the paragraphs after.
+#   verse     optional True: a paragraph whose every line is indented is verse, its lines joined " / "
+#             (the author shelves' convention) instead of run together; a "* ..." footnote is not verse.
+#   title_case optional True: a title_next title printed in capitals is given in title case.
 # Unit ids are <slug>:<key>.<paragraph within the division>; paragraphs before the first heading
 # are not the work and are dropped (each config's start_at puts the first heading first).
 
@@ -6690,6 +6693,46 @@ def _ovid_part(m, st):
         key = f"{b}.f" + "-".join(str(n) for n in nums)
     return {"label": label + (f" {rng}" if rng else ""), "key": key}
 
+def _cc_title(s):
+    """A title printed in capitals, in title case, minding a word that opens with a quotation mark or
+    follows a colon: "THE “COVENANT”" -> "The “Covenant”"."""
+    return re.sub(r"([“‘\"]|: )([a-z])", lambda m: m.group(1) + m.group(2).upper(), _title_case(s))
+
+def _cc_chapter(m, st):
+    """"CHAPTER IV. The Rabbit Sends in a Little Bill" / "CHAPTER IV-- ..." / "4.  The Road Through the Forest"."""
+    n = int(m.group(1)) if m.group(1).isdigit() else _q_roman(m.group(1))
+    title = m.group(2).strip().rstrip(".")
+    title = _cc_title(title) if title.isupper() else title
+    return {"label": f"Chapter {sh_roman_to_str(n)}: {title}", "key": f"ch{n}"}
+
+def _cc_chapter_alone(m, st):
+    n = _q_roman(m.group(1))
+    return {"label": f"Chapter {sh_roman_to_str(n)}", "key": f"ch{n}", "title_next": True}
+
+# Pyle's King Arthur is two books (The Book of King Arthur, The Book of Three Worthies), each with a Foreword
+# or Prologue, then Parts, then Chapters, then a Conclusion. Keys are book.part.chapter: 2.1.3; what stands
+# before a book's first Part has part 0, what stands before a Part's first chapter has chapter 0.
+def _ka_front(m, st):
+    name = m.group(1).capitalize()
+    if name == "Foreword":
+        st["ka_fore"] = st.get("ka_fore", 0) + 1
+        st["book"], st["part"] = (0 if st["ka_fore"] == 1 else 2), 0   # the whole work's Foreword is book 0
+    elif name == "Prologue":
+        st["book"], st["part"] = max(st.get("book", 0), 1), 0
+    label = name if st["book"] == 0 else f"Book {sh_roman_to_str(st['book'])}, " + (
+        f"Part {sh_roman_to_str(st['part'])}, " if st["part"] else "") + name
+    return {"label": label, "key": f"{st['book']}.{st['part']}.{name.lower()}"}
+
+def _ka_part(m, st):
+    st["part"] = _q_roman(m.group(1))
+    return {"label": f"Book {sh_roman_to_str(st['book'])}, Part {m.group(1)}", "key": f"{st['book']}.{st['part']}.0",
+            "title_next": True}
+
+def _ka_chapter(m, st):
+    c = _Q_ORD[m.group(1).lower()]
+    return {"label": f"Book {sh_roman_to_str(st['book'])}, Part {sh_roman_to_str(st['part'])}, Chapter {sh_roman_to_str(c)}",
+            "key": f"{st['book']}.{st['part']}.{c}", "rubric_next": True}
+
 QUEUE_BOOKS = {
     "hesiod-evelyn-white": {
         "title": "The Works of Hesiod", "author": "Hesiod (tr. Hugh G. Evelyn-White)",
@@ -6771,6 +6814,71 @@ QUEUE_BOOKS = {
         "honesty": "Riley's literal prose; his braces marking words supplied in English are removed "
                    "(the words kept), his footnotes and his EXPLANATION commentary are not ingested",
     },
+    # ---- the children's classics (2026-12-24)
+    "carroll-alice-wonderland": {
+        "title": "Alice's Adventures in Wonderland", "author": "Lewis Carroll", "verse": True,
+        "source_note": "Project Gutenberg #11 by way of the GITenberg mirror",
+        "files": [{"start_at": r"^CHAPTER I\. ", "stop_at": r"^THE END$"}],
+        "scrub": [r"(?m)^[ \t]*\*(?:[ \t]+\*)+[ \t]*$", r"_"],
+        "rewrite": [(r"\[(‘[^\[\]()]*\))", r"(\1")],     # "[‘That’s Bill,’ thought Alice,)": the file's bracket slips
+        "heads": [(r"^CHAPTER ([IVXL]+)\.? (.+)$", _cc_chapter)],
+        "citation": "chapter + paragraph (carroll-alice-wonderland:ch4.7)",
+        "honesty": "Gutenberg's transcription (first published 1865); its capitals stand for Carroll's italics, "
+                   "and the Mouse's tale is not set in the shape of a tail. Lines of verse are parted by \" / \"",
+    },
+    "carroll-looking-glass": {
+        "title": "Through the Looking-Glass, and What Alice Found There", "author": "Lewis Carroll", "verse": True,
+        "source_note": "Project Gutenberg #12 by way of the GITenberg mirror",
+        "files": [{"start_at": r"^CHAPTER I\. ", "stop_at": r"^THE END$"}],
+        "scrub": [r"(?m)^[ \t]*\*(?:[ \t]+\*)+[ \t]*$", r"_"],
+        "heads": [(r"^CHAPTER ([IVXL]+)\.? (.+)$", _cc_chapter)],
+        "citation": "chapter + paragraph (carroll-looking-glass:ch4.7)",
+        "honesty": "Gutenberg's transcription (first published 1871); its capitals stand for Carroll's italics, "
+                   "and the chess diagram and preface are not in it. Lines of verse are parted by \" / \"",
+    },
+    "baum-wonderful-wizard-of-oz": {
+        "title": "The Wonderful Wizard of Oz", "author": "L. Frank Baum", "verse": True,
+        "source_note": "Project Gutenberg #55 by way of the GITenberg mirror",
+        "files": [{"start_at": r"^Introduction$", "start_min_line": 40, "stop_at": r"^End of Project Gutenberg"}],
+        "heads": [(r"^Introduction$", lambda m, st: {"label": "Introduction", "key": "intro"}),
+                  (r"^(\d{1,2})\.\s+([A-Z].+)$", _cc_chapter)],
+        "citation": "chapter + paragraph (baum-wonderful-wizard-of-oz:ch4.7)",
+        "honesty": "Gutenberg's transcription (first published 1900)",
+    },
+    "pyle-king-arthur": {
+        "title": "The Story of King Arthur and His Knights", "author": "Howard Pyle",
+        "source_note": "Project Gutenberg #60184 by way of the GITenberg mirror",
+        "files": [{"start_at": r"^Foreword\.$", "stop_at": r"^End of the Project Gutenberg|^Transcriber.s [Nn]ote"}],
+        "scrub": [r"\[Illustration[^\]]*\]", r"\[Sidenote:[^\]]*\]", r"(?m)^[ \t]*\*(?:[ \t]+\*)+[ \t]*$",
+                  r"(?m)^Contents\.?[ \t]*$.*?(?=^[ \t]*Prologue\.)", r"[_=]"],
+        "heads": [(r"^(Foreword|Prologue|Conclusion|CONCLUSION)\.?$", _ka_front),
+                  (r"^PART ([IVX]+)$", _ka_part),
+                  (r"^Chapter ([A-Z][a-z]+)\.$", _ka_chapter)],
+        "citation": "book.part.chapter + paragraph (pyle-king-arthur:2.1.3.5); each chapter's own heading is "
+                    "unit .0, marked heading: true; chapter 0 is what opens a Part",
+        "honesty": "Gutenberg's transcription of the 1903 first edition; italics are not carried, and Pyle's "
+                   "marginal summaries (sidenotes) and his picture titles are not ingested",
+    },
+    "stevenson-kidnapped": {
+        "title": "Kidnapped", "author": "Robert Louis Stevenson", "verse": True, "title_case": True,
+        "source_note": "Project Gutenberg #421 by way of the GITenberg mirror",
+        "files": [{"start_at": r"^CHAPTER I$", "stop_at": r"^End of the Project Gutenberg"}],
+        "heads": [(r"^CHAPTER ([IVXL]+)$", _cc_chapter_alone)],
+        "citation": "chapter + paragraph (stevenson-kidnapped:ch4.7)",
+        "honesty": "Gutenberg's transcription (first published 1886); Mrs. Stevenson's preface and the "
+                   "dedication are not ingested",
+    },
+    "defoe-robinson-crusoe": {
+        "title": "Robinson Crusoe", "author": "Daniel Defoe",
+        "scrub": [r"_"],
+        "source_note": "Project Gutenberg #521 (from the Seeley, Service edition, 1919) by way of the GITenberg mirror",
+        "files": [{"start_at": r"^CHAPTER I\W+START IN LIFE$",
+                   "stop_at": r"^\*\*\* ?END OF THE PROJECT GUTENBERG"}],
+        "heads": [(r"^CHAPTER ([IVXL]+)\W+([A-Z].+)$", _cc_chapter)],
+        "citation": "chapter + paragraph (defoe-robinson-crusoe:ch4.7)",
+        "honesty": "Gutenberg's transcription of the first part (1719), in the modern chapters of the Seeley "
+                   "edition: Defoe's own book has no chapters",
+    },
 }
 
 def convert_divided(paths, slug, cfg):
@@ -6802,6 +6910,10 @@ def convert_divided(paths, slug, cfg):
         p = re.sub(r"\s+", " ", para).strip()
         if not p:
             continue
+        if cfg.get("verse"):                  # a paragraph every line of which is indented is verse: keep its lines
+            vs = [ln for ln in para.split("\n") if ln.strip()]
+            if len(vs) > 1 and not vs[0].lstrip().startswith("*") and all(re.match(r"^[ \t]{2,}\S", ln) for ln in vs):
+                p = " / ".join(re.sub(r"\s+", " ", ln).strip() for ln in vs)
         hit = None
         if len(p) <= head_max:
             for rx, fn in heads:
@@ -6827,7 +6939,7 @@ def convert_divided(paths, slug, cfg):
         if mute or key is None:
             continue
         if title_next:
-            label, title_next = f"{label}: {p.rstrip('.')}", False
+            label, title_next = f"{label}: {_cc_title(p) if cfg.get('title_case') else p.rstrip('.')}", False
             continue
         if rubric_next:
             units.append({"id": f"{slug}:{key}.0", "ref": f"{label}, rubric", "text": p,

@@ -52,6 +52,25 @@ without them behaves as before):
       author cannot pass a text that never does. The rights gate requires
       the file's <availability> to state CC0 (tcp_rights); TCP's author,
       date and keyed-gap counts are recorded with the check.
+  "_opens": {slug: "2027-01-01"}  the day the item enters the US public domain
+      (2026-12-24, for the 1931 books). Before that day NOTHING is asked of the
+      network for it: the run prints "waits until <day>" and goes on. The day
+      is reckoned at UTC-10, so a server on UTC cannot open a book on the
+      evening of 31 December, while its copyright still runs. On and after the
+      day the rights gate accepts a printing no newer than the year that day
+      frees (the day's year - 96); a later or undated printing still needs
+      `_rights_checked`.
+  "_read_first": {slug: what to look for}  an item whose catalogue record cannot
+      be trusted to say which printing it is: refused, day or no day, until a
+      person has read its title page and listed it in `_rights_checked`.
+  "_sha1": {slug: sha1}  archive.org's own checksum of the file named, copied
+      from the item's catalogue record; a file that differs is refused.
+  "_pictures": {slug: [ia id, title, file, sha1]}  a scan wanted for its page
+      images, not its words (picture books): fetched only with --pictures, under
+      the same `_opens`, `_read_first`, rights and sha1 gates.
+  --plan  prints what a run would do today, item by item, and asks nothing of
+      the network. --plan --today 2027-01-01 pretends the day, for a rehearsal;
+      --today is refused without --plan.
   --verify --record writes "_checks" into the shelf (committed): per item,
       what the identity, rights-line and translator checks found, so the
       evidence outlives the gitignored fetch report.
@@ -59,7 +78,7 @@ The item's own identifier is removed from the text before any check: Google
 and IA scans often print it in the OCR, which let "ryle" pass for a tract
 that never names Ryle.
 """
-import gzip, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, gzip, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
@@ -222,7 +241,41 @@ def _check_identity(r, data, key, names, kind, surname=None, ident=None, transla
 
 LENDING = {"inlibrary", "printdisabled", "lendinglibrary"}  # not "internetarchivebooks": IA's own scans, PD ones included
 
-def ia_rights(ident):
+def us_today(now=None):
+    """The date in Hawaii (UTC-10), the last of the fifty states to reach a new
+    year: a book is out of US copyright once this says so."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return now.astimezone(datetime.timezone(datetime.timedelta(hours=-10))).date().isoformat()
+
+def waits(shelf, slug, today=None):
+    """The day this item opens, if it has not come; else None."""
+    day = shelf.get("_opens", {}).get(slug)
+    if day is not None and not re.fullmatch(r"\d{4}-\d\d-\d\d", str(day)):
+        raise ValueError(f"_opens[{slug!r}] is not a day: {day!r}")     # a typo must not read as open
+    return day if day and day > (today or us_today()) else None
+
+def free_through(shelf, slug):
+    """The last year whose books were free on the item's day: 2030-01-01 frees 1934."""
+    day = shelf.get("_opens", {}).get(slug)
+    return int(day[:4]) - 96 if day else 1929
+
+def check_sha1(shelf, slug, data):
+    want = shelf.get("_sha1", {}).get(slug)
+    got = hashlib.sha1(data).hexdigest()
+    if want and got != want:
+        raise RuntimeError(f"sha1 {got[:12]}... is not the shelf's {want[:12]}...; the archive's file changed: look before taking it")
+
+def ia_gate(shelf, slug, ident):
+    """Raise unless this archive.org item may be taken; return its rights record."""
+    why = shelf.get("_read_first", {}).get(slug)
+    if why and slug not in shelf.get("_rights_checked", {}):
+        raise RuntimeError(f"RIGHTS: read the title page first ({why}), then list the slug in _rights_checked")
+    rec = ia_rights(ident, free_through(shelf, slug))
+    if not rec["ia_rights"].startswith("ok") and slug not in shelf.get("_rights_checked", {}):
+        raise RuntimeError(f"RIGHTS: {rec['ia_rights']}; read the title page, then list the slug in _rights_checked")
+    return rec
+
+def ia_rights(ident, through=1929):
     """The rights gate for an archive.org item, from its catalogue record. A
     published year of 1930 or later, or a lending-library collection (the
     controlled-lending scans of in-copyright books), is flagged CHECK; the
@@ -230,7 +283,9 @@ def ia_rights(ident):
     The caller refuses anything that is not "ok" (fixed 2026-10-03: an
     unreachable catalogue used to read "unchecked" and slip past a gate that
     only refused "CHECK"). The latest year on the record decides: "1965
-    [c1890]" is a 1965 printing, not an 1890 one (it used min, 2026-10-03)."""
+    [c1890]" is a 1965 printing, not an 1890 one (it used min, 2026-10-03).
+    `through`: the last year taken as free (1929, the gate's old line, unless
+    the shelf's `_opens` gives the item a later one)."""
     rec = {"ia_rights": "unchecked"}
     try:
         m = json.loads(get(f"https://archive.org/metadata/{ident}/metadata", tries=3))["result"]
@@ -247,7 +302,7 @@ def ia_rights(ident):
                 "ia_possible_copyright_status": m.get("possible-copyright-status"),
                 "ia_lending": sorted(set(cols) & LENDING) or None})
     why = []
-    if years and max(years) >= 1930:
+    if years and max(years) > through:
         why.append(f"published {max(years)}")
     if not years:
         why.append("no date on the record")
@@ -359,7 +414,7 @@ def checks_for(slug, kind, data, url, shelf, key, names, ident):
         if slug in shelf.get("_rights_checked", {}):
             r["rights_override"] = shelf["_rights_checked"][slug]
     elif kind == "ia":
-        r.update(ia_rights(ident))
+        r.update(ia_rights(ident, free_through(shelf, slug)))
         if slug in shelf.get("_rights_checked", {}):
             r["rights_override"] = shelf["_rights_checked"][slug]
     return r
@@ -441,6 +496,44 @@ def jobs_for(shelf, name):
                      ".xhtml", "se"))
     return jobs
 
+def plan(shelf, name, today=None):
+    """--plan: what a run would do, item by item, with no network at all."""
+    today = today or us_today()
+    n = {"fetch": 0, "wait": 0, "read": 0}
+    rows = [(j[0], j[1], j[4], j[2]) for j in jobs_for(shelf, name)] + \
+           [(s, r[1], "pictures", f"https://archive.org/details/{r[0]}") for s, r in shelf.get("_pictures", {}).items()]
+    for slug, title, kind, url in rows:
+        day = waits(shelf, slug, today)
+        read = slug in shelf.get("_read_first", {}) and slug not in shelf.get("_rights_checked", {})
+        what = f"waits until {day}" if day else "title page to read first" if read else "fetch"
+        n["wait" if day else "read" if read else "fetch"] += 1
+        print(f"{what:26} {kind:9} {slug}  {url}")
+    print(f"on {today}: {n['fetch']} to fetch, {n['read']} to read first, {n['wait']} waiting")
+    return n
+
+def pictures(shelf, out):
+    """--pictures: the page images of the `_pictures` rows, through the same gates."""
+    bad = []
+    for slug, (ident, title, fname, sha1) in shelf.get("_pictures", {}).items():
+        dest = os.path.join(out, slug + os.path.splitext(fname)[1])
+        day = waits(shelf, slug)
+        if day:
+            print(slug, "waits until", day, flush=True); continue
+        if os.path.exists(dest):
+            print(slug, "kept", flush=True); continue
+        try:
+            ia_gate(shelf, slug, ident)
+            data = get(f"https://archive.org/download/{ident}/" + urllib.parse.quote(fname))
+            check_sha1({"_sha1": {slug: sha1}}, slug, data)
+            open(dest + ".tmp", "wb").write(data)
+            os.replace(dest + ".tmp", dest)
+            print(slug, "fetched", len(data), flush=True)
+        except Exception as e:
+            bad.append(slug)
+            print(slug, "FAILED", e, flush=True)
+        time.sleep(1)
+    print(f"pictures: {len(bad)} failed: {bad}")
+
 def main():
     if len(sys.argv) < 2 or sys.argv[1] in ("-h", "--help"):
         print(__doc__)
@@ -459,12 +552,26 @@ def main():
     os.makedirs(out, exist_ok=True)
     skip = set(w.lower() for w in shelf.get("_name_words", [])) | {"works", "volume", "vol"}
     names = set(w.lower() for w in shelf.get("_name_words", []))
+    if "--plan" in sys.argv[2:]:
+        i = sys.argv.index("--today") if "--today" in sys.argv else 0
+        return plan(shelf, name, sys.argv[i + 1] if i else None)
+    if "--today" in sys.argv:
+        sys.exit("--today only goes with --plan: nothing is fetched on a pretended day")
+    if "--pictures" in sys.argv[2:]:
+        return pictures(shelf, out)
     if "--verify" in sys.argv[2:]:
         return verify(name, shelf, out, skip, names, record="--record" in sys.argv[2:])
     rep_path = os.path.join(out, f"{name}_fetch_report.json")
     report = json.load(open(rep_path)) if os.path.exists(rep_path) else {}
+    waiting = []
     for slug, title, url, ext, kind in jobs_for(shelf, name):
         dest = os.path.join(out, slug + ext)
+        day = waits(shelf, slug)
+        if day:                                   # still in copyright: ask the network nothing
+            report[slug] = {"status": "waits", "opens": day}
+            waiting.append(slug)
+            print(slug, "waits until", day, flush=True)
+            continue
         if os.path.exists(dest) and os.path.getsize(dest) > 5000:
             prev = report.get(slug, {})
             report[slug] = {**prev, "status": "kept", "bytes": os.path.getsize(dest), "url": url}
@@ -499,9 +606,8 @@ def main():
                 if not r["tcp_rights"].startswith("ok"):
                     raise RuntimeError(f"RIGHTS: {r['tcp_rights']}")
             if kind == "ia":
-                r.update(ia_rights(ident_of(shelf, slug, kind)))
-                if not r["ia_rights"].startswith("ok") and slug not in shelf.get("_rights_checked", {}):
-                    raise RuntimeError(f"RIGHTS: {r['ia_rights']}; read the title page, then list the slug in _rights_checked")
+                r.update(ia_gate(shelf, slug, ident_of(shelf, slug, kind)))
+            check_sha1(shelf, slug, data)
             open(dest + ".tmp", "wb").write(data)
             os.replace(dest + ".tmp", dest)
             report[slug] = r
@@ -517,7 +623,7 @@ def main():
     # entries since moved to _pending or _alternates
     current = {j[0] for j in jobs_for(shelf, name)}
     bad = [s for s, r in report.items() if s in current and r["status"] == "FAILED"]
-    print(f"{len(current)} items, {len(bad)} failed: {bad}")
+    print(f"{len(current)} items, {len(bad)} failed: {bad}" + (f"; {len(waiting)} wait for their day" if waiting else ""))
 
 if __name__ == "__main__":
     main()

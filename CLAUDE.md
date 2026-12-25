@@ -233,6 +233,9 @@ The living truth for project state is the Obsidian vault:
     python3 tests/art_harvest_test.py                  # 26 offline checks
     python3 pipeline/build_stories.py [--check]        # Illustrated Classics story layer: scenes + figures -> uids (mint 0)
     python3 tests/stories_test.py                      # data/stories/ and data/art/illustrated-classics/, offline
+    python3 pipeline/fetch_shelf.py pd2027 --plan [--today 2027-01-01]  # the 1931 books: what a run would take (docs/PUBLIC-DOMAIN-DAY-2027.md)
+    python3 pipeline/pin_se.py pd2027                  # on the day: pin + fetch the Standard Ebooks ones, then structure_texts.py
+    python3 tests/pd_day_test.py                       # the lock: nothing is asked for before its day (offline)
     python3 pipeline/build_kipling_shelf.py [--check]  # the Kipling shelf's work uids (kipling:<work>); --check mints 0
     python3 tests/kipling_shelf_test.py                # the Kipling ledger, offline
     python3 tests/author_shelves_test.py               # the Tolkien/Lewis/Sayers/Chesterton shelves: SE fetcher, gate, converters, offline
@@ -884,6 +887,11 @@ The living truth for project state is the Obsidian vault:
   archive.org scan. `_waiting` (1932-1940 books, on the house release queue), `_pending` and `_excluded`
   are the completeness note.
 
+- The children's classics (2026-12-24): six more `QUEUE_BOOKS` from the GITenberg mirror, pinned by commit, brought in so
+  their pictures have a text to stand in (plates: wordhoard `apps/armarium/data/plates/`): `carroll-alice-wonderland`,
+  `carroll-looking-glass`, `baum-wonderful-wizard-of-oz`, `pyle-king-arthur` (two books, `2.1.3.5` = book.part.chapter.par),
+  `stevenson-kidnapped`, `defoe-robinson-crusoe`. New options of `convert_divided`: `verse`, `title_case`.
+
 - The author shelves (2026-11-03): `pipeline/author_shelves.json` is the ledger for Tolkien, Lewis, Sayers and
   Chesterton. Fetched here: ten Standard Ebooks productions read from SE's GitHub repositories PINNED to a commit
   and to the sha256 of the joined spine (`fetch_se`; SE's CC0 and US-public-domain lines are a gate), and
@@ -891,6 +899,12 @@ The living truth for project state is the Obsidian vault:
   `convert_se_book` (SE's marked sections, verse lines joined " / ", a numbered stanza at its own number:
   `lewis-dymer:1.3`) and `convert_middle_english_vocabulary` (one unit per entry, `A.12`). Every title still in
   US copyright is on wordhoard's apps/thewordhoard/data/author-shelves.json and its release queue, never here.
+- Public Domain Day shelves (2026-12-24): `pipeline/pd<year>_shelf.json`, the books that open on 1 January of that
+  year. Each row is a recipe, never a text; `_opens` is a lock in fetch_shelf.py and pin_se.py (reckoned in Hawaii),
+  so nothing is asked of the network before the day. 🔴 Never take a row out of `_opens` to get past it. Pinned
+  Standard Ebooks books sit in `_se_pins` and fetch_sources.se_books() reads them. The day's steps:
+  docs/PUBLIC-DOMAIN-DAY-2027.md.
+
 - unscanner/ — the Unscanner, Phase A (2026-10-16): a scanned PD book -> tesseract hOCR -> layout
   (indent = paragraph, folios and running heads by position, plates from the ink) -> reflowed HTML,
   faithful page HTML in the closest open typeface, EPUB, corpus units, and a review sheet. Rights
