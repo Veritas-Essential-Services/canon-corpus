@@ -69,11 +69,13 @@ Batch 4 (the other kinds, same day) is below; the counts after it are in its tab
 
 A second pass by hand added 16 more: the Gettysburg Address, Douglass's "What to the Slave Is the Fourth of July?" (the extract he printed in My Bondage and My Freedom), Luther's Ninety-five Theses, Open Letter to the Christian Nobility and Babylonian Captivity (the 1915 Philadelphia Works), Emerson's Self-Reliance, The Legend of Sleepy Hollow, The Jumping Frog (English text only), Forster's The Machine Stops, Perrault's Cinderella, Moodie's Burning the Fallow, four Aesop fables and two stories from Abbott's The Child at Home. Four more books went on the prose shelf for them.
 
+A third pass searched the school readers the reading lists drew from (McGuffey's Third, Fifth and Sixth, Elson's Book Four) and the Grimm and Perrault books already held: 29 more cut, among them fifteen McGuffey lessons, Hansel and Gretel, Rumpelstiltskin, Snow-white, The Elves and the Shoemaker, Perrault's Sleeping Beauty and Little Red Riding-Hood, and Baldwin's Damon and Pythias and Sword of Damocles. Two Cinderella rows are `held` as the same text as the-glass-slipper. Twenty rows are now `notpd`: the Omnibus volumes' modern essays, Flannery O'Connor, and Benét's The Devil and Daniel Webster (1936, renewal not checked).
+
 Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, Douglass, the Treaty of Versailles, Kant), which sit inside larger books under headings the title search cannot match, so they need locating by hand.
 
 | Status | Rows |
 |---|---|
-| `ok` | 986 |
-| `held` | 139 |
-| `todo` | 401 |
-| `notpd` | 42 |
+| `ok` | 1015 |
+| `held` | 141 |
+| `todo` | 350 |
+| `notpd` | 62 |
