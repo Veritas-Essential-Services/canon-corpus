@@ -247,6 +247,9 @@
   "trench-poems-sonnets-trench": [
    "chenevix trench",
    "r. c. trench"
+  ],
+  "tennyson-in-memoriam": [
+   "tennyson"
   ]
  },
  "ccel": {},
@@ -350,6 +353,10 @@
   "tennyson-princess": [
    791,
    "Alfred Tennyson, The Princess (PG edition)"
+  ],
+  "tennyson-in-memoriam": [
+   70950,
+   "Alfred Tennyson, In Memoriam (London: Moxon, 1850)"
   ]
  },
  "internet_archive": {
@@ -672,6 +679,15 @@
    "pg_translator": null
   },
   "tennyson-princess": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "tennyson",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "tennyson-in-memoriam": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
    "name_check": "surname",
