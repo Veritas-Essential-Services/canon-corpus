@@ -437,6 +437,40 @@ too (first printings, London/Putnam, Greek kept), so the set runs from vol. I;
 the coordinator's call, easy to undo. Perseus's 14 Babbitt texts on the shelf
 are the same translation from those two volumes, English only; both kept.
 
+## Batch 17 (2026-12-25): US religious publishers on archive.org
+
+Source: archive.org's open items of 1931-63 whose publisher field names a US
+religious house (Abingdon, Cokesbury, Revell, Eerdmans, Zondervan, Moody
+Press, Westminster Press, Judson, Broadman, Fortress, Muhlenberg, Augsburg,
+Van Kampen, Wilde, Loizeaux, Bethany Press, Baker Book House): 1,796 hits,
+660 books once nurseries, colleges and periodicals were dropped. Each was run
+through renewal_check (author plus title, title under any name), then against
+its author's whole 1931-63 renewal list by title words. Left out before any
+reading: translations of foreign works (Brunner, Nygren, Thielicke, Niesel,
+Noth, Weiser, Kohler, Mowinckel, Althaus and others), British authors whose
+books came out first in London (Rowley, Weatherhead, Sangster, Snaith,
+Barclay, Neill and others), the Library of Christian Classics and the
+Interpreter's Bible (many hands, some British; for Adam), and nineteenth-
+century reprints (Maclaren, Trench, Hodge, Schaff, Alford: free by date
+already).
+
+297 were downloaded and their front matter read by script: copyright line,
+"translated", "first published in Great Britain", "printed in the United
+States", and the author's name in the text. 269 pass. They are NOT
+shelved: Adam (2026-12-25) wants the library to hold digital transcriptions,
+not scans that must be OCR'd and reprocessed, and every one of these is an
+archive.org scan. They are listed as candidates, with imprint and renewal
+evidence, in `docs/nonrenewal-candidates/batch17-religious-presses.tsv`, to
+wait on the plan in "Plan a light, text-only library". 28 are left out (skipped list in the batch 17 notes): 11 marked as
+translations, 10 whose OCR never shows the author's name, one renewed
+(Jackson's *Understanding Grief*, 1957), two anthologies that reprint renewed
+poems, one British first edition, two duplicates of books already shelved.
+
+Not taken, for Adam: archive.org also holds open runs of *Moody Monthly*
+(1931-53, 373 issues) and the *Westminster Theological Journal* (1938-63).
+Magazines were seldom renewed, but each article can be, so they are a
+separate question.
+
 ## Resume point
 
 Next, in order:
@@ -460,7 +494,9 @@ Next, in order:
    London (a simultaneous US publication is not restorable): Lanes B and C
    own those shelves; send them the list, do not shelve directly.
 5. Bloom-list candidates go to Lane B's staging area only (Adam, 10/27).
-6. Batch 14-15's IA pass over shelved authors is done. Next: US religious and
+6. HOLD (Adam 2026-12-25): add only books with a real digital transcription
+   (Gutenberg, CCEL, Standard Ebooks, Perseus and the like); scans go on a
+   candidate list until the text-only plan is settled. Batch 14-15's IA pass over shelved authors is done. Next: US religious and
    classical-education authors not yet shelved (rebuild candidate lists with an IA advancedsearch
    per shelf name form, `date:[1931-01-01 TO 1963-12-31]`,
    `-access-restricted-item:true`, then renewal_check plus a hand read of the
