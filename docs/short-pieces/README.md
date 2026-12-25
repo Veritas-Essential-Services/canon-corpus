@@ -61,9 +61,17 @@ Batch 3 (hymns, same day) is below; the counts after both are in its table.
 
 How Great Thou Art (Hine, 1949) and Day by Day (Skoog's English, 1931) are now `notpd`. The 56 hymns left todo are mostly gospel songs from 1895 to 1923 and English hymns (The King of Love, Immortal, Invisible, For All the Saints) that no clean words-only hymnal searched holds. The music editions on the Internet Archive (the 1905 Methodist Hymnal, Hymns Ancient and Modern, the English Hymnal, Tabernacle Hymns) were tried and dropped, because their OCR mixes the words with the music.
 
+Batch 4 (the other kinds, same day) is below; the counts after it are in its table.
+
+## Batch 4: stories, fairy tales, fables and speeches (2026-12-24)
+
+46 more pieces cut by the same title search, run over about 670 more Gutenberg books (each listed author's story, essay and speech collections, plus Lang's fairy books, Baldwin's story books and other school anthologies). Most come from books other shelves already hold: Lang's Blue Fairy Book, Baldwin's Fifty Famous Stories, Joyce's Dubliners, Twain's speeches, Chesterton, Tennyson's Idylls. Eight new books are on `pipeline/short-pieces-prose_shelf.json` (Perrault's Tales of Passed Times, Stickney's two Andersen volumes, Gilbert's Bab Ballads, Jewett's Best Stories, Van Dyke's The Mansion, Poe selections, an Aesop). Three pieces that are whole Gutenberg books (Bartleby, The Gift of the Magi, The Mansion) are cut to the end of the text.
+
+Most of the remaining todo rows are speeches, documents and excerpts (Lincoln, Douglass, the Treaty of Versailles, Kant), which sit inside larger books under headings the title search cannot match, so they need locating by hand.
+
 | Status | Rows |
 |---|---|
-| `ok` | 924 |
-| `held` | 138 |
-| `todo` | 464 |
+| `ok` | 970 |
+| `held` | 139 |
+| `todo` | 417 |
 | `notpd` | 42 |
