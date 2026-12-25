@@ -322,6 +322,9 @@
   ],
   "caldecott-babes-wood-snow": [
    "caldecott"
+  ],
+  "fanciulli-little-blue-man": [
+   "fanciulli"
   ]
  },
  "ccel": {},
@@ -553,6 +556,10 @@
   "edgeworth-purple-jar-parent": [
    "earlylessonswith00edgeuoft",
    "Maria Edgeworth, Early Lessons: Rosamond, Frank, Harry and Lucy..., ill. F. A. Fraser (London: Routledge, n.d., late 19th c.)"
+  ],
+  "fanciulli-little-blue-man": [
+   "littleblueman00fanc",
+   "Giuseppe Fanciulli, The Little Blue Man, tr. May M. Sweet, Boston: Houghton Mifflin, 1926"
   ]
  },
  "_rights_checked": {
@@ -1116,6 +1123,17 @@
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null,
    "rights_override": "Routledge, 'Early Lessons', undated (catalogued '19--'); Edgeworth's text of 1801 with F. A. Fraser's illustrations"
+  },
+  "fanciulli-little-blue-man": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "fanciulli",
+   "identity": "ok",
+   "ia_rights": "ok: published 1926",
+   "ia_date": "1926",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
   }
  }
 }

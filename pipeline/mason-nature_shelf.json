@@ -273,6 +273,9 @@
   ],
   "white-natural-history-selborne": [
    "gilbert white"
+  ],
+  "fournier-wonders-of-physical-science": [
+   "fournier"
   ]
  },
  "ccel": {},
@@ -316,6 +319,10 @@
   "white-natural-history-selborne": [
    1408,
    "Gilbert White, The Natural History of Selborne (PG edition)"
+  ],
+  "fournier-wonders-of-physical-science": [
+   78559,
+   "E. E. Fournier d'Albe, Wonders of Physical Science (London: Macmillan, 1910)"
   ]
  },
  "internet_archive": {
@@ -584,6 +591,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "gilbert white",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "fournier-wonders-of-physical-science": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "fournier",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
