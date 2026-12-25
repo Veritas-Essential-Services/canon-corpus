@@ -27,7 +27,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20140834	1931	Easy to Kill (Madame Storey #5)	Footner, Hulbert		renewal found with every title word (likely renewed)
 20140890	1931	Shadows on the Rock	Cather, Willa		renewal found with every title word (likely renewed)
 20141045	1931	Echoes of the Jazz Age, from Scribner's Magazine, November 1931, Volume XC, Number 5	Fitzgerald, F. Scott (Francis Scott Key)	Scribner's Magazine	magazine origin: periodical renewals filed under the magazine are not fully in the data
-20141097	1931	Cadillac. Knight Errant of the Wilderness, Founder of Detroit, Governor of Louisiana from the Great Lakes to the Gulf	Laut, Agnes Christina	The Bobbs-Merrill Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20141097	1931	Cadillac. Knight Errant of the Wilderness, Founder of Detroit, Governor of Louisiana from the Great Lakes to the Gulf	Laut, Agnes Christina	The Bobbs-Merrill Company	renewed: Cadillac, R227398
 201410C9	1931	Flowers for the Living. A Book of Short Stories.	McClung, Nellie Letitia	Thomas Allen	Faded Page transcribed a non-US edition
 201410M1	1931	Raiders of Spanish Peaks	Grey, Zane		renewal found with every title word (likely renewed)
 20141103	1931	Sanctuary	Faulkner, William		renewal found with every title word (likely renewed)
@@ -180,7 +180,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20190318	1932	Old Wine and New	Deeping, Warwick (George)		renewal found with every title word (likely renewed)
 20190523	1932	Wyoming	Grey, Zane	Walter J. Black, Inc.	renewed or pen-name renewal: R248923; R248924
 20190624	1932	Light in August	Faulkner, William		renewal found with every title word (likely renewed)
-20190758	1932	The Conquest of Our Western Empire	Laut, Agnes Christina	Robert M. McBride & Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20190758	1932	The Conquest of Our Western Empire	Laut, Agnes Christina	Robert M. McBride & Company	SHELVED nonrenewal-singles:laut-conquest-of-our-western-empire-1932 (batch 19: first publication settled)
 20190824	1932	The Lonesome Swamp Mystery [Hal Keen Mystery #6]	Fitzhugh, Percy Keese	Grosset & Dunlap	SHELVED percy-keese-fitzhugh:pkfitzhugh-lonesome-swamp-mystery
 20190866	1932	Presenting Lily Mars	Tarkington, Booth		renewal found with every title word (likely renewed)
 20190931	1932	The Postmaster-General	Belloc, Hilaire		renewal found with every title word (likely renewed)
@@ -289,7 +289,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20181047	1933	Miss Bishop	Aldrich, Bess Streeter		renewal found with every title word (likely renewed)
 20190170	1933	Skin and Bones	Smith, Thorne		renewal found with every title word (likely renewed)
 20190201	1933	Rider of the High Hills	Faust, Frederick Schiller		pulp serial origin
-20190435	1933	There are Victories	Harrison, Charles Yale	Covici Friede	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20190435	1933	There are Victories	Harrison, Charles Yale	Covici Friede	SHELVED nonrenewal-singles:harrison-there-are-victories-1933 (batch 19: first publication settled)
 20190436	1933	Miss Lonelyhearts	West, Nathanael		renewal found with every title word (likely renewed)
 20190739	1933	Tender is the Night	Fitzgerald, F. Scott (Francis Scott Key)		renewal found with every title word (likely renewed)
 20190762	1933	Bill Bolton and the Flying Fish	Sainsbury, Noel Jr.	The Goldsmith Publishing Company	already shelved from Project Gutenberg
@@ -586,7 +586,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20250128	1935	King of the Range	Faust, Frederick Schiller		renewal found with every title word (likely renewed)
 20250723	1935	Selected Short Stories of Sinclair Lewis	Lewis, Sinclair		renewal found with every title word (likely renewed)
 20251014	1935	Notes on Problems of Adjustment in Canada	Innis, Harold Adams	The University of Chicago Press	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
-20251018	1935	The Willoughbys	Brown, Alice	D. Appleton-Century Company, Inc.	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20251018	1935	The Willoughbys	Brown, Alice	D. Appleton-Century Company, Inc.	SHELVED nonrenewal-singles:brown-willoughbys-1935 (batch 19: first publication settled)
 20260243	1935	Dream Without Ending	Towle, Katherine Ursula	Longmans, Green and Co.	story collection (magazine pieces renewed one by one)
 20260423	1935	The Bobbsey Twins on a Ranch (Bobbsey Twins #28)	Stratemeyer Syndicate	Grosset & Dunlap	renewed (title variant): R290332
 20260640	1935	Tides of the Tantramar	Cunningham, Louis Arthur	The Penn Publishing Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
@@ -628,7 +628,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20170622	1936	Tawny	Clarke, Donald Henderson		renewal found with every title word (likely renewed)
 20170643	1936	The Scarlet Letter	Cummings, Raymond King		pulp or short magazine fiction: listed for Lane D, not shelved
 20170719	1936	Green Fingers: A Present for a Good Gardener	Arkell, Reginald		renewal found with every title word (likely renewed)
-20171203	1936	Political Contacts of the Hebrews with Assyria and Babylonia	Heidel, Alexander	Concordia Publishing House	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20171203	1936	Political Contacts of the Hebrews with Assyria and Babylonia	Heidel, Alexander	Concordia Publishing House	SHELVED nonrenewal-singles:heidel-political-contacts-hebrews-assyria-1936 (batch 19: first publication settled)
 20180246	1936	Black John of Halfaday Creek	Hendryx, James B.		renewal found with every title word (likely renewed)
 20180621	1936	Liquid Life	Hoar, Roger Sherman		pulp or short magazine fiction: listed for Lane D, not shelved
 20180704	1936	The Big Leaguer	Heyliger, William	The Goldsmith Publishing Company	SHELVED nonrenewal-singles:heyliger-big-leaguer-1936
@@ -828,7 +828,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20140829	1938	Snow White and the Seven Dwarfs [with coloured images]	Gág, Wanda	Coward, McCann & Geoghegan, Inc.	renewed (title variant): R360707; R354226
 20140928	1938	The Gracie Allen Murder Case (Philo Vance #11)	Wright, Willard Huntington		renewal found with every title word (likely renewed)
 201410C3	1938	Mr. Moto Is So Sorry (Mr. Moto #4)	Marquand, John P. (John Phillips)		renewal found with every title word (likely renewed)
-20150518	1938	They Still Draw Pictures: A collection of 60 drawings made by Spanish children during the war	The Spanish Child Welfare Association	The Spanish Child Welfare Association	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20150518	1938	They Still Draw Pictures: A collection of 60 drawings made by Spanish children during the war	The Spanish Child Welfare Association	The Spanish Child Welfare Association	SHELVED nonrenewal-singles:spanish-child-welfare-they-still-draw-pictures-1938 (batch 19: first publication settled)
 20160539	1938	The Summing Up	Maugham, W. Somerset (William Somerset)		renewal found with every title word (likely renewed)
 20160617	1938	Humor and Humanity: An Introduction to the Study of Humor	Leacock, Stephen Butler		renewal found with every title word (likely renewed)
 20170451	1938	A Summons from Mars	Fearn, John Russell		pulp or short magazine fiction: listed for Lane D, not shelved
@@ -858,7 +858,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20190508	1938	Malice of Men	Deeping, Warwick (George)		renewal found with every title word (likely renewed)
 20190708	1938	Back where I came from	Liebling, A. J.		renewal found with every title word (likely renewed)
 20190724	1938	Hollywood on the Moon (Tony Quade #1)	Kuttner, Henry		pulp or short magazine fiction: listed for Lane D, not shelved
-20190913	1938	The Mandrake Root	Ostenso, Martha	Dodd, Mead & Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20190913	1938	The Mandrake Root	Ostenso, Martha	Dodd, Mead & Company	SHELVED nonrenewal-singles:ostenso-mandrake-root-1938 (batch 19: first publication settled)
 20191036	1938	The Living Fire Menace: A Doc Savage Adventure (Doc Savage #61)	Davis, Harold A.	Doc Savage Magazine	magazine origin: periodical renewals filed under the magazine are not fully in the data
 20191222	1938	The Fashion in Shrouds (Albert Campion #11)	Allingham, Margery		renewal found with every title word (likely renewed)
 20200124	1938	Fortress of Solitude: A Doc Savage Adventure (Doc Savage #23)	Dent, Lester Bernard	Doc Savage Magazine	magazine origin: periodical renewals filed under the magazine are not fully in the data
@@ -912,7 +912,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20240317	1938	Mr. Zero	Elles, Dora Amy	J. B. Lippincott	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
 20240601	1938	The English Revolution, 1688-1689	Trevelyan, G. M. (George Macaulay)	Oxford University Press	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
 20250139	1938	Body Unidentified (Priestley #27)	Street, Cecil John Charles	Dodd, Mead & Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
-20250827	1938	The Lamp in the Valley	Stringer, Arthur	Bobbs-Merrill Company Inc.	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20250827	1938	The Lamp in the Valley	Stringer, Arthur	Bobbs-Merrill Company Inc.	SHELVED nonrenewal-singles:stringer-lamp-in-the-valley-1938 (batch 19: first publication settled)
 20250917	1938	The Economics of Conservation	Innis, Harold Adams	American Geographical Society	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
 20251035	1938	The Coasts of Chance: Evening at the Black Bull (The Coasts of Chance #1)	Bedford-Jones, Henry	Sun Publications	Blue Book magazine series (magazine origin)
 20251118	1938	Susannah at Boarding School (Susannah #3)	Denison, Muriel	Dodd, Mead & Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
@@ -1054,7 +1054,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20251129	1939	The Trampling Herd	Wellman, Paul Iselin		renewal found with every title word (likely renewed)
 20251214	1939	Western Union	Grey, Zane		renewal found with every title word (likely renewed)
 20260238	1939	A Pretty Country	Pinkerton, Robert E.		pulp or short magazine fiction: listed for Lane D, not shelved
-20260313	1939	The Cleverest Woman in the World and Other One-Act Plays	Stringer, Arthur	The Bobbs-Merrill Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20260313	1939	The Cleverest Woman in the World and Other One-Act Plays	Stringer, Arthur	The Bobbs-Merrill Company	plays (drama renewals not in the data)
 20260516	1939	Diana: A Strange Autobiography	Rummell, Frances V.		renewal found with every title word (likely renewed)
 20260901	1939	The Seventh Hour	Hill, Grace Livingston		renewal found with every title word (likely renewed)
 20261017	1939	Much Lost, More Won	Bedford-Jones, Henry		pulp or short magazine fiction: listed for Lane D, not shelved
@@ -1196,7 +1196,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20130528	1941	Aerita of the Light Country (The Light Country #3)	Cummings, Raymond King		pulp or short magazine fiction: listed for Lane D, not shelved
 20130624	1941	Onslaught of the Druid Girls	Cummings, Raymond King		pulp or short magazine fiction: listed for Lane D, not shelved
 20131109	1941	Forest Patrol	Kjelgaard, Jim (James Arthur)		renewal found with every title word (likely renewed)
-20140897	1941	Out of the Night	Krebs, Richard Julius Herman	Alliance Book Corporation	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20140897	1941	Out of the Night	Krebs, Richard Julius Herman	Alliance Book Corporation	SHELVED nonrenewal-singles:valtin-out-of-the-night-1941 (batch 19: first publication settled)
 20150115	1941	Dagger of the Mind	Fearing, Kenneth		renewal found with every title word (likely renewed)
 20160424	1941	By Bursting Flash Bulbs (Jimmie Drury Mystery #4)	Snell, Roy J.	Grosset & Dunlap	renewed (title variant): R451554
 20160624	1941	Blockade Runner	Jameson, Malcolm		pulp or short magazine fiction: listed for Lane D, not shelved
@@ -1220,7 +1220,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20190920	1941	The Colour Out of Space	Lovecraft, Howard Phillips		pulp or short magazine fiction: listed for Lane D, not shelved
 20191138	1941	Tarzan and the Castaways (Tarzan #24)	Burroughs, Edgar Rice	Edgar Rice Burroughs, Inc.	renewal or serial origin read by hand: not taken (see ledger)
 20191148	1941	Vengeance Trail	Faust, Frederick Schiller		renewal found with every title word (likely renewed)
-20191154	1941	The Men Around Churchill	Kraus, René	J. B. Lippincott Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20191154	1941	The Men Around Churchill	Kraus, René	J. B. Lippincott Company	SHELVED nonrenewal-singles:kraus-men-around-churchill-1941 (batch 19: first publication settled)
 20200128	1941	The Nine Days Wonder (The Operation Dynamo)	Masefield, John		renewal found with every title word (likely renewed)
 20200312	1941	The Green Eagle: A Doc Savage Adventure (Doc Savage #24)	Dent, Lester Bernard	Doc Savage Magazine	magazine origin: periodical renewals filed under the magazine are not fully in the data
 20200360	1941	The Hour Before the Dawn	Maugham, W. Somerset (William Somerset)		renewal found with every title word (likely renewed)
@@ -1352,16 +1352,16 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20241210	1942	Fox Island	Pinkerton, Kathrene		renewal found with every title word (likely renewed)
 20250502	1942	One More Such Victory	Towle, Katherine Ursula	Smith & Durrell	author's nationality not established
 20251218	1942	The Bobbsey Twins in the Land of Cotton (Bobbsey Twins #35)	Stratemeyer Syndicate	Grosset & Dunlap, Inc.	renewed (title variant): R472965
-20260235	1942	Intruders in Eden	Stringer, Arthur	The Bobbs-Merrill Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20260235	1942	Intruders in Eden	Stringer, Arthur	The Bobbs-Merrill Company	SHELVED nonrenewal-singles:stringer-intruders-in-eden-1942 (batch 19: first publication settled)
 20260312	1942	The Gay Galliard: The Love Story of Mary Queen of Scots	Irwin, Margaret		renewal found with every title word (likely renewed)
 20260407	1942	Novelty on Earth	Duley, Margaret		renewal found with every title word (likely renewed)
 20260713	1942	Valley of Night (Jasper Shrig Mysteries #8)	Farnol, John Jeffery		renewal found with every title word (likely renewed)
-20260762	1942	English Social History	Trevelyan, G. M. (George Macaulay)	Longmans, Green	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20260762	1942	English Social History	Trevelyan, G. M. (George Macaulay)	Longmans, Green	SHELVED nonrenewal-singles:trevelyan-english-social-history-1942 (batch 19: first publication settled)
 20261114	1942	Bluenose: A Portrait of Nova Scotia	Duncan, Dorothy		renewal found with every title word (likely renewed)
 20120918	1943	Rebel Siege	Kjelgaard, Jim (James Arthur)		renewal found with every title word (likely renewed)
 20130120	1943	Seven Sins	Ward, Arthur Henry		renewal found with every title word (likely renewed)
 20130218	1943	The Lady in the Lake	Chandler, Raymond		renewal found with every title word (likely renewed)
-20130903	1943	Inland Voices	Cave, Sally Bullock	The Christopher Publishing House	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20130903	1943	Inland Voices	Cave, Sally Bullock	The Christopher Publishing House	SHELVED nonrenewal-singles:cave-inland-voices-1943 (batch 19: first publication settled)
 20141243	1943	Western Star	Benét, Stephen Vincent		renewal found with every title word (likely renewed)
 20150114	1943	The Ideal	Weinbaum, Stanley G.		pulp or short magazine fiction: listed for Lane D, not shelved
 20150254	1943	Wings of Icarus	Cummings, Raymond King		pulp or short magazine fiction: listed for Lane D, not shelved
@@ -1413,8 +1413,8 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20251011	1943	Mother Russia	Hindus, Maurice Gerschon		renewal found with every title word (likely renewed)
 20260414	1943	My Native Land	Adamic, Louis		renewal found with every title word (likely renewed)
 20260452	1943	Survival	Bottome, Phyllis	Little, Brown and Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
-20260515	1943	The Ordeal of Sergeant Smoot	Placet, Leroi	Crown Publishers	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
-20260537	1943	Star in a Mist	Stringer, Arthur	The Bobbs-Merrill Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20260515	1943	The Ordeal of Sergeant Smoot	Placet, Leroi	Crown Publishers	SHELVED nonrenewal-singles:placet-ordeal-of-sergeant-smoot-1943 (batch 19: first publication settled)
+20260537	1943	Star in a Mist	Stringer, Arthur	The Bobbs-Merrill Company	SHELVED nonrenewal-singles:stringer-star-in-a-mist-1943 (batch 19: first publication settled)
 20260604	1943	Advance Agent	DeVoto, Bernard Augustine		renewal found with every title word (likely renewed)
 20260914	1943	Victoria Grandolet	Bellamann, Henry	Simon and Schuster	SHELVED nonrenewal-singles:bellamann-victoria-grandolet-1943
 20261050	1943	Mr. Mirakel	Oppenheim, E. Phillips		renewal found with every title word (likely renewed)
@@ -1602,7 +1602,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20260240	1946	Starling of the White House	Starling, Edmund William; Sugrue, Thomas Joseph		renewal found with every title word (likely renewed)
 20260420	1946	Nazi Conspiracy and Aggression (Vol. 4) (Red Series #4)	International Military Tribunal	U.S. Government Printing Office	Gutenberg holds this volume: take it from there
 20260509	1946	The Silver Strain	Pinkerton, Kathrene		renewal found with every title word (likely renewed)
-20260615	1946	Earth Could Be Fair—A Chronicle	Paassen, Pierre van	The Dial Press	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20260615	1946	Earth Could Be Fair—A Chronicle	Paassen, Pierre van	The Dial Press	SHELVED nonrenewal-singles:paassen-earth-could-be-fair-1946 (batch 19: first publication settled)
 20260856	1946	My San Francisco, A Wayward Biography	Atherton, Gertrude Franklin Horn		renewal found with every title word (likely renewed)
 20261046	1946	The Way of the North	Hendryx, James B.		renewal found with every title word (likely renewed)
 20120102	1947	Buckskin Brigade	Kjelgaard, Jim (James Arthur)		renewal found with every title word (likely renewed)
@@ -1698,11 +1698,11 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20211223	1948	Mostly California	Blanding, Don		renewal found with every title word (likely renewed)
 20220271	1948	I Hear Adventure Calling	Loring, Emilie		renewal found with every title word (likely renewed)
 20220436	1948	Castle in the Swamp, A Tale of Old Carolina	Marshall, Edison		renewal found with every title word (likely renewed)
-20220449	1948	The Tower of Terzel	Paassen, Pierre van	The Dial Press	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20220449	1948	The Tower of Terzel	Paassen, Pierre van	The Dial Press	SHELVED nonrenewal-singles:paassen-tower-of-terzel-1948 (batch 19: first publication settled)
 20220624	1948	Ex Machina (Gallegher #5)	Kuttner, Henry		pulp or short magazine fiction: listed for Lane D, not shelved
 20220709	1948	I Married a Dead Man	Hopley-Woolrich, Cornell George		renewal found with every title word (likely renewed)
 20220832	1948	The Faceless Men	Zagat, Arthur Leo		pulp or short magazine fiction: listed for Lane D, not shelved
-20230120	1948	Red Wine of Youth, A Life of Rupert Brooke	Stringer, Arthur	The Bobbs-Merrill Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20230120	1948	Red Wine of Youth, A Life of Rupert Brooke	Stringer, Arthur	The Bobbs-Merrill Company	SHELVED nonrenewal-singles:stringer-red-wine-of-youth-1948 (batch 19: first publication settled)
 20230143	1948	Raintree County	Lockridge Jr., Ross		renewal found with every title word (likely renewed)
 20230205	1948	The Cleft Rock	Hobart, Alice Tisdale		renewal found with every title word (likely renewed)
 20230624	1948	The Mountains Have a Secret	Upfield, Arthur W.		renewal found with every title word (likely renewed)
@@ -1715,7 +1715,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20250134	1948	Schizophrenic	Loomis, Noel		pulp or short magazine fiction: listed for Lane D, not shelved
 20250135	1948	Softie	Loomis, Noel		pulp or short magazine fiction: listed for Lane D, not shelved
 20251016	1948	Hickory, Dickory, Death!	Cummings, Raymond King	Columbia Publications, Inc.	magazine origin: periodical renewals filed under the magazine are not fully in the data
-20251102	1948	Nobody’s Fool	Harrison, Charles Yale	Henry Holt and Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20251102	1948	Nobody’s Fool	Harrison, Charles Yale	Henry Holt and Company	renewed: Nobody's Fool, R638755
 20251215	1948	Elizabeth--Captive Princess (Queen Elizabeth #2)	Irwin, Margaret		renewal found with every title word (likely renewed)
 20260502	1948	Fighting Man	Gruber, Frank		renewal found with every title word (likely renewed)
 20260505	1948	Search for a Soul	Bottome, Phyllis	Reynal & Hitchcock	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
@@ -1758,7 +1758,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20230744	1949	Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10 (Oct 1946-Apr 1949) (Vol. 3) (Green Series #3)	International Military Tribunal	U.S. Government Printing Office	SHELVED nonrenewal-singles:nuernberg-trials-of-war-criminals-before-the-nuernberg-v3-1949
 20250415	1949	The God-Seeker	Lewis, Sinclair		renewal found with every title word (likely renewed)
 20250926	1949	The Sign of the Crooked Arrow (Hardy Boys #28)	Stratemeyer Syndicate	Grosset & Dunlap	renewed (title variant): R632972
-20250933	1949	Beverly Gray’s Vacation (Beverly Gray #19)	Blank, Clarissa Mabel	Grosset & Dunlap	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20250933	1949	Beverly Gray’s Vacation (Beverly Gray #19)	Blank, Clarissa Mabel	Grosset & Dunlap	renewed: Beverly Gray's Vacation, R660579
 20251234	1949	Between the Gold and Iron Curtains	Innis, Harold Adams	University of Toronto	Faded Page transcribed a non-US edition
 20260101	1949	Gypsy Sixpence	Marshall, Edison		renewal found with every title word (likely renewed)
 20260123	1949	Death Trail	Cummings, Raymond King	Crack Detective Stories	magazine origin: periodical renewals filed under the magazine are not fully in the data
@@ -1816,7 +1816,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20220814	1950	Carry Me Home	Kuttner, Henry		renewal found with every title word (likely renewed)
 20220818	1950	Rommel, The Desert Fox	Young, Desmond		renewal found with every title word (likely renewed)
 20221225	1950	A Man with Women	Runbeck, Margaret Lee		pulp or short magazine fiction: listed for Lane D, not shelved
-20230304	1950	Recipes from the Borden Kitchen	Anonymous	Borden Food Company	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20230304	1950	Recipes from the Borden Kitchen	Anonymous	Borden Food Company	SHELVED nonrenewal-singles:borden-recipes-from-the-borden-kitchen-1950 (batch 19: first publication settled)
 20230515	1950	The Plot Against Miss Pomeroy	Lewi, Charlotte Armstrong		pulp or short magazine fiction: listed for Lane D, not shelved
 20230605	1950	Annihilation! [AKA Fool's Paradise]	Fearn, John Russell		pulp or short magazine fiction: listed for Lane D, not shelved
 20230741	1950	Mischief	Lewi, Charlotte Armstrong		renewal found with every title word (likely renewed)
@@ -1900,7 +1900,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20200140	1952	Survival	Wyndham, John		pulp or short magazine fiction: listed for Lane D, not shelved
 20200147	1952	The Wheel	Wyndham, John		pulp or short magazine fiction: listed for Lane D, not shelved
 20200425	1952	The Comancheros	Wellman, Paul Iselin		renewal found with every title word (likely renewed)
-20210102	1952	The Mystery at the Ski Jump (Nancy Drew Mystery #29)	Sasse, Alma	Grosset & Dunlap	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20210102	1952	The Mystery at the Ski Jump (Nancy Drew Mystery #29)	Sasse, Alma	Grosset & Dunlap	renewed: The Mystery at the Ski Jump, RE74208
 20210246	1952	Alias Uncle Hugo (Hambledon #14)	Coles, Cyril Henry; Manning, Adelaide Frances Oke		renewal found with every title word (likely renewed)
 20210278	1952	The Forgotten One, and Other True Tales of the South Seas	Hall, James Norman		renewal found with every title word (likely renewed)
 20210524	1952	The Star Dummy	White, William Anthony Parker		renewal found with every title word (likely renewed)
@@ -2016,7 +2016,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20230239	1954	The Multi-Man	Fearn, John Russell		pulp or short magazine fiction: listed for Lane D, not shelved
 20230901	1954	Under Milk Wood	Thomas, Dylan		renewal found with every title word (likely renewed)
 20250311	1954	Sinister Stones	Upfield, Arthur W.		renewal found with every title word (likely renewed)
-20250702	1954	Stoneholt	Cave, Sally Bullock	The Christopher Publishing House	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20250702	1954	Stoneholt	Cave, Sally Bullock	The Christopher Publishing House	SHELVED nonrenewal-singles:cave-stoneholt-1954 (batch 19: first publication settled)
 20250835	1954	Banner in the Sky	Ullman, James Ramsey		renewal found with every title word (likely renewed)
 20251025	1954	Glory, God and Gold	Wellman, Paul Iselin		renewal found with every title word (likely renewed)
 20251202	1954	The Hooded Hawk Mystery (Hardy Boys #34)	Stratemeyer Syndicate	Grosset & Dunlap	renewed (title variant): RE144121
@@ -2224,7 +2224,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20221241	1961	The Chinese Nail Murders (Judge Dee #6)	van Gulik, Robert Hans	The University of Chicago Press	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
 20230213	1961	Lone Star Leader: Sam Houston	Bishop, Curtis		renewal found with every title word (likely renewed)
 20240708	1961	The Case of the Spurious Spinster [Perry Mason #67]	Gardner, Erle Stanley	William Morrow & Company, Inc.	renewed (title variant): RE417425
-20260618	1961	Always in August	Morse, Anne Christensen	Doubleday & Company, Inc.	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20260618	1961	Always in August	Morse, Anne Christensen	Doubleday & Company, Inc.	SHELVED nonrenewal-singles:head-always-in-august-1961 (batch 19: first publication settled)
 20260704	1961	The Infinite Moment	Wyndham, John		pulp or short magazine fiction: listed for Lane D, not shelved
 20261204	1961	West with the Vikings	Marshall, Edison		renewal found with every title word (likely renewed)
 20150555	1962	Hidden Trail	Kjelgaard, Jim (James Arthur)		renewal found with every title word (likely renewed)
@@ -2259,7 +2259,7 @@ fadedpage_id	first_published	title	authors	publisher	verdict
 20210525	1963	The Moonstone Castle Mystery (Nancy Drew Mystery #40)	Adams, Harriet Stratemeyer	Grosset & Dunlap	renewed (title variant): RE549847
 20221131	1963	The Emperor's Pearl (Judge Dee #10)	van Gulik, Robert Hans	Charles Scribner's Sons	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
 20221265	1963	Ring-a-Ding-Ding (Johnny Liddell #18)	Kane, Frank	Dell Publishing Co., Inc.	SHELVED nonrenewal-singles:kane-ring-a-ding-ding-1963
-20240704	1963	Everybody Adored Cara	Morse, Anne Christensen	The New American Library, Inc.	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
+20240704	1963	Everybody Adored Cara	Morse, Anne Christensen	The New American Library, Inc.	SHELVED nonrenewal-singles:head-everybody-adored-cara-1963 (batch 19: first publication settled)
 20250102	1963	Gunboats on the Lower Lakes During the Fenian Scare	Landon, Fred	National Museum of the Great Lakes	author not a US national (or not established): URAA may have restored it; needs first-publication place and author nationality
 20250902	1963	A Kind of Magic	Ferber, Edna		renewal found with every title word (likely renewed)
 20251228	1963	The Witch's House	Lewi, Charlotte Armstrong	International Polygonics, Ltd.	Faded Page transcribed a non-US edition
