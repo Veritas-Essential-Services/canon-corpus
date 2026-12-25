@@ -1,6 +1,6 @@
 {
   "status": "running",
   "holder": "Lane D (usage burn round 17)",
-  "heartbeat": "2026-12-25T05:45Z",
-  "resume": "RUNNING 2026-12-25. Round 18 part 1: first passes on Pictured Knowledge 1-5, Bookshelf 6/8/10/21, Journeys 9, Scudder (DIGEST-D); Bookshelf 6 read from images. Next: read the rest from page images, smallest first (Bookshelf 21, 8, 10, Journeys 9, Scudder, then Pictured Knowledge)."
+  "heartbeat": "2026-12-25T19:45Z",
+  "resume": "PAUSED 2026-12-25 at Adam's ask (plan a light, text-only library; thread 'Plan a light, text-only library'). Round 18 part 2 so far: Journeys 9 read (footnote marks). Not yet read from images: Bookshelf 8, 10, 21, Scudder, Pictured Knowledge 1-5. Do not resume page-image reading until that plan says these scan-built volumes stay."
 }
