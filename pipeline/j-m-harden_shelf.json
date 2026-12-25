@@ -1,0 +1,29 @@
+{
+ "_about": "John Mason Harden (1871-1931), Trinity College Dublin, for the Word Hoard: his Dictionary of the Vulgate New Testament (SPCK, 1921), which is in Adam's Scholar's Library: Gold. US public domain (published 1921). Title page read from the scan. Added 2026-12-24 by the theology lane. No uids minted.",
+ "_name_words": [
+  "harden"
+ ],
+ "_surname": [
+  "j. m. harden",
+  "harden"
+ ],
+ "internet_archive": {
+  "harden-dictionary-vulgate-nt": [
+   "dictionaryofvulg00hard",
+   "Dictionary of the Vulgate New Testament (London: SPCK; New York: Macmillan, 1921)"
+  ]
+ },
+ "_checks": {
+  "harden-dictionary-vulgate-nt": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "j. m. harden",
+   "identity": "ok",
+   "ia_rights": "ok: published 1921",
+   "ia_date": "1921",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  }
+ }
+}

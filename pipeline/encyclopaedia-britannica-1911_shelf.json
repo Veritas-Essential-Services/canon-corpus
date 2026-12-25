@@ -1,0 +1,490 @@
+{
+ "_about": "The Encyclopaedia Britannica, eleventh edition (Cambridge University Press, 1910-1911, 29 volumes, ed. Hugh Chisholm), for the Word Hoard: all 29 volumes from the University of California scans on the Internet Archive (one scan of vol. 20 is from the same library under another name). On Adam's Logos receipts (Encyclopaedia Britannica, 32 vols, Aug 2023, taken to be the 1911 edition with its three 1922 supplements). US public domain (published 1910-1911). Vol. 1's and the index's title pages were read; the other volume numbers are the catalogue's. The 1922 supplementary volumes (12th ed., vols 30-32) are not shelved. Raw OCR, unproofread. Added 2026-12-24 by the theology lane, because it is on his list; lane B may want to own it. No uids minted.",
+ "_name_words": [
+  "chisholm",
+  "britannica"
+ ],
+ "_surname": [
+  "hugh chisholm",
+  "chisholm",
+  "britannica"
+ ],
+ "internet_archive": {
+  "eb1911-vol-01": [
+   "encyclopaediabri01chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 1, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-02": [
+   "encyclopaediabri02chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 2, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-03": [
+   "encyclopaediabrit03chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 3, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-04": [
+   "encyclopaediabri04chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 4, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-05": [
+   "encyclopaediabrit05chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 5, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-06": [
+   "encyclopaediabrit06chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 6, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-07": [
+   "encyclopaediabrit07chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 7, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-08": [
+   "encyclopaediabrit08chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 8, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-09": [
+   "encyclopaediabrit09chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 9, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-10": [
+   "encyclopaediabri10chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 10, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-11": [
+   "encyclopaediabrit11chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 11, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-12": [
+   "encyclopaediabrit12chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 12, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-13": [
+   "encyclopaediabrit13chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 13, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-14": [
+   "encyclopaediabri14chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 14, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-15": [
+   "encyclopaediabri15chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 15, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-16": [
+   "encyclopaediabri16chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 16, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-17": [
+   "encyclopaediabri17chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 17, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-18": [
+   "encyclopaediabri18chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 18, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-19": [
+   "encyclopaediabri19chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 19, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-20": [
+   "encyclopdiabri20chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 20, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-21": [
+   "encyclopaediabri21chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 21, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-22": [
+   "encyclopaediabri22chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 22, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-23": [
+   "encyclopaediabri23chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 23, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-24": [
+   "encyclopaediabri24chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 24, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-25": [
+   "encyclopaediabri25chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 25, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-26": [
+   "encyclopaediabri26chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 26, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-27": [
+   "encyclopaediabri27chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 27, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-28": [
+   "encyclopaediabri28chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 28, ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1911-vol-29": [
+   "encyclopaediabri29chisrich",
+   "The Encyclopaedia Britannica, eleventh edition, vol. 29 (Index), ed. Hugh Chisholm (Cambridge: University Press, 1910-1911; volume number from the catalogue)"
+  ],
+  "eb1922-vol-30": [
+   "encyclopaediabri30chisrich",
+   "The Encyclopaedia Britannica, the new volumes (twelfth edition), vol. 30, Abbe to English History, ed. Hugh Chisholm (London and New York: Encyclopaedia Britannica Company, 1922; volume number from the catalogue)"
+  ],
+  "eb1922-vol-31": [
+   "encyclopaediabri31chisrich",
+   "The Encyclopaedia Britannica, the new volumes (twelfth edition), vol. 31, ed. Hugh Chisholm (London and New York: Encyclopaedia Britannica Company, 1922; volume number from the catalogue)"
+  ]
+ },
+ "_pending": {
+  "eb1922-vol-32": "the third 1922 new volume (vol. 32). Adam's Logos set is 32 volumes, so it is the 1911's 29 plus the three 1922 new volumes; vols 30-31 are shelved. No scan of vol. 32 was found on the Internet Archive on 2026-12-24 (searched the chisrich and vari series and the title)."
+ },
+ "_checks": {
+  "eb1911-vol-01": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-02": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-03": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-04": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-05": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-06": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "britannica",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-07": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-08": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-09": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-10": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-11": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-12": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-13": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-14": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-15": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-16": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-17": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "britannica",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-18": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-19": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-20": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1910",
+   "ia_date": "1910",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-21": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "britannica",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-22": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-23": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-24": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-25": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-26": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-27": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-28": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1911-vol-29": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null
+  },
+  "eb1922-vol-30": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain"
+  },
+  "eb1922-vol-31": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh chisholm",
+   "identity": "ok",
+   "ia_rights": "ok: published 1922",
+   "ia_date": "c1910-1922",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain"
+  }
+ },
+ "_rights_checked": {
+  "eb1922-vol-30": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain",
+  "eb1922-vol-31": "published 1922 (the catalogue's date reads c1910-1922; the vol. 30 front matter reads 'TWELFTH (eleventh edition and three new volumes), 1922'), so US public domain"
+ }
+}
