@@ -537,6 +537,36 @@ for 1951. `pipeline/convert_shelf_gutenberg.py` builds the `fadedpage` rows the
 same way it builds Gutenberg's, with Faded Page's header, transcriber's notes
 and end line cut (Kjelgaard's ten built: 11,482 units, every book with headings).
 
+## Batch 19 (2026-12-25): Faded Page books by authors who are not US nationals
+
+The 241 batch 18 left out because the author was not plainly a US national.
+URAA restores only works first published outside the US (and not published
+here within 30 days), so the question for each was where it came out first.
+Each text's own front matter was read (copyright line, "First published in",
+"First American edition", "Printed in Great Britain", "Translated from").
+21 settled and are SHELVED on `nonrenewal-singles`, each with its reason in
+`_nonrenewal`:
+
+- US nationals the first pass mis-sorted: Alice Brown, Charles Yale Harrison
+  (born in Philadelphia), Ann Head.
+- Written and published first in the US by authors living here: Arthur
+  Stringer (4, Bobbs-Merrill), Pierre van Paassen (2, Dial), Martha Ostenso,
+  René Kraus, Jan Valtin's Out of the Night, Alexander Heidel (Concordia),
+  Sally Bullock Cave (2, Christopher), Leroi Placet (Crown), They Still Draw
+  Pictures (Spanish Child Welfare Association, New York), a Borden booklet.
+- Trevelyan's English Social History, whose own page says "First published in
+  the U.S.A. and Canada" (1942) and "in Great Britain 1944".
+- Laut's Conquest of Our Western Empire carries a 1927 copyright: free by date.
+
+Renewed, and out: Laut's Cadillac (R227398), Harrison's Nobody's Fool
+(R638755), Beverly Gray's Vacation (R660579), Nancy Drew's Ski Jump (RE74208).
+Left out as unsettled: everyone else, chiefly British authors with a US
+edition that may have followed London (Oppenheim, Deeping, Wallace, Shute,
+Cheyney, Buchan, Huxley, M. R. James...), Canadians whose first edition is not
+shown (Footner, Leacock, de la Roche), "First U.S. edition" books (Dunsany's
+Guerrilla), translations (Mann, Zweig, Vercel), Chandler's Long Goodbye
+(London, 1953, before Boston), and Stringer's one-act plays.
+
 ## Resume point
 
 Next, in order:
@@ -570,8 +600,8 @@ Next, in order:
    foreign works, Loebs (Lanes B/C) and science fiction (Lane D's count) are
    skipped.
 7. Faded Page (batch 18) is swept for 1931-63 US imprints. Open there: the
-   241 non-US authors (each needs its place of first publication and the
-   author's nationality: a US-first book by a foreigner is not restorable),
-   and the 39 hand-read books left out in batch 18 (see the TSV). Faded Page
+   220 non-US-author books batch 19 could not settle from their own pages
+   (a bibliography or WorldCat would settle many: the London and New York
+   dates of each), and the 39 hand-read books left out in batch 18 (see the TSV). Faded Page
    books with no US imprint recorded but by US authors were not searched:
    query `csearc2.php` by year without `pcountry` and keep US authors.
