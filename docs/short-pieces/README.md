@@ -101,4 +101,14 @@ Three documents were cut: Washington's Farewell Address and Monroe's Seventh Ann
 | `ok` | 1052 |
 | `held` | 205 |
 | `todo` | 255 |
+
+## Batch 7: documents and McGuffey's Fourth Reader (2026-12-25)
+
+21 more cut. Documents: Wilson's War Message and Fourteen Points (Harper's edition of his addresses, PG 17427), the Seneca Falls Declaration with its resolutions (History of Woman Suffrage, vol. 1), the Hippocratic Oath (Harvard Classics vol. 38), Melanchthon's Apology (Bente and Dau), the Articles of Confederation (Richardson, vol. 1), and Roosevelt's The Strenuous Life. McGuffey: eleven lessons from the Fourth Reader, whose headings ("XXX. THE OLD EAGLE TREE. (86)") the title search had missed, and Lucy Forester (Fifth), the Puritan Fathers, Rienzi's Address and "With Brains, Sir" (Sixth). Five Gutenberg books were added to `short-pieces-prose`.
+
+| Status | Rows |
+|---|---|
+| `ok` | 1073 |
+| `held` | 205 |
+| `todo` | 234 |
 | `notpd` | 56 |

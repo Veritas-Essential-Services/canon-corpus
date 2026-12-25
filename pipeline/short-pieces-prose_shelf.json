@@ -8,6 +8,7 @@
   "allan",
   "andersen",
   "cabot",
+  "cady",
   "charles",
   "christian",
   "court",
@@ -15,6 +16,7 @@
   "douglass",
   "dyke",
   "edgar",
+  "elizabeth",
   "emerson",
   "fitzgerald",
   "frederick",
@@ -29,21 +31,28 @@
   "lincoln",
   "luther",
   "martin",
+  "melanchthon",
   "orne",
   "perrault",
+  "philipp",
   "poe",
   "ralph",
   "richard",
   "richardson",
+  "roosevelt",
   "samuel",
   "sarah",
+  "stanton",
   "states",
   "steele",
   "stevens",
   "supreme",
+  "theodore",
   "united",
   "van",
-  "waldo"
+  "waldo",
+  "wilson",
+  "woodrow"
  ],
  "_surname_by_slug": {
   "abbott-child-at-home-principles": [
@@ -94,6 +103,10 @@
    "luther",
    "martin luther"
   ],
+  "melanchthon-apology-augsburg-confession": [
+   "melanchthon",
+   "philipp melanchthon"
+  ],
   "perrault-tales-passed-times": [
    "perrault",
    "charles perrault"
@@ -110,6 +123,14 @@
    "richardson",
    "james richardson"
   ],
+  "roosevelt-strenuous-life": [
+   "roosevelt",
+   "theodore roosevelt"
+  ],
+  "stanton-history-woman-suffrage-i": [
+   "stanton",
+   "elizabeth stanton"
+  ],
   "steele-tatler": [
    "steele",
    "richard steele"
@@ -120,6 +141,10 @@
   "van-dyke-mansion": [
    "van dyke",
    "henry van dyke"
+  ],
+  "wilson-addresses-harper": [
+   "wilson",
+   "woodrow wilson"
   ]
  },
  "gutenberg": {
@@ -155,6 +180,10 @@
    54452,
    "W. S. Gilbert, The Bab Ballads, with Which Are Included Songs of a Savoyard (PG 54452)"
   ],
+  "harvard-classics-38": [
+   5694,
+   "The Harvard Classics Volume 38 Scientific Papers (Physiology, Medicine, Surgery, Geology) (PG 5694)"
+  ],
   "jewett-best-stories-2": [
    74980,
    "Sarah Orne Jewett, The best stories of Sarah Orne Jewett, Volume 2 (of 2) (PG 74980)"
@@ -175,6 +204,10 @@
    1911,
    "Martin Luther, Concerning Christian Liberty; with Letter of Martin Luther to Pope Leo X. (PG 1911)"
   ],
+  "melanchthon-apology-augsburg-confession": [
+   6744,
+   "Philipp Melanchthon, The Apology of the Augsburg Confession, tr. F. Bente and W. H. T. Dau (PG 6744)"
+  ],
   "perrault-tales-passed-times": [
    33511,
    "Charles Perrault, Tales of Passed Times (PG 33511)"
@@ -191,6 +224,14 @@
    11314,
    "James D. Richardson (ed.), A Compilation of the Messages and Papers of the Presidents. Volume 1, part 1: George Washington (PG 11314)"
   ],
+  "roosevelt-strenuous-life": [
+   58821,
+   "Theodore Roosevelt, The Strenuous Life (Works, Executive Edition, vol. 12; Collier) (PG 58821)"
+  ],
+  "stanton-history-woman-suffrage-i": [
+   28020,
+   "Elizabeth Cady Stanton (ed.), History of Woman Suffrage, Volume I (PG 28020)"
+  ],
   "steele-tatler": [
    49009,
    "Richard Steele, The Tatler, Volume 4 (PG 49009)"
@@ -202,6 +243,10 @@
   "van-dyke-mansion": [
    38312,
    "Henry Van Dyke, The Mansion (PG 38312)"
+  ],
+  "wilson-addresses-harper": [
+   17427,
+   "Woodrow Wilson, President Wilson's Addresses, ed. George McLean Harper (Holt, 1918) (PG 17427)"
   ]
  },
  "internet_archive": {},
@@ -278,6 +323,15 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "harvard-classics-38": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "legacy: any _name_words substring",
+   "author_seen": true,
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "jewett-best-stories-2": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -323,6 +377,15 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "melanchthon-apology-augsburg-confession": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "melanchthon",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "perrault-tales-passed-times": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -359,6 +422,24 @@
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "roosevelt-strenuous-life": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "roosevelt",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "stanton-history-woman-suffrage-i": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "stanton",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "steele-tatler": {
    "kind": "gutenberg",
    "checked": "2026-12-25",
@@ -382,6 +463,15 @@
    "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "van dyke",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "wilson-addresses-harper": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "wilson",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
