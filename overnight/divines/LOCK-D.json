@@ -1,6 +1,6 @@
 {
   "status": "running",
   "holder": "Lane D (usage burn round 17)",
-  "heartbeat": "2026-12-24T19:30Z",
-  "resume": "RUNNING 2026-12-24. Round 17 done: all 23 round-16 volumes read from page images (DIGEST-D, parts 1 and 2). Next: Pictured Knowledge 1-5, Bookshelf 6/8/10/21, Journeys vol. 9 (journeysthroughbo09sylv), Scudder (childrensbookcol00scud)."
+  "heartbeat": "2026-12-25T05:45Z",
+  "resume": "RUNNING 2026-12-25. Round 18 part 1: first passes on Pictured Knowledge 1-5, Bookshelf 6/8/10/21, Journeys 9, Scudder (DIGEST-D); Bookshelf 6 read from images. Next: read the rest from page images, smallest first (Bookshelf 21, 8, 10, Journeys 9, Scudder, then Pictured Knowledge)."
 }
