@@ -1,5 +1,5 @@
 {
- "_about": "Public-domain Harry Emerson Fosdick (1878-1969), American Baptist preacher at First Presbyterian and Riverside Church, New York, for the Word Hoard: only his books printed before 1930, from The Second Mile (1908) and the Meaning of Prayer, Faith and Service to Christianity and Progress, Twelve Tests of Character, The Modern Use of the Bible, Adventurous Religion, A Pilgrimage to Palestine and Spiritual Values and Eternal Life. Texts are from Internet Archive scans. Added 2026-10-23 by lane A, round 85 (my pick); Adam may veto the whole shelf. Every printing dated before 1930, so public domain in the US. No uids minted.",
+ "_about": "Public-domain Harry Emerson Fosdick (1878-1969), American Baptist preacher at First Presbyterian and Riverside Church, New York, for the Word Hoard: only his books printed before 1930, from The Second Mile (1908) and the Meaning of Prayer, Faith and Service to Christianity and Progress, Twelve Tests of Character, The Modern Use of the Bible, Adventurous Religion, A Pilgrimage to Palestine and Spiritual Values and Eternal Life. Texts are from Internet Archive scans. Added 2026-10-23 by lane A, round 85 (my pick); Adam may veto the whole shelf. Every printing dated before 1930, so public domain in the US. No uids minted. Non-renewal sweep 2026-12-24 adds one later item never renewed (see _nonrenewal).",
  "_name_words": [
   "harry emerson fosdick",
   "h. e. fosdick",
@@ -70,6 +70,10 @@
   "fosdick-spiritual-values": [
    "spiritualvaluese00fosd",
    "Spiritual values and eternal life (Cambridge : Harvard University Press, 1927)"
+  ],
+  "fosdick-dare-we-break-vicious-circle-1939": [
+   "darewebreakvicio00fosd",
+   "Dare We Break the Vicious Circle of Fighting Evil with Evil! (sermon preached at the Riverside Church, New York, 19 February 1939)"
   ]
  },
  "_alternates": {},
@@ -77,14 +81,19 @@
   "fosdick-after-1929": "everything he published from 1930 on (still in copyright in the US)",
   "fosdick-hymnal": "The American Hymnal (Dawson ed.), many authors"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "fosdick-dare-we-break-vicious-circle-1939": "Title page read 2026-12-24: 'A sermon preached at the Riverside Church, New York, N.Y., February 19, 1939'; no imprint and no copyright notice in the pamphlet."
+ },
  "_identity_checked": {},
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "fosdick-dare-we-break-vicious-circle-1939": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. His 42 renewals for 1931-63 (As I See Religion, The Hope of the World, The Secret of Victorious Living, Successful Christian Living, On Being a Real Person, A Great Time to Be Alive and the later sermon books) do not include this sermon. A pamphlet printed without a copyright notice; free either way."
+ },
  "_checks": {
   "fosdick-second-mile": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -95,7 +104,7 @@
   },
   "fosdick-assurance-immortality": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -106,7 +115,7 @@
   },
   "fosdick-manhood-master": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -117,7 +126,7 @@
   },
   "fosdick-meaning-prayer": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -128,7 +137,7 @@
   },
   "fosdick-meaning-faith": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -139,7 +148,7 @@
   },
   "fosdick-present-crisis": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -150,7 +159,7 @@
   },
   "fosdick-meaning-service": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -161,7 +170,7 @@
   },
   "fosdick-christianity-progress": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -172,7 +181,7 @@
   },
   "fosdick-fundamentalists": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -183,7 +192,7 @@
   },
   "fosdick-twelve-tests": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -194,7 +203,7 @@
   },
   "fosdick-modern-use-bible": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -205,7 +214,7 @@
   },
   "fosdick-adventurous-religion": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -216,7 +225,7 @@
   },
   "fosdick-pilgrimage-palestine": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -227,7 +236,7 @@
   },
   "fosdick-spiritual-values": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "harry emerson fosdick",
    "identity": "ok",
@@ -235,6 +244,18 @@
    "ia_date": "1927",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "fosdick-dare-we-break-vicious-circle-1939": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "harry emerson fosdick",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1939",
+   "ia_date": "1939",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page read 2026-12-24: 'A sermon preached at the Riverside Church, New York, N.Y., February 19, 1939'; no imprint and no copyright notice in the pamphlet."
   }
  }
 }

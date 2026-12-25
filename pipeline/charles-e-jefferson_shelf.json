@@ -87,22 +87,31 @@
   "jefferson-five-controversies": [
    "fivepresentdayco0000jeff_n2t1",
    "Five Present-Day Controversies (New York: Fleming H. Revell, 1924)"
+  ],
+  "jefferson-like-a-trumpet": [
+   "liketrumpet00jeff",
+   "Like a Trumpet (New York: Harper, 1934)"
   ]
  },
  "_alternates": {},
  "_excluded": {
   "jefferson-pamphlets": "addresses and sermons printed as pamphlets of under 80 pages (Essentials, Christmas Builders, Congregationalism, The Cause of the War, The Land of Enough and others)"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "jefferson-like-a-trumpet": "Title page and verso read 2026-12-24: Harper & Brothers, New York and London; copyright 1934; printed in the United States. Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {
   "jefferson-what-war-is-teaching": "title page OCR reads 'WHAT THE WAR IS TEACHING BY CHARLES B. JEFFERSON Pastor of the Broadway Tabernacle New York ... Copyright, 1916, by FLEMING H. REVELL COMPANY' (E read as B; OCR garbled)"
  },
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "jefferson-like-a-trumpet": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Jefferson renewal dated 1931-63, read by hand. There is no renewal of any Charles E. Jefferson book for 1931-63: none of this book. Published in the US in 1934; public domain in the US by non-renewal."
+ },
  "_checks": {
   "jefferson-quiet-talks-earnest-people": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -113,7 +122,7 @@
   },
   "jefferson-quiet-hints-preachers": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -124,7 +133,7 @@
   },
   "jefferson-doctrine-and-deed": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -135,7 +144,7 @@
   },
   "jefferson-things-fundamental": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -146,7 +155,7 @@
   },
   "jefferson-minister-as-prophet": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -157,7 +166,7 @@
   },
   "jefferson-new-crusade": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -168,7 +177,7 @@
   },
   "jefferson-character-of-jesus": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -179,7 +188,7 @@
   },
   "jefferson-my-fathers-business": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -190,7 +199,7 @@
   },
   "jefferson-talks-high-themes": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles e. jefferson",
    "identity": "ok",
@@ -201,7 +210,7 @@
   },
   "jefferson-building-of-church": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles e. jefferson",
    "identity": "ok",
@@ -212,7 +221,7 @@
   },
   "jefferson-life-after-death": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles e. jefferson",
    "identity": "ok",
@@ -223,7 +232,7 @@
   },
   "jefferson-ministering-shepherd": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -234,7 +243,7 @@
   },
   "jefferson-international-peace": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -245,7 +254,7 @@
   },
   "jefferson-quiet-talks-family": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -256,7 +265,7 @@
   },
   "jefferson-what-war-is-teaching": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -267,7 +276,7 @@
   },
   "jefferson-forefathers-day": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles e. jefferson",
    "identity": "ok",
@@ -278,7 +287,7 @@
   },
   "jefferson-old-truths-new-facts": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles e. jefferson",
    "identity": "ok",
@@ -289,7 +298,7 @@
   },
   "jefferson-character-of-paul": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles edward jefferson",
    "identity": "ok",
@@ -300,7 +309,7 @@
   },
   "jefferson-five-controversies": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles e. jefferson",
    "identity": "ok",
@@ -308,6 +317,18 @@
    "ia_date": "['1924', '1924', '1924']",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "jefferson-like-a-trumpet": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "charles e. jefferson",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1934",
+   "ia_date": "1934",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Harper & Brothers, New York and London; copyright 1934; printed in the United States. Never renewed (see _nonrenewal)."
   }
  }
 }

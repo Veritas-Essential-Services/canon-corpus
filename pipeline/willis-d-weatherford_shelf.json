@@ -35,6 +35,14 @@
   "weatherford-christian-life": [
    "christianlifenor00weat",
    "Christian life a normal experience : a study in the reality and growth of Christian experience (New York : Association Press, 1919)"
+  ],
+  "weatherford-johnson-race-relations": [
+   "racerelationsadj00weat",
+   "Race Relations: Adjustment of Whites and Negroes in the United States, with Charles S. Johnson (Boston: Heath, 1934)"
+  ],
+  "weatherford-american-churches-and-negro": [
+   "americanchurches00weat",
+   "American Churches and the Negro (Boston: Christopher, 1957)"
   ]
  },
  "_alternates": {},
@@ -42,14 +50,21 @@
   "weatherford-later": "The Negro from Africa to America (1924, history) and books after 1930",
   "weatherford-edited": "Present Forces in Negro Progress and Interracial Cooperation (several authors)"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "weatherford-johnson-race-relations": "Title page and verso read 2026-12-24: D. C. Heath, Boston, New York, Chicago, London; copyright 1934. Never renewed (see _nonrenewal).",
+  "weatherford-american-churches-and-negro": "Title page and verso read 2026-12-24: The Christopher Publishing House, Boston; copyright 1957; printed in the United States. Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {},
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "weatherford-johnson-race-relations": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Weatherford renewal dated 1931-63, read by hand. His only renewals are The Goals of Higher Education (1960, as editor) and a 1962 economics book; nothing under his co-author Charles S. Johnson for 1934-35: none of this book. Published in the US in 1934; public domain in the US by non-renewal.",
+  "weatherford-american-churches-and-negro": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Weatherford renewal dated 1931-63, read by hand. His only renewals are The Goals of Higher Education (1960, as editor) and a 1962 economics book; nothing under his co-author Charles S. Johnson for 1934-35: none of this book. Published in the US in 1957; public domain in the US by non-renewal."
+ },
  "_checks": {
   "weatherford-browning": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. d. weatherford",
    "identity": "ok",
@@ -60,7 +75,7 @@
   },
   "weatherford-negro-life": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. d. weatherford",
    "identity": "ok",
@@ -71,7 +86,7 @@
   },
   "weatherford-introducing-men": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. d. weatherford",
    "identity": "ok",
@@ -82,7 +97,7 @@
   },
   "weatherford-personal-elements": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. d. weatherford",
    "identity": "ok",
@@ -93,7 +108,7 @@
   },
   "weatherford-christian-life": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. d. weatherford",
    "identity": "ok",
@@ -101,6 +116,30 @@
    "ia_date": "1919",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "weatherford-johnson-race-relations": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "willis d. weatherford",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1934",
+   "ia_date": "1934",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: D. C. Heath, Boston, New York, Chicago, London; copyright 1934. Never renewed (see _nonrenewal)."
+  },
+  "weatherford-american-churches-and-negro": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "willis d. weatherford",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1957",
+   "ia_date": "1957",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: The Christopher Publishing House, Boston; copyright 1957; printed in the United States. Never renewed (see _nonrenewal)."
   }
  }
 }

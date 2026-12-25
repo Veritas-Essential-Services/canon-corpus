@@ -94,20 +94,41 @@
   "stidger-overflow": [
    "preachingoutofov0000stid",
    "Preaching out of the overflow (Nashville, Tenn., Cokesbury press, 1929)"
+  ],
+  "stidger-human-side-of-greatness": [
+   "humansideofgreat011085mbp",
+   "The Human Side of Greatness (New York: Harper, 1940)"
+  ],
+  "stidger-the-seeing-eye": [
+   "seeingeye00will",
+   "The Seeing Eye (1934)"
+  ],
+  "stidger-edwin-markham": [
+   "edwinmarkham00stid",
+   "Edwin Markham (New York: Abingdon, 1933)"
   ]
  },
  "_alternates": {},
  "_excluded": {},
- "_rights_checked": {},
+ "_rights_checked": {
+  "stidger-human-side-of-greatness": "Title page and verso read 2026-12-24: New York and London, Harper & Brothers; copyright 1935-1940 by Harper & Brothers; printed in the United States. Never renewed (see _nonrenewal).",
+  "stidger-the-seeing-eye": "Title page and verso read 2026-12-24: A short illustrated piece (Lorado Taft's group The Blind on the first page) with no imprint or copyright notice in the scan; published without notice it is public domain, and unpublished it would be too (Stidger died 1949). Never renewed (see _nonrenewal).",
+  "stidger-edwin-markham": "Title page and verso read 2026-12-24: The Abingdon Press, New York, Cincinnati, Chicago; copyright 1933; printed in the United States. Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {},
  "_pending": {
   "stidger-immortality": "If I had only one sermon to preach on immortality (New York, London, Harper & brothers, 1929), IA ifihadonlyoneser0000stid: sermons by many preachers which he edited; this scan is a second printing with no date (waits for Adam's ruling on many-author compilations)"
  },
  "_translators": {},
+ "_nonrenewal": {
+  "stidger-human-side-of-greatness": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Stidger renewal dated 1931-63, read by hand. His renewals are Men of the Great Redemption (1931), How to Get the Most Out of Life (1939), There Are Sermons in Stories (1942), Sermon Nuggets in Stories (1946) and Human Adventures in Happy Living (1948): none of this book. Published in the US in 1940; public domain in the US by non-renewal.",
+  "stidger-the-seeing-eye": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Stidger renewal dated 1931-63, read by hand. His renewals are Men of the Great Redemption (1931), How to Get the Most Out of Life (1939), There Are Sermons in Stories (1942), Sermon Nuggets in Stories (1946) and Human Adventures in Happy Living (1948): none of this book. Published in the US in 1934; public domain in the US by non-renewal.",
+  "stidger-edwin-markham": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Stidger renewal dated 1931-63, read by hand. His renewals are Men of the Great Redemption (1931), How to Get the Most Out of Life (1939), There Are Sermons in Stories (1942), Sermon Nuggets in Stories (1946) and Human Adventures in Happy Living (1948): none of this book. Published in the US in 1933; public domain in the US by non-renewal."
+ },
  "_checks": {
   "stidger-lincoln-poems": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -118,7 +139,7 @@
   },
   "stidger-poet-preachers": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -129,7 +150,7 @@
   },
   "stidger-soldier-silhouettes": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -140,7 +161,7 @@
   },
   "stidger-star-dust": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -151,7 +172,7 @@
   },
   "stidger-outdoor-men": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -162,7 +183,7 @@
   },
   "stidger-flash-lights": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -173,7 +194,7 @@
   },
   "stidger-standing-room": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -184,7 +205,7 @@
   },
   "stidger-sermons-in-books": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -195,7 +216,7 @@
   },
   "stidger-place-of-books": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -206,7 +227,7 @@
   },
   "stidger-flames-faith": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -217,7 +238,7 @@
   },
   "stidger-henry-ford": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -228,7 +249,7 @@
   },
   "stidger-symphonic": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -239,7 +260,7 @@
   },
   "stidger-gods-house": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -250,7 +271,7 @@
   },
   "stidger-finding-god": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -261,7 +282,7 @@
   },
   "stidger-mid-week": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -272,7 +293,7 @@
   },
   "stidger-building-sermons": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -283,7 +304,7 @@
   },
   "stidger-pulpit-prayers": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -294,7 +315,7 @@
   },
   "stidger-organ": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -305,7 +326,7 @@
   },
   "stidger-fiction-drama": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -316,7 +337,7 @@
   },
   "stidger-overflow": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william l. stidger",
    "identity": "ok",
@@ -324,6 +345,42 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "stidger-human-side-of-greatness": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william l. stidger",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1940",
+   "ia_date": "1940",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York and London, Harper & Brothers; copyright 1935-1940 by Harper & Brothers; printed in the United States. Never renewed (see _nonrenewal)."
+  },
+  "stidger-the-seeing-eye": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "stidger",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1934",
+   "ia_date": "1934",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: A short illustrated piece (Lorado Taft's group The Blind on the first page) with no imprint or copyright notice in the scan; published without notice it is public domain, and unpublished it would be too (Stidger died 1949). Never renewed (see _nonrenewal)."
+  },
+  "stidger-edwin-markham": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "william l. stidger",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1933",
+   "ia_date": "1933",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: The Abingdon Press, New York, Cincinnati, Chicago; copyright 1933; printed in the United States. Never renewed (see _nonrenewal)."
   }
  }
 }

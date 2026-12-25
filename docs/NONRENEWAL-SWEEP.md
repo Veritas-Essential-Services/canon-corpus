@@ -286,13 +286,166 @@ lines are quotations; he is post-1963), the Nuremberg volumes, a Weird Tales
 poem (C. A. Butz, 1936: pulp), and the lesbian pulp paperbacks (Bannon,
 Herbert), which wait on Adam with the other held titles.
 
+## Batch 11 (2026-12-24): Gutenberg releases below 20000
+
+Method: as batch 10, for texts numbered below 20000 (3,435 with a living,
+late-dying or undated author, none on a shelf). Only 31 headers carry a
+1931-1963 copyright line, since most of Gutenberg's early releases are older
+books. 24 of them are science fiction novels (Norton's Solar Queen books, Tom
+Corbett, Piper, Leinster, Del Rey, Bradley, Nourse), set aside like the
+science fiction in batches 6-10. The other 7 cleared renewal_check and went
+onto nonrenewal-singles (274 now): Hurston's play *Poker!* (1931), Lashin and
+Hastings's Federal Theatre play *Class of '29* (1936), Cavanah's *Abe
+Lincoln Gets His Chance* (1959; her renewal is of *They Knew Abe Lincoln*,
+1952), Ormsbee's *If You're Going to Live in the Country* (1937), Weschcke's
+*Growing Nuts in the North* (1954), Norton's historical novel *Ralestone
+Luck* (1938; her many renewals do not include it), and Elwyn A. Smith's *Men
+Called Him Master* (Westminster, 1948). With this the Gutenberg catalogue is
+swept end to end.
+
+## Batch 12 (2026-12-24): the `_pending` scans
+
+- **Deferrari's Hugh, *On the Sacraments* (1951):** shelved on
+  hugh-of-saint-victor. The open copy is an upload of Google's scan of the
+  UC Santa Cruz library copy; its title and copyright pages read Mediaeval
+  Academy of America, 1951 (no renewal, due 1978-79).
+- **Berkhof, *Principles of Biblical Interpretation* (Baker, 1950):** shelved
+  on louis-berkhof from Princeton Seminary's scan; no renewal (due 1977-78).
+  Not taken: *Systematic Theology* (1938/1941/1949). It shows no renewal of its
+  own, but it is *Reformed Dogmatics* (1932) revised, and that was renewed
+  (R267682), so the 1932 text inside it is still protected. *History of
+  Christian Doctrines* (1937), *Manual of Reformed Doctrine* (1933) and
+  *Summary of Christian Doctrine* (1938) show no renewal but are open only as
+  lending-library scans.
+- **Bounds, *The Weapon of Prayer*:** shelved on e-m-bounds from CCEL. Public
+  domain whatever its date: before 1931 by date, after it by non-renewal (none
+  under Bounds, Hodge or the title).
+- **Still no open scan:** Robertson's *Word Pictures* IV (1931; every 1931-33
+  volume on archive.org is a lending copy), Swenson's *Philosophical
+  Fragments* (1936; the open copies are the 1962 Hong revision, renewed
+  RE488470) and *Edifying Discourses* I (1943; lending copies only).
+
+## Batch 13 (2026-12-24): Ironside and Pink
+
+- **Ironside (h-a-ironside, +14):** his renewals in NYPL's data are The Lamp
+  of Prophecy (1940), The Great Parenthesis (1943), What's the Answer (1944),
+  Divine Priorities (1945) and the 1947-55 expository books. Every other title
+  is free, before 1931 by date and in any later printing or revision by
+  non-renewal. Shelved: *Holiness, the False and the True*, *Notes on
+  Philippians* and *Lectures on Colossians* (the three `_pending` items),
+  *Romans*, *Revelation* (1930 text), *Jeremiah*, *Death and Afterwards*, *Not
+  Wrath but Rapture*, *The Mission of the Holy Spirit*, *Baptism* (1930),
+  *Great Words of the Gospel* (Moody, 1944), *A Historical Sketch of the
+  Brethren Movement* (Zondervan, 1942), *The Four Hundred Silent Years* and
+  *The Mormon's Mistake*. Left out: *Notes on Proverbs* (the only open copy
+  is a late printing with new jacket text).
+- **Pink (arthur-w-pink, +1):** NYPL holds one Pink renewal, *Gleanings in
+  Genesis* vol. 1 (1922). *The Sovereignty of God*, fourth edition (Herendeen,
+  Swengel, 1949; the 1929 text) is shelved from CCEL. *Comfort for Christians*
+  (1952) is held: never renewed, but Pink was in Scotland and CCEL gives no
+  imprint, so it may be a British first edition that URAA restored.
+
+## Batch 14 (2026-12-24): open Internet Archive scans by shelved authors
+
+Source: archive.org's open (not lending-only) items dated 1931-1963, searched
+author by author for every shelf's name form: 33,395 hits, 9,299 by the
+shelf's own author, 457 by American authors who lived past 1935. Each was run
+through `renewal_check.py` (title under any name, author plus title), and,
+because long titles and "Revised Edition" slip past word matching (Dewey's
+1932 *Ethics*, R258155, was missed that way), every author's whole 1931-63
+renewal list was then read by hand. About 265 show no renewal; this batch
+shelves the 53 whose title page and verso were read and give a US imprint.
+
+- **Macartney (+9):** *Six Kings of the American Pulpit* (1942), *Grant and
+  His Generals* (1953), *Christian Faith and the Spirit of the Age* (1940),
+  *Lincoln and the Bible* (1949), *The Bonapartes in America* (with Gordon
+  Dorrance, 1939), *More Sermons from Life* (1939), *The Greatest Men of the
+  Bible* (1941), *Not Far from Pittsburgh* (1936), *The Lord's Prayer* (1942).
+  Renewed, so not taken: *Sermons from Life*, *Lincoln and His Cabinet*,
+  *Peter and His Lord*, *Bible Epitaphs*, *Old Testament Heroes*.
+- **Mott (+6):** *The Present-Day Summons* (1931), *Cooperation and the World
+  Mission* (1935), *Liberating the Lay Forces* (1932), *Methodists United*
+  (1939), *The Price That Must Be Paid* (1944), *A Message to the World
+  Mission* (1932). Only *Five Decades* (1939) is renewed.
+- **Rufus M. Jones (+3):** *A Preface to Christian Faith* (1932), *Some
+  Problems of Life* (1937), *A Small-Town Boy* (1941).
+- **Speer (+3):** *George Bowen of Bombay* (1938, printed "not copyrighted"),
+  *A Foreign Missionary Appraisal* (1937), *One Century Past* (1937).
+- **McAfee (+5; no renewals at all):** *The Uncut Nerve of Missions* (1932),
+  *The Foreign Missionary Enterprise and Its Sincere Critics* (1935), *The
+  Major Christian Enterprise* (1933), and two typed conference papers (free
+  either way: no notice, or unpublished and he died in 1944).
+- **Stidger (+3):** *The Human Side of Greatness* (1940), *Edwin Markham*
+  (1933), *The Seeing Eye* (1934, no imprint).
+- **Gaebelein (+3):** *The Conflict of the Ages* (1933), *The Hope of the
+  Ages* (1938), *Hopeless, Yet There Is Hope* (1935).
+- **Weatherford (+2):** *Race Relations* (with Charles S. Johnson, Heath,
+  1934), *American Churches and the Negro* (1957).
+- **One each:** Chappell *The Seven Words* (1952); McConnell *Aids to
+  Christian Belief* (1932); Riley *Hitlerism* (1941); Jefferson *Like a
+  Trumpet* (1934); Coe *Educating for Citizenship* (1932); H. O. Taylor *A
+  Layman's View of History* (1935); Beard (ed.) *America Faces the Future*
+  (1932); Lane Cooper *Aristotle, Galileo, and the Tower of Pisa* (1935); H.
+  B. Alexander *God and Man's Destiny* (1936); Lowell *What a University
+  President Has Learned* (1938); Hayes *Wartime Mission in Spain* (1945); Buck
+  *Comparative Grammar of Greek and Latin* (1933); D. M. Robinson *Baalbek,
+  Palmyra* (1946); A. K. Rogers *Ethics and Moral Tolerance* (1934); Isaac
+  Goldberg *Major Noah* (1936) and *The Wonder of Words* (1938); Paine *Life
+  and Lillian Gish* (1932); Dorothy Canfield Fisher *A Fair World for All*
+  (1952); Allen French *Historic Concord* (1942).
+- **Left out:** Dewey's *Problems of Men* (1946): no renewal of the book, but
+  it reprints essays whose periodical printings were renewed (`_excluded` on
+  john-dewey says which). Renewed and so not taken, from the same pass: most of
+  Fosdick, Brooks, Beard's 1932-37 books, Dewey's 1932-39 books, Rufus
+  Jones's later books, Gaebelein 1939-45, Chappell's sermon series, Lane
+  Cooper's 1932-52 books, Stidger's story books, Hayes's textbooks.
+
+## Batch 15 (2026-12-24): the rest of the batch 14 list
+
+The other ~100 no-renewal hits were read. Most were not new: duplicate scans of
+batch 14 books, later reprints of books already free by date (Taylor's
+Mediaeval Mind, Ryder's Panchatantra, Graves, Zane Grey, Burgess), works by
+other people who share a name (wind-tunnel tests, soil studies, yearbooks),
+translations of foreign works, Loebs (Babbitt's Moralia, Miller's
+Cyropaedia: Lanes B/C) and Winston Churchill the British statesman, wrongly
+matched to the American novelist's shelf. Seven are new and shelved:
+
+- Fosdick, *Dare We Break the Vicious Circle* (Riverside Church sermon, 1939, no notice).
+- Rufus M. Jones, *Addresses about South China* (talks 1942-47, printed 1955, no notice).
+- Speer, *John J. Eagan: A Memoir* (privately printed, Birmingham, 1939).
+- Lane Cooper, *Methods and Aims in the Study of Literature* (Cornell, 1940 reissue).
+- Smyth, *Greek Grammar*, revised by Gordon M. Messing (Harvard, 1956): no
+  renewal by Harvard, Messing or under the title through 1991.
+- nonrenewal-singles: J. Waskom Pickett, *Christian Mass Movements in India*
+  (Abingdon, 1933; Mott's foreword), and Lewisohn, *What Is This Jewish
+  Heritage?* (Hillel, 1954).
+
+## Batch 16 (2026-12-25): the Loeb Moralia
+
+Lane B is closed, so the coordinator passed the Moralia here. All 17 archive.org
+volumes were read (their metadata dates every volume 1957; that date is wrong).
+NYPL's data holds one Moralia renewal: vol. IX (Minar, Sandbach, Helmbold,
+1961, RE440151). Shelved on plutarch, `plutarch-loeb-moralia-v*`: vols III
+(Babbitt, 1931), IV and V (Babbitt, 1936), VI (Helmbold, 1939), VII (De Lacy
+and Einarson, 1959), X (H. N. Fowler, 1936) and XII (Cherniss and Helmbold,
+1957). London and the US issued Loebs together (Putnam, New York, then Harvard
+from 1934), and every translator of these seven was American, so URAA could
+not restore any of them even if London printed first. Not taken: IX
+(renewed), VIII, XI, XIII-XV and the 2004 index (1965 and later: renewal was
+automatic). Vols I-II (1927-28) are free by date and are shelved as full scans
+too (first printings, London/Putnam, Greek kept), so the set runs from vol. I;
+the coordinator's call, easy to undo. Perseus's 14 Babbitt texts on the shelf
+are the same translation from those two volumes, English only; both kept.
+
 ## Resume point
 
 Next, in order:
-0. Gutenberg releases numbered below 20000 with a 1931-1963 copyright
-   line (batches 6-10 covered 20000 and up). Pulp magazine stories (about
-   1,300) are Lane D's call: send the count, do not shelve.
-1. Scans for the `_pending` items above (HathiTrust full view, or a DLI copy).
+0. Gutenberg is done (batches 6-11). Pulp magazine stories and the science
+   fiction set aside (about 1,300 plus 24 from batch 11) are Lane D's call:
+   send the count, do not shelve.
+1. Scans for the `_pending` items still open (batch 12: Robertson WP IV,
+   Swenson's Fragments 1936 and Edifying Discourses I): HathiTrust full view
+   or a DLI copy; archive.org has only lending copies.
 2. Batch 3 read every `_excluded`/`_pending`/`_held` note naming a year
    1931-1963 (dumped by a one-off script); what remains is reprint questions
    ("later printing"), not new works. Batch 4 began the next source,
@@ -301,9 +454,16 @@ Next, in order:
    1931-1963 US imprints. Recreate the list with the script described under
    Batch 4 (catalog x shelf `_surname`, author died >= 1955); then widen to
    authors with no shelf yet (PG's 1931-63 US books are cleared the same way).
-3. Ironside's and Pink's 1931-1950 books one by one (Loizeaux renewed some,
-   not all).
+3. Ironside and Pink: done in batch 13 for every open scan. Pink's other
+   CCEL texts (law, godhood, just, tithing) and Comfort want a dated US imprint.
 4. Loeb volumes of 1931-1963 published in Cambridge, Mass. at the same time as
    London (a simultaneous US publication is not restorable): Lanes B and C
    own those shelves; send them the list, do not shelve directly.
 5. Bloom-list candidates go to Lane B's staging area only (Adam, 10/27).
+6. Batch 14-15's IA pass over shelved authors is done. Next: US religious and
+   classical-education authors not yet shelved (rebuild candidate lists with an IA advancedsearch
+   per shelf name form, `date:[1931-01-01 TO 1963-12-31]`,
+   `-access-restricted-item:true`, then renewal_check plus a hand read of the
+   author's whole renewal list). British authors (URAA), translations of
+   foreign works, Loebs (Lanes B/C) and science fiction (Lane D's count) are
+   skipped.

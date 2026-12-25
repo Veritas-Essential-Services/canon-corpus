@@ -78,6 +78,14 @@
   "ig-plays-of-the-italian-theatre": [
    "playsofitalianth00gold",
    "Plays of the Italian Theatre"
+  ],
+  "goldberg-major-noah": [
+   "majornoahamerica00gold_0",
+   "Major Noah: American-Jewish Pioneer (Philadelphia: Jewish Publication Society, 1936)"
+  ],
+  "goldberg-wonder-of-words": [
+   "wonderofwordsint00gold",
+   "The Wonder of Words (New York: Appleton-Century, 1938)"
   ]
  },
  "titles": {
@@ -226,7 +234,7 @@
  "_checks": {
   "igo-11674": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -235,7 +243,7 @@
   },
   "igo-21040": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -244,7 +252,7 @@
   },
   "igo-21870": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -253,7 +261,7 @@
   },
   "igo-46759": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -262,7 +270,7 @@
   },
   "igo-61183": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -271,7 +279,7 @@
   },
   "igo-71439": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -280,7 +288,7 @@
   },
   "igo-78436": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -289,7 +297,7 @@
   },
   "igo-79446": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -298,7 +306,7 @@
   },
   "igo-8496": {
    "kind": "gutenberg",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -307,7 +315,7 @@
   },
   "ig-asch-god-of-vengeance": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -318,7 +326,7 @@
   },
   "ig-asch-uncle-moses": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -329,7 +337,7 @@
   },
   "ig-six-plays-yiddish-theatre": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -340,7 +348,7 @@
   },
   "ig-six-plays-yiddish-theatre-2": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -351,7 +359,7 @@
   },
   "ig-pinski-three-plays": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -362,7 +370,7 @@
   },
   "ig-pinski-ten-plays": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -373,7 +381,7 @@
   },
   "ig-pinski-king-david": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -384,7 +392,7 @@
   },
   "ig-plays-of-the-italian-theatre": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "isaac goldberg",
    "identity": "ok",
@@ -392,6 +400,30 @@
    "ia_date": "1921",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "goldberg-major-noah": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "isaac goldberg",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1936",
+   "ia_date": "1936",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Philadelphia, Jewish Publication Society of America; copyright 1936. Never renewed (see _nonrenewal)."
+  },
+  "goldberg-wonder-of-words": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "isaac goldberg",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1938",
+   "ia_date": "1938",
+   "ia_possible_copyright_status": "Copyright status reviewed by UF staff - Out of copyright",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: D. Appleton-Century, New York and London, 1938; copyright 1938. Never renewed (see _nonrenewal)."
   }
  },
  "_verified": {
@@ -536,5 +568,13 @@
    "post_1930_years_in_front_15k": []
   }
  },
- "_verified_note": "Evidence that each source's rights/identity line was read (lane C review fix, 2026-10-02, pipeline run over the fetched files; no book text recorded). PG: the header's Translator: line and the COPYRIGHTED marker. IA: whether the translator's name appears in the first 30 KB of OCR, and the years printed in the first 15 KB of front matter (scanner/digitizer lines skipped). Any post-1930 year there was examined by eye; see the title's scan_edition."
+ "_verified_note": "Evidence that each source's rights/identity line was read (lane C review fix, 2026-10-02, pipeline run over the fetched files; no book text recorded). PG: the header's Translator: line and the COPYRIGHTED marker. IA: whether the translator's name appears in the first 30 KB of OCR, and the years printed in the first 15 KB of front matter (scanner/digitizer lines skipped). Any post-1930 year there was examined by eye; see the title's scan_edition.",
+ "_nonrenewal": {
+  "goldberg-major-noah": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Goldberg renewal dated 1931-63, read by hand. His only renewal is George Gershwin (1931): none of this book. Published in the US in 1936; public domain in the US by non-renewal.",
+  "goldberg-wonder-of-words": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Goldberg renewal dated 1931-63, read by hand. His only renewal is George Gershwin (1931): none of this book. Published in the US in 1938; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "goldberg-major-noah": "Title page and verso read 2026-12-24: Philadelphia, Jewish Publication Society of America; copyright 1936. Never renewed (see _nonrenewal).",
+  "goldberg-wonder-of-words": "Title page and verso read 2026-12-24: D. Appleton-Century, New York and London, 1938; copyright 1938. Never renewed (see _nonrenewal)."
+ }
 }

@@ -155,6 +155,18 @@
   "gaebelein-annotated-bible-08": [
    "annotatedbibleho08gaeb",
    "The Annotated Bible: The Holy Scriptures Analysed and Annotated, New Testament vol. 3, Philippians to Hebrews (New York: Our Hope; no year on title page, copyright 1917)"
+  ],
+  "gaebelein-conflict-of-the-ages": [
+   "TCOTA",
+   "The Conflict of the Ages (New York: Our Hope, 1933)"
+  ],
+  "gaebelein-hope-of-the-ages": [
+   "hopeofagesmessia00gaeb",
+   "The Hope of the Ages (New York: Our Hope, 1938)"
+  ],
+  "gaebelein-hopeless-yet-hope": [
+   "hopelessyetthere00gaeb_0",
+   "Hopeless, Yet There Is Hope (New York: Our Hope, 1935)"
   ]
  },
  "_alternates": {
@@ -185,10 +197,20 @@
   "gaebelein-daniel-15th": "IA prophetdanielkey0000arno: fifteenth edition, undated, may be after 1930",
   "gaebelein-annotated-bible-09": "The Annotated Bible, New Testament vol. 4, James to Revelation (IA annotatedbibleho09gaeb): no year on title page, no copyright line seen, IA has no date; printing date unknown"
  },
+ "_nonrenewal": {
+  "gaebelein-conflict-of-the-ages": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Gaebelein renewal dated 1931-63, read by hand. His renewals are The Book of Psalms and The Prophet St. Paul (1939), Moses (1940), What Will Become of Europe? (1940), Will There Be a Millennium? (1943) and Gabriel and Michael (1945): none of this book. Published in the US in 1933; public domain in the US by non-renewal.",
+  "gaebelein-hope-of-the-ages": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Gaebelein renewal dated 1931-63, read by hand. His renewals are The Book of Psalms and The Prophet St. Paul (1939), Moses (1940), What Will Become of Europe? (1940), Will There Be a Millennium? (1943) and Gabriel and Michael (1945): none of this book. Published in the US in 1938; public domain in the US by non-renewal.",
+  "gaebelein-hopeless-yet-hope": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Gaebelein renewal dated 1931-63, read by hand. His renewals are The Book of Psalms and The Prophet St. Paul (1939), Moses (1940), What Will Become of Europe? (1940), Will There Be a Millennium? (1943) and Gabriel and Michael (1945): none of this book. Published in the US in 1935; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "gaebelein-conflict-of-the-ages": "Title page and verso read 2026-12-24: Publication Office \"Our Hope\", 456 Fourth Avenue, New York (London: Pickering & Inglis as agents). Never renewed (see _nonrenewal).",
+  "gaebelein-hope-of-the-ages": "Title page and verso read 2026-12-24: Publication Office \"Our Hope\", 456 Fourth Avenue, New York; copyright September 1938; printed in the U.S.A.. Never renewed (see _nonrenewal).",
+  "gaebelein-hopeless-yet-hope": "Title page and verso read 2026-12-24: Publication Office \"Our Hope\" (Arno C. Gaebelein, Inc.), 456 Fourth Avenue, New York. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "gaebelein-work-of-christ": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -197,7 +219,7 @@
   },
   "gaebelein-lord-of-glory": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -206,7 +228,7 @@
   },
   "gaebelein-zechariah": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -215,7 +237,7 @@
   },
   "gaebelein-studies-prophecy": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -224,7 +246,7 @@
   },
   "gaebelein-ezekiel": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -233,7 +255,7 @@
   },
   "gaebelein-seven-parables": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -244,7 +266,7 @@
   },
   "gaebelein-matthew-1903": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -255,7 +277,7 @@
   },
   "gaebelein-cast-away": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -266,7 +288,7 @@
   },
   "gaebelein-harmony-prophetic": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arno c. gaebelein",
    "identity": "ok",
@@ -277,7 +299,7 @@
   },
   "gaebelein-joel": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -288,7 +310,7 @@
   },
   "gaebelein-matthew-1": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -299,7 +321,7 @@
   },
   "gaebelein-matthew-2": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -310,7 +332,7 @@
   },
   "gaebelein-daniel": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -321,7 +343,7 @@
   },
   "gaebelein-jewish-question": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -332,7 +354,7 @@
   },
   "gaebelein-acts": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -343,7 +365,7 @@
   },
   "gaebelein-genesis": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -354,7 +376,7 @@
   },
   "gaebelein-gods-masterpiece": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -365,7 +387,7 @@
   },
   "gaebelein-current-events": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -376,7 +398,7 @@
   },
   "gaebelein-revelation": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -387,7 +409,7 @@
   },
   "gaebelein-holy-spirit-nt": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arno clemens gaebelein",
    "identity": "ok",
@@ -398,7 +420,7 @@
   },
   "gaebelein-his-riches": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -409,7 +431,7 @@
   },
   "gaebelein-angels": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arno clemens gaebelein",
    "identity": "ok",
@@ -420,7 +442,7 @@
   },
   "gaebelein-john": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -431,7 +453,7 @@
   },
   "gaebelein-healing-question": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arno clemens gaebelein",
    "identity": "ok",
@@ -442,7 +464,7 @@
   },
   "gaebelein-return-of-lord": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arno clemens gaebelein",
    "identity": "ok",
@@ -453,7 +475,7 @@
   },
   "gaebelein-christianity-religion": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -464,7 +486,7 @@
   },
   "gaebelein-christ-we-know": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "arno clemens gaebelein",
    "identity": "ok",
@@ -475,7 +497,7 @@
   },
   "gaebelein-annotated-bible-01": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -486,7 +508,7 @@
   },
   "gaebelein-annotated-bible-02": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -497,7 +519,7 @@
   },
   "gaebelein-annotated-bible-03": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -508,7 +530,7 @@
   },
   "gaebelein-annotated-bible-04": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "title_weak": true,
@@ -520,7 +542,7 @@
   },
   "gaebelein-annotated-bible-05": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -531,7 +553,7 @@
   },
   "gaebelein-annotated-bible-06": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -542,7 +564,7 @@
   },
   "gaebelein-annotated-bible-07": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -553,7 +575,7 @@
   },
   "gaebelein-annotated-bible-08": {
    "kind": "ia",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "a. c. gaebelein",
    "identity": "ok",
@@ -561,6 +583,42 @@
    "ia_date": "1913",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "gaebelein-conflict-of-the-ages": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "arno c. gaebelein",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1933",
+   "ia_date": "1933",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Publication Office \"Our Hope\", 456 Fourth Avenue, New York (London: Pickering & Inglis as agents). Never renewed (see _nonrenewal)."
+  },
+  "gaebelein-hope-of-the-ages": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "arno c. gaebelein",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1938",
+   "ia_date": "1938",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Publication Office \"Our Hope\", 456 Fourth Avenue, New York; copyright September 1938; printed in the U.S.A.. Never renewed (see _nonrenewal)."
+  },
+  "gaebelein-hopeless-yet-hope": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "arno c. gaebelein",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1935",
+   "ia_date": "1935",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Publication Office \"Our Hope\" (Arno C. Gaebelein, Inc.), 456 Fourth Avenue, New York. Never renewed (see _nonrenewal)."
   }
  }
 }

@@ -176,22 +176,51 @@
   "speer-james-ewing": [
    "sirjamesewingbio00spee",
    "Sir James Ewing; a biography of Sir James C.R. Ewing (New York, Chicago [etc.] Fleming H. Revell company, 1928)"
+  ],
+  "speer-george-bowen-of-bombay": [
+   "dli.ernet.237124",
+   "George Bowen of Bombay (privately printed, New York, 1938)",
+   "237124-George Bowen Of Bombay (1938)_djvu.txt"
+  ],
+  "speer-foreign-missionary-appraisal-1937": [
+   "foreignmissionar00spee",
+   "A Foreign Missionary Appraisal as of January 1, 1937 (New York: Presbyterian Board of Foreign Missions)"
+  ],
+  "speer-one-century-past": [
+   "onecenturypastan00spee",
+   "One Century Past, Another to Come (address to the General Assembly, Columbus, 1937)"
+  ],
+  "speer-john-j-eagan-1939": [
+   "in.ernet.dli.2015.350235",
+   "John J. Eagan: A Memoir of an Adventurer for the Kingdom of God on Earth (privately printed, American Cast Iron Pipe Company, Birmingham, Alabama, 1939)",
+   "2015.350235.A-Memoir_djvu.txt"
   ]
  },
  "_alternates": {},
  "_excluded": {
   "speer-other": "board deputation reports and his archival folders of sermon outlines; The Unity of the Americas (1916), on politics and trade; Christian Work in South America (1925), a congress report by many hands; pamphlets of under 100 pages; everything printed 1930 or later"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "speer-george-bowen-of-bombay": "Title page and verso read 2026-12-24: 1938; the book itself says it is not copyrighted (copies from the Missionary Review of the World, 156 Fifth Ave., New York). Never renewed (see _nonrenewal).",
+  "speer-foreign-missionary-appraisal-1937": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church, U.S.A., 156 Fifth Avenue, New York; reprinted from the Missionary Review of the World, January 1937. Never renewed (see _nonrenewal).",
+  "speer-one-century-past": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church in the U.S.A., 156 Fifth Avenue, New York; address of 2 June 1937. Never renewed (see _nonrenewal).",
+  "speer-john-j-eagan-1939": "Title page read 2026-12-24: '1939, Privately Printed, American Cast Iron Pipe Company, Birmingham, Alabama'; no copyright notice read."
+ },
  "_identity_checked": {
   "speer-paul-all-around-man": "title page: 'PAUL, THE ALL-ROUND MAN By ROBERT E. SPEER'; IA catalogues it 'all around'; the ad leaf lists his books through 1912, so this printing is about 1912"
  },
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "speer-george-bowen-of-bombay": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Robert E. Speer renewal dated 1931-63, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946); the 'Robert K. Speer' school tests are another man: none of this book. Published in the US in 1938; public domain in the US by non-renewal.",
+  "speer-foreign-missionary-appraisal-1937": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Robert E. Speer renewal dated 1931-63, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946); the 'Robert K. Speer' school tests are another man: none of this book. Published in the US in 1937; public domain in the US by non-renewal.",
+  "speer-one-century-past": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Robert E. Speer renewal dated 1931-63, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946); the 'Robert K. Speer' school tests are another man: none of this book. Published in the US in 1937; public domain in the US by non-renewal.",
+  "speer-john-j-eagan-1939": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. His renewals are The Finality of Jesus Christ (1933), The Meaning of Christ to Me (1936), When Christianity Was New (1939) and Jesus and Our Human Problems (1946): none of this book."
+ },
  "_checks": {
   "speer-acts-studies": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -202,7 +231,7 @@
   },
   "speer-man-christ-jesus": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -213,7 +242,7 @@
   },
   "speer-missions-politics-asia": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -224,7 +253,7 @@
   },
   "speer-memorial-beaver": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -235,7 +264,7 @@
   },
   "speer-remember-jesus-christ": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -246,7 +275,7 @@
   },
   "speer-man-paul": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -257,7 +286,7 @@
   },
   "speer-christ-and-life": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -268,7 +297,7 @@
   },
   "speer-presbyterian-missions": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -279,7 +308,7 @@
   },
   "speer-missionary-principles": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -290,7 +319,7 @@
   },
   "speer-principles-of-jesus": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -301,7 +330,7 @@
   },
   "speer-young-mans-questions": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -312,7 +341,7 @@
   },
   "speer-memorial-pitkin": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -323,7 +352,7 @@
   },
   "speer-missions-modern-history-1": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -334,7 +363,7 @@
   },
   "speer-missions-modern-history-2": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -345,7 +374,7 @@
   },
   "speer-young-men-who-overcame": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -356,7 +385,7 @@
   },
   "speer-marks-of-a-man": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -367,7 +396,7 @@
   },
   "speer-master-of-heart": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -378,7 +407,7 @@
   },
   "speer-memorial-alice-jackson": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -389,7 +418,7 @@
   },
   "speer-servants-of-king": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -400,7 +429,7 @@
   },
   "speer-paul-all-around-man": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -411,7 +440,7 @@
   },
   "speer-christianity-and-nations": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -422,7 +451,7 @@
   },
   "speer-great-leaders": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -433,7 +462,7 @@
   },
   "speer-light-of-world": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -444,7 +473,7 @@
   },
   "speer-christians-habits": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -455,7 +484,7 @@
   },
   "speer-hakim-sahib": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -466,7 +495,7 @@
   },
   "speer-found-faithful": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -477,7 +506,7 @@
   },
   "speer-south-american-problems": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -488,7 +517,7 @@
   },
   "speer-missionary-leadership": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -499,7 +528,7 @@
   },
   "speer-johns-gospel": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -510,7 +539,7 @@
   },
   "speer-one-girls-influence": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -521,7 +550,7 @@
   },
   "speer-stuff-of-manhood": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -532,7 +561,7 @@
   },
   "speer-christian-man-church-war": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -543,7 +572,7 @@
   },
   "speer-gospel-new-world": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -554,7 +583,7 @@
   },
   "speer-new-opportunity": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -565,7 +594,7 @@
   },
   "speer-race-relations": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -576,7 +605,7 @@
   },
   "speer-of-one-blood": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -587,7 +616,7 @@
   },
   "speer-church-and-missions": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -598,7 +627,7 @@
   },
   "speer-unfinished-task": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -609,7 +638,7 @@
   },
   "speer-mind-of-christ": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -620,7 +649,7 @@
   },
   "speer-missions-done-for": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -631,7 +660,7 @@
   },
   "speer-james-ewing": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "speer",
    "identity": "ok",
@@ -639,6 +668,54 @@
    "ia_date": "1928",
    "ia_possible_copyright_status": "Copyright either not claimed or not renewed; item is in the public domain.",
    "ia_lending": null
+  },
+  "speer-george-bowen-of-bombay": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "speer",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1938",
+   "ia_date": "1938",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: 1938; the book itself says it is not copyrighted (copies from the Missionary Review of the World, 156 Fifth Ave., New York). Never renewed (see _nonrenewal)."
+  },
+  "speer-foreign-missionary-appraisal-1937": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "speer",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1937",
+   "ia_date": "1937",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church, U.S.A., 156 Fifth Avenue, New York; reprinted from the Missionary Review of the World, January 1937. Never renewed (see _nonrenewal)."
+  },
+  "speer-one-century-past": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "speer",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1937",
+   "ia_date": "1937",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: The Board of Foreign Missions of the Presbyterian Church in the U.S.A., 156 Fifth Avenue, New York; address of 2 June 1937. Never renewed (see _nonrenewal)."
+  },
+  "speer-john-j-eagan-1939": {
+   "kind": "ia",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "speer",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1939",
+   "ia_date": "1939",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page read 2026-12-24: '1939, Privately Printed, American Cast Iron Pipe Company, Birmingham, Alabama'; no copyright notice read."
   }
  }
 }

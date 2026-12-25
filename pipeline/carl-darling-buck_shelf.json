@@ -25,15 +25,26 @@
   "buck-greek-dialects-1910": [
    "introductiontost00buckuoft",
    "Introduction to the Study of the Greek Dialects: Grammar, Selected Inscriptions, Glossary (1910)"
+  ],
+  "buck-comparative-grammar-greek-latin": [
+   "BuckComparativeGrammer",
+   "Comparative Grammar of Greek and Latin (Chicago: University of Chicago Press, 1933)",
+   "CGL_djvu.txt"
   ]
  },
  "_excluded": {
   "A Latin Grammar (1903)": "school grammar, skipped by lane B rule"
  },
+ "_nonrenewal": {
+  "buck-comparative-grammar-greek-latin": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Buck renewal dated 1931-63, read by hand. There is no Carl Darling Buck renewal at all for 1931-63: none of this book. Published in the US in 1933; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "buck-comparative-grammar-greek-latin": "Title page and verso read 2026-12-24: The University of Chicago Press; copyright 1933 by the University of Chicago; published January 1933; printed in Chicago. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "buck-grammar-oscan-umbrian-1904": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "carl darling buck",
    "identity": "ok",
@@ -44,7 +55,7 @@
   },
   "buck-greek-dialects-1910": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "carl darling buck",
    "identity": "ok",
@@ -52,6 +63,18 @@
    "ia_date": "1910",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "buck-comparative-grammar-greek-latin": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "carl darling buck",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1933",
+   "ia_date": "1933",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: The University of Chicago Press; copyright 1933 by the University of Chicago; published January 1933; printed in Chicago. Never renewed (see _nonrenewal)."
   }
  }
 }

@@ -17,17 +17,40 @@
    "An Economic Interpretation of the Constitution of the United States (1913)"
   ]
  },
- "internet_archive": {},
+ "internet_archive": {
+  "beard-america-faces-the-future": [
+   "americfacesfutur00bearrich",
+   "America Faces the Future, edited by Charles A. Beard (Boston: Houghton Mifflin, 1932)"
+  ]
+ },
  "_excluded": {},
+ "_nonrenewal": {
+  "beard-america-faces-the-future": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Charles A. Beard renewal dated 1931-63, read by hand. He renewed 73 items from 1931-63 (textbooks, The Rise of American Civilization, The Open Door at Home, The Republic, and more); America Faces the Future is not among them, and the 1941 renewal of that title is a different Academy of Political Science volume edited by John A. Krout: none of this book. Published in the US in 1932; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "beard-america-faces-the-future": "Title page and verso read 2026-12-24: Boston and New York, Houghton Mifflin, Riverside Press, Cambridge; copyright 1932 by Charles A. Beard. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "beard-economic-interpretation-constitution": {
    "kind": "gutenberg",
-   "checked": "2026-10-18",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "charles a. beard",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "beard-america-faces-the-future": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "charles a. beard",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Boston and New York, Houghton Mifflin, Riverside Press, Cambridge; copyright 1932 by Charles A. Beard. Never renewed (see _nonrenewal)."
   }
  }
 }

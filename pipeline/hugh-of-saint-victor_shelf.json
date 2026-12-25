@@ -20,6 +20,11 @@
   "hugh-didascalicon-taylor": [
    "didascaliconmedi00hugh",
    "The Didascalicon of Hugh of St. Victor: A Medieval Guide to the Arts, tr. Jerome Taylor, Records of Civilization 64 (New York: Columbia University Press, 1961)"
+  ],
+  "hugh-de-sacramentis-deferrari": [
+   "hugh-of-st.-victor-roy-j.-deferrari-on-the-sacraments-of-the-christian-faith-de-sacramentis",
+   "On the Sacraments of the Christian Faith (De sacramentis), English version by Roy J. Deferrari (Cambridge, Mass.: Mediaeval Academy of America, 1951)",
+   "Hugh of St. Victor, Roy J. Deferrari - On the Sacraments of the Christian Faith (De Sacramentis)_djvu.txt"
   ]
  },
  "_alternates": {
@@ -30,20 +35,21 @@
   "hugh-other-languages": "German and French editions"
  },
  "_rights_checked": {
-  "hugh-didascalicon-taylor": "Non-renewal sweep 2026-11-03 (Adam: \"I want everything that was not renewed\"). Jerome Taylor (American, University of Notre Dame); first published New York, Columbia University Press, 1961, so a US work (URAA does not reach it). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991; this one was due in 1989), surname 'taylor' with 'didascalicon': no renewal. The scan's own record agrees: University of Florida, 'Copyright status reviewed by UF staff - Out of copyright'. US public domain by non-renewal."
+  "hugh-didascalicon-taylor": "Non-renewal sweep 2026-11-03 (Adam: \"I want everything that was not renewed\"). Jerome Taylor (American, University of Notre Dame); first published New York, Columbia University Press, 1961, so a US work (URAA does not reach it). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991; this one was due in 1989), surname 'taylor' with 'didascalicon': no renewal. The scan's own record agrees: University of Florida, 'Copyright status reviewed by UF staff - Out of copyright'. US public domain by non-renewal.",
+  "hugh-de-sacramentis-deferrari": "Title page and copyright page read 2026-12-24: Mediaeval Academy of America, 1951; never renewed (see _nonrenewal)."
  },
  "_pending": {
-  "hugh-soliloquy": "A pre-1930 English Soliloquy on the Earnest of the Soul: not found",
-  "hugh-de-sacramentis-deferrari": "On the Sacraments of the Christian Faith (De sacramentis), tr. Roy J. Deferrari (Cambridge, Mass.: Mediaeval Academy of America, 1951). US PUBLIC DOMAIN NOW by non-renewal: no renewal in NYPL's cce-renewals (due 1978-79; Deferrari's other renewals there are Fathers of the Church volumes and his Aquinas dictionary). No library scan found: archive.org has only anonymous 'folkscanomy' uploads with no provenance. Wants a scan of the 1951 printing."
+  "hugh-soliloquy": "A pre-1930 English Soliloquy on the Earnest of the Soul: not found"
  },
  "_translators": {
   "hugh-explanation-rule": "smith",
-  "hugh-didascalicon-taylor": "taylor"
+  "hugh-didascalicon-taylor": "taylor",
+  "hugh-de-sacramentis-deferrari": "deferrari"
  },
  "_checks": {
   "hugh-explanation-rule": {
    "kind": "ia",
-   "checked": "2026-11-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "hugh of st victor",
    "translator_claimed": "smith",
@@ -56,7 +62,7 @@
   },
   "hugh-didascalicon-taylor": {
    "kind": "ia",
-   "checked": "2026-11-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "hugh of st victor",
    "translator_claimed": "taylor",
@@ -67,9 +73,24 @@
    "ia_possible_copyright_status": "Copyright status reviewed by UF staff - Out of copyright",
    "ia_lending": null,
    "rights_override": "Non-renewal sweep 2026-11-03 (Adam: \"I want everything that was not renewed\"). Jerome Taylor (American, University of Notre Dame); first published New York, Columbia University Press, 1961, so a US work (URAA does not reach it). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991; this one was due in 1989), surname 'taylor' with 'didascalicon': no renewal. The scan's own record agrees: University of Florida, 'Copyright status reviewed by UF staff - Out of copyright'. US public domain by non-renewal."
+  },
+  "hugh-de-sacramentis-deferrari": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "hugh of st. victor",
+   "translator_claimed": "deferrari",
+   "translator_in_text": true,
+   "identity": "ok",
+   "ia_rights": "ok: published 1928",
+   "ia_date": "1928",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and copyright page read 2026-12-24: Mediaeval Academy of America, 1951; never renewed (see _nonrenewal)."
   }
  },
  "_nonrenewal": {
-  "hugh-didascalicon-taylor": "Non-renewal sweep 2026-11-03 (Adam: \"I want everything that was not renewed\"). Jerome Taylor (American, University of Notre Dame); first published New York, Columbia University Press, 1961, so a US work (URAA does not reach it). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991; this one was due in 1989), surname 'taylor' with 'didascalicon': no renewal. The scan's own record agrees: University of Florida, 'Copyright status reviewed by UF staff - Out of copyright'. US public domain by non-renewal."
+  "hugh-didascalicon-taylor": "Non-renewal sweep 2026-11-03 (Adam: \"I want everything that was not renewed\"). Jerome Taylor (American, University of Notre Dame); first published New York, Columbia University Press, 1961, so a US work (URAA does not reach it). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991; this one was due in 1989), surname 'taylor' with 'didascalicon': no renewal. The scan's own record agrees: University of Florida, 'Copyright status reviewed by UF staff - Out of copyright'. US public domain by non-renewal.",
+  "hugh-de-sacramentis-deferrari": "On the Sacraments of the Christian Faith (De sacramentis), tr. Roy J. Deferrari (Cambridge, Mass.: Mediaeval Academy of America, 1951). US PUBLIC DOMAIN NOW by non-renewal: no renewal in NYPL's cce-renewals (due 1978-79; Deferrari's other renewals there are Fathers of the Church volumes and his Aquinas dictionary). Scan (found 2026-12-24): an uploaded copy of Google's scan of the University of California, Santa Cruz library copy; its title page and copyright page read 'The Mediaeval Academy of America, Cambridge, Massachusetts, 1951' and 'Copyright by the Mediaeval Academy of America 1951'."
  }
 }

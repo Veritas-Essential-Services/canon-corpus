@@ -49,20 +49,29 @@
   "coe-christian-education": [
    "whatischristiane00coeg",
    "What is Christian education? (New York ; London : C. Scribner's sons, 1929)"
+  ],
+  "coe-educating-for-citizenship": [
+   "educatingforciti00coeg",
+   "Educating for Citizenship (New York: Scribner, 1932)"
   ]
  },
  "_alternates": {},
  "_excluded": {
   "coe-other": "his fraternity history, the memoir of his wife, a school-law book and a Sunday-school curriculum outline; everything printed from 1930 on"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "coe-educating-for-citizenship": "Title page and verso read 2026-12-24: New York, Charles Scribner's Sons, 1932; printed in the United States. Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {},
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "coe-educating-for-citizenship": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Coe renewal dated 1931-63, read by hand. His only renewal is What Is Religion Doing to Our Consciences? (1943): none of this book. Published in the US in 1932; public domain in the US by non-renewal."
+ },
  "_checks": {
   "coe-spiritual-life": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george a. coe",
    "identity": "ok",
@@ -73,7 +82,7 @@
   },
   "coe-mature-mind": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george albert coe",
    "identity": "ok",
@@ -84,7 +93,7 @@
   },
   "coe-education-religion": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george albert coe",
    "identity": "ok",
@@ -95,7 +104,7 @@
   },
   "coe-can-religion-be-taught": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george albert coe",
    "identity": "ok",
@@ -106,7 +115,7 @@
   },
   "coe-psychology-religion": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george albert coe",
    "identity": "ok",
@@ -117,7 +126,7 @@
   },
   "coe-social-theory": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george albert coe",
    "identity": "ok",
@@ -128,7 +137,7 @@
   },
   "coe-what-ails-youth": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george a. coe",
    "identity": "ok",
@@ -139,7 +148,7 @@
   },
   "coe-motives-of-men": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george a. coe",
    "identity": "ok",
@@ -150,7 +159,7 @@
   },
   "coe-christian-education": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "george a. coe",
    "identity": "ok",
@@ -158,6 +167,18 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "coe-educating-for-citizenship": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "george a. coe",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1932",
+   "ia_date": "1932",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: New York, Charles Scribner's Sons, 1932; printed in the United States. Never renewed (see _nonrenewal)."
   }
  }
 }

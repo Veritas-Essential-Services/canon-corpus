@@ -33,13 +33,20 @@
   "chappell-men-that-count": [
    "menthatcount0000clov",
    "Men that count (doubleday, doran & company, inc., 1929)"
+  ],
+  "chappell-the-seven-words": [
+   "thesevenwords",
+   "The Seven Words (New York and Nashville: Abingdon-Cokesbury, 1952)",
+   "The seven words_djvu.txt"
   ]
  },
  "_alternates": {},
  "_excluded": {
   "chappell-1930-on": "Books printed in 1930 or later (The Sermon on the Mount and after) left out"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "chappell-the-seven-words": "Title page and verso read 2026-12-24: Abingdon-Cokesbury Press, New York and Nashville; copyright MCMLII by Pierce and Smith; Parthenon Press. Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {},
  "_pending": {
   "chappell-biblical-characters": "Sermons on Biblical Characters (copyright 1922): this scan is a later Harper printing (printing code D-R, which by Harper's letter code is not the 1922 first printing); a pre-1930 printing is wanted",
@@ -49,10 +56,13 @@
   "chappell-familiar-failures": "Familiar Failures (copyright 1927): this scan has a Garden City imprint and no printing date, so it may be a printing from after 1929; a dated pre-1930 printing is wanted"
  },
  "_translators": {},
+ "_nonrenewal": {
+  "chappell-the-seven-words": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Chappell renewal dated 1931-63, read by hand. He renewed twenty books from 1933 to 1962 (Sermons from the Parables through Living with Royalty); The Seven Words is not among them: none of this book. Published in the US in 1952; public domain in the US by non-renewal."
+ },
  "_checks": {
   "chappell-more-biblical": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "clovis g. chappell",
    "identity": "ok",
@@ -63,7 +73,7 @@
   },
   "chappell-nt-characters": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "clovis g. chappell",
    "identity": "ok",
@@ -74,7 +84,7 @@
   },
   "chappell-home-folks": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "clovis g. chappell",
    "identity": "ok",
@@ -85,7 +95,7 @@
   },
   "chappell-new-woman": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "clovis g. chappell",
    "identity": "ok",
@@ -96,7 +106,7 @@
   },
   "chappell-men-that-count": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "clovis g. chappell",
    "identity": "ok",
@@ -104,6 +114,18 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "chappell-the-seven-words": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "chappell",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1952",
+   "ia_date": "1952",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Abingdon-Cokesbury Press, New York and Nashville; copyright MCMLII by Pierce and Smith; Parthenon Press. Never renewed (see _nonrenewal)."
   }
  }
 }

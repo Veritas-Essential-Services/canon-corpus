@@ -44,6 +44,11 @@
    "prayingmen",
    "Prayer and Praying Men",
    ""
+  ],
+  "bounds-weapon": [
+   "weapon",
+   "The Weapon of Prayer",
+   ""
   ]
  },
  "gutenberg": {},
@@ -53,7 +58,7 @@
  "_checks": {
   "bounds-power": {
    "kind": "ccel",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "edward m. bounds",
    "identity": "ok",
@@ -65,7 +70,7 @@
   },
   "bounds-purpose": {
    "kind": "ccel",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "e.m. bounds",
    "identity": "ok",
@@ -77,7 +82,7 @@
   },
   "bounds-necessity": {
    "kind": "ccel",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "edward m. bounds",
    "identity": "ok",
@@ -89,7 +94,7 @@
   },
   "bounds-essentials": {
    "kind": "ccel",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "e. m. bounds",
    "identity": "ok",
@@ -101,7 +106,7 @@
   },
   "bounds-reality": {
    "kind": "ccel",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "e. m. bounds",
    "identity": "ok",
@@ -113,7 +118,19 @@
   },
   "bounds-prayingmen": {
    "kind": "ccel",
-   "checked": "2026-10-03",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "e. m. bounds",
+   "identity": "ok",
+   "ccel_dc_rights": "Public Domain",
+   "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
+   "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
+  },
+  "bounds-weapon": {
+   "kind": "ccel",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "e. m. bounds",
    "identity": "ok",
@@ -124,7 +141,8 @@
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   }
  },
- "_pending": {
-  "bounds-weapon": "The Weapon of Prayer (CCEL b/bounds/weapon): held back 2026-10-03 on review. It was published after Bounds' death, edited by H. W. Hodge (the CCEL text names Hodge; it states no date). The reviewer reports first publication in 1931; not verified here. A 1931 US publication is public domain only if its copyright was never renewed, and that has not been checked. Not fetched until the first-publication date and renewal status are read."
+ "_pending": {},
+ "_nonrenewal": {
+  "bounds-weapon": "Non-renewal sweep 2026-12-24. Published after Bounds's death (1913), edited by Homer W. Hodge; the review of 2026-10-03 put first publication at 1931, which is not verified. Either way it is public domain in the US: if before 1931, by date; if 1931 or later, it was never renewed. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under Bounds, the title under any name, and Hodge's renewals: none."
  }
 }

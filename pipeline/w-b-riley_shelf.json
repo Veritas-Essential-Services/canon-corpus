@@ -47,20 +47,30 @@
   "riley-expositor-1929": [
    "bibleofexpositor0010wbri",
    "The Bible of the Expositor and teh Evangelist, vol. 10 (Union Gospel Press, 1929)"
+  ],
+  "riley-hitlerism": [
+   "hitlerism-images",
+   "Hitlerism, or the Philosophy of Evolution in Action (sermon, Minneapolis, 1941)",
+   "Hitlerism_djvu.txt"
   ]
  },
  "_alternates": {},
  "_excluded": {
   "riley-windyridge": "Windyridge (a novel by the English writer Willie Riley)"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "riley-hitlerism": "Title page and verso read 2026-12-24: A sermon pamphlet, ordered from Irene Woods, 20 South Eleventh Street, Minneapolis; no copyright notice. Never renewed (see _nonrenewal)."
+ },
  "_identity_checked": {},
  "_pending": {},
  "_translators": {},
+ "_nonrenewal": {
+  "riley-hitlerism": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Riley renewal dated 1931-63, read by hand. His only renewal is Re-thinking the Church (1940): none of this book. Published in the US in 1941; public domain in the US by non-renewal."
+ },
  "_checks": {
   "riley-higher-criticism": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. b. riley",
    "identity": "ok",
@@ -71,7 +81,7 @@
   },
   "riley-perennial-revival": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "william b. riley",
    "identity": "ok",
@@ -82,7 +92,7 @@
   },
   "riley-christ-incomparable": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. b. riley",
    "identity": "ok",
@@ -93,7 +103,7 @@
   },
   "riley-expositor-nt-1925": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. b. riley",
    "identity": "ok",
@@ -104,7 +114,7 @@
   },
   "riley-inspiration-evolution": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. b. riley",
    "identity": "ok",
@@ -115,7 +125,7 @@
   },
   "riley-expositor-ot-1926": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. b. riley",
    "identity": "ok",
@@ -126,7 +136,7 @@
   },
   "riley-expositor-1927": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. b. riley",
    "identity": "ok",
@@ -137,7 +147,7 @@
   },
   "riley-expositor-1929": {
    "kind": "ia",
-   "checked": "2026-10-23",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "w. b. riley",
    "identity": "ok",
@@ -145,6 +155,18 @@
    "ia_date": "1929",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "riley-hitlerism": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "w. b. riley",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1941",
+   "ia_date": "1941",
+   "ia_possible_copyright_status": null,
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: A sermon pamphlet, ordered from Irene Woods, 20 South Eleventh Street, Minneapolis; no copyright notice. Never renewed (see _nonrenewal)."
   }
  }
 }

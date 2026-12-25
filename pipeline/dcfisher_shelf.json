@@ -16,17 +16,40 @@
    "Understood Betsy (1917)"
   ]
  },
- "internet_archive": {},
+ "internet_archive": {
+  "fisher-fair-world-for-all": [
+   "fairworldforallm00fishrich",
+   "A Fair World for All: The Meaning of the Declaration of Human Rights (New York: Whittlesey House, 1952)"
+  ]
+ },
  "_excluded": {},
+ "_nonrenewal": {
+  "fisher-fair-world-for-all": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every Dorothy Canfield Fisher renewal dated 1931-63, read by hand. She renewed 48 items from 1931-63 (stories, Seasoned Timber, Our Independence and the Constitution, Paul Revere and the Minutemen, Vermont Tradition, and more); A Fair World for All is not among them: none of this book. Published in the US in 1952; public domain in the US by non-renewal."
+ },
+ "_rights_checked": {
+  "fisher-fair-world-for-all": "Title page and verso read 2026-12-24: Whittlesey House (McGraw-Hill), New York, London, Toronto; copyright 1952 by Dorothy Canfield Fisher. The Declaration's own text, which it prints, is a UN document. Never renewed (see _nonrenewal)."
+ },
  "_checks": {
   "dcfisher-understood-betsy": {
    "kind": "gutenberg",
-   "checked": "2026-10-10",
+   "checked": "2026-12-24",
    "name_check": "surname",
    "author_seen": "dorothy canfield",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "fisher-fair-world-for-all": {
+   "kind": "ia",
+   "checked": "2026-12-24",
+   "name_check": "surname",
+   "author_seen": "dorothy canfield",
+   "identity": "ok",
+   "ia_rights": "CHECK: published 1952",
+   "ia_date": "c1952",
+   "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "ia_lending": null,
+   "rights_override": "Title page and verso read 2026-12-24: Whittlesey House (McGraw-Hill), New York, London, Toronto; copyright 1952 by Dorothy Canfield Fisher. The Declaration's own text, which it prints, is a UN document. Never renewed (see _nonrenewal)."
   }
  }
 }
