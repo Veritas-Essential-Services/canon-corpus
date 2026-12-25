@@ -1364,3 +1364,49 @@ What is left, and the defaults:
 - **Small capitals** in contents lists, illustration lists and author lines, which the OCR reads as mixed-case nonsense ("WasuineTon"). Default: read them from the page images in round 17.
 - **Picture debris that holds letters or digits** ("4A7", "aA"), and closing quotation marks read as a slash ("since/"), which could be ,” or .” and need the image.
 - Not proofread beyond these passes: a slip that makes another real word is caught only by the vote.
+
+### Round 17, part 1: the leftover garble read from the page images (2026-12-24)
+
+Every word round 16 left garbled in these 15 volumes was cut from its page image and read by eye. Each reading is a word-level row in the volume's fix list. The conventions:
+- small capitals are written as capitals ("WEEDS", "MACLACHLAN.");
+- library stamps, signatures, handwriting, picture debris and show-through from the facing page are deleted;
+- a drop capital is restored into its word ("THE", "ÆSOP.");
+- footnote marks are written as superscripts ("question.¹"), and curly quotation marks as printed;
+- a token that is right as printed (times like "6.30", "i.e.,", names like "DeLoss") is left alone, and so is anything not legible enough to be sure of (null in the working sheet, so no row).
+
+| Volume | Scan | After round 16 | After round 17 | Image rows |
+|---|---|---|---|---|
+| yfl-v05-myths-and-legends | `youngfolkslibrar05aldr` | 63 | 12 | 55 |
+| yfl-v20-famous-poems | `famouspoems00aldr` | 41 | 4 | 37 |
+| childrens-hour-v6-old-fashioned-stories-and-poems | `oldfashionedstor00tapp` | 41 | 3 | 41 |
+| yfl-v17-men-who-have-risen | `youngfolkslibrar17aldr` | 44 | 20 | 31 |
+| yfl-v19-leaders-of-men | `youngfolkslibrar19aldr` | 48 | 7 | 46 |
+| yfl-v13-sea-stories | `youngfolkslibrar13aldr` | 64 | 15 | 51 |
+| yfl-v04-tales-of-fantasy | `talesoffantasy00jenk` | 60 | 9 | 54 |
+| yfl-v18-the-book-of-patriotism | `youngfolkslibrar18aldr` | 72 | 16 | 60 |
+| yfl-v15-historic-scenes-in-fiction | `youngfolkslibrar15aldr` | 75 | 16 | 61 |
+| yfl-v07-school-and-college-days | `youngfolkslibrar07aldr` | 78 | 26 | 59 |
+| yfl-v06-the-animal-story-book | `youngfolkslibrar06aldr` | 95 | 13 | 82 |
+| yfl-v12-famous-travels | `youngfolkslibrar12aldr` | 106 | 26 | 85 |
+| childrens-hour-v11-stories-of-nature | `childrenshour0000evam` | 105 | 11 | 94 |
+| childrens-hour-v7-out-of-door-book | `outofdoorbook00tapp_1` | 104 | 10 | 100 |
+| childrens-hour-v4-stories-of-legendary-heroes | `childrenshourinf04tapp` | 137 | 18 | 119 |
+
+In all, 1,133 garbled words fell to 206, through 975 image rows. Most of what is left is right as printed but looks odd to the counter (times, degrees, dashes run into words), or a word split across a picture's edge that the scan cannot settle. Next: the other 8 volumes of round 16 (Story-Teller, Explorers, Children's Hour 2, 8, 10, 13, 12, 14).
+
+### Round 17, part 2: the other eight volumes (2026-12-24)
+
+Same method and conventions as part 1. Leader dots that the OCR misread in tables of contents are written as dots; whole picture pages, cover cloth and endpapers are deleted.
+
+| Volume | Scan | After round 16 | After round 17 | Image rows |
+|---|---|---|---|---|
+| yfl-v01-the-story-teller | `storyteller00nort` | 175 | 37 | 138 |
+| yfl-v09-famous-explorers | `youngfolkslibrar09aldr` | 180 | 102 | 109 |
+| childrens-hour-v2-myths-from-many-lands | `childrenshourinf02tapp` | 135 | 10 | 126 |
+| childrens-hour-v8-adventures-and-achievements | `childrenshourinf08tapp` | 138 | 15 | 125 |
+| childrens-hour-v10-modern-stories | `childrenshourinf10tapp` | 285 | 51 | 234 |
+| childrens-hour-v13-book-of-humor | `childrenshoursbo0013evam` | 146 | 55 | 91 |
+| childrens-hour-v12-sports-and-pastimes | `sportspastimesvo0012evam` | 198 | 55 | 145 |
+| childrens-hour-v14-modern-triumphs | `moderntriumphs00tapp` | 210 | 102 | 308 |
+
+In all, 1,467 garbled words fell to 427, through 1,276 image rows. What is left in Explorers and Modern Triumphs is mostly right as printed (degrees, fractions, clock times, "F-4", dashes run into words), plus a few map and picture fragments. The Book of Humor's remainder is dialect spelling the counter cannot judge. Round 16's 23 volumes are done. Next: Pictured Knowledge 1-5, Bookshelf 6/8/10/21, Journeys vol. 9, Scudder.
