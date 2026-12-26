@@ -6415,6 +6415,74 @@ YEAR0_BODY_RULE = {
               r"(?m)^Note: Project Gutenberg also has an HTML[^\n]*(\n[^\n]*\S[^\n]*)*"],
 }
 
+# What one Year 0 book needs beyond that rule (2026-12-26). The shared heading rule reads a book's own
+# Contents plus any line in capitals; these books break it in the ways named here, and until now five of
+# Jacobs's tales and thirty-odd of Childhood's Favorites' ran on under another story's heading.
+#   start_at / start_last  where the work begins, past a title page, a Contents or a list of plates; the
+#                          LAST matching line when the Contents prints the same heading as the body
+#   stop_at                where it ends, before a publisher's list or a transcriber's note
+#   scrub                  removed as well as YEAR0_BODY_RULE's own scrubs
+#   one                    (label, key): a single tale with no chapters, so nothing in it is a heading
+#   heads                  headings as the body prints them, where the Contents words them otherwise
+#   not_heads              regex: lines in capitals (or in the Contents) that are not headings: a byline,
+#                          a speaker's name, a line the tale shouts. They stay in the text.
+#   authors                the Contents names each piece's author ("Polly--_William Brighty Rands_"): those
+#                          names are signatures under the pieces, not headings
+YEAR0_SHAPE = {
+    "potter-peter-rabbit": {"start_at": r"^Once upon a time", "one": ("The Tale of Peter Rabbit", "tale")},
+    "potter-two-bad-mice": {"start_at": r"^ONCE upon a time", "one": ("The Tale of Two Bad Mice", "tale")},
+    "potter-tiggy-winkle": {"start_at": r"^Once upon a time", "one": ("The Tale of Mrs. Tiggy-Winkle", "tale")},
+    "potter-jeremy-fisher": {"start_at": r"^Once upon a time", "one": ("The Tale of Mr. Jeremy Fisher", "tale")},
+    "potter-tom-kitten": {"start_at": r"^Once upon a time", "one": ("The Tale of Tom Kitten", "tale")},
+    "potter-jemima": {"start_at": r"^What a funny sight", "one": ("The Tale of Jemima Puddle-Duck", "tale")},
+    "potter-flopsy-bunnies": {"start_at": r"^It is said that the effect", "stop_at": r"^BY BEATRIX POTTER$",
+                              "one": ("The Tale of the Flopsy Bunnies", "tale")},
+    "potter-tittlemouse": {"start_at": r"^Once upon a time", "stop_at": r"^THE END\.?$",
+                           "one": ("The Tale of Mrs. Tittlemouse", "tale")},
+    # Uncle Remus's Contents is unbroken, so the reader runs on into the first tale and takes its lines too.
+    "harris-remus": {"start_at": r"^PREFACE AND DEDICATION$",
+                     "scrub": [r"(?m)^CONTENTS[ \t]*$.*?(?=^I\. UNCLE REMUS INITIATES THE LITTLE BOY)"],
+                     "not_heads": r"^[\"\u201c']|^DEAR FROST|^[12]\. ?A PLANTATION"},
+    "harris-remus-brer-rabbit": {"start_at": r"^THE CREETURS GO TO THE BARBECUE$"},
+    "burgess-reddy-fox": {"heads": ["XIX Unc' Billy Possum Gives Warning"]},
+    "burgess-johnny-chuck": {"start_at": r"^I\. GENTLE SISTER SOUTH WIND ARRIVES$", "start_last": True},
+    "burgess-peter-cottontail": {"start_at": r"^I\. PETER RABBIT DECIDES"},
+    "stevenson-garden-verses": {
+        "start_at": r"^TO ALISON CUNNINGHAM$", "stop_at": r"^THE SCRIBNER ILLUSTRATED CLASSICS$",
+        "scrub": [r"(?m)^THE ORIGINAL[ \t]*$.*?(?=^BED IN SUMMER[ \t]*$)"],
+        "heads": ["TO ALISON CUNNINGHAM"], "not_heads": r"^FROM HER BOY$"},
+    "jacobs-english-fairy": {
+        "start_at": r"^_HOW TO GET INTO THIS BOOK\._$",
+        "scrub": [r"(?m)^CONTENTS[ \t]*$.*?(?=^TOM TIT TOT[ \t]*$(?:\s*^[ \t]*$)*\s*^Once upon a time)"],
+        "not_heads": r"^[\"\u201c]|^BE BOLD|^(?:_TO MY DEAR LITTLE MAY_|JOSEPH JACOBS|OYEZ-OYEZ-OYEZ|THE ENGLISH FAIRY TALES"
+                     r"|ARE NOW CLOSED|LITTLE BOYS AND GIRLS|MUST NOT READ ANY FURTHER)\.?$"},
+    # The Contents says "The Pied Piper of Franchville", "The King 'o the Cats"; the pages say otherwise.
+    "jacobs-more-english-fairy": {
+        "start_at": r"^_YOU KNOW HOW$",
+        "scrub": [r"(?m)^[ \t]*Fourteenth Impression[ \t]*$", r"(?m)^Contents[ \t]*$.*?(?=^The Pied Piper[ \t]*$)"],
+        "heads": ["Preface", "The Pied Piper", "Black Bull of Norroway", "The King o' the Cats",
+                  "Puddock, Mousie, and Ratton", "Princess of Canterbury"],
+        "not_heads": r"^(?:_WALK IN_|\xc6TAT\. XIII|JOSEPH JACOBS|MOUSIE|PUDDOCK|MACLEOD\..*)\.?$"},
+    "aesop-winter": {"start_at": r"^THE WOLF AND THE KID$"},
+    "real-mother-goose": {"start_at": r"^LITTLE BO-PEEP$"},
+    # An anthology signs every piece: "BY HANS CHRISTIAN ANDERSEN" under the title of a tale, "ROBERT
+    # LOUIS STEVENSON" under the last line of a poem. Read as headings, the bylines took the tales over.
+    "childhoods-favorites": {
+        "start_at": r"^GENERAL INTRODUCTION$", "stop_at": r"^LIST OF BEST BOOKS OF FAIRY TALES",
+        "scrub": [r"(?m)^CONTENTS[ \t]*$.*?^FAIRY STORIES[ \t]*$"],
+        "authors": True,
+        "not_heads": r"^[\"\u201c]|^(?:BY(?! COOL)|ADAPTED BY|FROM) [A-Z]|^[IVX]+$|^\(A CAT'S TALE"
+                     r"|^(?:UNKNOWN|ANONYMOUS|OLD CAROL|MORAL|A FABLE|A MIDSUMMER LEGEND|A STORY OF THE OLDEN TIME|PART I+"
+                     r"|WILLIAM BYRON FORBUSH|HAMILTON W\. MABIE|GEORGE COOPER|SYDNEY DOBELL|WILLIAM ROBERT SPENCER"
+                     r"|LITTLE B\. \(TAYLOR\?\))\.?$"},
+}
+
+def _year0_authors(raw):
+    """The authors an anthology's Contents names, as its pages sign them (in capitals)."""
+    m = RE_CONTENTS_HEAD.search(raw)
+    names = re.findall(r"_([A-Z][^_\n]{3,60})_", raw[m.end():m.end() + 40000]) if m else []
+    return {re.sub(r"^(Adapted by|By) ", "", re.sub(r"\s+", " ", n)).strip().upper() for n in names}
+
 def _year0_fs():
     try:
         import fetch_sources
@@ -6429,7 +6497,10 @@ def apply_body_rules(raw, slug):
     goes into scheme.apparatus so the file states what was removed (rule 4)."""
     r = BODY_RULES.get(slug)
     if not r and slug in getattr(_year0_fs(), "YEAR0_GUTENBERG", {}):
-        r = YEAR0_BODY_RULE
+        shape = YEAR0_SHAPE.get(slug, {})
+        r = {**YEAR0_BODY_RULE, **{k: shape[k] for k in ("start_at", "start_last") if k in shape},
+             "stop_at": "|".join(x for x in (YEAR0_BODY_RULE["stop_at"], shape.get("stop_at")) if x),
+             "scrub": YEAR0_BODY_RULE["scrub"] + shape.get("scrub", [])}
     if not r and slug.startswith("kipling-") and slug in _year0_fs().kipling_books():
         r = YEAR0_BODY_RULE     # the Kipling shelf (2026-11-03): the same rule serves its Gutenberg files
     if not r:
@@ -6457,7 +6528,8 @@ def apply_body_rules(raw, slug):
         for i, ln in enumerate(lines):
             if i + 1 >= r.get("start_min_line", 0) and start_rx.match(ln.strip()):
                 lo = i
-                break
+                if not r.get("start_last"):
+                    break
         hi = len(lines)
         if stop_rx:
             for i in range(lo, len(lines)):
@@ -6551,14 +6623,21 @@ PROSE_DIVISIONS = {"dickens-carol": _carol_division,
 def convert_gutenberg_prose(path, slug, title, author, chapre):
     """Prose: paragraphs grouped under detected chapter headings."""
     raw = strip_boilerplate(open(path, encoding="utf-8", errors="replace").read())
+    shape = YEAR0_SHAPE.get(slug, {})
+    signed = _year0_authors(raw) if shape.get("authors") else set()
     raw, apparatus_note = apply_body_rules(raw, slug)
     CH = re.compile(chapre) if chapre else None
+    heads = {re.sub(r"\s+", " ", h) for h in shape.get("heads", [])}
+    NOT = re.compile(shape["not_heads"]) if shape.get("not_heads") else None
     units, chap, key, pnum = [], None, None, 0
+    if shape.get("one"):
+        (chap, key), CH = shape["one"], None
     for para in re.split(r"\n\s*\n", raw):
         p = re.sub(r"\s+", " ", para).strip()
         if not p:
             continue
-        if CH and CH.match(p) and len(p) < 90:
+        if p in heads or (CH and CH.match(p) and len(p) < 90
+                          and re.sub(r"(\s*\*)+$", "", p) not in signed and not (NOT and NOT.match(p))):
             chap = re.sub(r"(\s*~)+$", "", p).rstrip(".")   # "Lamp-Posts ~ ~ ~" leaders
             chap, key = PROSE_DIVISIONS[slug](chap) if slug in PROSE_DIVISIONS else (chap, chap.replace(' ', '_'))
             pnum = 0
@@ -6571,7 +6650,9 @@ def convert_gutenberg_prose(path, slug, title, author, chapre):
             "source": {"path": os.path.relpath(path, CORPUS), "format": "gutenberg-txt",
                        "sha256": sha256(path)},
             "scheme": {"apparatus": apparatus_note, "citation": "chapter + paragraph", "resolution": "paragraph",
-                       "honesty": "chapter headings detected; paragraph running within chapter"},
+                       "honesty": ("one tale with no chapters: its title stands for the chapter; paragraph running"
+                                   if shape.get("one") else
+                                   "chapter headings detected; paragraph running within chapter")},
             "units": units}
 
 # ---------------------------------------------- the illustrated-classics queue (2026-11-01)
