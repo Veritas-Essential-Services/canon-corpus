@@ -463,7 +463,7 @@ def ws_rights(wikitext, shelf, slug):
     if not lic:
         why.append("no {{PD-...}} licence template on the page")
     us = (year is not None and year <= 1930) \
-        or any(re.match(r"PD-(old|US|USGov|1923|1996|anon-1923|old-\d+)", x, re.I) for x in lic) \
+        or any(re.match(r"PD-(old|US|USGov|1923|1996|anon-1923)", x, re.I) for x in lic) \
         or shelf.get("_rights_checked", {}).get(slug) or shelf.get("_nonrenewal", {}).get(slug)
     if not us:
         why.append(f"no US evidence (header year {year}, licences {lic}): give it in _rights_checked or _nonrenewal")
