@@ -30,7 +30,31 @@ import os, sys, time, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 CORPUS = os.path.join(HERE, "..", "data", "corpus")
 
-RAW = "https://raw.githubusercontent.com/PerseusDL/{repo}/master/data/{path}"
+# Perseus, PINNED (2026-12-26). It was read from `master` until Perseus renamed
+# its files that autumn (eng1 -> eng2, old file deleted): 13 Cicero and Tacitus
+# books went 404 at every rebuild, and 22 more quietly changed wording or ids
+# under a manifest that recorded the old checksums. Each commit below was found
+# by hashing Perseus's history against data/books/manifest.json: with these
+# pins all 317 PERSEUS files have the sha256 the manifest records. To take
+# Perseus's later corrections, move a pin on purpose, rebuild, and commit the
+# manifest with it (their newer Cicero speeches rename the "?" units
+# "argument").
+RAW = "https://raw.githubusercontent.com/PerseusDL/{repo}/{commit}/data/{path}"
+PERSEUS_COMMIT = {
+    "canonical-latinLit": "44afba4279ac081baaedd9fb844a8938eeb5e7e7",   # 2026-09-15
+    "canonical-greekLit": "f92719c50a8d068641c28e19fdd06118a2f2fd7e",   # 2026-09-02
+}
+# Three books were acquired earlier than the rest, from an older version.
+PERSEUS_COMMIT_BOOK = {
+    "aeneid-williams": "157baa1b6f44e80c3be1f13de6c10aaf16a554db",   # 2021-06-04
+    "iliad-butler": "691f3c6d86905348896cd8264b548e3fe426898a",      # 2026-05-05
+    "odyssey-eng4": "691f3c6d86905348896cd8264b548e3fe426898a",      # 2026-05-05
+}
+
+def perseus_url(slug):
+    """The pinned address of one PERSEUS book's TEI file."""
+    repo, path, _note = PERSEUS[slug]
+    return RAW.format(repo=repo, commit=PERSEUS_COMMIT_BOOK.get(slug) or PERSEUS_COMMIT[repo], path=path)
 
 # First1KGreek (Open Greek and Latin, Leipzig/Tufts/Harvard): the GREEK
 # text of the church fathers, each the TEI of a printed critical edition.
@@ -2786,7 +2810,7 @@ def main():
     for slug, (repo, path, note) in PERSEUS.items():
         dest = os.path.join(CORPUS, "perseus", slug + ".xml")
         try:
-            print(f"perseus/{slug}: {fetch(RAW.format(repo=repo, path=path), dest)}")
+            print(f"perseus/{slug}: {fetch(perseus_url(slug), dest)}")
         except Exception as e:
             failures.append(slug); print(f"perseus/{slug}: FAIL {e}")
         time.sleep(0.5)
