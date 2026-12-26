@@ -115,7 +115,9 @@ VOLUMES = {
 # nine books only. Used only to MEASURE the later version's verse division:
 # each decoded verse is compared with eBible's verse of the same number.
 EBIBLE = {"url": "https://ebible.org/Scriptures/engWycliffe_usfm.zip", "file": "engWycliffe_usfm.zip",
-          "sha256": "d349872cf447f0cc5e353ff5b1ef11da47373329f54cf8d23687f59947987837",
+          # eBible rebuilds this zip (new timestamps, so a new zip sha256) without the text changing:
+          # 12/24 d349872c..., 12/26 50c2f03b... So the pin is over the USFM files inside (usfm_digest).
+          "usfm_sha256": "9c501db91f73aecd5ab552b78d6a721916322f547bd34427ce37ee8984ba2adf",
           "books": {"Gen": "GEN", "Exod": "EXO", "Lev": "LEV", "Num": "NUM", "Deut": "DEU", "Matt": "MAT",
                     "Mark": "MRK", "Luke": "LUK", "John": "JHN"}}
 EDITION = ("Josiah Forshall and Frederic Madden (eds), The Holy Bible, containing the Old and New "
@@ -190,8 +192,22 @@ def hocr_path(vol):
     return os.path.join(CACHE, VOLUMES[vol]["ia"] + "_hocr.html")
 
 
-def download(url, dest, sha):
-    if os.path.exists(dest) and sha256_file(dest) == sha:
+def usfm_digest(path):
+    """sha256 over the zip's *.usfm members, by name and content: blind to the
+    zip's own timestamps and to the css/keys/signature beside them."""
+    h = hashlib.sha256()
+    try:
+        with zipfile.ZipFile(path) as z:
+            for n in sorted(x for x in z.namelist() if x.endswith(".usfm")):
+                h.update(n.encode() + b"\0" + hashlib.sha256(z.read(n)).hexdigest().encode() + b"\n")
+    except zipfile.BadZipFile:
+        return "(not a zip file)"
+    return h.hexdigest()
+
+
+def download(url, dest, sha, digest=None):
+    digest = digest or sha256_file
+    if os.path.exists(dest) and digest(dest) == sha:
         return
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     req = urllib.request.Request(url, headers={"User-Agent": "canon-corpus/wycliffe"})
@@ -201,7 +217,7 @@ def download(url, dest, sha):
             if not b:
                 break
             f.write(b)
-    got = sha256_file(dest + ".tmp")
+    got = digest(dest + ".tmp")
     if got != sha:
         os.remove(dest + ".tmp")
         raise SystemExit(f"{url}: sha256 {got} != pinned {sha}")
@@ -212,8 +228,8 @@ def fetch():
     for vol, v in VOLUMES.items():
         download(f"https://archive.org/download/{v['ia']}/{v['ia']}_hocr.html", hocr_path(vol), v["sha256"])
         print(f"  {v['ia']}: hOCR present, sha256 pinned")
-    download(EBIBLE["url"], os.path.join(CACHE, EBIBLE["file"]), EBIBLE["sha256"])
-    print("  engWycliffe_usfm.zip (eBible, the later version's nine books, for the measure): present, sha256 pinned")
+    download(EBIBLE["url"], os.path.join(CACHE, EBIBLE["file"]), EBIBLE["usfm_sha256"], usfm_digest)
+    print("  engWycliffe_usfm.zip (eBible, the later version's nine books, for the measure): present, USFM sha256 pinned")
 
 
 def ebible_missing():
@@ -221,9 +237,9 @@ def ebible_missing():
     p = os.path.join(CACHE, EBIBLE["file"])
     if not os.path.exists(p):
         return f"eBible's Wycliffe ({EBIBLE['file']}) is not fetched"
-    got = sha256_file(p)
-    if got != EBIBLE["sha256"]:
-        return f"eBible's Wycliffe ({EBIBLE['file']}) has sha256 {got}, not the pinned {EBIBLE['sha256']}"
+    got = usfm_digest(p)
+    if got != EBIBLE["usfm_sha256"]:
+        return f"eBible's Wycliffe ({EBIBLE['file']}) has USFM sha256 {got}, not the pinned {EBIBLE['usfm_sha256']}"
     return None
 
 
