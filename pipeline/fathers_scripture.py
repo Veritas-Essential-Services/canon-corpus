@@ -220,8 +220,24 @@ VERSE_BEFORE = re.compile(r"(?<![^\W\d_])(?!et\b)(?:[^\W\d_]{2,}\.?|[^\W\d_]\.)\
                           r"(?:\d{1,3}\s*(?:[-—–]|(?:;|et)\s*\d{1,3}\s*,|et\b)\s*)*$")
 
 
-def parse(label, family):
-    """[(book, kind, chapter, verse or None, end or None, alt_chapter or None)]."""
+def line_before(s, start):
+    """The apparatus line number a reference sits under: the bare number
+    just before its book ("24 Psalm. 19, 5", "10 cf. Septuag. Prou. 9, 18"),
+    or None. A number after a comma, a dash or "et" is the last reference's
+    verse ("Iac. 1, 19-27 et Iac. 2, 1"), not a line."""
+    m = re.search(r"(?:^|[\s.;|])(\d{1,3})\s+(?:(?:cf|vgl|Vgl|ib|Septuag|LXX)\.?\s*)*$", s[:start])
+    if not m:
+        return None
+    before = s[:m.start(1)].rstrip()
+    if before.endswith((",", "-", "–", "—")) or re.search(r"\bet$", before):
+        return None
+    return int(m.group(1))
+
+
+def parse(label, family, lines=None):
+    """[(book, kind, chapter, verse or None, end or None, alt_chapter or None)].
+    With `lines` (a list), also appends each reference's apparatus line
+    number (line_before; a reference with none takes the one before it)."""
     # "9] Ps. 18, 6. 16] Io. 1,10.": an apparatus marker "N]" (the line a
     # note belongs to) is never a verse, and a spaced em-dash is the GCS
     # separator between entries ("Röm. 4, 17. — 8 Esth.", "29, 5 — 15 — 18"),
@@ -241,6 +257,7 @@ def parse(label, family):
     s = s.replace("—", "-").replace("–", "-").replace("‒", "-")
     refs = []
     pos = 0
+    last_end = None
     lined = bool(re.match(r"\s*\d", s))
     # a lined note that mostly writes "Book. chapter. line Book" (Sulpicius'
     # Chronica: "5 Gen. 1. 9 Gen. 2.") cites chapters; its "1. 9" is not a
@@ -300,6 +317,16 @@ def parse(label, family):
             # a one- or two-letter name is also a manuscript siglum ("Mt 7",
             # "Hl 19"): it opens a reference only with a verse
             found = [r for r in found if r[3] is not None]
+        if lines is not None and found:
+            ln = line_before(s, m.start())
+            # "Gen. 1, 1 et Ioh. 1, 1": the same line as the reference before;
+            # anything else between them ("2* Gen.", an OCR'd line number) and
+            # the line is unknown, not the last one
+            if ln is None and lines and last_end is not None and \
+                    re.fullmatch(r"[\s.;,]*(?:(?:et|cf|vgl|und|ib)\.?[\s.;,]*)*", s[last_end:m.start()]):
+                ln = lines[-1]
+            lines += [ln] * len(found)
+            last_end = pos
         refs += found
     return refs
 
@@ -642,7 +669,8 @@ def group_votes(refs, family, ctx, scheme, unit_words):
 def links_for(label, family, source, ctx, scheme=None, unit_words=None, bracket_pref=None):
     """Every scripture link in one note or bracketed reference."""
     out = []
-    refs = parse(label, family)
+    lines = []
+    refs = parse(label, family, lines)
     votes = group_votes(refs, family, ctx, scheme, unit_words)
     for i, ref in enumerate(refs):
         r = resolve(ref, family, ctx, scheme, votes.get(i), bracket_pref)
@@ -655,5 +683,7 @@ def links_for(label, family, source, ctx, scheme=None, unit_words=None, bracket_
                 r = {**t, "ref": r["ref"], "read_as": twin,
                      "why_read": f"{ref[0]} has no such verse; OCR confuses {ref[0]} and {twin}"}
         r["rule"] = rule
+        if lines[i] is not None:
+            r["_line"] = lines[i]       # where the note says it is; tag_fathers re-homes by it
         out.append(r)
     return out

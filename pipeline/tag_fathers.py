@@ -52,6 +52,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+import fathers_lines as FL  # noqa: E402
 import fathers_scripture as FS  # noqa: E402
 import versification as VM  # noqa: E402
 
@@ -111,6 +112,8 @@ def scripture(book, family, ctx, tokens=None):
     out = {}
     every = [lab for u in book["units"] for _, lab in labels_of(u)]
     pref = FS.bracket_pref(every, family, ctx)
+    lmap, note_page = line_map(book)
+    order = {u["id"]: i for i, u in enumerate(book["units"])}
     for u in book["units"]:
         labels = labels_of(u)
         if not labels:
@@ -119,12 +122,38 @@ def scripture(book, family, ctx, tokens=None):
         if tokens is not None and "glosses" in ctx:
             import fathers_numbering as FN
             uw = FN.unit_words(tokens.get(u["id"], []), ctx["glosses"])
-        links = []
         for source, lab in labels:
-            links += FS.links_for(lab, family, source, ctx, scheme, uw, pref)
-        if links:
-            out[u["id"]] = links
-    return out
+            page = note_page.get(lab) if source == "note" else None
+            for ln in FS.links_for(lab, family, source, ctx, scheme, uw, pref):
+                line = ln.pop("_line", None)
+                dest = u["id"]
+                if page is not None and line is not None:
+                    there = FL.locate(page, line, lmap)
+                    if there and dest not in there:
+                        # filed by the note's line number; a line two units
+                        # share goes to the later, nearer the note
+                        dest = max(there, key=order.get)
+                        ln["rule"] += "+line"
+                out.setdefault(dest, []).append(ln)
+    return dict(sorted(out.items(), key=lambda kv: order[kv[0]]))
+
+
+def line_map(book):
+    """({(page, line): unit id}, {footnote text: page}) from the book's TEI
+    (fathers_lines.py), or ({}, {}) when the TEI is not here or a footnote's
+    page is ambiguous (the same text on two pages)."""
+    slug = book["units"][0]["id"].split(":")[0] if book.get("units") else ""
+    for d in ("first1k", "csel"):
+        path = os.path.join(ROOT, "data", "corpus", d, slug + ".xml")
+        if os.path.exists(path):
+            break
+    else:
+        return {}, {}
+    lines, notes = FL.walk(path)
+    pages = collections.defaultdict(set)
+    for page, text in notes:
+        pages[text].add(page)
+    return FL.unit_of_lines(lines, book["units"]), {t: next(iter(p)) for t, p in pages.items() if len(p) == 1}
 
 
 # ---------------------------------------------------------------------------

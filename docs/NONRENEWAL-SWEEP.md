@@ -437,6 +437,136 @@ too (first printings, London/Putnam, Greek kept), so the set runs from vol. I;
 the coordinator's call, easy to undo. Perseus's 14 Babbitt texts on the shelf
 are the same translation from those two volumes, English only; both kept.
 
+## Batch 17 (2026-12-25): US religious publishers on archive.org
+
+Source: archive.org's open items of 1931-63 whose publisher field names a US
+religious house (Abingdon, Cokesbury, Revell, Eerdmans, Zondervan, Moody
+Press, Westminster Press, Judson, Broadman, Fortress, Muhlenberg, Augsburg,
+Van Kampen, Wilde, Loizeaux, Bethany Press, Baker Book House): 1,796 hits,
+660 books once nurseries, colleges and periodicals were dropped. Each was run
+through renewal_check (author plus title, title under any name), then against
+its author's whole 1931-63 renewal list by title words. Left out before any
+reading: translations of foreign works (Brunner, Nygren, Thielicke, Niesel,
+Noth, Weiser, Kohler, Mowinckel, Althaus and others), British authors whose
+books came out first in London (Rowley, Weatherhead, Sangster, Snaith,
+Barclay, Neill and others), the Library of Christian Classics and the
+Interpreter's Bible (many hands, some British; for Adam), and nineteenth-
+century reprints (Maclaren, Trench, Hodge, Schaff, Alford: free by date
+already).
+
+297 were downloaded and their front matter read by script: copyright line,
+"translated", "first published in Great Britain", "printed in the United
+States", and the author's name in the text. 269 pass. They are NOT
+shelved: Adam (2026-12-25) wants the library to hold digital transcriptions,
+not scans that must be OCR'd and reprocessed, and every one of these is an
+archive.org scan. They are listed as candidates, with imprint and renewal
+evidence, in `docs/nonrenewal-candidates/batch17-religious-presses.tsv`, to
+wait on the plan in "Plan a light, text-only library". 28 are left out (skipped list in the batch 17 notes): 11 marked as
+translations, 10 whose OCR never shows the author's name, one renewed
+(Jackson's *Understanding Grief*, 1957), two anthologies that reprint renewed
+poems, one British first edition, two duplicates of books already shelved.
+
+Not taken, for Adam: archive.org also holds open runs of *Moody Monthly*
+(1931-53, 373 issues) and the *Westminster Theological Journal* (1938-63).
+Magazines were seldom renewed, but each article can be, so they are a
+separate question.
+
+## Batch 18 (2026-12-25): Faded Page, proofread digital text
+
+Source: Faded Page (fadedpage.com), the Distributed Proofreaders Canada
+library: proofread digital text, not scans, so it fits Adam's 2026-12-25
+ruling. Its catalogue search answers in JSON (POST `csearc2.php` with
+`pubdate=<year>&pcountry=US`, run once per year to stay under its 500-row
+page): 2,265 books recorded as first published 1931-63 with a US imprint.
+Faded Page posts what is public domain in Canada and says so in every file;
+it claims nothing for the US. Its files ask that a Faded Page administrator be
+contacted before the text is changed (other than for display) or used
+commercially. That is a request, not a licence on public-domain words; it is
+noted in each touched shelf's `_about`.
+
+Every one of the 2,265 is in `docs/nonrenewal-candidates/batch18-fadedpage.tsv`
+with its verdict. How they were sorted:
+
+- 977 have a renewal under the author's surname carrying every word of the
+  title: treated as renewed and not read one by one (a common surname with a
+  short title can match a different book, so this column errs toward leaving
+  books out).
+- 628 tagged short story or science fiction, and 127 more whose publisher is a
+  magazine (Doc Savage, Weird Tales, Argosy, Blue Book...): pulp and magazine
+  fiction, Lane D's count as before. Renewals filed under a magazine's name are
+  not fully in NYPL's data.
+- 241 by authors who are not US nationals, or whose nationality was not
+  established (Faded Page records a US imprint for some London-first books:
+  Henry Wade, Sackville-West). URAA may have restored them; they need the
+  place of first publication. 28 more where Faded Page transcribed a London or
+  Toronto edition.
+- Pen names: Faded Page lists the real name, and many renewals are filed under
+  the pen name. Its author table (`author_rmi.php`, `realToPseudo`) was read,
+  and every book searched under each pen name too. This caught Fitzhugh's
+  Hal Keen books (renewed as Hugh Lloyd), B. M. Bower's Dark Horse, and
+  LeMay's Searchers (filed as "LeMay").
+- Titles were also searched with Faded Page's subtitle and "[AKA ...]" titles
+  split off, which caught The Rains Came (R348110), Timber Line, The Gnomobile,
+  Mister Smith (RE38420) and 90 more.
+- Set aside on purpose: plays (drama renewals are not in the data: Maxwell
+  Anderson, Sherwood, Kaufman and Hart); story collections (their pieces were
+  renewed one by one: Thurber, Benét's Selected Works, Sinclair Lewis); Faust,
+  Burroughs and the Doc Savage writers (serial renewals under other titles);
+  The Joy of Cooking 1946 (a revision of renewed editions); Nancy Drew 38,
+  The Mystery of the Fire Dragon (1961): every Keene book before and after it
+  is renewed and no 1961 Keene renewal is in the data, so that looks like a
+  gap in the data, not a lapse.
+- 14 are already shelved from Project Gutenberg, and Nazi Conspiracy and
+  Aggression is on Gutenberg too (a US government work, PG 55368 and on): take
+  those from Gutenberg, not twice.
+
+66 are SHELVED, as a new fetch kind, `fadedpage` (pipeline/fetch_shelf.py:
+the book's UTF-8 text file; the rights gate refuses a Faded Page item unless
+the shelf gives US evidence for it, and the identity check reads the text after
+Faded Page's header). 45 on `nonrenewal-singles`, and 21 on the authors' own
+shelves: Kjelgaard 10, Fitzhugh 2, R. W. Chambers 2, Stewart Edward White 2,
+and one each for Kyne, Leo Edwards, Atherton, George Gibbs and Irvin Cobb. Each
+author's whole renewal list for the years round the book was read by title
+word. Kjelgaard's estate renewed many of his books (Big Red, Outlaw Red,
+Desert Dog, Stormy) and not these ten. Bent's Life Histories (Smithsonian) and
+three volumes of Trials of War Criminals before the Nuernberg Military
+Tribunals are US government works (`_rights_checked`). Frank Kane's Dead
+Weight was first published in 1951 (the file says so; Faded Page's catalogue
+gives the 1958 Dell printing it transcribed), and the renewal search was rerun
+for 1951. `pipeline/convert_shelf_gutenberg.py` builds the `fadedpage` rows the
+same way it builds Gutenberg's, with Faded Page's header, transcriber's notes
+and end line cut (Kjelgaard's ten built: 11,482 units, every book with headings).
+
+## Batch 19 (2026-12-25): Faded Page books by authors who are not US nationals
+
+The 241 batch 18 left out because the author was not plainly a US national.
+URAA restores only works first published outside the US (and not published
+here within 30 days), so the question for each was where it came out first.
+Each text's own front matter was read (copyright line, "First published in",
+"First American edition", "Printed in Great Britain", "Translated from").
+21 settled and are SHELVED on `nonrenewal-singles`, each with its reason in
+`_nonrenewal`:
+
+- US nationals the first pass mis-sorted: Alice Brown, Charles Yale Harrison
+  (born in Philadelphia), Ann Head.
+- Written and published first in the US by authors living here: Arthur
+  Stringer (4, Bobbs-Merrill), Pierre van Paassen (2, Dial), Martha Ostenso,
+  René Kraus, Jan Valtin's Out of the Night, Alexander Heidel (Concordia),
+  Sally Bullock Cave (2, Christopher), Leroi Placet (Crown), They Still Draw
+  Pictures (Spanish Child Welfare Association, New York), a Borden booklet.
+- Trevelyan's English Social History, whose own page says "First published in
+  the U.S.A. and Canada" (1942) and "in Great Britain 1944".
+- Laut's Conquest of Our Western Empire carries a 1927 copyright: free by date.
+
+Renewed, and out: Laut's Cadillac (R227398), Harrison's Nobody's Fool
+(R638755), Beverly Gray's Vacation (R660579), Nancy Drew's Ski Jump (RE74208).
+Left out as unsettled: everyone else, chiefly British authors with a US
+edition that may have followed London (Oppenheim, Deeping, Wallace, Shute,
+Cheyney, Buchan, Huxley, M. R. James...), Canadians whose first edition is not
+shown (Footner, Leacock, de la Roche), "First U.S. edition" books (Dunsany's
+Guerrilla), translations (Mann, Zweig, Vercel), Chandler's Long Goodbye
+(London, 1953, before Boston), and Stringer's one-act plays.
+
 ## Resume point
 
 Next, in order:
@@ -460,10 +590,18 @@ Next, in order:
    London (a simultaneous US publication is not restorable): Lanes B and C
    own those shelves; send them the list, do not shelve directly.
 5. Bloom-list candidates go to Lane B's staging area only (Adam, 10/27).
-6. Batch 14-15's IA pass over shelved authors is done. Next: US religious and
+6. HOLD (Adam 2026-12-25): add only books with a real digital transcription
+   (Gutenberg, CCEL, Standard Ebooks, Perseus and the like); scans go on a
+   candidate list until the text-only plan is settled. Batch 14-15's IA pass over shelved authors is done. Next: US religious and
    classical-education authors not yet shelved (rebuild candidate lists with an IA advancedsearch
    per shelf name form, `date:[1931-01-01 TO 1963-12-31]`,
    `-access-restricted-item:true`, then renewal_check plus a hand read of the
    author's whole renewal list). British authors (URAA), translations of
    foreign works, Loebs (Lanes B/C) and science fiction (Lane D's count) are
    skipped.
+7. Faded Page (batch 18) is swept for 1931-63 US imprints. Open there: the
+   220 non-US-author books batch 19 could not settle from their own pages
+   (a bibliography or WorldCat would settle many: the London and New York
+   dates of each), and the 39 hand-read books left out in batch 18 (see the TSV). Faded Page
+   books with no US imprint recorded but by US authors were not searched:
+   query `csearc2.php` by year without `pcountry` and keep US authors.

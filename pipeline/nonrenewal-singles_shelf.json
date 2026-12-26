@@ -1,5 +1,5 @@
 {
- "_about": "Non-renewal sweep, batches 6-11 (2026-11-15; Adam 2026-11-03: \"I want everything that was not renewed\"): single US books of 1931-1963 whose copyright was never renewed, taken from Project Gutenberg's recent releases (each text's 'Original publication' line read) and checked one by one against NYPL's cce-renewals with pipeline/renewal_check.py. Authors with one or two titles; an author with three or more goes to a shelf of their own. American authors and US first editions only (URAA does not reach them). No uids minted.",
+ "_about": "Non-renewal sweep, batches 6-11 (2026-11-15; Adam 2026-11-03: \"I want everything that was not renewed\"): single US books of 1931-1963 whose copyright was never renewed, taken from Project Gutenberg's recent releases (each text's 'Original publication' line read) and checked one by one against NYPL's cce-renewals with pipeline/renewal_check.py. Authors with one or two titles; an author with three or more goes to a shelf of their own. American authors and US first editions only (URAA does not reach them). No uids minted. Faded Page texts (batch 18, 2026-12-25): Faded Page posts what is public domain in Canada; the US status of each is on this shelf (_nonrenewal, _rights_checked). Faded Page asks to be contacted before its text is changed (other than for display) or used commercially.",
  "_name_words": [],
  "_surname": [
   "a. harold castonguay",
@@ -1610,6 +1610,256 @@
   "lewisohn-what-is-this-jewish-heritage-1954": [
    "ludwig lewisohn",
    "lewisohn"
+  ],
+  "babcock-spanning-the-atlantic-1931": [
+   "f. lawrence babcock",
+   "franklin lawrence babcock",
+   "babcock"
+  ],
+  "bement-weaving-the-short-story-1931": [
+   "douglas bement",
+   "bement"
+  ],
+  "graves-americas-siberian-adventure-1918-1920-1931": [
+   "william s. graves",
+   "graves"
+  ],
+  "west-dream-life-of-balso-snell-1931": [
+   "nathanael west"
+  ],
+  "whitman-heres-luck-a-social-footnote-1931": [
+   "stephen french whitman",
+   "whitman"
+  ],
+  "bedfordjones-drums-of-dambala-1932": [
+   "h. bedford-jones",
+   "bedford-jones"
+  ],
+  "waldo-rex-1932": [
+   "fullerton waldo",
+   "waldo"
+  ],
+  "bailey-enchanted-ground-1933": [
+   "temple bailey"
+  ],
+  "marshall-splendid-quest-1934": [
+   "edison marshall"
+  ],
+  "butler-war-is-a-racket-1935": [
+   "smedley d. butler",
+   "smedley butler"
+  ],
+  "heyliger-big-leaguer-1936": [
+   "william heyliger",
+   "heyliger"
+  ],
+  "lathrop-whispering-rails-1936": [
+   "gilbert a. lathrop",
+   "lathrop"
+  ],
+  "bromfield-better-than-life-1937": [
+   "louis bromfield",
+   "bromfield"
+  ],
+  "hauck-one-is-beloved-1937": [
+   "louise platt hauck",
+   "hauck"
+  ],
+  "anderson-daughter-of-the-coast-guard-1938": [
+   "betty baxter anderson"
+  ],
+  "bromfield-mcleods-folly-1939": [
+   "louis bromfield",
+   "bromfield"
+  ],
+  "daly-unexpected-night-1940": [
+   "elizabeth daly",
+   "daly"
+  ],
+  "seaman-curious-affair-at-heron-shoals-1940": [
+   "augusta huiell seaman",
+   "seaman"
+  ],
+  "anderson-peggy-wayne-sky-girl-1941": [
+   "betty baxter anderson"
+  ],
+  "bellamann-victoria-grandolet-1943": [
+   "henry bellamann",
+   "bellamann"
+  ],
+  "gardner-give-em-the-ax-1944": [
+   "a. a. fair",
+   "erle stanley gardner"
+  ],
+  "swenson-northwest-of-the-world-1944": [
+   "olaf swenson",
+   "swenson"
+  ],
+  "marsh-ask-no-quarter-1945": [
+   "george marsh",
+   "marsh"
+  ],
+  "snow-magical-mimics-in-oz-1946": [
+   "jack snow"
+  ],
+  "haley-whale-hunt-1948": [
+   "nelson cole haley",
+   "haley"
+  ],
+  "barker-peace-my-daughters-1949": [
+   "shirley barker"
+  ],
+  "leeming-tricks-and-stunts-with-playing-cards-1949": [
+   "joseph leeming",
+   "leeming"
+  ],
+  "wellman-chain-1949": [
+   "paul i. wellman",
+   "paul wellman",
+   "wellman"
+  ],
+  "marquand-sun-sea-and-sand-1950": [
+   "john p. marquand",
+   "marquand"
+  ],
+  "vandercook-great-sailor-a-life-of-the-discoverer-1951": [
+   "john w. vandercook",
+   "vandercook"
+  ],
+  "andrews-beyond-adventure-1952": [
+   "roy chapman andrews"
+  ],
+  "kornbluth-naked-storm-1952": [
+   "simon eisner",
+   "c. m. kornbluth",
+   "kornbluth"
+  ],
+  "sunbeam-sunbeam-cooker-and-deep-fryer-1952": [
+   "sunbeam"
+  ],
+  "sunbeam-sunbeam-controlled-heat-frypan-1953": [
+   "sunbeam"
+  ],
+  "kane-dead-weight-1951": [
+   "frank kane"
+  ],
+  "barker-last-gentleman-1960": [
+   "shirley barker"
+  ],
+  "pinkerton-tomorrow-island-1960": [
+   "kathrene pinkerton"
+  ],
+  "coats-clark-book-no-132-quick-tricks-1962": [
+   "coats & clark",
+   "coats and clark"
+  ],
+  "holt-rampole-place-1962": [
+   "isabella holt"
+  ],
+  "kane-dead-rite-1962": [
+   "frank kane"
+  ],
+  "kane-ring-a-ding-ding-1963": [
+   "frank kane"
+  ],
+  "bent-life-histories-of-north-american-jays-crows-1946": [
+   "arthur cleveland bent",
+   "bent"
+  ],
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v1-1949": [
+   "nuernberg",
+   "nuremberg"
+  ],
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v2-1949": [
+   "nuernberg",
+   "nuremberg"
+  ],
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v3-1949": [
+   "nuernberg",
+   "nuremberg"
+  ],
+  "laut-conquest-of-our-western-empire-1932": [
+   "agnes c. laut",
+   "laut"
+  ],
+  "harrison-there-are-victories-1933": [
+   "charles yale harrison"
+  ],
+  "brown-willoughbys-1935": [
+   "alice brown"
+  ],
+  "heidel-political-contacts-hebrews-assyria-1936": [
+   "alexander heidel",
+   "heidel"
+  ],
+  "spanish-child-welfare-they-still-draw-pictures-1938": [
+   "spanish child welfare"
+  ],
+  "ostenso-mandrake-root-1938": [
+   "martha ostenso",
+   "ostenso"
+  ],
+  "stringer-lamp-in-the-valley-1938": [
+   "arthur stringer",
+   "stringer"
+  ],
+  "stringer-intruders-in-eden-1942": [
+   "arthur stringer",
+   "stringer"
+  ],
+  "stringer-star-in-a-mist-1943": [
+   "arthur stringer",
+   "stringer"
+  ],
+  "stringer-red-wine-of-youth-1948": [
+   "arthur stringer",
+   "stringer"
+  ],
+  "kraus-men-around-churchill-1941": [
+   "rené kraus",
+   "rene kraus",
+   "kraus"
+  ],
+  "valtin-out-of-the-night-1941": [
+   "jan valtin",
+   "valtin"
+  ],
+  "trevelyan-english-social-history-1942": [
+   "g. m. trevelyan",
+   "trevelyan"
+  ],
+  "cave-inland-voices-1943": [
+   "sally bullock cave",
+   "cave"
+  ],
+  "cave-stoneholt-1954": [
+   "sally bullock cave",
+   "cave"
+  ],
+  "placet-ordeal-of-sergeant-smoot-1943": [
+   "leroi placet",
+   "placet"
+  ],
+  "paassen-earth-could-be-fair-1946": [
+   "pierre van paassen",
+   "paassen"
+  ],
+  "paassen-tower-of-terzel-1948": [
+   "pierre van paassen",
+   "paassen"
+  ],
+  "borden-recipes-from-the-borden-kitchen-1950": [
+   "borden"
+  ],
+  "head-always-in-august-1961": [
+   "ann head",
+   "anne head",
+   "morse"
+  ],
+  "head-everybody-adored-cara-1963": [
+   "ann head",
+   "anne head",
+   "morse"
   ]
  },
  "_surname_note": "Per title: the author's name forms.",
@@ -2723,6 +2973,272 @@
    "Ludwig Lewisohn, What Is This Jewish Heritage? (Washington: B'nai B'rith Hillel Foundations, Hillel Little Books, 1954)"
   ]
  },
+ "fadedpage": {
+  "babcock-spanning-the-atlantic-1931": [
+   "20260117",
+   "Spanning the Atlantic"
+  ],
+  "bement-weaving-the-short-story-1931": [
+   "20251232",
+   "Weaving the Short Story"
+  ],
+  "graves-americas-siberian-adventure-1918-1920-1931": [
+   "20200972",
+   "America's Siberian Adventure 1918-1920"
+  ],
+  "west-dream-life-of-balso-snell-1931": [
+   "20190428",
+   "The Dream Life of Balso Snell"
+  ],
+  "whitman-heres-luck-a-social-footnote-1931": [
+   "20260606",
+   "Here’s Luck—A Social Footnote"
+  ],
+  "bedfordjones-drums-of-dambala-1932": [
+   "20221247",
+   "Drums of Dambala"
+  ],
+  "waldo-rex-1932": [
+   "20130708",
+   "Rex"
+  ],
+  "bailey-enchanted-ground-1933": [
+   "20190822",
+   "Enchanted Ground"
+  ],
+  "marshall-splendid-quest-1934": [
+   "20230608",
+   "The Splendid Quest"
+  ],
+  "butler-war-is-a-racket-1935": [
+   "20160538",
+   "War Is a Racket"
+  ],
+  "heyliger-big-leaguer-1936": [
+   "20180704",
+   "The Big Leaguer"
+  ],
+  "lathrop-whispering-rails-1936": [
+   "20210610",
+   "Whispering Rails"
+  ],
+  "bromfield-better-than-life-1937": [
+   "20230733",
+   "Better Than Life"
+  ],
+  "hauck-one-is-beloved-1937": [
+   "20260653",
+   "One Is Beloved"
+  ],
+  "anderson-daughter-of-the-coast-guard-1938": [
+   "20190213",
+   "Daughter of the Coast Guard"
+  ],
+  "bromfield-mcleods-folly-1939": [
+   "20231027",
+   "McLeod's Folly"
+  ],
+  "daly-unexpected-night-1940": [
+   "20210607",
+   "Unexpected Night (Henry Gamadge #1)"
+  ],
+  "seaman-curious-affair-at-heron-shoals-1940": [
+   "20170511",
+   "The Curious Affair at Heron Shoals"
+  ],
+  "anderson-peggy-wayne-sky-girl-1941": [
+   "20210516",
+   "Peggy Wayne, Sky Girl"
+  ],
+  "bellamann-victoria-grandolet-1943": [
+   "20260914",
+   "Victoria Grandolet"
+  ],
+  "gardner-give-em-the-ax-1944": [
+   "20230511",
+   "Give 'Em the Ax"
+  ],
+  "swenson-northwest-of-the-world-1944": [
+   "20220718",
+   "Northwest of the World — Forty Years Trading and Hunting in Northern Siberia"
+  ],
+  "marsh-ask-no-quarter-1945": [
+   "20240806",
+   "Ask No Quarter"
+  ],
+  "bent-life-histories-of-north-american-jays-crows-1946": [
+   "20171006",
+   "Life Histories of North American Jays, Crows, and Titmice"
+  ],
+  "snow-magical-mimics-in-oz-1946": [
+   "20180219",
+   "The Magical Mimics in Oz"
+  ],
+  "haley-whale-hunt-1948": [
+   "20211024",
+   "Whale Hunt"
+  ],
+  "barker-peace-my-daughters-1949": [
+   "20171137",
+   "Peace, My Daughters"
+  ],
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v1-1949": [
+   "20170609",
+   "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10 (Oct 1946-Apr 1949) (Vol. 1) (Green Series #1)"
+  ],
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v2-1949": [
+   "20170612",
+   "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10 (Oct 1946-Apr 1949) (Vol. 2) (Green Series #2)"
+  ],
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v3-1949": [
+   "20230744",
+   "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10 (Oct 1946-Apr 1949) (Vol. 3) (Green Series #3)"
+  ],
+  "leeming-tricks-and-stunts-with-playing-cards-1949": [
+   "20260207",
+   "Tricks and Stunts With Playing Cards"
+  ],
+  "wellman-chain-1949": [
+   "20210619",
+   "The Chain (Jericho #3)"
+  ],
+  "marquand-sun-sea-and-sand-1950": [
+   "20190427",
+   "Sun, Sea, and Sand"
+  ],
+  "vandercook-great-sailor-a-life-of-the-discoverer-1951": [
+   "20230563",
+   "Great Sailor, a Life of the Discoverer Captain James Cook"
+  ],
+  "andrews-beyond-adventure-1952": [
+   "20120607",
+   "Beyond Adventure"
+  ],
+  "kornbluth-naked-storm-1952": [
+   "20130836",
+   "The Naked Storm"
+  ],
+  "sunbeam-sunbeam-cooker-and-deep-fryer-1952": [
+   "20221002",
+   "Sunbeam Cooker and Deep Fryer"
+  ],
+  "sunbeam-sunbeam-controlled-heat-frypan-1953": [
+   "20210523",
+   "Sunbeam Controlled-Heat Frypan"
+  ],
+  "kane-dead-weight-1951": [
+   "20230149",
+   "Dead Weight (Johnny Liddell #5)"
+  ],
+  "barker-last-gentleman-1960": [
+   "20171030",
+   "The Last Gentleman"
+  ],
+  "pinkerton-tomorrow-island-1960": [
+   "20261206",
+   "Tomorrow Island"
+  ],
+  "coats-clark-book-no-132-quick-tricks-1962": [
+   "20220551",
+   "Book No. 132: Quick Tricks"
+  ],
+  "holt-rampole-place-1962": [
+   "20231219",
+   "Rampole Place"
+  ],
+  "kane-dead-rite-1962": [
+   "20230202",
+   "Dead Rite (Johnny Liddell #16)"
+  ],
+  "kane-ring-a-ding-ding-1963": [
+   "20221265",
+   "Ring-a-Ding-Ding (Johnny Liddell #18)"
+  ],
+  "laut-conquest-of-our-western-empire-1932": [
+   "20190758",
+   "The Conquest of Our Western Empire"
+  ],
+  "harrison-there-are-victories-1933": [
+   "20190435",
+   "There are Victories"
+  ],
+  "brown-willoughbys-1935": [
+   "20251018",
+   "The Willoughbys"
+  ],
+  "heidel-political-contacts-hebrews-assyria-1936": [
+   "20171203",
+   "Political Contacts of the Hebrews with Assyria and Babylonia"
+  ],
+  "spanish-child-welfare-they-still-draw-pictures-1938": [
+   "20150518",
+   "They Still Draw Pictures: A collection of 60 drawings made by Spanish children during the war"
+  ],
+  "ostenso-mandrake-root-1938": [
+   "20190913",
+   "The Mandrake Root"
+  ],
+  "stringer-lamp-in-the-valley-1938": [
+   "20250827",
+   "The Lamp in the Valley"
+  ],
+  "stringer-intruders-in-eden-1942": [
+   "20260235",
+   "Intruders in Eden"
+  ],
+  "stringer-star-in-a-mist-1943": [
+   "20260537",
+   "Star in a Mist"
+  ],
+  "stringer-red-wine-of-youth-1948": [
+   "20230120",
+   "Red Wine of Youth, A Life of Rupert Brooke"
+  ],
+  "kraus-men-around-churchill-1941": [
+   "20191154",
+   "The Men Around Churchill"
+  ],
+  "valtin-out-of-the-night-1941": [
+   "20140897",
+   "Out of the Night"
+  ],
+  "trevelyan-english-social-history-1942": [
+   "20260762",
+   "English Social History"
+  ],
+  "cave-inland-voices-1943": [
+   "20130903",
+   "Inland Voices"
+  ],
+  "cave-stoneholt-1954": [
+   "20250702",
+   "Stoneholt"
+  ],
+  "placet-ordeal-of-sergeant-smoot-1943": [
+   "20260515",
+   "The Ordeal of Sergeant Smoot"
+  ],
+  "paassen-earth-could-be-fair-1946": [
+   "20260615",
+   "Earth Could Be Fair—A Chronicle"
+  ],
+  "paassen-tower-of-terzel-1948": [
+   "20220449",
+   "The Tower of Terzel"
+  ],
+  "borden-recipes-from-the-borden-kitchen-1950": [
+   "20230304",
+   "Recipes from the Borden Kitchen"
+  ],
+  "head-always-in-august-1961": [
+   "20260618",
+   "Always in August"
+  ],
+  "head-everybody-adored-cara-1963": [
+   "20240704",
+   "Everybody Adored Cara"
+  ]
+ },
  "_nonrenewal": {
   "weaver-ethics-of-rhetoric": "Non-renewal sweep batch 6, 2026-11-15. Chicago: Henry Regnery, 1953 (Gutenberg's 'Original publication' line). American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1980-81): author plus title words, the title's key words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "brinton-anatomy-of-revolution-1938": "Non-renewal sweep batch 6, 2026-11-15. New York: W. W. Norton, 1938 (Gutenberg's 'Original publication' line). American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1965-66): author plus title words, the title's key words under any name, and every renewal under the surname for 1931-63 works: none for this book. The revised edition of 1952 was renewed (A67492, RE47335); the 1938 first edition, the text here, was not. Only the 1938 text is taken. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
@@ -2999,7 +3515,69 @@
   "norton-ralestone-luck": "Non-renewal sweep batch 11, 2026-12-24. The Gutenberg text's own copyright line: 'Copyright, 1938'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1965-66): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "smith-men-called-him-master": "Non-renewal sweep batch 11, 2026-12-24. The Gutenberg text's own copyright line: 'COPYRIGHT, MCMXLVIII, BY W. L. JENKINS (Westminster Press, Philadelphia)'. American author, first published in the US. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (renewal was due 1975-76): author plus title words, the title's words under any name, and every renewal under the surname for 1931-63 works: none for this book. US public domain by non-renewal; Project Gutenberg released it on the same reading.",
   "pickett-christian-mass-movements-india-1933": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. Pickett's only renewal is The Dynamics of Church Growth (1963); none under the title. Published in New York in 1933; public domain in the US by non-renewal.",
-  "lewisohn-what-is-this-jewish-heritage-1954": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. Lewisohn's 33 renewals for 1931-63 (Expression in America, This People, Trumpet of Jubilee, The Answer, The American Jew, In a Summer Season and others) do not include it, and none was made under the title or by the Hillel Foundations. Published in Washington in 1954 (renewal due 1982); public domain in the US by non-renewal."
+  "lewisohn-what-is-this-jewish-heritage-1954": "Non-renewal sweep 2026-12-24 (Adam 2026-11-03: \"I want everything that was not renewed\"). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title under any name, and every renewal under the author's surname, read by hand. Lewisohn's 33 renewals for 1931-63 (Expression in America, This People, Trumpet of Jubilee, The Answer, The American Jew, In a Summer Season and others) do not include it, and none was made under the title or by the Hillel Foundations. Published in Washington in 1954 (renewal due 1982); public domain in the US by non-renewal.",
+  "babcock-spanning-the-atlantic-1931": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20260117, proofread by Distributed Proofreaders Canada. First published 1931 by Alfred A. Knopf (Faded Page's record). Babcock, Franklin Lawrence is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "bement-weaving-the-short-story-1931": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20251232, proofread by Distributed Proofreaders Canada. First published 1931 by Richard R. Smith, Inc. (Faded Page's record). Bement, Douglas is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "graves-americas-siberian-adventure-1918-1920-1931": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20200972, proofread by Distributed Proofreaders Canada. First published 1931 by Peter Smith (Faded Page's record). Graves, William Sidney is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Faded Page transcribed the Peter Smith reprint of the 1931 Cape & Smith first edition. Public domain in the US by non-renewal.",
+  "west-dream-life-of-balso-snell-1931": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20190428, proofread by Distributed Proofreaders Canada. First published 1931 by Contract Editions (Faded Page's record). West, Nathanael is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Published by Contact Editions (Paris and New York); West was a US national, so URAA restoration cannot apply wherever it was printed. Public domain in the US by non-renewal.",
+  "whitman-heres-luck-a-social-footnote-1931": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20260606, proofread by Distributed Proofreaders Canada. First published 1931 by D. Appleton and Company (Faded Page's record). Whitman, Stephen French is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "bedfordjones-drums-of-dambala-1932": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20221247, proofread by Distributed Proofreaders Canada. First published 1932 by Covici-Friede Publishers (Faded Page's record). Bedford-Jones, Henry is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Gallister, Captain Michael; Keyne, Gordon; Williams, Captain L. B.), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "waldo-rex-1932": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20130708, proofread by Distributed Proofreaders Canada. First published 1932 by Cupples & Leon Company (Faded Page's record). Waldo, Fullerton is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "bailey-enchanted-ground-1933": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20190822, proofread by Distributed Proofreaders Canada. First published 1933 by Grosset & Dunlap (Faded Page's record). Bailey, Temple is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "marshall-splendid-quest-1934": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20230608, proofread by Distributed Proofreaders Canada. First published 1934 by A. L. Burt Company (Faded Page's record). Marshall, Edison is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "butler-war-is-a-racket-1935": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20160538, proofread by Distributed Proofreaders Canada. First published 1935 by Round Table Press, Inc. (Faded Page's record). Butler, Smedley D. (Darlington) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "heyliger-big-leaguer-1936": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20180704, proofread by Distributed Proofreaders Canada. First published 1936 by The Goldsmith Publishing Company (Faded Page's record). Heyliger, William is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "lathrop-whispering-rails-1936": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20210610, proofread by Distributed Proofreaders Canada. First published 1936 by The Goldsmith Publishing Company (Faded Page's record). Lathrop, Gilbert A. is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "bromfield-better-than-life-1937": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20230733, proofread by Distributed Proofreaders Canada. First published 1937 by Harper & Brothers Publishers (Faded Page's record). Bromfield, Louis is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "hauck-one-is-beloved-1937": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20260653, proofread by Distributed Proofreaders Canada. First published 1937 by The Penn Publishing Company (Faded Page's record). Hauck, Louise Platt is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "anderson-daughter-of-the-coast-guard-1938": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20190213, proofread by Distributed Proofreaders Canada. First published 1938 by The Goldsmith Publishing Company (Faded Page's record). Anderson, Betty Baxter is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Baxter, Betty), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "bromfield-mcleods-folly-1939": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20231027, proofread by Distributed Proofreaders Canada. First published 1939 by Harper & Brothers Publishers (Faded Page's record). Bromfield, Louis is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "daly-unexpected-night-1940": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20210607, proofread by Distributed Proofreaders Canada. First published 1940 by Farrar & Rinehart (Faded Page's record). Daly, Elizabeth is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "seaman-curious-affair-at-heron-shoals-1940": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20170511, proofread by Distributed Proofreaders Canada. First published 1940 by D. Appleton-Century Company, Inc. (Faded Page's record). Seaman, Augusta Huiell is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "anderson-peggy-wayne-sky-girl-1941": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20210516, proofread by Distributed Proofreaders Canada. First published 1941 by Cupples & Leon Company (Faded Page's record). Anderson, Betty Baxter is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Baxter, Betty), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "bellamann-victoria-grandolet-1943": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20260914, proofread by Distributed Proofreaders Canada. First published 1943 by Simon and Schuster (Faded Page's record). Bellamann, Henry is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "gardner-give-em-the-ax-1944": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20230511, proofread by Distributed Proofreaders Canada. First published 1944 by Grosset & Dunlap (Faded Page's record). Gardner, Erle Stanley is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Fair, A. A.), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Published as by \"A. A. Fair\". Only three Fair books of 1939-43 are renewed (Owls Don't Blink, Bats Fly at Dusk, Cats Prowl at Night); none of 1944. Public domain in the US by non-renewal.",
+  "swenson-northwest-of-the-world-1944": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20220718, proofread by Distributed Proofreaders Canada. First published 1944 by Dodd, Mead & Company (Faded Page's record). Swenson, Olaf is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "marsh-ask-no-quarter-1945": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20240806, proofread by Distributed Proofreaders Canada. First published 1945 by The Sun Dial Press (Faded Page's record). Marsh, George Tracy is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "snow-magical-mimics-in-oz-1946": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20180219, proofread by Distributed Proofreaders Canada. First published 1946 by The Reilly & Lee Co. (Faded Page's record). Snow, Jack is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "haley-whale-hunt-1948": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20211024, proofread by Distributed Proofreaders Canada. First published 1948 by Ives Washburn, Inc. (Faded Page's record). Haley, Nelson Cole is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "barker-peace-my-daughters-1949": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20171137, proofread by Distributed Proofreaders Canada. First published 1949 by Crown Publishers (Faded Page's record). Barker, Shirley is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "leeming-tricks-and-stunts-with-playing-cards-1949": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20260207, proofread by Distributed Proofreaders Canada. First published 1949 by Gramercy Publishing Company (Faded Page's record). Leeming, Joseph is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "wellman-chain-1949": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20210619, proofread by Distributed Proofreaders Canada. First published 1949 by Doubleday & Company, Inc. (Faded Page's record). Wellman, Paul Iselin is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "marquand-sun-sea-and-sand-1950": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20190427, proofread by Distributed Proofreaders Canada. First published 1950 by Dell Publishing Company, Inc. (Faded Page's record). Marquand, John P. (John Phillips) is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "vandercook-great-sailor-a-life-of-the-discoverer-1951": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20230563, proofread by Distributed Proofreaders Canada. First published 1951 by The Dial Press (Faded Page's record). Vandercook, John Womack is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "andrews-beyond-adventure-1952": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20120607, proofread by Distributed Proofreaders Canada. First published 1952 by Duell, Sloan and Pearce (Faded Page's record). Andrews, Roy Chapman is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kornbluth-naked-storm-1952": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20130836, proofread by Distributed Proofreaders Canada. First published 1952 by Lion Library Editions (Faded Page's record). Kornbluth, Cyril M. is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Corwin, Cecil; Eisner, Simon; Falconer, Kenneth; Gottesman, S. D.; Lavond, Paul Dennis), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Published as by \"Simon Eisner\" (Lion Library). No renewal under Eisner, Kornbluth or his other pen names. Public domain in the US by non-renewal.",
+  "sunbeam-sunbeam-cooker-and-deep-fryer-1952": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20221002, proofread by Distributed Proofreaders Canada. First published 1952 by Sunbeam Corporation (Faded Page's record). Sunbeam Corporation is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "sunbeam-sunbeam-controlled-heat-frypan-1953": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20210523, proofread by Distributed Proofreaders Canada. First published 1953 by Sunbeam Corporation (Faded Page's record). Sunbeam Corporation is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kane-dead-weight-1951": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20230149, proofread by Distributed Proofreaders Canada. First published 1951 by Ives Washburn (Faded Page transcribed the 1958 Dell printing; its own record says 1958, the file says 1951) (Faded Page's record). Kane, Frank is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "barker-last-gentleman-1960": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20171030, proofread by Distributed Proofreaders Canada. First published 1960 by Random House, Inc. (Faded Page's record). Barker, Shirley is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "pinkerton-tomorrow-island-1960": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20261206, proofread by Distributed Proofreaders Canada. First published 1960 by Harcourt, Brace and Company (Faded Page's record). Pinkerton, Kathrene is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "coats-clark-book-no-132-quick-tricks-1962": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20220551, proofread by Distributed Proofreaders Canada. First published 1962 by Coats & Clark Inc. (Faded Page's record). Coats and Clark, Inc. is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "holt-rampole-place-1962": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20231219, proofread by Distributed Proofreaders Canada. First published 1962 by Bobbs-Merrill Company Inc. (Faded Page's record). Holt, Isabella is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kane-dead-rite-1962": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20230202, proofread by Distributed Proofreaders Canada. First published 1962 by Dell Publishing Company, Inc. (Faded Page's record). Kane, Frank is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "kane-ring-a-ding-ding-1963": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20221265, proofread by Distributed Proofreaders Canada. First published 1963 by Dell Publishing Co., Inc. (Faded Page's record). Kane, Frank is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal.",
+  "laut-conquest-of-our-western-empire-1932": "Non-renewal sweep, batch 19 (2026-12-25). Text: Faded Page eBook #20190758. The text's copyright line is 1927: public domain in the US by date (published before 1930); the 1932 McBride printing adds no renewed matter. No renewal under Laut or the title.",
+  "harrison-there-are-victories-1933": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20190435, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Covici Friede, New York, 1933; Harrison was born in Philadelphia, a US citizen by birth, and first published in the United States (its own copyright page; no earlier foreign edition known). Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. Harrison's only nearby renewal is Nobody's Fool (1948, R638755), not this. Public domain in the US by non-renewal.",
+  "brown-willoughbys-1935": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20251018, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Appleton-Century, New York, 1935; Alice Brown (1857-1948) was American, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under her name or the title. Public domain in the US by non-renewal.",
+  "heidel-political-contacts-hebrews-assyria-1936": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20171203, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Concordia, St. Louis; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Heidel or the title. Public domain in the US by non-renewal.",
+  "spanish-child-welfare-they-still-draw-pictures-1938": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20150518, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Published in New York by the Spanish Child Welfare Association of America; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under the Association or the title. Public domain in the US by non-renewal.",
+  "ostenso-mandrake-root-1938": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20190913, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Dodd, Mead, New York, 1938, copyright in Ostenso's name, printed in the US; she lived and published in the US; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Ostenso or the title. Public domain in the US by non-renewal.",
+  "stringer-lamp-in-the-valley-1938": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20250827, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Bobbs-Merrill, Indianapolis, 1938; Stringer lived in New Jersey and Bobbs-Merrill was his first publisher; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Stringer or the title. Public domain in the US by non-renewal.",
+  "stringer-intruders-in-eden-1942": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20260235, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Bobbs-Merrill, 1942, copyright Arthur Stringer, printed in the US; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Stringer or the title. Public domain in the US by non-renewal.",
+  "stringer-star-in-a-mist-1943": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20260537, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Bobbs-Merrill, 1943, copyright Arthur Stringer; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Stringer or the title. Public domain in the US by non-renewal.",
+  "stringer-red-wine-of-youth-1948": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20230120, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Bobbs-Merrill, 1948, copyright Arthur Stringer; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Stringer or the title. Public domain in the US by non-renewal.",
+  "kraus-men-around-churchill-1941": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20191154, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Lippincott, Philadelphia, 1941, written in English by an émigré in the US; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. Kraus's renewals are for Winston Churchill (R438094, R450120), not this. Public domain in the US by non-renewal.",
+  "valtin-out-of-the-night-1941": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20140897, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Alliance Book Corporation, New York, 1941, written in English in the US by Richard Krebs (\"Jan Valtin\"); first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Valtin, Krebs or the title. Public domain in the US by non-renewal.",
+  "trevelyan-english-social-history-1942": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20260762, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Longmans, Green, New York, 1942: the book itself says \"First published in the U.S.A. and Canada\" and \"First published in Great Britain 1944\", so it is a US work and URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. Trevelyan's nearby renewal is A Shortened History of England (R480256), not this. Public domain in the US by non-renewal.",
+  "cave-inland-voices-1943": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20130903, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Christopher Publishing House, Boston, 1943; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Cave or the title. Public domain in the US by non-renewal.",
+  "cave-stoneholt-1954": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20250702, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Christopher Publishing House, Boston, 1954; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Cave or the title. Public domain in the US by non-renewal.",
+  "placet-ordeal-of-sergeant-smoot-1943": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20260515, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Crown, New York, 1943, copyright Crown Publishers; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Placet, Crown or the title. Public domain in the US by non-renewal.",
+  "paassen-earth-could-be-fair-1946": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20260615, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Dial Press, New York, 1946, copyright van Paassen, who lived and published in the US; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under van Paassen or the title. Public domain in the US by non-renewal.",
+  "paassen-tower-of-terzel-1948": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20220449, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Dial Press, New York, 1948; first published in the United States (its own copyright page; no earlier foreign edition known), so URAA restoration cannot apply whatever the author's nationality. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under van Paassen or the title. Public domain in the US by non-renewal.",
+  "borden-recipes-from-the-borden-kitchen-1950": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20230304, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: A Borden Company booklet, New York, 1950; a US work. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Borden or the title. Public domain in the US by non-renewal.",
+  "head-always-in-august-1961": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20260618, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: Doubleday, Garden City, 1961, copyright Anne Head Morse (\"Ann Head\"), an American; the author was a US national, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Head, Morse or the title. Public domain in the US by non-renewal.",
+  "head-everybody-adored-cara-1963": "Non-renewal sweep, batch 19 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: digital text, not scans). Text: Faded Page eBook #20240704, proofread by Distributed Proofreaders Canada. A Faded Page book by an author who is not plainly a US national, so first publication was settled first: New American Library, New York, 1963, copyright Ann Head Morse; the author was a US national, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): every renewal under the author's names within three years with a title word in common, and the title under any name. No renewal under Head, Morse or the title. Public domain in the US by non-renewal."
  },
  "_excluded": {
   "pg-72716": "Ellsberg, Hell on Ice (1938): RENEWED, A114312 -> R355571 (1965), though Gutenberg released it. Not taken.",
@@ -3007,7 +3585,11 @@
  },
  "_rights_checked": {
   "pickett-christian-mass-movements-india-1933": "Title page and verso read 2026-12-24: New York, Cincinnati, Chicago, The Abingdon Press; copyright 1933 by J. Waskom Pickett. Pickett was an American Methodist missionary (born Kentucky).",
-  "lewisohn-what-is-this-jewish-heritage-1954": "Read 2026-12-24: 'Copyright 1954 by B'nai B'rith Hillel Foundations, Inc.', Washington, D.C. (Hillel Little Books)."
+  "lewisohn-what-is-this-jewish-heritage-1954": "Read 2026-12-24: 'Copyright 1954 by B'nai B'rith Hillel Foundations, Inc.', Washington, D.C. (Hillel Little Books).",
+  "bent-life-histories-of-north-american-jays-crows-1946": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20171006, proofread by Distributed Proofreaders Canada. A US government work (U.S. Government Printing Office, 1946): never in copyright (17 USC 105), so no renewal question arises. ",
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v1-1949": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20170609, proofread by Distributed Proofreaders Canada. A US government work (U.S. Government Printing Office, 1949): never in copyright (17 USC 105), so no renewal question arises. Compiled by the US prosecution staff at Nuremberg; the captured German documents it prints are evidence, translated by the US government.",
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v2-1949": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20170612, proofread by Distributed Proofreaders Canada. A US government work (U.S. Government Printing Office, 1949): never in copyright (17 USC 105), so no renewal question arises. Compiled by the US prosecution staff at Nuremberg; the captured German documents it prints are evidence, translated by the US government.",
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v3-1949": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20230744, proofread by Distributed Proofreaders Canada. A US government work (U.S. Government Printing Office, 1949): never in copyright (17 USC 105), so no renewal question arises. Compiled by the US prosecution staff at Nuremberg; the captured German documents it prints are evidence, translated by the US government."
  },
  "_checks": {
   "weaver-ethics-of-rhetoric": {
@@ -5499,6 +6081,666 @@
    "ia_possible_copyright_status": null,
    "ia_lending": null,
    "rights_override": "Read 2026-12-24: 'Copyright 1954 by B'nai B'rith Hillel Foundations, Inc.', Washington, D.C. (Hillel Little Books)."
+  },
+  "babcock-spanning-the-atlantic-1931": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "f. lawrence babcock",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260117",
+   "fp_first_published": "1931"
+  },
+  "bement-weaving-the-short-story-1931": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "douglas bement",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20251232",
+   "fp_first_published": "1931"
+  },
+  "graves-americas-siberian-adventure-1918-1920-1931": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "william s. graves",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20200972",
+   "fp_first_published": "1931"
+  },
+  "west-dream-life-of-balso-snell-1931": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "nathanael west",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190428",
+   "fp_first_published": "1931"
+  },
+  "whitman-heres-luck-a-social-footnote-1931": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "stephen french whitman",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260606",
+   "fp_first_published": "1931"
+  },
+  "bedfordjones-drums-of-dambala-1932": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "h. bedford-jones",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20221247",
+   "fp_first_published": "1932"
+  },
+  "waldo-rex-1932": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "fullerton waldo",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20130708",
+   "fp_first_published": "1932"
+  },
+  "bailey-enchanted-ground-1933": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "temple bailey",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190822",
+   "fp_first_published": "1933"
+  },
+  "marshall-splendid-quest-1934": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edison marshall",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230608",
+   "fp_first_published": "1934"
+  },
+  "butler-war-is-a-racket-1935": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "smedley d. butler",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20160538",
+   "fp_first_published": "1935"
+  },
+  "heyliger-big-leaguer-1936": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "william heyliger",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20180704",
+   "fp_first_published": "1936"
+  },
+  "lathrop-whispering-rails-1936": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "gilbert a. lathrop",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20210610",
+   "fp_first_published": "1936"
+  },
+  "bromfield-better-than-life-1937": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "louis bromfield",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230733",
+   "fp_first_published": "1937"
+  },
+  "hauck-one-is-beloved-1937": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "louise platt hauck",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260653",
+   "fp_first_published": "1937"
+  },
+  "anderson-daughter-of-the-coast-guard-1938": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "betty baxter anderson",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190213",
+   "fp_first_published": "1938"
+  },
+  "bromfield-mcleods-folly-1939": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "louis bromfield",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20231027",
+   "fp_first_published": "1939"
+  },
+  "daly-unexpected-night-1940": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "elizabeth daly",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20210607",
+   "fp_first_published": "1940"
+  },
+  "seaman-curious-affair-at-heron-shoals-1940": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "augusta huiell seaman",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20170511",
+   "fp_first_published": "1940"
+  },
+  "anderson-peggy-wayne-sky-girl-1941": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "betty baxter anderson",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20210516",
+   "fp_first_published": "1941"
+  },
+  "bellamann-victoria-grandolet-1943": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "henry bellamann",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260914",
+   "fp_first_published": "1943"
+  },
+  "gardner-give-em-the-ax-1944": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "a. a. fair",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230511",
+   "fp_first_published": "1944"
+  },
+  "swenson-northwest-of-the-world-1944": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "olaf swenson",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20220718",
+   "fp_first_published": "1944"
+  },
+  "marsh-ask-no-quarter-1945": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "george marsh",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20240806",
+   "fp_first_published": "1945"
+  },
+  "bent-life-histories-of-north-american-jays-crows-1946": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "arthur cleveland bent",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20171006",
+   "fp_first_published": "1946"
+  },
+  "snow-magical-mimics-in-oz-1946": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jack snow",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20180219",
+   "fp_first_published": "1946"
+  },
+  "haley-whale-hunt-1948": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "nelson cole haley",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20211024",
+   "fp_first_published": "1948"
+  },
+  "barker-peace-my-daughters-1949": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "shirley barker",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20171137",
+   "fp_first_published": "1949"
+  },
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v1-1949": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "nuernberg",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20170609",
+   "fp_first_published": "1949"
+  },
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v2-1949": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "nuernberg",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20170612",
+   "fp_first_published": "1949"
+  },
+  "nuernberg-trials-of-war-criminals-before-the-nuernberg-v3-1949": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "nuernberg",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230744",
+   "fp_first_published": "1949"
+  },
+  "leeming-tricks-and-stunts-with-playing-cards-1949": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "joseph leeming",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260207",
+   "fp_first_published": "1949"
+  },
+  "wellman-chain-1949": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "paul i. wellman",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20210619",
+   "fp_first_published": "1949"
+  },
+  "marquand-sun-sea-and-sand-1950": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "john p. marquand",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190427",
+   "fp_first_published": "1950"
+  },
+  "vandercook-great-sailor-a-life-of-the-discoverer-1951": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "john w. vandercook",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230563",
+   "fp_first_published": "1951"
+  },
+  "andrews-beyond-adventure-1952": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "roy chapman andrews",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20120607",
+   "fp_first_published": "1952"
+  },
+  "kornbluth-naked-storm-1952": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "simon eisner",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20130836",
+   "fp_first_published": "1952"
+  },
+  "sunbeam-sunbeam-cooker-and-deep-fryer-1952": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "sunbeam",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20221002",
+   "fp_first_published": "1952"
+  },
+  "sunbeam-sunbeam-controlled-heat-frypan-1953": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "sunbeam",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20210523",
+   "fp_first_published": "1953"
+  },
+  "kane-dead-weight-1951": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "frank kane",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230149",
+   "fp_first_published": "1951"
+  },
+  "barker-last-gentleman-1960": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "shirley barker",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20171030",
+   "fp_first_published": "1960"
+  },
+  "pinkerton-tomorrow-island-1960": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "kathrene pinkerton",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20261206",
+   "fp_first_published": "1960"
+  },
+  "coats-clark-book-no-132-quick-tricks-1962": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "coats & clark",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20220551",
+   "fp_first_published": "1962"
+  },
+  "holt-rampole-place-1962": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "isabella holt",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20231219",
+   "fp_first_published": "1962"
+  },
+  "kane-dead-rite-1962": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "frank kane",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230202",
+   "fp_first_published": "1962"
+  },
+  "kane-ring-a-ding-ding-1963": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "frank kane",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20221265",
+   "fp_first_published": "1963"
+  },
+  "laut-conquest-of-our-western-empire-1932": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "agnes c. laut",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190758",
+   "fp_first_published": "1932"
+  },
+  "harrison-there-are-victories-1933": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "charles yale harrison",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190435",
+   "fp_first_published": "1933"
+  },
+  "brown-willoughbys-1935": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "alice brown",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20251018",
+   "fp_first_published": "1935"
+  },
+  "heidel-political-contacts-hebrews-assyria-1936": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "alexander heidel",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20171203",
+   "fp_first_published": "1936"
+  },
+  "spanish-child-welfare-they-still-draw-pictures-1938": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "spanish child welfare",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20150518",
+   "fp_first_published": "1938"
+  },
+  "ostenso-mandrake-root-1938": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "martha ostenso",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190913",
+   "fp_first_published": "1938"
+  },
+  "stringer-lamp-in-the-valley-1938": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "arthur stringer",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20250827",
+   "fp_first_published": "1938"
+  },
+  "stringer-intruders-in-eden-1942": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "arthur stringer",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260235",
+   "fp_first_published": "1942"
+  },
+  "stringer-star-in-a-mist-1943": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "arthur stringer",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260537",
+   "fp_first_published": "1943"
+  },
+  "stringer-red-wine-of-youth-1948": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "arthur stringer",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230120",
+   "fp_first_published": "1948"
+  },
+  "kraus-men-around-churchill-1941": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "rené kraus",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20191154",
+   "fp_first_published": "1941"
+  },
+  "valtin-out-of-the-night-1941": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "jan valtin",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20140897",
+   "fp_first_published": "1941"
+  },
+  "trevelyan-english-social-history-1942": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "g. m. trevelyan",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260762",
+   "fp_first_published": "1942"
+  },
+  "cave-inland-voices-1943": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "sally bullock cave",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20130903",
+   "fp_first_published": "1943"
+  },
+  "cave-stoneholt-1954": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "sally bullock cave",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20250702",
+   "fp_first_published": "1954"
+  },
+  "placet-ordeal-of-sergeant-smoot-1943": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "leroi placet",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260515",
+   "fp_first_published": "1943"
+  },
+  "paassen-earth-could-be-fair-1946": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "pierre van paassen",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260615",
+   "fp_first_published": "1946"
+  },
+  "paassen-tower-of-terzel-1948": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "pierre van paassen",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20220449",
+   "fp_first_published": "1948"
+  },
+  "borden-recipes-from-the-borden-kitchen-1950": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "borden",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20230304",
+   "fp_first_published": "1950"
+  },
+  "head-always-in-august-1961": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "ann head",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20260618",
+   "fp_first_published": "1961"
+  },
+  "head-everybody-adored-cara-1963": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "ann head",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20240704",
+   "fp_first_published": "1963"
   }
  }
 }

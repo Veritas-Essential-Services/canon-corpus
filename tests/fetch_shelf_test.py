@@ -141,4 +141,45 @@ jobs = fs.jobs_for({"tcp": {"s": ["A20897", "The Boke"]}}, "x")
 check(jobs == [("s", "The Boke", "https://raw.githubusercontent.com/textcreationpartnership/A20897/master/A20897.xml", ".xml", "tcp")],
       "a tcp row fetches the TCP GitHub XML")
 
+# Faded Page (2026-12-25): Canadian public domain only, so the US evidence must be on the shelf
+FP = """* A Distributed Proofreaders Canada eBook *
+
+This work is in the Canadian public domain, but may be under
+copyright in some countries.
+
+_Title:_ Swamp Cat
+_Date of first publication:_ 1957
+_Author:_ Jim Kjelgaard (1910-1959)
+Faded Page eBook #20110312
+
+This eBook was produced by: Greg Weeks & the online
+Distributed Proofreaders Canada team at http://www.pgdpcanada.net
+
+
+
+SWAMP CAT
+
+The muskrats were moving.
+""" + "x " * 3000
+FPB = FP.encode()
+shelf = {"fadedpage": {"kj-swamp-cat": ["20110312", "Swamp Cat"]}, "_nonrenewal": {"kj-swamp-cat": "no renewal found"}}
+r = fs.fp_rights(FPB, shelf, "kj-swamp-cat", "20110312")
+check(r["fp_rights"].startswith("ok") and r["fp_ebook"] == "20110312" and r["fp_first_published"] == "1957",
+      "a Faded Page file with US evidence on the shelf passes; its number and first-publication date are read through the label markup")
+check(fs.fp_rights(FPB, {"fadedpage": shelf["fadedpage"]}, "kj-swamp-cat", "20110312")["fp_rights"].startswith("CHECK"),
+      "without _nonrenewal or _rights_checked a Faded Page file is refused: Faded Page claims only Canada")
+check("not the row's" in fs.fp_rights(FPB, shelf, "kj-swamp-cat", "20110313")["fp_rights"],
+      "an eBook number that is not the row's is refused")
+check(fs.fp_rights(FP.replace("Distributed Proofreaders Canada eBook", "Something Else").encode(), shelf, "kj-swamp-cat", "20110312")["fp_rights"].startswith("CHECK"),
+      "a file without the Distributed Proofreaders header is refused")
+check(fs.fp_rights(FP.replace("Faded Page eBook #20110312", "Faded Page ebook#20110312").encode(), shelf, "kj-swamp-cat", "20110312")["fp_rights"].startswith("ok"),
+      "'ebook#' with no space is read too")
+body = fs.fp_body(FPB)
+check("Kjelgaard" not in body and "muskrats" in body, "the identity text starts after Faded Page's header")
+body = fs.fp_body("This ebook was produced by Al Haines and Mark Akrigg\n\n\nWAR IS A RACKET\n".encode())
+check(body.strip().startswith("WAR IS A RACKET"), "a producers' line with no link still ends the header")
+jobs = fs.jobs_for({"fadedpage": {"s": ["20110312", "Swamp Cat"]}}, "x")
+check(jobs == [("s", "Swamp Cat", "https://www.fadedpage.com/books/20110312/20110312.txt", ".txt", "fp")],
+      "a fadedpage row fetches the book's UTF-8 text file")
+
 print(f"fetch_shelf_test: {ok} checks passed")

@@ -1,5 +1,5 @@
 {
- "_about": "Every public-domain Jonathan Edwards text the Word Hoard holds. CCEL ThML is clean and structured; Internet Archive items are OCR plain text (raw, unconverted). Gutenberg items are clean text. Order: CCEL > Gutenberg > Internet Archive. The Yale edition (1957-2008) is under copyright and lives only in the private shelf.",
+ "_about": "Every public-domain Jonathan Edwards text the Word Hoard holds. CCEL ThML is clean and structured; Internet Archive items are OCR plain text (raw, unconverted). Gutenberg items are clean text. Order: CCEL > Gutenberg > Internet Archive. The Yale edition (1957-2008) is under copyright and lives only in the private shelf. Added 2026-12-25 (theology quality pass): the Evans-TCP hand-keyed transcriptions (CC0) of eleven eighteenth-century printings, listed in `_clean_text` beside the scan they replace for reading; the long-s scans scored 77-83%. Where TCP keyed another printing than the scan (Freedom of the Will 1754 vs 1762, History of Redemption) the title says so; imprints are read from each transcription's own source description.",
  "ccel": {
   "edwards-works1": [
    "works1",
@@ -229,77 +229,91 @@
  "_checks": {
   "edwards-works1": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "edwards-works2": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "edwards-affections": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "edwards-sermons": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "edwards-treatiseongrace": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
    "ccel_dc_rights": "Public Domain",
    "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "edwards-trinity": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": false,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "edwards-will": {
    "kind": "ccel",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
    "ccel_dc_rights": null,
    "ccel_copyright_comment": true,
+   "ccel_print_source": null,
+   "ccel_print_source_check": false,
    "ccel_terms": "CCEL asks that some of its prepared editions not be used commercially (CLAUDE.md rule 6); republishing waits on Adam's ruling"
   },
   "edwards-selected-sermons-1904": {
    "kind": "gutenberg",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -308,7 +322,7 @@
   },
   "edwards-brainerd-life": {
    "kind": "gutenberg",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -317,7 +331,7 @@
   },
   "edwards-dwight-01": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -328,7 +342,7 @@
   },
   "edwards-dwight-02": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -340,7 +354,7 @@
   },
   "edwards-dwight-03": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -352,7 +366,7 @@
   },
   "edwards-dwight-04": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -364,7 +378,7 @@
   },
   "edwards-dwight-05": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -376,7 +390,7 @@
   },
   "edwards-dwight-06": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -388,7 +402,7 @@
   },
   "edwards-dwight-07": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -400,7 +414,7 @@
   },
   "edwards-dwight-08": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -412,7 +426,7 @@
   },
   "edwards-dwight-09": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -423,7 +437,7 @@
   },
   "edwards-dwight-10": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -435,7 +449,7 @@
   },
   "edwards-worcester-01": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -446,7 +460,7 @@
   },
   "edwards-worcester-02": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -457,7 +471,7 @@
   },
   "edwards-worcester-03": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -468,7 +482,7 @@
   },
   "edwards-worcester-04": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": null,
    "identity": "identity_override",
@@ -479,7 +493,7 @@
   },
   "edwards-worcester-05": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -490,7 +504,7 @@
   },
   "edwards-worcester-06": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -501,7 +515,7 @@
   },
   "edwards-worcester-07": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -512,7 +526,7 @@
   },
   "edwards-worcester-08": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -523,7 +537,7 @@
   },
   "edwards-grosart-1865": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -534,7 +548,7 @@
   },
   "edwards-charity-1852": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -545,7 +559,7 @@
   },
   "edwards-observations-1880": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -556,7 +570,7 @@
   },
   "edwards-practical-sermons-1788": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -567,7 +581,7 @@
   },
   "edwards-twenty-sermons-1789": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -578,7 +592,7 @@
   },
   "edwards-sermons-1795": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -589,7 +603,7 @@
   },
   "edwards-sermons-1780": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -601,7 +615,7 @@
   },
   "edwards-two-dissertations-1765": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -612,7 +626,7 @@
   },
   "edwards-original-sin-1758": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -623,7 +637,7 @@
   },
   "edwards-humble-inquiry-1749": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -634,7 +648,7 @@
   },
   "edwards-some-thoughts-1742": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -645,7 +659,7 @@
   },
   "edwards-history-redemption-1774": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -656,7 +670,7 @@
   },
   "edwards-affections-1746": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -667,7 +681,7 @@
   },
   "edwards-brainerd-1749": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -678,7 +692,7 @@
   },
   "edwards-freedom-will-1762": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -689,7 +703,7 @@
   },
   "edwards-misc-observations-1793": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -700,7 +714,7 @@
   },
   "edwards-remarks-controversies-1796": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -711,7 +725,7 @@
   },
   "edwards-hopkins-life-1804": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "title_weak": true,
@@ -723,7 +737,7 @@
   },
   "edwards-distinguishing-marks-1742": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -734,7 +748,7 @@
   },
   "edwards-humble-attempt-1747": {
    "kind": "ia",
-   "checked": "2026-10-02",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "edwards",
    "identity": "ok",
@@ -742,9 +756,262 @@
    "ia_date": "1747",
    "ia_possible_copyright_status": null,
    "ia_lending": null
+  },
+  "edwards-affections-1746-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758."
+   ],
+   "tcp_dates": [
+    "1746."
+   ],
+   "tcp_gaps": 1507,
+   "tcp_gaps_illegible": 1504
+  },
+  "edwards-brainerd-1749-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Brainerd, David, 1718-1747.",
+    "Brainerd, David, 1718-1747.",
+    "Edwards, Jonathan, 1703-1758, ed."
+   ],
+   "tcp_dates": [
+    "1749."
+   ],
+   "tcp_gaps": 755,
+   "tcp_gaps_illegible": 754
+  },
+  "edwards-freedom-will-1754-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758."
+   ],
+   "tcp_dates": [
+    "MDCCLIV. [1754]"
+   ],
+   "tcp_gaps": 413,
+   "tcp_gaps_illegible": 410
+  },
+  "edwards-some-thoughts-1742-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758."
+   ],
+   "tcp_dates": [
+    "1742."
+   ],
+   "tcp_gaps": 34,
+   "tcp_gaps_illegible": 0
+  },
+  "edwards-humble-inquiry-1749-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758.",
+    "Foxcroft, Thomas, 1697-1769."
+   ],
+   "tcp_dates": [
+    "1749."
+   ],
+   "tcp_gaps": 154,
+   "tcp_gaps_illegible": 135
+  },
+  "edwards-humble-attempt-1748-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758.",
+    "Sewall, Joseph, 1688-1769."
+   ],
+   "tcp_dates": [
+    "1747 [i.e., 1748]."
+   ],
+   "tcp_gaps": 197,
+   "tcp_gaps_illegible": 197
+  },
+  "edwards-distinguishing-marks-1741-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758.",
+    "Cooper, William, 1694-1743."
+   ],
+   "tcp_dates": [
+    "1741."
+   ],
+   "tcp_gaps": 25,
+   "tcp_gaps_illegible": 0
+  },
+  "edwards-original-sin-1758-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758.",
+    "Kneeland, Samuel, 1697-1769."
+   ],
+   "tcp_dates": [
+    "1758."
+   ],
+   "tcp_gaps": 590,
+   "tcp_gaps_illegible": 525
+  },
+  "edwards-two-dissertations-1765-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758."
+   ],
+   "tcp_dates": [
+    "M,DCC,LXV [1765]."
+   ],
+   "tcp_gaps": 75,
+   "tcp_gaps_illegible": 75
+  },
+  "edwards-history-redemption-1782-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1745-1801, ed."
+   ],
+   "tcp_dates": [
+    "M.DCCLXXXII. [1782]"
+   ],
+   "tcp_gaps": 1869,
+   "tcp_gaps_illegible": 1869
+  },
+  "edwards-sermons-1780-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "edwards",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1703-1758.",
+    "Edwards, Jonathan, 1745-1801."
+   ],
+   "tcp_dates": [
+    "M.DCC.LXXX. [1780]"
+   ],
+   "tcp_gaps": 261,
+   "tcp_gaps_illegible": 261
   }
  },
  "_alternates": {
   "cu31924029373598 (An Unpublished Essay on the Trinity (ed. Fisher, 1903))": "The same essay CCEL serves clean as `edwards-trinity` (DC.Title 'An Unpublished Essay on the Trinity'): it was held twice; removed 2026-10-02 after review, the clean text is kept."
+ },
+ "tcp": {
+  "edwards-affections-1746-tcp": [
+   "N04635",
+   "A Treatise concerning Religious Affections (Boston: S. Kneeland and T. Green, 1746; Evans-TCP transcription)"
+  ],
+  "edwards-brainerd-1749-tcp": [
+   "N05034",
+   "An Account of the Life of the late Reverend Mr. David Brainerd (Boston: D. Henchman, 1749; Evans-TCP transcription)"
+  ],
+  "edwards-freedom-will-1754-tcp": [
+   "N05663",
+   "A Careful and Strict Enquiry into ... Freedom of Will (Boston: S. Kneeland, 1754; the scan is the 1762 printing; Evans-TCP transcription)"
+  ],
+  "edwards-some-thoughts-1742-tcp": [
+   "N04004",
+   "Some Thoughts concerning the Present Revival of Religion in New-England (Boston: S. Kneeland and T. Green, 1742; Evans-TCP transcription)"
+  ],
+  "edwards-humble-inquiry-1749-tcp": [
+   "N05035",
+   "An Humble Inquiry into the Rules of the Word of God (Boston: S. Kneeland, 1749; Evans-TCP transcription)"
+  ],
+  "edwards-humble-attempt-1748-tcp": [
+   "N04757",
+   "An Humble Attempt to Promote Explicit Agreement ... in Extraordinary Prayer (Boston: D. Henchman, 1747 [i.e. 1748]; Evans-TCP transcription)"
+  ],
+  "edwards-distinguishing-marks-1741-tcp": [
+   "N03831",
+   "The Distinguishing Marks of a Work of the Spirit of God (Boston: S. Kneeland and T. Green, 1741; Evans-TCP transcription)"
+  ],
+  "edwards-original-sin-1758-tcp": [
+   "N06399",
+   "The Great Christian Doctrine of Original Sin Defended (Boston: S. Kneeland, 1758; Evans-TCP transcription)"
+  ],
+  "edwards-two-dissertations-1765-tcp": [
+   "N07809",
+   "Two Dissertations: I. The End for which God Created the World; II. The Nature of True Virtue (Boston: S. Kneeland, 1765; Evans-TCP transcription)"
+  ],
+  "edwards-history-redemption-1782-tcp": [
+   "N13864",
+   "A History of the Work of Redemption (Boston: Draper & Folsom, 1782, reprinted from the Edinburgh edition; the scan is the 1774 printing; Evans-TCP transcription)"
+  ],
+  "edwards-sermons-1780-tcp": [
+   "N13259",
+   "Sermons on Various Subjects (Hartford: Hudson and Goodwin, 1780; Evans-TCP transcription)"
+  ]
+ },
+ "_clean_text": {
+  "edwards-affections-1746": "edwards-affections-1746-tcp",
+  "edwards-brainerd-1749": "edwards-brainerd-1749-tcp",
+  "edwards-freedom-will-1762": "edwards-freedom-will-1754-tcp",
+  "edwards-some-thoughts-1742": "edwards-some-thoughts-1742-tcp",
+  "edwards-humble-inquiry-1749": "edwards-humble-inquiry-1749-tcp",
+  "edwards-humble-attempt-1747": "edwards-humble-attempt-1748-tcp",
+  "edwards-distinguishing-marks-1742": "edwards-distinguishing-marks-1741-tcp",
+  "edwards-original-sin-1758": "edwards-original-sin-1758-tcp",
+  "edwards-two-dissertations-1765": "edwards-two-dissertations-1765-tcp",
+  "edwards-history-redemption-1774": "edwards-history-redemption-1782-tcp",
+  "edwards-sermons-1780": "edwards-sermons-1780-tcp"
  }
 }

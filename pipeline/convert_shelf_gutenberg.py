@@ -30,12 +30,44 @@ data/corpus/<shelf>/<shelf>_convert_report.json (gitignored). It does NOT write
 the committed data/books/manifest.json and does NOT touch data/uids/:
 registering and minting are attended, single-writer steps.
 Internet Archive items stay raw OCR (the Edwards precedent).
+
+A shelf's FADEDPAGE items (Distributed Proofreaders Canada texts, 2026-12-25)
+take the same path: their plain text is laid out like Gutenberg's. Faded Page's
+own header (down to the producers' line) and its closing "[The end of ...]"
+line, with a Transcriber's Notes block just before it, are not the book, so
+they are cut here as Gutenberg's licence is cut by strip_boilerplate. The
+book's `source.format` says "fadedpage-txt".
 """
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from structure_texts import convert_gutenberg_prose, contents_chapre, strip_boilerplate
 from convert_nested import convert_nested
+import structure_texts as _st
+
+_pg_strip = _st.strip_boilerplate
+
+def strip_boilerplate(raw):
+    """Gutenberg's licence (structure_texts.strip_boilerplate), and Faded Page's
+    header and end line. A text with neither comes back unchanged."""
+    raw = _pg_strip(raw)
+    if not re.search(r"\* A Distributed Proofread\w* (?:Canada|US) e-?book \*", raw[:3000], re.I):
+        return raw
+    m = re.search(r"^This e-?book was produced by:?[^\n]*(?:\n[^\n]+){0,3}?(?:pgdpcanada\.net|pgdp\.net|fadedpage\.com)[^\n]*$"
+                  r"|^This e-?book was produced by:?[^\n]*$", raw[:20000], re.I | re.M)
+    if m:
+        raw = raw[m.end():]
+    m = re.search(r"^\s*\[(?:The )?end of .*\]\s*$", raw[-3000:], re.M | re.I)
+    if m:
+        raw = raw[:len(raw) - 3000 + m.start()] if len(raw) > 3000 else raw[:m.start()]
+    tail = max(0, len(raw) - 6000)
+    m = list(re.finditer(r"^\s*[=_*]*Transcriber[\u2019']?s?\s+Notes?:?[=_*]*\s*$", raw[tail:], re.M | re.I))
+    if m:
+        raw = raw[:tail + m[-1].start()]
+    return raw
+
+# convert_gutenberg_prose and contents_chapre read the name from structure_texts
+_st.strip_boilerplate = strip_boilerplate
 
 RE_CONTENTS_HEAD_LOOSE = re.compile(r"^\s*_?(TABLE OF )?CONTENTS\.?_?\s*$", re.I | re.M)
 # A Contents line's page number, only when set off from the title by a space or
@@ -113,7 +145,9 @@ def main():
     out = os.path.join(HERE, "..", "data", "books")
     os.makedirs(out, exist_ok=True)
     stats = {}
-    for slug, row in shelf.get("gutenberg", {}).items():
+    rows = [(s, r, "gutenberg") for s, r in shelf.get("gutenberg", {}).items()] + \
+           [(s, r, "fadedpage") for s, r in shelf.get("fadedpage", {}).items()]
+    for slug, row, kind in rows:
         path, dest = os.path.join(src, slug + ".txt"), os.path.join(out, slug + ".json")
         if not os.path.exists(path):
             stats[slug] = {"status": "not fetched"}; print(slug, "not fetched"); continue
@@ -142,6 +176,8 @@ def main():
                 book = convert_gutenberg_prose(path, slug, row[1], author, chapre)
             if opts.get("repeat_continues"):
                 continue_repeated_heading(book)
+            if kind == "fadedpage":
+                book["source"]["format"] = "fadedpage-txt"
             seen = {}
             for u in book["units"]:
                 if u["id"] in seen:

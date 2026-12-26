@@ -257,6 +257,56 @@ r = F.resolve(F.parse("Psal. 72, 8", "grc")[0], "grc", ctx, heikel)
 check("... and his Ps 72:8 is the KJV's, the Hebrew and English agreeing", r["target"] == "kjv:Ps.72.8"
       and "numbering_undecided" not in r)
 
+# --- filing a note's references by its line number (fathers_lines.py) ------
+import tempfile  # noqa: E402
+import fathers_lines as FL  # noqa: E402
+
+
+def lines_of(label):
+    got = []
+    F.parse(label, "lat", got)
+    return got
+
+
+check("a reference's line is the bare number before its book",
+      lines_of("24 Psalm. 19, 5.") == [24])
+check("'cf.' and 'Septuag.' between the line and the book do not hide it",
+      lines_of("10 cf. Septuag. Prou. 9, 18 18 Prou. 10, 4") == [10, 18])
+check("'et' carries the line to the next book; a verse before 'et' is not a line",
+      lines_of("7 Gen. 1, 1 et Ioh. 1, 1 8 Iac. 1, 19-27 et Iac. 2, 1") == [7, 7, 8, 8])
+check("an OCR-damaged line number ('2*') leaves the line unknown, not the last one",
+      lines_of("22 Matth. 13, 46 2* Gen. 42, 1 sq.") == [22, None])
+CSEL_XML = """<body><div n="1" type="textpart"><p>primus uersus hic est <lb/>
+secundus uersus hic est. <lb/></p></div>
+<pb n="75"/><div n="2" type="textpart"><p>tertius in pagina noua <lb/>
+quartus uersus et finis <lb/></p></div>
+<div n="3" type="textpart"><p>quintus uersus nouae partis <lb/></p></div>
+<note type="footnote"> 3 Gen. 1, 1 </note></body>"""
+F1K_XML = """<body><pb n="v.1.p.1"/>
+<div n="1" type="textpart"><p>alpha beta gamma delta
+epsilon zeta eta theta</p></div>
+<div n="2" type="textpart"><p>iota kappa lambda mu
+<lb n="5"/> nu xi omicron pi rho
+sigma tau upsilon phi</p></div>
+<note type="footnote">5 Gen. 1, 2.</note></body>"""
+with tempfile.TemporaryDirectory() as d:
+    pc, pf = os.path.join(d, "c.xml"), os.path.join(d, "f.xml")
+    open(pc, "w", encoding="utf-8").write(CSEL_XML)
+    open(pf, "w", encoding="utf-8").write(F1K_XML)
+    lc, nc = FL.walk(pc)
+    lf, nf = FL.walk(pf)
+check("CSEL: every <lb/> closes a line, counted from the page's start",
+      [(p, n) for p, n, _ in lc] == [(None, 1), (None, 2), ("75", 1), ("75", 2), ("75", 3)])
+check("CSEL: a footnote belongs to the page it is printed on", nc == [("75", "3 Gen. 1, 1")])
+check("First1KGreek: printed lines are XML lines, <lb n> sets the count",
+      [n for _, n, _ in lf] == [1, 2, 3, 5, 6])
+units = [{"id": "b:1", "text": "primus uersus hic est secundus uersus hic est."},
+         {"id": "b:2", "text": "tertius in pagina noua quartus uersus et finis"},
+         {"id": "b:3", "text": "quintus uersus nouae partis"}]
+lm = FL.unit_of_lines(lc, units)
+check("a line is found in the units by its letters", FL.locate("75", 3, lm) == ["b:3"])
+check("a line with no mapping falls back to the nearest one on its page", FL.locate("75", 4, lm) == ["b:3"])
+
 print(f"{PASS} passed, {len(FAIL)} failed")
 if FAIL:
     for f in FAIL:

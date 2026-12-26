@@ -1,5 +1,5 @@
 {
- "_about": "Peter B. Kyne's novels and stories of the West and the sea: every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-17 at the coordinator's relay of Adam's keep-going message (Adam may veto). Dates are as each title page gives them; many texts are undated.",
+ "_about": "Peter B. Kyne's novels and stories of the West and the sea: every English text under the name at Gutenberg that no other shelf holds. Added 2026-10-17 at the coordinator's relay of Adam's keep-going message (Adam may veto). Dates are as each title page gives them; many texts are undated. Faded Page texts (batch 18, 2026-12-25): Faded Page posts what is public domain in Canada; the US status of each is on this shelf (_nonrenewal, _rights_checked). Faded Page asks to be contacted before its text is changed (other than for display) or used commercially.",
  "_author": "Peter B. Kyne",
  "_name_words": [
   "kyne"
@@ -58,6 +58,12 @@
   ]
  },
  "internet_archive": {},
+ "fadedpage": {
+  "pkyne-two-make-a-world": [
+   "20250714",
+   "Two Make a World"
+  ]
+ },
  "_excluded": {},
  "_checks": {
   "pkyne-valley-of-the-giants": {
@@ -158,6 +164,19 @@
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "pkyne-two-make-a-world": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "peter b. kyne",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20250714",
+   "fp_first_published": "1932"
   }
+ },
+ "_nonrenewal": {
+  "pkyne-two-make-a-world": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20250714, proofread by Distributed Proofreaders Canada. First published 1932 by Grosset & Dunlap (Faded Page's record). Kyne, Peter B. is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name, the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Public domain in the US by non-renewal."
  }
 }

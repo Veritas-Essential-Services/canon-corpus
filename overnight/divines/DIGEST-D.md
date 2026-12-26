@@ -1430,3 +1430,7 @@ Pictured Knowledge 1-5, Bookshelf for Boys and Girls 6, 8, 10, 21, Journeys thro
 | scudder-childrens-book-1881 | `childrensbookcol00scud` | 0 | 531 | 406 | 304 |
 
 "Before" is the garble count after the vote alone; "After" is the counter on the corrected text. Next: read the rest from the page images, smallest first.
+
+### Round 18, part 2: paused (2026-12-25)
+
+Journeys through Bookland 9: 255 rows from the round-18 crops, mostly footnote numbers the OCR glued to their words ("Macaulay1" becomes "Macaulay¹"), plus a few ligatures (CÆSAR, Chæronea). Poe's cipher page and the pronouncing index are left as printed. Paused here at Adam's ask of 2026-12-25 to plan a lighter, text-only library before any more page-image reading. Not yet read: Bookshelf 8, 10, 21, Scudder, Pictured Knowledge 1-5.

@@ -1,5 +1,5 @@
 {
- "_about": "Percy Keese Fitzhugh's scouting series (Tom Slade, Roy Blakeley, Pee-wee Harris, Westy Martin)",
+ "_about": "Percy Keese Fitzhugh's scouting series (Tom Slade, Roy Blakeley, Pee-wee Harris, Westy Martin) Faded Page texts (batch 18, 2026-12-25): Faded Page posts what is public domain in Canada; the US status of each is on this shelf (_nonrenewal, _rights_checked). Faded Page asks to be contacted before its text is changed (other than for display) or used commercially.",
  "_author": "Percy Keese Fitzhugh",
  "_name_words": [
   "fitzhugh"
@@ -299,6 +299,16 @@
   ]
  },
  "internet_archive": {},
+ "fadedpage": {
+  "pkfitzhugh-lonesome-swamp-mystery": [
+   "20190824",
+   "The Lonesome Swamp Mystery [Hal Keen Mystery #6]"
+  ],
+  "pkfitzhugh-held-for-ransom": [
+   "20200848",
+   "Held for Ransom (Skippy Dare Mystery #2)"
+  ]
+ },
  "_excluded": {},
  "_checks": {
   "pkfitzhugh-tom-slade": {
@@ -705,11 +715,33 @@
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
+  },
+  "pkfitzhugh-lonesome-swamp-mystery": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "percy keese fitzhugh",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20190824",
+   "fp_first_published": "1932"
+  },
+  "pkfitzhugh-held-for-ransom": {
+   "kind": "fp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "percy keese fitzhugh",
+   "identity": "ok",
+   "fp_rights": "ok: US status on the shelf; Faded Page header and number match",
+   "fp_ebook": "20200848",
+   "fp_first_published": "1934"
   }
  },
  "_nonrenewal": {
   "pkfitzhugh-prisoners-in-devils-bog": "PG 46417, Prisoners in Devil's Bog (1934). Second check 2026-11-03 (non-renewal sweep; Adam 2026-11-03: \"I want everything that was not renewed\"): pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991, the records Stanford's database searches), surname plus title words: no renewal found. Lane D's Stanford search the same day found none either. Percy Keese Fitzhugh was an American writer and the book was published in the US, so URAA restoration does not reach it. US public domain by non-renewal; moved from _held.",
   "pkfitzhugh-lost-mine-of-the-amazon": "PG 49989, The Lost Mine of the Amazon (1933). Second check 2026-11-03 (non-renewal sweep; Adam 2026-11-03: \"I want everything that was not renewed\"): pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991, the records Stanford's database searches), surname plus title words: no renewal found. Lane D's Stanford search the same day found none either. Percy Keese Fitzhugh was an American writer and the book was published in the US, so URAA restoration does not reach it. US public domain by non-renewal; moved from _held.",
-  "pkfitzhugh-among-the-river-pirates": "PG 53695, Among the River Pirates (1934). Second check 2026-11-03 (non-renewal sweep; Adam 2026-11-03: \"I want everything that was not renewed\"): pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991, the records Stanford's database searches), surname plus title words: no renewal found. Lane D's Stanford search the same day found none either. Percy Keese Fitzhugh was an American writer and the book was published in the US, so URAA restoration does not reach it. US public domain by non-renewal; moved from _held."
+  "pkfitzhugh-among-the-river-pirates": "PG 53695, Among the River Pirates (1934). Second check 2026-11-03 (non-renewal sweep; Adam 2026-11-03: \"I want everything that was not renewed\"): pipeline/renewal_check.py over NYPL's cce-renewals (every renewal 1950-1991, the records Stanford's database searches), surname plus title words: no renewal found. Lane D's Stanford search the same day found none either. Percy Keese Fitzhugh was an American writer and the book was published in the US, so URAA restoration does not reach it. US public domain by non-renewal; moved from _held.",
+  "pkfitzhugh-lonesome-swamp-mystery": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20190824, proofread by Distributed Proofreaders Canada. First published 1932 by Grosset & Dunlap (Faded Page's record). Fitzhugh, Percy Keese is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Lloyd, Hugh), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. Published as by \"Hugh Lloyd\"; Fitzhugh's other Hal Keen books are renewed under that name (R226961-R226968, R251556, R261023, R285067), this one is not. Public domain in the US by non-renewal.",
+  "pkfitzhugh-held-for-ransom": "Non-renewal sweep, batch 18 (2026-12-25; Adam 2026-11-03: \"I want everything that was not renewed\"; 2026-12-25: the library takes digital text, not scans). Text: Faded Page eBook #20200848, proofread by Distributed Proofreaders Canada. First published 1934 by Grosset & Dunlap (Faded Page's record). Fitzhugh, Percy Keese is a US author, so URAA restoration cannot apply. Renewal search: pipeline/renewal_check.py over NYPL's cce-renewals (1950-1991): the title and its other titles under the author's name and pen names (Lloyd, Hugh), the title under any name within three years of publication, and every renewal under the author's names sharing a title word, read by hand. None is this book. The Skippy Dare books were published as by \"Hugh Lloyd\"; no renewal under Lloyd or Fitzhugh names this one. Public domain in the US by non-renewal."
  }
 }

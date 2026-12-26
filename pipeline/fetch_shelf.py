@@ -52,6 +52,18 @@ without them behaves as before):
       author cannot pass a text that never does. The rights gate requires
       the file's <availability> to state CC0 (tcp_rights); TCP's author,
       date and keyed-gap counts are recorded with the check.
+  "fadedpage": {slug: ["20150220", title]}  a Faded Page (Distributed
+      Proofreaders Canada) transcription, fetched as its UTF-8 text file
+      (2026-12-25, for 1931-63 US books never renewed: Adam wants digital text,
+      not scans). Faded Page posts what is public domain in CANADA and says so
+      in every file; it makes no claim for the US. So the rights gate refuses
+      an item unless the shelf carries US evidence for it (`_nonrenewal` or
+      `_rights_checked`), and records the file's own first-publication date
+      and eBook number (fp_rights). The identity check reads the book's text
+      after Faded Page's header (fp_body), so the header's "Author:" line
+      cannot pass a text that never names its author. Faded Page asks to be
+      contacted before the text is changed or used commercially: noted in the
+      shelf's `_about`.
   "_opens": {slug: "2027-01-01"}  the day the item enters the US public domain
       (2026-12-24, for the 1931 books). Before that day NOTHING is asked of the
       network for it: the run prints "waits until <day>" and goes on. The day
@@ -351,6 +363,41 @@ def se_rights(data):
     return {"se_rights": ("CHECK: " + "; ".join(why)) if why else "ok: CC0 production, source believed US public domain",
             "se_sources": srcs or None}
 
+# Faded Page files vary: "eBook"/"ebook", DP Canada or DP US, markup round the
+# header labels ("_Title:_"), pgdpcanada.net or pgdp.net in the producers' line
+FP_HEAD = re.compile(r"\* A Distributed Proofread\w* (?:Canada|US) e-?book \*", re.I)
+FP_PRODUCED = re.compile(r"^This e-?book was produced by:?[^\n]*(?:\n[^\n]+){0,3}?(?:pgdpcanada\.net|pgdp\.net|fadedpage\.com)[^\n]*$"
+                         r"|^This e-?book was produced by:?[^\n]*$", re.I | re.M)
+
+def fp_body(data):
+    """A Faded Page text after its header (the block that ends with the
+    producers' line naming pgdpcanada.net): the book's own words."""
+    t = data.decode("utf-8", "replace") if isinstance(data, bytes) else data
+    m = FP_PRODUCED.search(t[:20000])
+    return t[m.end():] if m else t
+
+def fp_rights(data, shelf, slug, pid):
+    """The rights gate for a Faded Page text (2026-12-25). The file says the
+    work is public domain in Canada and may not be elsewhere; the US question
+    is answered on the shelf (`_nonrenewal` evidence, or `_rights_checked`),
+    never by Faded Page. Records the file's eBook number (must be the row's)
+    and its date of first publication."""
+    head = (data[:20000].decode("utf-8", "replace") if isinstance(data, bytes) else data[:20000])
+    why = []
+    if not FP_HEAD.search(head):
+        why.append("no Distributed Proofreaders header")
+    m = re.search(r"Faded Page e-?book\s*#\s*(\w+)", head, re.I)
+    num = m.group(1) if m else None
+    if num != str(pid):
+        why.append(f"eBook number {num!r} is not the row's {pid!r}")
+    m = re.search(r"^[_*=]?Date of first publication:[_*=]?\s*(.+?)\s*$", head, re.M | re.I)
+    first = m.group(1) if m else None
+    us = shelf.get("_nonrenewal", {}).get(slug) or shelf.get("_rights_checked", {}).get(slug)
+    if not us:
+        why.append("Faded Page claims only Canadian public domain: give US evidence in _nonrenewal or _rights_checked")
+    return {"fp_rights": ("CHECK: " + "; ".join(why)) if why else "ok: US status on the shelf; Faded Page header and number match",
+            "fp_ebook": num, "fp_first_published": first}
+
 def pg_rights(data, r, claimed=None):
     head = data[:20000].decode("utf-8", "replace") if isinstance(data, bytes) else data[:20000]
     r["pg_copyrighted"] = "copyrighted project gutenberg" in head.lower()
@@ -395,7 +442,8 @@ def checks_for(slug, kind, data, url, shelf, key, names, ident):
     """Everything --record commits for one item (no body text, only findings)."""
     r = {"kind": kind, "checked": time.strftime("%Y-%m-%d")}
     try:
-        check_identity(r, tcp_body(data) if kind == "tcp" else data, key, names, kind, shelf.get("_identity_checked", {}).get(slug),
+        check_identity(r, tcp_body(data) if kind == "tcp" else fp_body(data) if kind == "fp" else data, key, names, kind,
+                       shelf.get("_identity_checked", {}).get(slug),
                        surname_for(shelf, slug), ident, shelf.get("_translators", {}).get(slug))
         r["identity"] = ("identity_override" if r.get("identity_override")
                          else "title_weak" if r.get("title_weak") else "ok")
@@ -409,6 +457,8 @@ def checks_for(slug, kind, data, url, shelf, key, names, ident):
         r.update(ccel_rights(data))
     elif kind == "tcp":
         r.update(tcp_rights(data))
+    elif kind == "fp":
+        r.update(fp_rights(data, shelf, slug, shelf["fadedpage"][slug][0]))
     elif kind == "se":
         r.update(se_rights(data))
         if slug in shelf.get("_rights_checked", {}):
@@ -435,8 +485,8 @@ def verify(name, shelf, out, skip, names, record=False):
             flag = c["identity"]
             if flag not in ("ok", "title_weak", "identity_override"):
                 bad.append(slug)
-            rights = c.get("ia_rights", "") or c.get("se_rights", "") or c.get("tcp_rights", "")
-            if (c["kind"] in ("ia", "se", "tcp") and not rights.startswith("ok") and not c.get("rights_override")) \
+            rights = c.get("ia_rights", "") or c.get("se_rights", "") or c.get("tcp_rights", "") or c.get("fp_rights", "")
+            if (c["kind"] in ("ia", "se", "tcp", "fp") and not rights.startswith("ok") and not c.get("rights_override")) \
                     or c.get("pg_copyrighted") \
                     or c.get("translator_match") is False:
                 flagged.append(slug)
@@ -447,7 +497,7 @@ def verify(name, shelf, out, skip, names, record=False):
             continue
         r = {}
         try:
-            check_identity(r, tcp_body(data) if kind == "tcp" else data, key, names, kind, shelf.get("_identity_checked", {}).get(slug),
+            check_identity(r, tcp_body(data) if kind == "tcp" else fp_body(data) if kind == "fp" else data, key, names, kind, shelf.get("_identity_checked", {}).get(slug),
                            surname_for(shelf, slug), ident, shelf.get("_translators", {}).get(slug))
             flag = ("identity_override" if r.get("identity_override")
                     else "title_weak" if r.get("title_weak") else "ok")
@@ -491,6 +541,8 @@ def jobs_for(shelf, name):
     for slug, row in shelf.get("tcp", {}).items():
         jobs.append((slug, row[1], f"https://raw.githubusercontent.com/textcreationpartnership/{row[0]}/master/{row[0]}.xml",
                      ".xml", "tcp"))
+    for slug, row in shelf.get("fadedpage", {}).items():
+        jobs.append((slug, row[1], f"https://www.fadedpage.com/books/{row[0]}/{row[0]}.txt", ".txt", "fp"))
     for slug, row in shelf.get("standard_ebooks", {}).items():
         jobs.append((slug, row[1], f"https://standardebooks.org/ebooks/{row[0]}/text/single-page",
                      ".xhtml", "se"))
@@ -588,7 +640,7 @@ def main():
             key = [w for w in re.findall(r"[a-z]{5,}", re.sub(r"\(.*?\)", "", title).lower()) if w not in skip][:2]
             r["title_words_seen"] = {w: (w in low) for w in key}
             claimed = shelf.get("_translators", {}).get(slug)
-            check_identity(r, tcp_body(data) if kind == "tcp" else data, key, names, kind,
+            check_identity(r, tcp_body(data) if kind == "tcp" else fp_body(data) if kind == "fp" else data, key, names, kind,
                            shelf.get("_identity_checked", {}).get(slug),
                            surname_for(shelf, slug), ident_of(shelf, slug, kind), claimed)
             if kind == "gutenberg":
@@ -601,6 +653,10 @@ def main():
                 r.update(se_rights(data))
                 if not r["se_rights"].startswith("ok") and slug not in shelf.get("_rights_checked", {}):
                     raise RuntimeError(f"RIGHTS: {r['se_rights']}; read SE's imprint, then list the slug in _rights_checked")
+            if kind == "fp":
+                r.update(fp_rights(data, shelf, slug, shelf["fadedpage"][slug][0]))
+                if not r["fp_rights"].startswith("ok"):
+                    raise RuntimeError(f"RIGHTS: {r['fp_rights']}")
             if kind == "tcp":
                 r.update(tcp_rights(data))
                 if not r["tcp_rights"].startswith("ok"):

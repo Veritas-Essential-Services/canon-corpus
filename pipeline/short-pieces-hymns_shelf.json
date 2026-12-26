@@ -6,14 +6,20 @@
   "alexander",
   "campbell",
   "concordia",
+  "dyke",
   "edmund",
+  "edwin",
+  "ernest",
+  "henry",
   "john",
   "longfellow",
   "lorenz",
   "montani",
   "nicola",
+  "ryden",
   "samuel",
-  "sankey"
+  "sankey",
+  "van"
  ],
  "_surname_by_slug": {
   "adams-hymns-christian-devotion": [
@@ -38,8 +44,16 @@
    "montani",
    "nicola montani"
   ],
+  "ryden-story-our-hymns": [
+   "ryden",
+   "ernest ryden"
+  ],
   "sankey-gospel-hymns-1-6": [
    "sankey"
+  ],
+  "van-dyke-thy-sea-is-great": [
+   "van dyke",
+   "henry van dyke"
   ]
  },
  "gutenberg": {
@@ -66,6 +80,14 @@
   "montani-st-gregory-hymnal-catholic": [
    23673,
    "Nicola A. Montani (ed.), The St. Gregory Hymnal and Catholic Choir Book (PG 23673)"
+  ],
+  "ryden-story-our-hymns": [
+   33998,
+   "Ernest Edwin Ryden, The Story of Our Hymns (PG 33998)"
+  ],
+  "van-dyke-thy-sea-is-great": [
+   43094,
+   "Henry Van Dyke, Thy Sea is Great, Our Boats are Small, and Other Hymns of To-Day (PG 43094)"
   ]
  },
  "internet_archive": {
@@ -77,7 +99,7 @@
  "_checks": {
   "adams-hymns-christian-devotion": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "adams",
    "identity": "ok",
@@ -86,7 +108,7 @@
   },
   "campbell-christian-hymn": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "campbell",
    "identity": "ok",
@@ -95,7 +117,7 @@
   },
   "longfellow-hymns-public-private-devotion": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "longfellow",
    "identity": "ok",
@@ -104,7 +126,7 @@
   },
   "lorenz-otterbein-hymnal": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "lorenz",
    "identity": "ok",
@@ -113,7 +135,7 @@
   },
   "missouri-synod-lutheran-hymn-book": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "concordia",
    "identity": "ok",
@@ -122,16 +144,34 @@
   },
   "montani-st-gregory-hymnal-catholic": {
    "kind": "gutenberg",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "montani",
    "identity": "ok",
    "pg_copyrighted": false,
    "pg_translator": null
   },
+  "ryden-story-our-hymns": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "ryden",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
+  "van-dyke-thy-sea-is-great": {
+   "kind": "gutenberg",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "van dyke",
+   "identity": "ok",
+   "pg_copyrighted": false,
+   "pg_translator": null
+  },
   "sankey-gospel-hymns-1-6": {
    "kind": "ia",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "sankey",
    "identity": "ok",

@@ -172,6 +172,14 @@ as verses, numbering misjudged, "et" and dashes misparsed), so each carries
 `tag_fathers.py`, then `build_xrefs.py` (the Treasury stages are cached), then
 drop `OT_BOOKS` in build_xrefs.py.
 
+**2026-12-25: the cause is fixed; the rerun is left.** A fresh sample of 64 OT
+links in main read 64 right (the reading fixes went in with #7's squash). A
+second fault the review had not named is fixed too: a footnote's references
+were filed under the unit where the PAGE ends, not the line they cite
+(`fathers_lines.py`, rule `+line`). `data/fathers/manifest.json` is rebuilt
+from that. What remains is `build_xrefs.py` on a machine holding the
+Treasury's cached stages, then dropping `OT_BOOKS` here.
+
 ## 6. How it was measured
 
 OpenBible.info's cross-reference set (CC BY, 344,799 rows, seeded from the
