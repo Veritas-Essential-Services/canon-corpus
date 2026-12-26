@@ -877,6 +877,11 @@ The living truth for project state is the Obsidian vault:
   child's Year 0 books to them (wordhoard `data/ao/year0-armarium.json`). Milne's four are PD but were
   not reachable to check: the completeness note is beside the dict.
 
+  What one book needs beyond the shared rule is in `YEAR0_SHAPE` (structure_texts.py, 2026-12-26): where the
+  work starts, headings the Contents words otherwise, capitals that are NOT headings (bylines, speakers), and a
+  tale with no chapters (`potter-jemima:tale.12`). A changed heading moves ids: move the wordhoard plates'
+  `at` with it (`apps/armarium/data/plates/<slug>.json`). All twenty are in the manifest since that day.
+
 - The Kipling shelf (2026-11-03): `pipeline/kipling_shelf.json` is the ledger. 43 prose books from the
   GITenberg mirror of Project Gutenberg, PINNED to a commit and a sha256 (fetch_sources.kipling_books /
   fetch_kipling; a latin-1 file is transcoded after its sha256 is checked), built by the Chesterton

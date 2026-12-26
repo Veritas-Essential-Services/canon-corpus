@@ -42144,5 +42144,265 @@
    "resolution": "paragraph",
    "honesty": "Gutenberg's transcription of the first part (1719), in the modern chapters of the Seeley edition: Defoe's own book has no chapters"
   }
+ },
+ "potter-peter-rabbit": {
+  "title": "The Tale of Peter Rabbit (1902)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "2bf0e04297038fd97697dfac2b8a2db14f2b80c2012727f7ac0f28cf0b146544",
+  "units": 37,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 187 of 226 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "potter-two-bad-mice": {
+  "title": "The Tale of Two Bad Mice (1904)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "4355179e3becf8273ffc9e167f55b1c9304bc235aa485f6f8108c289ad875aec",
+  "units": 43,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 191 of 246 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "potter-tiggy-winkle": {
+  "title": "The Tale of Mrs. Tiggy-Winkle (1905)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "cdb73ccb1e8aeb67784131a4481495cd2ed57e98311f4e40d282b5cdfb33e0d4",
+  "units": 62,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 247 of 315 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "potter-jeremy-fisher": {
+  "title": "The Tale of Mr. Jeremy Fisher (1906)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "979ecc43530866c1517f323ad2cc3a05c6b672030a44150a028220ec07ae8c2b",
+  "units": 34,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 116 of 161 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "potter-tom-kitten": {
+  "title": "The Tale of Tom Kitten (1907)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "3a309584134b03b00f1ba9bf3c848082d949eda9cab54d66d3ee974c22e44986",
+  "units": 37,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 158 of 221 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "potter-jemima": {
+  "title": "The Tale of Jemima Puddle-Duck (1908)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "2c606a3717616c5b0e1b00c2f79d7b70bfc75e0dfff7aebfb8359fa77552f7e1",
+  "units": 61,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 236 of 285 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "potter-flopsy-bunnies": {
+  "title": "The Tale of the Flopsy Bunnies (1909)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "61c32bb0f79365075f0ad3674188fd350f15c8a94f9f5c5afd083139a80404e6",
+  "units": 57,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 209 of 256 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "potter-tittlemouse": {
+  "title": "The Tale of Mrs. Tittlemouse (1910)",
+  "author": "Beatrix Potter",
+  "format": "gutenberg-txt",
+  "sha256": "156b5341a3812bba1be98f526a2a94bbaac1441ff70378c3a36bc51efe274252",
+  "units": 71,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 243 of 322 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "one tale with no chapters: its title stands for the chapter; paragraph running"
+  }
+ },
+ "harris-remus": {
+  "title": "Uncle Remus, His Songs and His Sayings (1880)",
+  "author": "Joel Chandler Harris",
+  "format": "gutenberg-txt",
+  "sha256": "45860ead2ed0ae0fa22324497480f984efb51e3d792b3245c4d76f09f91ae60f",
+  "units": 1136,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 6366 of 6467 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "harris-remus-brer-rabbit": {
+  "title": "Uncle Remus and Brer Rabbit (1907)",
+  "author": "Joel Chandler Harris",
+  "format": "gutenberg-txt",
+  "sha256": "546abdeb9f970471a07b9e494fe856a5d19da03e7461ce30c4369b2b1634c890",
+  "units": 93,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 922 of 960 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "burgess-mother-west-wind": {
+  "title": "Old Mother West Wind (1910)",
+  "author": "Thornton W. Burgess",
+  "format": "gutenberg-txt",
+  "sha256": "bb67bed58efee7bf669326592b2b85ed9dd3c377baa4ae6cabbb7d19abf06c36",
+  "units": 425,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 2008 of 2013 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "burgess-reddy-fox": {
+  "title": "The Adventures of Reddy Fox (1913)",
+  "author": "Thornton W. Burgess",
+  "format": "gutenberg-txt",
+  "sha256": "c540d0533fdd94a80464e46db66aaa224a311ed7e966e6a9a24338cb17eba54d",
+  "units": 343,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 1752 of 1757 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "burgess-johnny-chuck": {
+  "title": "The Adventures of Johnny Chuck (1913)",
+  "author": "Thornton W. Burgess",
+  "format": "gutenberg-txt",
+  "sha256": "06d3d5790a331dfa5dffde47a9a8fd201ae5a38bea9b3d67e1c666a576496820",
+  "units": 312,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 1827 of 1927 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "burgess-peter-cottontail": {
+  "title": "The Adventures of Peter Cottontail (1914)",
+  "author": "Thornton W. Burgess",
+  "format": "gutenberg-txt",
+  "sha256": "759a9401090c690470b3b419de5a89bee2f1bd60f0d43c5d310f4f18e221b36e",
+  "units": 390,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 1892 of 1919 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "stevenson-garden-verses": {
+  "title": "A Child's Garden of Verses (1885; ill. Jessie Willcox Smith, 1905)",
+  "author": "Robert Louis Stevenson",
+  "format": "gutenberg-txt",
+  "sha256": "d00c04f2c07ee5cbe14076058b4ce4853983d57d91ecd9155af475f94289fafc",
+  "units": 249,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 1992 of 2468 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "jacobs-english-fairy": {
+  "title": "English Fairy Tales (1890)",
+  "author": "Joseph Jacobs (coll. & ed.)",
+  "format": "gutenberg-txt",
+  "sha256": "8b83b419cc1296ab58195624068ef60b2822501c4a78676ee9faceb2b3d8510b",
+  "units": 1210,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 6798 of 6846 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "jacobs-more-english-fairy": {
+  "title": "More English Fairy Tales (1894)",
+  "author": "Joseph Jacobs (coll. & ed.)",
+  "format": "gutenberg-txt",
+  "sha256": "807bf812badafca9c631865bce27414f7077230ffd1f3d888f8c85232b3d4460",
+  "units": 1291,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 7052 of 7224 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "aesop-winter": {
+  "title": "The Aesop for Children (1919; pictures by Milo Winter)",
+  "author": "Aesop",
+  "format": "gutenberg-txt",
+  "sha256": "1a98d0ccac59f1017763d25099ea57c330fc96caaa4c039915ae4e74ca3cee05",
+  "units": 824,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 4376 of 4583 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "real-mother-goose": {
+  "title": "The Real Mother Goose (1916; ill. Blanche Fisher Wright)",
+  "author": "Mother Goose",
+  "format": "gutenberg-txt",
+  "sha256": "d514f0fd2cd40967eb6cf35b140a6cddc11200126e07d76603fae3f88bf1e0ab",
+  "units": 458,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 3525 of 4182 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
+ },
+ "childhoods-favorites": {
+  "title": "Childhood's Favorites and Fairy Stories (1909)",
+  "author": "ed. Hamilton Wright Mabie, Edward Everett Hale & William Byron Forbush",
+  "format": "gutenberg-txt",
+  "sha256": "78996d47874b31e6451803a0ececb76d6b05fd810f45d695d82ace44256e0e89",
+  "units": 4818,
+  "scheme": {
+   "apparatus": "apparatus removed by BODY_RULES: kept 23254 of 23845 source lines; the remainder is front matter, glossary, appendix or non-English parallel text, not the work",
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "honesty": "chapter headings detected; paragraph running within chapter"
+  }
  }
 }

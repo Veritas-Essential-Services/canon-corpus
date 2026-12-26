@@ -1905,14 +1905,44 @@ open(_y0, "w", encoding="utf-8").write(
     "Etext scanned by A Volunteer.\n\nA TALE\n\nI. The Hen Goes Out\n\nOnce there was a hen.\n\n"
     "[Illustration: The hen]\n\nShe went out.\n\nII. The Hen Comes Home\n\nShe came home.\n\n"
     "End of Project Gutenberg Etext of A Tale\n")
-_yb = st.convert_gutenberg_prose(_y0, "potter-peter-rabbit", "A Tale", "Anon",
+_yb = st.convert_gutenberg_prose(_y0, "burgess-mother-west-wind", "A Tale", "Anon",
                                  st.contents_chapre(_y0) + r"|^[IVXLC]+\.\s+[A-Z][^.]{3,70}$")
 _yt = " ".join(u["text"] for u in _yb["units"])
 check("year0: an old etext's licence, the producer's credit, pictures and the closing line are not text",
       not re.search(r"Licence|SMALL PRINT|Volunteer|Illustration|Gutenberg", _yt)
       and "Once there was a hen." in _yt and "She came home." in _yt)
 check("year0: numbered chapters with no Contents still divide the book",
-      [u["id"] for u in _yb["units"] if "hen" in u["text"].lower()][:1] == ["potter-peter-rabbit:I._The_Hen_Goes_Out.1"])
+      [u["id"] for u in _yb["units"] if "hen" in u["text"].lower()][:1] == ["burgess-mother-west-wind:I._The_Hen_Goes_Out.1"])
+# Year 0's per-book shapes (2026-12-26): a tale under its own title, and nothing else under it
+def _y0book(slug, text):
+    p = os.path.join(tempfile.mkdtemp(), "b.txt")
+    open(p, "w", encoding="utf-8").write(text)
+    b = st.convert_gutenberg_prose(p, slug, "T", "A", st.contents_chapre(p) + r"|^[IVXLC]+\.\s+[A-Z][^.]{3,70}$")
+    return [(u["id"].split(":", 1)[1], u["text"]) for u in b["units"]]
+check("year0 shapes: every shape is for a book on the shelf",
+      set(st.YEAR0_SHAPE) <= set(_fsy.YEAR0_GUTENBERG))
+check("year0: a title worded otherwise in the Contents still opens its tale; a speaker's name does not",
+      _y0book("jacobs-more-english-fairy",
+              "A TITLE PAGE\n\nContents\n\nHEREAFTERTHIS\n\nTHE KING 'O THE CATS\n\n\n\n\nThe Pied Piper\n\nRats.\n\n"
+              "Hereafterthis\n\nA wife.\n\nThe King o' the Cats\n\nA sexton.\n\nMOUSIE.\n\nSqueak.\n".replace(
+                  "A TITLE PAGE", "A TITLE PAGE\n\n_YOU KNOW HOW\nTO GET INTO THIS BOOK_\n\nKnock."))
+      == [("_YOU_KNOW_HOW_TO_GET_INTO_THIS_BOOK_.1", "Knock."), ("The_Pied_Piper.1", "Rats."),
+          ("Hereafterthis.1", "A wife."), ("The_King_o'_the_Cats.1", "A sexton."),
+          ("The_King_o'_the_Cats.2", "MOUSIE."), ("The_King_o'_the_Cats.3", "Squeak.")])
+check("year0: an anthology's bylines and signatures stay in the piece they sign",
+      _y0book("childhoods-favorites",
+              "CONTENTS\n\nThe Swing--_Ann Example_   1\nThe Tin Boat--_Adapted by Bo Sample_   2\n\n\n\n\n"
+              "GENERAL INTRODUCTION\n\nHello.\n\nTHE SWING\n\nUp I go.\n\nANN EXAMPLE\n\nTHE TIN BOAT\n\n"
+              "ADAPTED BY BO SAMPLE\n\nIt sank.\n")
+      == [("GENERAL_INTRODUCTION.1", "Hello."), ("THE_SWING.1", "Up I go."), ("THE_SWING.2", "ANN EXAMPLE"),
+          ("THE_TIN_BOAT.1", "ADAPTED BY BO SAMPLE"), ("THE_TIN_BOAT.2", "It sank.")])
+check("year0: a tale with no chapters is cited by its title, and starts where the story does",
+      _y0book("potter-tittlemouse", "BEATRIX POTTER\n\nFREDERICK WARNE\n\nOnce upon a time a mouse.\n\nTHE END\n\nA note.\n")
+      == [("tale.1", "Once upon a time a mouse.")])
+check("year0: where the Contents prints the first heading too, the book starts at the last one",
+      _y0book("burgess-johnny-chuck", "I. GENTLE SISTER SOUTH WIND ARRIVES\n\nPlates.\n\n"
+              "I. GENTLE SISTER SOUTH WIND ARRIVES\n\nShe came.\n")
+      == [("I._GENTLE_SISTER_SOUTH_WIND_ARRIVES.1", "She came.")])
 # Review fixes, 2026-10-03
 _seen = {}
 check("catena: a second section on one verse is id + b, not an order-dependent ~2",
