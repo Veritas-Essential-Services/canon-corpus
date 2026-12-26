@@ -1,5 +1,5 @@
 {
- "_about": "Every public-domain George Whitefield (1714-1770) text the Word Hoard holds. The Works (London, 1771-1772, 6 vols: sermons, tracts and letters) are held clean from Gutenberg, rights lines checked by the fetcher. CCEL's Selected Sermons (1904, ed. A. R. Buckland) is held clean. The Journals survive on IA only in their first printings (1738-1756), raw OCR of 18th-century type: expect long-s errors. Not G. W. (George Whitefield) Samson or other namesakes.  2026-10-28 (Adam's Reformed authors table): the Eighteen Sermons taken down in shorthand by Gurney (1771), which the Works do not carry, and the 1830 Sermons on Important Subjects added from IA scans.",
+ "_about": "Every public-domain George Whitefield (1714-1770) text the Word Hoard holds. The Works (London, 1771-1772, 6 vols: sermons, tracts and letters) are held clean from Gutenberg, rights lines checked by the fetcher. CCEL's Selected Sermons (1904, ed. A. R. Buckland) is held clean. The Journals survive on IA only in their first printings (1738-1756), raw OCR of 18th-century type: expect long-s errors. Not G. W. (George Whitefield) Samson or other namesakes.  2026-10-28 (Adam's Reformed authors table): the Eighteen Sermons taken down in shorthand by Gurney (1771), which the Works do not carry, and the 1830 Sermons on Important Subjects added from IA scans. Added 2026-12-25 (theology quality pass): Evans-TCP hand-keyed transcriptions (CC0) of the journals in their 1740-41 American printings and of the Eighteen Sermons (1797). The journal scans (1739-1756 type, long s) scored about 85%. Only the embargo journal and the sermons are paired with a scan in `_clean_text`; the other journal parts are cut differently in the American printings, so they are listed by their own titles, not matched part for part. Two further TCP printings of the same parts (N03934, N03935) and a second Gibraltar-Georgia printing (N03643) are not taken.",
  "_ccel_author": "w/whitefield",
  "_name_words": [
   "whitefield"
@@ -96,7 +96,7 @@
  "_checks": {
   "whitefield-selected-sermons": {
    "kind": "ccel",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -108,7 +108,7 @@
   },
   "whitefield-works-1": {
    "kind": "gutenberg",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -117,7 +117,7 @@
   },
   "whitefield-works-2": {
    "kind": "gutenberg",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -126,7 +126,7 @@
   },
   "whitefield-works-3": {
    "kind": "gutenberg",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -135,7 +135,7 @@
   },
   "whitefield-works-4": {
    "kind": "gutenberg",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -144,7 +144,7 @@
   },
   "whitefield-works-5": {
    "kind": "gutenberg",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -153,7 +153,7 @@
   },
   "whitefield-works-6": {
    "kind": "gutenberg",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -162,7 +162,7 @@
   },
   "whitefield-journal-voyage-1743": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -173,7 +173,7 @@
   },
   "whitefield-journal-continuation-1739a": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -184,7 +184,7 @@
   },
   "whitefield-journal-continuation-1739b": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -195,7 +195,7 @@
   },
   "whitefield-journal-continuation-1740": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -206,7 +206,7 @@
   },
   "whitefield-journal-continuation-1741": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -217,7 +217,7 @@
   },
   "whitefield-journal-seventh-1744": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -228,7 +228,7 @@
   },
   "whitefield-life-journals-1756": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "title_weak": true,
@@ -240,7 +240,7 @@
   },
   "whitefield-eighteen-sermons-1771": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "title_weak": true,
@@ -252,7 +252,7 @@
   },
   "whitefield-sermons-important-subjects-1830": {
    "kind": "ia",
-   "checked": "2026-10-28",
+   "checked": "2026-12-25",
    "name_check": "surname",
    "author_seen": "whitefield",
    "identity": "ok",
@@ -260,7 +260,183 @@
    "ia_date": "1830",
    "ia_possible_copyright_status": "NOT_IN_COPYRIGHT",
    "ia_lending": null
+  },
+  "whitefield-journal-london-gibraltar-1740-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770."
+   ],
+   "tcp_dates": [
+    "1740."
+   ],
+   "tcp_gaps": 2,
+   "tcp_gaps_illegible": 0
+  },
+  "whitefield-journal-gibraltar-savannah-1740-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770."
+   ],
+   "tcp_dates": [
+    "1740."
+   ],
+   "tcp_gaps": 7,
+   "tcp_gaps_illegible": 7
+  },
+  "whitefield-journal-embargo-1740-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770.",
+    "Wesley, Charles, 1707-1788."
+   ],
+   "tcp_dates": [
+    "1740."
+   ],
+   "tcp_gaps": 675,
+   "tcp_gaps_illegible": 675
+  },
+  "whitefield-journal-georgia-pennsylvania-1740-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770."
+   ],
+   "tcp_dates": [
+    "1740."
+   ],
+   "tcp_gaps": 146,
+   "tcp_gaps_illegible": 146
+  },
+  "whitefield-journal-savannah-stanford-1741-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770."
+   ],
+   "tcp_dates": [
+    "M,DCC,XLI. [1741]"
+   ],
+   "tcp_gaps": 200,
+   "tcp_gaps_illegible": 200
+  },
+  "whitefield-journal-stanford-falmouth-1741-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770."
+   ],
+   "tcp_dates": [
+    "1741."
+   ],
+   "tcp_gaps": 127,
+   "tcp_gaps_illegible": 126
+  },
+  "whitefield-journal-savannah-charlestown-1741-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770."
+   ],
+   "tcp_dates": [
+    "1741."
+   ],
+   "tcp_gaps": 13,
+   "tcp_gaps_illegible": 13
+  },
+  "whitefield-eighteen-sermons-1797-tcp": {
+   "kind": "tcp",
+   "checked": "2026-12-25",
+   "name_check": "surname",
+   "author_seen": "whitefield",
+   "identity": "ok",
+   "tcp_rights": "ok: CC0 1.0 (TCP availability statement)",
+   "tcp_author": [
+    "Whitefield, George, 1714-1770.",
+    "Whitefield, George, 1714-1770.",
+    "Gurney, Joseph, 1744-1815."
+   ],
+   "tcp_dates": [
+    "1797."
+   ],
+   "tcp_gaps": 50,
+   "tcp_gaps_illegible": 50
   }
  },
- "_pending": {}
+ "_pending": {},
+ "tcp": {
+  "whitefield-journal-london-gibraltar-1740-tcp": [
+   "N03776",
+   "A Journal of a Voyage from London to Gibraltar (Boston: T. Fleet for Charles Harrison, 1740, a reprint; Evans-TCP transcription)"
+  ],
+  "whitefield-journal-gibraltar-savannah-1740-tcp": [
+   "N03777",
+   "A Continuation of the Journal of a Voyage from Gibraltar to Savannah in Georgia (Boston: T. Fleet for Charles Harrison, 1740, a reprint; Evans-TCP transcription)"
+  ],
+  "whitefield-journal-embargo-1740-tcp": [
+   "N03778",
+   "A Continuation of the Reverend Mr. Whitefield's Journal during the time he was detained in England by the embargo, vol. II (Philadelphia: B. Franklin, 1740; Evans-TCP transcription)"
+  ],
+  "whitefield-journal-georgia-pennsylvania-1740-tcp": [
+   "N03780",
+   "A Continuation of the Reverend Mr. Whitefield's Journal from a few days after his arrival at Georgia, to his second return thither from Pennsylvania (Philadelphia: B. Franklin, 1740; Evans-TCP transcription)"
+  ],
+  "whitefield-journal-savannah-stanford-1741-tcp": [
+   "N03932",
+   "A Continuation of the Reverend Mr. Whitefield's Journal from a few days after his arrival at Savannah, June the fourth, to his leaving Stanford, October 29, 1740 (Philadelphia: B. Franklin, 1741; Evans-TCP transcription)"
+  ],
+  "whitefield-journal-stanford-falmouth-1741-tcp": [
+   "N03936",
+   "A Continuation of the Reverend Mr. Whitefield's Journal from his leaving Stanford in New-England, October 29th 1740, to his arrival at Falmouth in England, March 11, 1741 (Boston: S. Kneeland and T. Green, 1741; Evans-TCP transcription)"
+  ],
+  "whitefield-journal-savannah-charlestown-1741-tcp": [
+   "N03937",
+   "A Continuation of the Reverend Mr. Whitefield's Journal, from his arrival at Savannah, May 7, to his departure for Charlestown, South Carolina (Boston: G. Rogers and D. Fowle, 1741; Evans-TCP transcription)"
+  ],
+  "whitefield-eighteen-sermons-1797-tcp": [
+   "N25065",
+   "Eighteen Sermons, taken in short-hand by Joseph Gurney, revised by Andrew Gifford (Newburyport: Edmund M. Blunt, 1797; Evans-TCP transcription)"
+  ]
+ },
+ "_clean_text": {
+  "whitefield-journal-continuation-1739b": "whitefield-journal-embargo-1740-tcp",
+  "whitefield-eighteen-sermons-1771": "whitefield-eighteen-sermons-1797-tcp"
+ }
 }
