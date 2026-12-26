@@ -64,6 +64,18 @@ without them behaves as before):
       cannot pass a text that never names its author. Faded Page asks to be
       contacted before the text is changed or used commercially: noted in the
       shelf's `_about`.
+  "wikisource": {slug: ["Page title", revid, title]}  an English Wikisource
+      page, PINNED to one revision (2026-12-26, for short pieces no Gutenberg
+      or TCP text holds: hymns, documents, speeches). Adam wants digital text,
+      not scans; Wikisource is volunteers' transcription, most of it proofread
+      against a scan. The fetch reads that revision twice: its wikitext (for
+      the licence template and the {{header}}'s year) and its rendered HTML
+      (the text, with transcluded Page: proofs resolved), and writes plain
+      text (ws_text) under a short provenance header. The rights gate (ws_rights)
+      requires a {{PD-...}} licence template on the page AND US evidence: a
+      header year of 1930 or earlier, a PD-US/PD-USGov/PD-old template, or a
+      `_rights_checked` / `_nonrenewal` entry. The page's proofreading level
+      is not read; the header names the revision so anyone can look.
   "_opens": {slug: "2027-01-01"}  the day the item enters the US public domain
       (2026-12-24, for the 1931 books). Before that day NOTHING is asked of the
       network for it: the run prints "waits until <day>" and goes on. The day
@@ -433,6 +445,55 @@ def tcp_body(data):
     i = t.find("<text")
     return re.sub(r"<[^>]+>", " ", t[i:] if i >= 0 else t)
 
+WS_API = "https://en.wikisource.org/w/index.php"
+
+def ws_urls(row):
+    """The pinned revision's wikitext and rendered HTML."""
+    return (f"{WS_API}?oldid={int(row[1])}&action=raw",
+            f"{WS_API}?oldid={int(row[1])}&action=render")
+
+def ws_rights(wikitext, shelf, slug):
+    """The rights gate for a Wikisource page (2026-12-26): a PD licence
+    template on the page, and a reason it is public domain in the US."""
+    w = wikitext.decode("utf-8", "replace") if isinstance(wikitext, bytes) else wikitext
+    lic = sorted(set(m.strip() for m in re.findall(r"\{\{\s*(PD-[^|}]+)", w, re.I)))
+    m = re.search(r"\|\s*year\s*=\s*(\d{3,4})", w)
+    year = int(m.group(1)) if m else None
+    why = []
+    if not lic:
+        why.append("no {{PD-...}} licence template on the page")
+    us = (year is not None and year <= 1930) \
+        or any(re.match(r"PD-(old|US|USGov|1923|1996|anon-1923|old-\d+)", x, re.I) for x in lic) \
+        or shelf.get("_rights_checked", {}).get(slug) or shelf.get("_nonrenewal", {}).get(slug)
+    if not us:
+        why.append(f"no US evidence (header year {year}, licences {lic}): give it in _rights_checked or _nonrenewal")
+    return {"ws_rights": ("CHECK: " + "; ".join(why)) if why else "ok: PD licence template and US evidence",
+            "ws_licence": lic or None, "ws_year": year}
+
+def ws_text(html, title, row):
+    """Plain text from Wikisource's rendered HTML: lines kept as the page
+    breaks them, the editors' notes, page numbers and licence boxes dropped."""
+    import html as _h
+    t = html.decode("utf-8", "replace") if isinstance(html, bytes) else html
+    for pat in (r"<style.*?</style>", r"<script.*?</script>", r"<sup[^>]*reference.*?</sup>",
+                r"<span[^>]*(?:pagenum|ws-pagenum)[^>]*>.*?</span>",
+                r'<div[^>]*(?:licenseContainer|licenceContainer)[^>]*>.*$',
+                r'<[^>]*class="[^"]*(?:ws-noexport|ws-header|mw-editsection|reference|navbox)[^"]*"[^>]*>.*?</(?:div|table|span|ol)>'):
+        t = re.sub(pat, " ", t, flags=re.S | re.I)
+    t = re.sub(r"<br\s*/?>", "\n", t, flags=re.I)
+    t = re.sub(r"</(?:p|div|h\d|li|tr|dd|dt|blockquote|pre)>", "\n\n", t, flags=re.I)
+    t = _h.unescape(re.sub(r"<[^>]+>", "", t)).replace("\u00a0", " ")
+    lines = [l.rstrip() for l in t.splitlines()]
+    out, blank = [], 0
+    for l in lines:
+        blank = blank + 1 if not l.strip() else 0
+        if blank <= 1:
+            out.append(l)
+    body = "\n".join(out).strip() + "\n"
+    head = (f"Wikisource: {row[0]}\nRevision: {int(row[1])} "
+            f"(https://en.wikisource.org/w/index.php?oldid={int(row[1])})\nTitle: {title}\n\n")
+    return (head + body).encode("utf-8")
+
 def surname_for(shelf, slug):
     """The names an item must show: its own `_surname_by_slug` entry when the
     shelf gives one, else the shelf-wide `_surname`."""
@@ -459,6 +520,8 @@ def checks_for(slug, kind, data, url, shelf, key, names, ident):
         r.update(tcp_rights(data))
     elif kind == "fp":
         r.update(fp_rights(data, shelf, slug, shelf["fadedpage"][slug][0]))
+    elif kind == "ws":
+        r.update(ws_rights(get(ws_urls(shelf["wikisource"][slug])[0]), shelf, slug))
     elif kind == "se":
         r.update(se_rights(data))
         if slug in shelf.get("_rights_checked", {}):
@@ -485,8 +548,8 @@ def verify(name, shelf, out, skip, names, record=False):
             flag = c["identity"]
             if flag not in ("ok", "title_weak", "identity_override"):
                 bad.append(slug)
-            rights = c.get("ia_rights", "") or c.get("se_rights", "") or c.get("tcp_rights", "") or c.get("fp_rights", "")
-            if (c["kind"] in ("ia", "se", "tcp", "fp") and not rights.startswith("ok") and not c.get("rights_override")) \
+            rights = c.get("ia_rights", "") or c.get("se_rights", "") or c.get("tcp_rights", "") or c.get("fp_rights", "") or c.get("ws_rights", "")
+            if (c["kind"] in ("ia", "se", "tcp", "fp", "ws") and not rights.startswith("ok") and not c.get("rights_override")) \
                     or c.get("pg_copyrighted") \
                     or c.get("translator_match") is False:
                 flagged.append(slug)
@@ -543,6 +606,8 @@ def jobs_for(shelf, name):
                      ".xml", "tcp"))
     for slug, row in shelf.get("fadedpage", {}).items():
         jobs.append((slug, row[1], f"https://www.fadedpage.com/books/{row[0]}/{row[0]}.txt", ".txt", "fp"))
+    for slug, row in shelf.get("wikisource", {}).items():
+        jobs.append((slug, row[2], ws_urls(row)[1], ".txt", "ws"))
     for slug, row in shelf.get("standard_ebooks", {}).items():
         jobs.append((slug, row[1], f"https://standardebooks.org/ebooks/{row[0]}/text/single-page",
                      ".xhtml", "se"))
@@ -624,11 +689,28 @@ def main():
             waiting.append(slug)
             print(slug, "waits until", day, flush=True)
             continue
-        if os.path.exists(dest) and os.path.getsize(dest) > 5000:
+        if os.path.exists(dest) and os.path.getsize(dest) > (300 if kind == "ws" else 5000):
             prev = report.get(slug, {})
             report[slug] = {**prev, "status": "kept", "bytes": os.path.getsize(dest), "url": url}
             continue
         try:
+            if kind == "ws":
+                row = shelf["wikisource"][slug]
+                wr = ws_rights(get(ws_urls(row)[0]), shelf, slug)
+                if not wr["ws_rights"].startswith("ok"):
+                    raise RuntimeError(f"RIGHTS: {wr['ws_rights']}")
+                data = ws_text(get(url), title, row)
+                if len(data) < 300:
+                    raise RuntimeError(f"only {len(data)} bytes of text")
+                r = {"status": "fetched", "bytes": len(data), "url": url, **wr}
+                check_identity(r, data, [], names, kind, shelf.get("_identity_checked", {}).get(slug),
+                               surname_for(shelf, slug), None, shelf.get("_translators", {}).get(slug))
+                open(dest + ".tmp", "wb").write(data)
+                os.replace(dest + ".tmp", dest)
+                report[slug] = r
+                print(slug, "fetched", len(data), flush=True)
+                time.sleep(1)
+                continue
             data = get(url)
             if len(data) < 5000:
                 raise RuntimeError(f"only {len(data)} bytes")
