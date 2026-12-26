@@ -91,6 +91,8 @@ The living truth for project state is the Obsidian vault:
     python3 pipeline/fetch_sources.py        # fetch everything missing (resumable)
     python3 pipeline/fetch_sources.py --list # show the manifests
     python3 pipeline/structure_texts.py      # build data/books/*.json + manifest
+    python3 tests/perseus_pin_test.py        # every Perseus file is asked for at a pinned commit (offline)
+    python3 tests/perseus_pin_test.py --net  # ...and all 317 have the sha256 the manifest records
     python3 tests/structure_test.py          # 270 offline checks (no corpus needed)
     python3 tests/json_duplicate_keys_test.py # no committed JSON repeats a key (a git merge can)
     python3 tests/queue_books_test.py         # the illustrated-classics queue converter (QUEUE_BOOKS), synthetic
