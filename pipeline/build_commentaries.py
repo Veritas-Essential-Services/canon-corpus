@@ -580,7 +580,12 @@ def fetch():
             if date != s["ia_date"]:
                 raise SystemExit(f"{s['ia']}: metadata date {date!r} != recorded {s['ia_date']!r}")
             f = f"{s['ia']}_hocr.html"
-            download(f"https://archive.org/download/{s['ia']}/{f}", os.path.join(CACHE, f), s["sha256"])
+            # The cache keeps the identifier's name, but the item may file its hOCR under
+            # another one (00758325.1242.emory.edu serves 00758325_1242_hocr.html, and
+            # <identifier>_hocr.html is a 404 there): fetch the file the item lists as
+            # hOCR. The sha256 pin still decides whether it is the same bytes.
+            remote = next((x["name"] for x in meta.get("files", []) if x.get("format") == "hOCR"), f)
+            download(f"https://archive.org/download/{s['ia']}/{remote}", os.path.join(CACHE, f), s["sha256"])
             print(f"  {slug}: {s['ia']} hOCR present, sha256 pinned; rights field {got!r}")
 
 
