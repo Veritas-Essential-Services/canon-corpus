@@ -21,14 +21,20 @@
  "_read_first": {
   "williams-many-dimensions": "the record gives no date: which printing is it, and does it add anything (a later foreword)?",
   "williams-place-of-the-lion": "the record gives no date: which printing is it, and does it add anything (a later foreword)?",
-  "chesterton-all-is-grist": "a second edition of 1933: does its title-page verso call it a reprint of the 1931 text, or are there essays added in 1933 (those wait until 2029)?",
-  "detection-club-floating-admiral": "the record dates it 1931 by the work, not the printing: Simon Brett's foreword (2011) and other modern matter are not free",
+  "chesterton-all-is-grist": "a second edition of 1933: does its title-page verso call it a reprint of the 1931 text, or are there essays added in 1933 (those wait until 2029)? READ 2027-01-01, STILL HELD: the verso says only 'First Published October 22nd 1931, Second Edition 1933', not whether anything was added, and the scan itself is marked 'pages missing'. Find a 1931 copy",
+  "detection-club-floating-admiral": "the record dates it 1931 by the work, not the printing: Simon Brett's foreword (2011) and other modern matter are not free READ 2027-01-01, STILL HELD: a Charter paperback of April 1980 from the Doubleday text, 'Copyright 1931, 1932'. No modern foreword, but what the 1932 American edition changed is not free until 2028. Find the 1931 Hodder",
   "butterfield-whig-interpretation": "a 1973 reprint: is it the 1931 text unaltered, with nothing added?",
   "songs-of-praise-enlarged": "catalogued 1925 but as long as the 1931 enlarged edition (942 images): which is it, which printing, and does any hymn carry a later copyright line?",
-  "shepard-wind-in-the-willows": "is it the 1931 printing its uploader says? The coloured drawings and the 1933 Scribner matter are later",
+  "shepard-wind-in-the-willows": "is it the 1931 printing its uploader says? The coloured drawings and the 1933 Scribner matter are later READ 2027-01-01, STILL HELD: not a scan of the 1931 printing but a modern retyped e-book with the drawings dropped in. Its edition list ends at the 38th, 1931, but nothing shows which drawings come from that printing. Find a real scan",
   "gag-snippy-and-snappy": "the record gives no date or publisher: is it the 1931 book, unaltered?"
  },
- "_rights_checked": {},
+ "_rights_checked": {
+  "williams-many-dimensions": "Faber's reset edition of 1947: 'First published in mcmxxxi by Victor Gollancz'. Same novel, no foreword or added matter in the front pages or contents. Not collated against the 1931 Gollancz (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
+  "williams-place-of-the-lion": "Faber's reset edition of 1952: 'First published in mcmxxxi by Victor Gollancz'. Same novel, no foreword or added matter in the front pages or contents. Not collated against the 1931 Gollancz (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
+  "butterfield-whig-interpretation": "Pelican, 1973: 'First published by Bell 1931'; the preface is signed September 1931 and no later preface is listed. NOT free: the cover and the note on the author (leaf 1) (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
+  "songs-of-praise-enlarged": "title page 'Enlarged Edition', Oxford, Humphrey Milford; its preface is the 1931 one. The words edition, an undated printing (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
+  "gag-snippy-and-snappy": "University of Minnesota Press facsimile, 2003: 'Copyright 1931 by Coward-McCann', renewed 1959. Her words and pictures are the 1931 book. NOT free: the Press's own title-page imprint and verso (leaves 2-4) (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)"
+ },
  "_sha1": {
   "aristotle-ross-v3": "a1b3125dae56fabc4e6ccc5c0068e3cd1d4a3598",
   "williams-many-dimensions": "38c79915eddc1306c5f405d0e3e061fe31992b78",
@@ -90,7 +96,24 @@
   "ransome-swallowdale": "Arthur Ransome",
   "sayers-five-red-herrings": "Dorothy L. Sayers"
  },
- "_se_pins": {},
+ "_se_pins": {
+  "ransome-swallowdale": {
+   "repo": "arthur-ransome_swallowdale",
+   "title": "Swallowdale",
+   "year": 1931,
+   "author": "Arthur Ransome",
+   "commit": "560a682a6ecde5a7ec42df046d1191ee6e7e7b8b",
+   "sha256": "b656bc69c2fb66ab1cc466e8bdcc1db9fcb455f630361bd06c50f716d580c960"
+  },
+  "sayers-five-red-herrings": {
+   "repo": "dorothy-l-sayers_the-five-red-herrings",
+   "title": "The Five Red Herrings",
+   "year": 1931,
+   "author": "Dorothy L. Sayers",
+   "commit": "ec57c1dc4ddc05b6558360b7e140144cf0e621ea",
+   "sha256": "d863b31d60c8483a5d13e28a74f3f56180460e22606288f40674854139976f51"
+  }
+ },
  "internet_archive": {
   "aristotle-ross-v3": [
    "worksofaristotle03arisuoft",

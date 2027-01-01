@@ -12,6 +12,15 @@ Everything first published in 1931 leaves US copyright on 1 January 2027. The ho
 release queue (wordhoard `apps/thewordhoard/data/release-queue.json`). This page is the day's work, in order.
 **US status only**: in Britain, Canada and Europe the author's own term may still run.
 
+## What happened on the day
+
+- The Acer opened the issue at 06:41 Central: wordhoard #421, 46 books.
+- Standard Ebooks had released both novels. *Swallowdale* (3,714 units) and *The Five Red Herrings* (3,053 units) are
+  pinned and built. GitHub's raw host first answered "too many requests"; `fetch_sources._se_get` now waits and asks again.
+- All six ready scans were fetched, and five of the eight doubtful ones passed once their title pages were read
+  (`_rights_checked` says what each showed). Three stay held: *All Is Grist*, *The Floating Admiral*, and Shepard's
+  *Wind in the Willows*; `_read_first` says why. No scan is proofread, so no room serves one yet.
+
 ## What happens without anyone
 
 - **The page.** `thewordhoard.com/opening.html` moves the 46 from "Opening next" to "Opened in 2027" by the

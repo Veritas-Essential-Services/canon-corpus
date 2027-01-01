@@ -42404,5 +42404,41 @@
    "resolution": "paragraph",
    "honesty": "chapter headings detected; paragraph running within chapter"
   }
+ },
+ "ransome-swallowdale": {
+  "title": "Swallowdale (1931)",
+  "author": "Arthur Ransome",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "b656bc69c2fb66ab1cc466e8bdcc1db9fcb455f630361bd06c50f716d580c960",
+  "units": 3714,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "sayers-five-red-herrings": {
+  "title": "The Five Red Herrings (1931)",
+  "author": "Dorothy L. Sayers",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "d863b31d60c8483a5d13e28a74f3f56180460e22606288f40674854139976f51",
+  "units": 3053,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
  }
 }
