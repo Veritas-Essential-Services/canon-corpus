@@ -28,7 +28,8 @@ copy of the SAME setting of type, so the pages and lines match and the scanning 
 Chapters are named in the config: [leaf, label, opening words], with the leaf of the first copy; the opening words are
 given where the printed initial is an ornament no OCR reads (each read on the page image). Footnotes: on the
 leaves named in `notes` the small type at the foot is cut from the page, and the note as given there (the copies' own reading,
-put right against the page image) rides as `notes` on the paragraph that holds its mark.
+put right against the page image) rides as `notes` on the paragraph that holds its mark. Where the width of the type does not
+show where the notes begin, `foot` gives the words their first line opens with ("" where the page has none to cut).
 prov: 2027-01-02 claude-opus-5-6 drafted; fable_review: pending.
 """
 import collections, difflib, gzip, hashlib, html, io, json, os, re, statistics, sys, urllib.parse, urllib.request
@@ -382,7 +383,10 @@ def build(slug, cfg, lex=None, verbose=False):
         b, bs, be = flat(rows, cfg)
         foot = len(b)
         if str(leaf) in cfg.get("notes", {}):
-            foot = sum(len(l.toks) for l in rows[:small_type(rows)])
+            opens = cfg.get("foot", {}).get(str(leaf))        # the foot's first words as the OCR reads them, where the type's width does not tell it
+            cut = small_type(rows) if opens is None else len(rows) if not opens else next((i for i, l in enumerate(rows) if " ".join(l.toks).startswith(opens)), None)
+            if cut is None: raise SystemExit(f"{slug}: leaf {leaf} has no line opening {opens!r}")
+            foot = sum(len(l.toks) for l in rows[:cut])
             foot -= sum(1 for t in b[:foot] if SOFT in t)
         here = [k for k, s in enumerate(side) if leaf in s]
         others = [side[k][leaf] for k in here]
@@ -513,7 +517,7 @@ def build(slug, cfg, lex=None, verbose=False):
     units = mend(slug, units, cfg.get("mend", []), log)
     printed = [n for leaf in sorted(cfg.get("notes", {}), key=int) for n in cfg["notes"][leaf]]
     for u in units:                                       # a footnote rides on the paragraph that holds its mark
-        for _ in re.findall(r"[*†‡](?!\s\*)", u["text"]) if printed else []:
+        for _ in re.findall(r"[*†‡¹²³⁴](?!\s\*)", u["text"]) if printed else []:
             u.setdefault("notes", []).append(curly(printed.pop(0)))
         u["text"] = curly(u["text"])
     if printed and "--text" not in sys.argv: raise SystemExit(f"{slug}: no mark in the text for the footnotes {printed}")

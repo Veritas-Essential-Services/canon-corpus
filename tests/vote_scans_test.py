@@ -42,6 +42,10 @@ for slug, row in fs.VOTED_TEXTS.items():
     w = text.split(); runs = collections.Counter(tuple(w[i:i + 12]) for i in range(len(w) - 11))
     check(f"{slug}: no soft marks or scan dirt left, no passage printed twice",
           not any(c in text for c in v.SOFT + "\\^~_|{}<>") and sum(1 for n in runs.values() if n > 1) < 0.01 * len(w))
+    want = sum(len(x) for x in books[slug].get("notes", {}).values())
+    check(f"{slug}: every footnote stands on the paragraph that holds its mark",
+          sum(len(u.get("notes", [])) for u in d["units"]) == want
+          and all(n[0] in u["text"] for u in d["units"] for n in u.get("notes", []) if n[0] in "*†‡¹²³⁴"))
     man = json.load(open(os.path.join(ROOT, "data", "books", "manifest.json"), encoding="utf-8")).get(slug)
     check(f"{slug}: in the manifest with its rights", bool(man) and man["units"] == len(ids) and "rights" in man)
 print(f"{ok} passed, {bad} failed")

@@ -42715,12 +42715,12 @@
   "title": "Essays of a Catholic Layman in England (1931)",
   "author": "Hilaire Belloc",
   "format": "voted-scans",
-  "sha256": "f5dc69468db7e1e35061d01d44cc63b5ddc8fa1792945030c0ac67184f949323",
+  "sha256": "b2bcd0f5c15806f7ed4c8437f24701d4a58fe52c0274ad98fe2cd5c80ceea045",
   "units": 797,
   "scheme": {
    "citation": "chapter + paragraph",
    "resolution": "paragraph",
-   "apparatus": "3 copies of the same printing voted word by word, and 55 damaged places put right against the page images: 632 places settled by a majority, 12 by a word list, 70 differ only in points or capitals, 20 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "apparatus": "3 copies of the same printing voted word by word, and 57 damaged places put right against the page images: 632 places settled by a majority, 12 by a word list, 70 differ only in points or capitals, 20 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
    "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
   },
   "rights": {
@@ -42733,12 +42733,12 @@
   "title": "The Whig Interpretation of History (1931)",
   "author": "Herbert Butterfield",
   "format": "voted-scans",
-  "sha256": "1e48eaef8d0e1ac0bc147840e7d7c07ff98201e8b7493ccc133103729954c493",
+  "sha256": "ec338de444fe79a8feba15f6a96dfc71a256834da881ceafbedf912f7584d84d",
   "units": 69,
   "scheme": {
    "citation": "chapter + paragraph",
    "resolution": "paragraph",
-   "apparatus": "one copy's OCR, set against a later setting of the same book, which mends single readings and never adds words, and 68 damaged places put right against the page images: 0 places settled by a majority, 121 by a word list, 69 differ only in points or capitals, 173 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "apparatus": "one copy's OCR, set against a later setting of the same book, which mends single readings and never adds words, and 69 damaged places put right against the page images: 0 places settled by a majority, 121 by a word list, 69 differ only in points or capitals, 173 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
    "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
   },
   "rights": {
@@ -42751,12 +42751,12 @@
   "title": "Calico Bush (1931)",
   "author": "Rachel Field",
   "format": "voted-scans",
-  "sha256": "b0a7b776f859e1a348da0a3842af4bc4b8f29f278b4aff267a935591e001e3de",
+  "sha256": "630afaf2fbf68e57f59840beb9cc1bc9e2b4b1d461039b688caa571a5899e62c",
   "units": 1207,
   "scheme": {
    "citation": "chapter + paragraph",
    "resolution": "paragraph",
-   "apparatus": "3 copies of the same printing voted word by word, and 66 damaged places put right against the page images: 634 places settled by a majority, 9 by a word list, 40 differ only in points or capitals, 28 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "apparatus": "3 copies of the same printing voted word by word, and 68 damaged places put right against the page images: 634 places settled by a majority, 9 by a word list, 40 differ only in points or capitals, 28 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
    "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
   },
   "rights": {
@@ -42769,13 +42769,31 @@
   "title": "Many Dimensions (1931)",
   "author": "Charles Williams",
   "format": "voted-scans",
-  "sha256": "91d78b499c2cfb49e123fd8d67fc0f607f43944ed8de46d358bf95c75d14587c",
+  "sha256": "653620c6fd405d1874c3027576b6986214a82f591713670abe7fcce766303d94",
   "units": 1673,
   "scheme": {
    "citation": "chapter + paragraph",
    "resolution": "paragraph",
-   "apparatus": "4 copies of the same printing voted word by word, and 62 damaged places put right against the page images: 3591 places settled by a majority, 63 by a word list, 251 differ only in points or capitals, 56 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "apparatus": "4 copies of the same printing voted word by word, and 66 damaged places put right against the page images: 3591 places settled by a majority, 63 by a word list, 251 differ only in points or capitals, 56 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
    "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "aulen-christus-victor": {
+  "title": "Christus Victor: An Historical Study of the Three Main Types of the Idea of the Atonement (1931)",
+  "author": "Gustaf Aulén, tr. A. G. Hebert",
+  "format": "voted-scans",
+  "sha256": "0b9c8f2139fae713b0d4ec68d17af4136d2f26fe1d9c494b8145ec445199cf57",
+  "units": 366,
+  "scheme": {
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "apparatus": "ONE copy's OCR, with nothing to vote against, and 315 damaged places put right against the page images: 0 places settled by a majority, 0 by a word list, 0 differ only in points or capitals, 0 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "honesty": "Not proofread by eye against the page. One copy only, so a misread word that still makes sense can stand. Read through once for sense, with doubtful places, the sectional headings and the footnotes taken from the page images. Chapter and paragraph are this printing's own; the sectional headings count as paragraphs."
   },
   "rights": {
    "license": "Public domain in the United States (first published 1931)",

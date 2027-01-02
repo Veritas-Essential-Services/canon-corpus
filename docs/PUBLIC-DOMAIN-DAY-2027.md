@@ -31,7 +31,8 @@ release queue (wordhoard `apps/thewordhoard/data/release-queue.json`). This page
 - archive.org unlocked most of its 1931 lending scans. Where several copies of one book are open, their OCR can be voted
   against each other (`pipeline/vote_scans.py`, books and copies in `pipeline/vote_scans.json`). Built that way, with the damaged
   lines read on the page images: *Waterless Mountain* (4 copies), *Calico Bush* (3), *Many Dimensions* and Belloc's *Essays of a
-  Catholic* (3 each), *The Whig Interpretation of History* (1, collated against the 1973 Pelican). The working texts ship in
+  Catholic* (3 each), *The Whig Interpretation of History* (1, collated against the 1973 Pelican),
+  Aulén's *Christus Victor* (1 copy, read through once, its footnotes and headings taken from the page images). The working texts ship in
   `data/unscanned/`, pinned in `voted.json`.
 - *The Place of the Lion*: the only open scan (Faber, 1952) lost its full stops. Held until another copy opens.
 - Warfield's *Perfectionism*, vol. II, is a book of 1932: 1 January 2028.

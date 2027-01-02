@@ -3,20 +3,24 @@
   "archive_id": "waterlessmountai0000arme_l2c7",
   "sha256": "5b8d30968ea542919b3ef71ee6aa73d1f9a14ad0af393edd9a63acb76086ae24"
  },
+ "aulen-christus-victor": {
+  "archive_id": "christusvictor0000gust_y6q7",
+  "sha256": "0b9c8f2139fae713b0d4ec68d17af4136d2f26fe1d9c494b8145ec445199cf57"
+ },
  "belloc-essays-of-a-catholic": {
   "archive_id": "essaysofcatholic0000hila_u9o4",
-  "sha256": "f5dc69468db7e1e35061d01d44cc63b5ddc8fa1792945030c0ac67184f949323"
+  "sha256": "b2bcd0f5c15806f7ed4c8437f24701d4a58fe52c0274ad98fe2cd5c80ceea045"
  },
  "butterfield-whig-interpretation": {
   "archive_id": "whiginterpretati0000butt",
-  "sha256": "1e48eaef8d0e1ac0bc147840e7d7c07ff98201e8b7493ccc133103729954c493"
+  "sha256": "ec338de444fe79a8feba15f6a96dfc71a256834da881ceafbedf912f7584d84d"
  },
  "field-calico-bush": {
   "archive_id": "calicobush0000rach",
-  "sha256": "b0a7b776f859e1a348da0a3842af4bc4b8f29f278b4aff267a935591e001e3de"
+  "sha256": "630afaf2fbf68e57f59840beb9cc1bc9e2b4b1d461039b688caa571a5899e62c"
  },
  "williams-many-dimensions": {
   "archive_id": "manydimensions00will",
-  "sha256": "91d78b499c2cfb49e123fd8d67fc0f607f43944ed8de46d358bf95c75d14587c"
+  "sha256": "653620c6fd405d1874c3027576b6986214a82f591713670abe7fcce766303d94"
  }
 }
