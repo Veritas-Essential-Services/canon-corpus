@@ -2645,8 +2645,16 @@ def se_gate(joined):
     return "; ".join(why)
 
 def _se_get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-        return r.read().decode("utf-8")
+    # GitHub's raw host answers 429 when a shared address has asked too much (2027-01-01): wait as it says, then ask again.
+    for wait in (5, 15, 30, 60, None):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait is None:
+                raise
+            said = e.headers.get("Retry-After") or ""
+            time.sleep(min(int(said), 120) if said.isdigit() else wait)
 
 def se_join(row, get=None):
     """(the joined text of a Standard Ebooks book at row's commit, how many files), past the rights gate."""
