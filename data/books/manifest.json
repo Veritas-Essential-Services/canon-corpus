@@ -42495,48 +42495,12 @@
    "redistribute_whole": true
   }
  },
- "buck-good-earth": {
-  "title": "The Good Earth (1931)",
-  "author": "Pearl S. Buck",
-  "format": "standard-ebooks-xhtml",
-  "sha256": "a6b58e8025ee09f4576b8ee42b68b1aa2631ad0f3538b8b88e364bea6a6b4f00",
-  "units": 2350,
-  "scheme": {
-   "citation": "division + paragraph (a numbered stanza at its own number)",
-   "resolution": "paragraph / stanza",
-   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
-   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
-  },
-  "rights": {
-   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
-   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
-   "redistribute_whole": true
-  }
- },
  "woolf-the-waves": {
   "title": "The Waves (1931)",
   "author": "Virginia Woolf",
   "format": "standard-ebooks-xhtml",
   "sha256": "b56e3a799ddb7928f4748ec9f98611ad637af7919edca1fbbfbaf5fe490e408d",
   "units": 555,
-  "scheme": {
-   "citation": "division + paragraph (a numbered stanza at its own number)",
-   "resolution": "paragraph / stanza",
-   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
-   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
-  },
-  "rights": {
-   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
-   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
-   "redistribute_whole": true
-  }
- },
- "remarque-road-back": {
-  "title": "The Road Back (1931)",
-  "author": "Erich Maria Remarque",
-  "format": "standard-ebooks-xhtml",
-  "sha256": "b9948aa155b3359a92ab15f0929c2112995bf05ebf27923c0669d263bda3f426",
-  "units": 2099,
   "scheme": {
    "citation": "division + paragraph (a numbered stanza at its own number)",
    "resolution": "paragraph / stanza",
@@ -42627,60 +42591,6 @@
   "format": "standard-ebooks-xhtml",
   "sha256": "242d7657e22c3df15ff863929ffcabf96601626e260b87bfcad9c9fae166b273",
   "units": 1666,
-  "scheme": {
-   "citation": "division + paragraph (a numbered stanza at its own number)",
-   "resolution": "paragraph / stanza",
-   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
-   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
-  },
-  "rights": {
-   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
-   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
-   "redistribute_whole": true
-  }
- },
- "obrien-without-my-cloak": {
-  "title": "Without My Cloak (1931)",
-  "author": "Kate O'Brien",
-  "format": "standard-ebooks-xhtml",
-  "sha256": "2b8a267ecdd2c1425d332b70a5b9649667a51a65b9cfa070c64991f1ff8475d7",
-  "units": 4089,
-  "scheme": {
-   "citation": "division + paragraph (a numbered stanza at its own number)",
-   "resolution": "paragraph / stanza",
-   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
-   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
-  },
-  "rights": {
-   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
-   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
-   "redistribute_whole": true
-  }
- },
- "richardson-dawns-left-hand": {
-  "title": "Dawn's Left Hand (1931)",
-  "author": "Dorothy M. Richardson",
-  "format": "standard-ebooks-xhtml",
-  "sha256": "367c8efd332d8d59cbd5f8719a9deec7a8d719c5e6b68fd139bf2028e54d9002",
-  "units": 768,
-  "scheme": {
-   "citation": "division + paragraph (a numbered stanza at its own number)",
-   "resolution": "paragraph / stanza",
-   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
-   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
-  },
-  "rights": {
-   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
-   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
-   "redistribute_whole": true
-  }
- },
- "raynolds-brothers-in-the-west": {
-  "title": "Brothers in the West (1931)",
-  "author": "Robert Raynolds",
-  "format": "standard-ebooks-xhtml",
-  "sha256": "e84ae764b5fc3938c3325540d2cd13a07b9318b81871be8afdf9ca6c15ea1daf",
-  "units": 2059,
   "scheme": {
    "citation": "division + paragraph (a numbered stanza at its own number)",
    "resolution": "paragraph / stanza",
