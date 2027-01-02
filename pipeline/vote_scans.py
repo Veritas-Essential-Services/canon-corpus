@@ -4,6 +4,7 @@
     python3 pipeline/vote_scans.py --fetch <slug>|all    # each copy's OCR (djvu.xml) -> data/corpus/votes/ (gitignored)
     python3 pipeline/vote_scans.py <slug>|all            # -> data/unscanned/<slug>.unscanned.json.gz (committed)
     python3 pipeline/vote_scans.py --check <slug>|all    # the committed file is what the copies give
+    python3 pipeline/vote_scans.py --text <slug>         # the text as `mend` sees it, to proofread
     python3 pipeline/vote_scans.py --report <slug>       # where the copies could not settle it; writes nothing
 
 Books and copies: pipeline/vote_scans.json. Each copy is the Internet Archive's OCR of a different physical
@@ -19,8 +20,10 @@ copy of the SAME setting of type, so the pages and lines match and the scanning 
    are verse, kept as one unit with " / ".
 5. A hyphen at a line's end goes, unless the book prints the word with its hyphen elsewhere.
 6. Quotation marks are made curly by position. Nothing is typed in by hand except a row in `fix` (leaf, wrong, right)
-   or `everywhere` (pattern, replacement): scan dirt, and letters read on the page image.
+   `mend` (words in the finished text), `everywhere` or `sweep` (pattern, replacement; before and after the vote): scan dirt, and letters read on the page image.
 7. Two words run together, one of them the, of, a, to, in, is, it, and, was, that, for, with: parted, if in one way only.
+8. A paragraph whose double quotation marks do not pair and which has ONE single mark standing where a double one would:
+   that mark is made double.
 
 Chapters are named in the config: [leaf, label, opening words], with the leaf of the first copy; the opening words are
 given where the printed initial is an ornament no OCR reads (each read on the page image). Footnotes: lines set in smaller
@@ -406,6 +409,8 @@ def build(slug, cfg, lex=None, verbose=False):
             at = next(i for i, s in enumerate(stream) if s[1] == leaf)
             words = opening[0].split()
             end = next((i for i in range(at, at + 40) if key(stream[i][0]) == key(words[-1]) and i - at >= len(words) - 2), None)
+            if end is None and key(stream[at][0]) == key(words[-1]):    # the line beside the initial was lost whole
+                end = at
             if end is None:
                 raise SystemExit(f"{slug}: leaf {leaf} does not open with {opening[0]!r}: {[s[0] for s in stream[at:at + 14]]}")
             stream[at:end + 1] = [[w, leaf, k == 0, k == 0, False, False] for k, w in enumerate(words)]
@@ -457,11 +462,50 @@ def build(slug, cfg, lex=None, verbose=False):
         u["text"] = re.sub(r"([\wà-ÿ]+)-\x01([\wà-ÿ]+)", join, u["text"]).replace("\x00", "").replace(SOFT, "")
         if cfg.get("long_dash"):                         # speech broken off: the long dash no OCR saw leaves a gap before the quotation mark
             u["text"] = re.sub(r"(?<=[\w,]) \"(?=\s|$)", '—"', u["text"])
-        u["text"] = curly(re.sub(r"\s+([,;:.!?])", r"\1", u["text"]))
+        u["text"] = re.sub(r"\s+([,;:.!?])", r"\1", u["text"])
+    for bad_, good in cfg.get("sweep", {}).items():
+        for u in units: u["text"] = re.sub(bad_, good, u["text"])
+    for u in units:                                       # rule 8
+        if u["text"].count('"') % 2:
+            at = [m.start() for m in re.finditer(LONE, u["text"])]
+            if len(at) == 1:
+                u["text"] = u["text"][:at[0]] + '"' + u["text"][at[0] + 1:]
+                log["quotes"] = log.get("quotes", 0) + 1
+    units = mend(slug, units, cfg.get("mend", []), log)
+    for u in units: u["text"] = curly(u["text"])
     words = sum(len(u["text"].split()) for u in units)
     bad = collections.Counter(w for u in units for w in re.findall(r"[A-Za-zà-ÿ’]+", u["text"]) if w[0].islower() and not known(w.replace("’", "'"), lex))
     log.update(words=words, unknown=sum(bad.values()), one_copy_only=alone)
     return units, log, bad
+
+
+# a single quotation mark standing where a double one would, and not an elision
+LONE = (r"(?:(?<=^)|(?<=\s))'(?=\w)(?!'(?:n|em|t\w+|T\w+|most|bout|fore|round|cause|way|d|s|stead|gainst|cross|low|a|lowed|nother|cept|phone|bus|flu)\b)"
+        r"|(?<=[\w][,.!?])'(?=\s|$)")
+
+
+def mend(slug, units, rows, log):
+    """Rule 6 on the finished text, straight quotation marks, a line to a paragraph: [words as they stand, words as printed].
+    "\\n" makes or unmakes a paragraph. Each must be found exactly once."""
+    heads = [(u["id"].split(":")[1].split(".")[0], u["ref"].rsplit(", par. ", 1)[0]) for u in units]
+    page = {}
+    chapters = []
+    for h, u in zip(heads, units):
+        if h not in page: page[h] = []; chapters.append(h)
+        page[h].append(u["text"])
+    text = {h: "\n".join(page[h]) for h in chapters}
+    wrong = []
+    for a, b in rows:
+        at = [h for h in chapters for _ in range(text[h].count(a))]
+        if len(at) != 1: wrong.append(f"mend {a!r} found {len(at)} times"); continue
+        text[at[0]] = text[at[0]].replace(a, b)
+    if wrong: raise SystemExit(f"{slug}: " + "; ".join(wrong))
+    out = []
+    for h in chapters:
+        for n, p in enumerate([p for p in text[h].split("\n") if p.strip()], 1):
+            out.append({"id": f"{slug}:{h[0]}.{n}", "ref": f"{h[1]}, par. {n}", "text": p.strip()})
+    log["straight"] = text
+    return out
 
 
 def threes(toks):
@@ -511,6 +555,7 @@ def main():
     lex, bad = load_lex(), 0
     for s in slugs:
         units, log, odd = build(s, books[s], lex)
+        if "--text" in sys.argv: print("\n".join("## " + h[1] + "\n" + x for h, x in log["straight"].items())); continue
         raw, gz = pack(document(s, books[s], units, log))
         dest = os.path.join(OUT, s + ".unscanned.json.gz")
         print(f"{s}: {len(units)} units, {log['words']} words; " + ", ".join(f"{k} {log[k]}" for k in ("voted", "word list", "points", "unsettled", "unknown")),
@@ -519,6 +564,9 @@ def main():
             for p in log["places"]: print("   ", p)
             for p in log["lost"]: print("  lost", *p)
             for p in log["odd"]: print("  odd", *p)
+            for u in units:                              # quotation marks that do not pair
+                q = re.sub(r"[^“”]", "", u["text"])
+                if re.search(r"““|””|^”", q) or re.search(r"(?<=\w)“|”(?=\w)", u["text"]) or (q.endswith("“") and not re.match(r"“", next((v["text"] for v in units[units.index(u) + 1:]), "“"))): print("  quotes", u["id"], u["text"][:60], "|", u["text"][-60:])
         elif "--check" in sys.argv:
             same = os.path.exists(dest) and gzip.open(dest).read() == raw
             print("   ", "same" if same else "DIFFERS"); bad += not same

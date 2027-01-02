@@ -140,7 +140,7 @@
     [
      157,
      "Chapter XXI: Exit the Pinto, Enter the Fire Horse",
-     "In the morning"
+     "In the morning when Younger Brother awoke"
     ],
     [
      165,
@@ -377,16 +377,285 @@
     "\\beyés\\b": "eyes",
     "°T(?='?\\w)": "'T",
     "déja": "déjà",
-    "\\bcom in'": "comin'",
-    "patch in'": "patchin'",
-    "fir in'": "firin'",
     "\"T'was": "\"'Twas",
     "\"T'ain't": "\"'Tain't",
     "T'would": "'Twould",
     "T'won't": "'Twon't",
     "T'wasn't": "'Twasn't",
-    "Tls vont": "Ils vont"
-   }
+    "Tls vont": "Ils vont",
+    "\\b([A-Za-z]{2,}) in'": "\\1in'",
+    "(?<=[a-z,'] )\"(?=(?:bout|fore|mos\\b|mos'|n |Twas|Tain't))": "'",
+    "\\bI'won't heal": "'Twon't heal",
+    "(?<=\\w )['\\\"]?tan' (?=\\w)": "\"an' ",
+    "\\\"Tt's": "\"It's",
+    "['\\\"][TI]sle des": "\"Isle des"
+   },
+   "sweep": {
+    "\\b(?!(?:an|put|come|go|get|step|set|all|is|was|an|stay|in)\\b(?! in' ))([A-Za-z]{2,}) in'(?=[\\s,.;!?\\\"])": "\\1in'",
+    "(^|\\s)\\\"An\\\" ": "\\1\"An' ",
+    "\" \"(?=Twas)": "\"'",
+    "\"(?=n the Man)": "'",
+    "d' Avignon": "d'Avignon",
+    "(?<=[\\w,] )\"(?=(?:n|most|bout|fore|round) )": "'",
+    "\"\\* \"(?=\\'T)": "\"",
+    "\"\\* \"(?=Twas)": "\"'",
+    "\"(?=(?:n|most)\\b(?= the| a| as|))(?<=(?:wiser|etter|s an\\') \")": "'",
+    "explaining\\. 'See": "explaining. \"See"
+   },
+   "mend": [
+    [
+     "Wherever you go in the State of Maine You'll come across some old French strain—A scarlet thread in the sober skein Of later settlers, since first Champlain Charted those islands of the sea In the name of France and the Fleur-de-Lis. Changed, misspelled, and lost perhaps, You can find some yet if you search the maps, A scattered handful of six or so With Mount Desert and Isle au Haut. Those lilies of France were far too frail For the bitter winters; the northeast gale; The sharp-toothed ledges; the icy tides; The bristling spruce on the mountain sides; For a land that succors a needly tree Can be less kind to a fleur-de-lis. It's years now since they were broken and lost; Sturdier stock has weathered the frost. But here and there in some far place A name persists, or a foreign face; A lift of shoulder; a turn of head; Along with an Old World chest or bed; A Breton Bible; a silver spoon;\nix And feet more quick to a fiddle tune; A gift for taking the last, mad chance Because some great-great came from France. These are the facts, and precious few, Of a certain Marguerite Ledoux, A Bound-out Girl, thirteen or so, To Dolly Sargent and her man Joe, And their brood of children born and bred In the pleasant port of Marblehead. No one knows what sent them forth, Picking a course part east, part north, In an open sloop, as like as not, Piled with whatever goods they'd got; And no one knows, or ever will, How they built that chimney and rough doorsill, Laid on the roof and stuffed each chink, And deepened the spring that they might drink. Settlers make mention of births and dying, But for the rest, there's no use trying. It's the same long round, in sun and rain, Sun-up to sun-down, and over again. Trees must be felled and chips set flying, Fires must burn and pans kept frying. There's wool to be sheared, and spun by hand, And crops wrung somehow from half-cleared land. Winters of sleet, and storm by night. Northern summers too brief and bright, A fight for bare necessities—Yes, Marguerite knew all of these. But she is a legend, none the less, A flowering sprig in the wilderness, A name blown out of years ago, A sprightly phantom in calico. This is her story, and this is why I think of her when tides run high On rocky ledges; when some wild bird Calls with a note she may have heard; When berries ripen in marshy ground, Bright as the ones she must have found In other seasons of sun and rain, On the island-scattered coast of Maine.",
+     "Wherever you go in the State of Maine / You'll come across some old French strain— / A scarlet thread in the sober skein / Of later settlers, since first Champlain / Charted those islands of the sea / In the name of France and the Fleur-de-Lis. / Changed, misspelled, and lost perhaps, / You can find some yet if you search the maps, / A scattered handful of six or so / With Mount Desert and Isle au Haut. / Those lilies of France were far too frail / For the bitter winters; the northeast gale; / The sharp-toothed ledges; the icy tides; / The bristling spruce on the mountain sides; / For a land that succors a needly tree / Can be less kind to a fleur-de-lis. / It's years now since they were broken and lost; / Sturdier stock has weathered the frost. / But here and there in some far place / A name persists, or a foreign face; / A lift of shoulder; a turn of head; / Along with an Old World chest or bed; / A Breton Bible; a silver spoon; / And feet more quick to a fiddle tune; / A gift for taking the last, mad chance / Because some great-great came from France.\nThese are the facts, and precious few, / Of a certain Marguerite Ledoux, / A Bound-out Girl, thirteen or so, / To Dolly Sargent and her man Joe, / And their brood of children born and bred / In the pleasant port of Marblehead. / No one knows what sent them forth, / Picking a course part east, part north, / In an open sloop, as like as not, / Piled with whatever goods they'd got; / And no one knows, or ever will, / How they built that chimney and rough doorsill, / Laid on the roof and stuffed each chink, / And deepened the spring that they might drink.\nSettlers make mention of births and dying, / But for the rest, there's no use trying. / It's the same long round, in sun and rain, / Sun-up to sun-down, and over again. / Trees must be felled and chips set flying, / Fires must burn and pans kept frying. / There's wool to be sheared, and spun by hand, / And crops wrung somehow from half-cleared land. / Winters of sleet, and storm by night, / Northern summers too brief and bright, / A fight for bare necessities— / Yes, Marguerite knew all of these. / But she is a legend, none the less, / A flowering sprig in the wilderness, / A name blown out of years ago, / A sprightly phantom in calico.\nThis is her story, and this is why / I think of her when tides run high / On rocky ledges; when some wild bird / Calls with a note she may have heard; / When berries ripen in marshy ground, / Bright as the ones she must have found / In other seasons of sun and rain, / On the island-scattered coast of Maine."
+    ],
+    [
+     " Calico, sprigged calico, My love, Judy, she plagued me so For a weddin' dress of calico That off to Portsmouth I must go, Twenty miles in a storm of snow.\nCalico, sprigged calico! O, Judy, what for would you have me go So far an' wide in a northeast blow? The Parson will wed us as true, I know, In patches as in sprigged calico. But she shook her head and she wouldn't take \"no,\" For her heart it was fixed on calico, On calico, sprigged calico. While she by the fire did bend and sew Off I set, for I loved her so, Too well to lose her to black-eyed Joe All for the want of calico,\nOf calico, sprigged calico! The snow it fell and the winds did blow. I wandered high and I wandered low Till night came on me black as a crow, And never a light did shine or show, Calico, sprigged calico! I laid me down where the laurels grow, All spent with the cold and the falling snow. \"O, Judy,\" I cried in deepest woe, \"Cursed be our love and calico,\n\"Calico, sprigged calico!\" 'I was Spring before they found me so, Dead and perished from top to toe. Tears from my Judy's eyes did flow, \"O cruel pride that laid him low, \"My true love's died for calico,\n\"For calico, sprigged calico!\" So, maids who pass where the laurels grow, Think on this tale of long ago.\nSet not your hearts on a furbelow / Lest you live to curse sprigged calico, / Calico, sprigged calico!",
+     "\nCalico, sprigged calico, / My love, Judy, she plagued me so / For a weddin' dress of calico / That off to Portsmouth I must go, / Twenty miles in a storm of snow. / Calico, sprigged calico!\nO, Judy, what for would you have me go / So far an' wide in a northeast blow? / The Parson will wed us as true, I know, / In patches as in sprigged calico.\nBut she shook her head and she wouldn't take \"no,\" / For her heart it was fixed on calico, / On calico, sprigged calico. / While she by the fire did bend and sew / Off I set, for I loved her so, / Too well to lose her to black-eyed Joe / All for the want of calico, / Of calico, sprigged calico!\nThe snow it fell and the winds did blow. / I wandered high and I wandered low / Till night came on me black as a crow, / And never a light did shine or show,\nI laid me down where the laurels grow, / All spent with the cold and the falling snow. / \"O, Judy,\" I cried in deepest woe, / \"Cursed be our love and calico, / \"Calico, sprigged calico!\"\n'Twas Spring before they found me so, / Dead and perished from top to toe. / Tears from my Judy's eyes did flow, / \"O cruel pride that laid him low, / \"My true love's died for calico, / \"For calico, sprigged calico!\"\nSo, maids who pass where the laurels grow, / Think on this tale of long ago. / Set not your hearts on a furbelow / Lest you live to curse sprigged calico, / Calico, sprigged calico!"
+    ],
+    [
+     "she te ak; td sie ae La Se hp Sel\n22 CALTICOSB USF heard",
+     "she heard"
+    ],
+    [
+     "supper,\" the chimney smoke.\" 3 she said. \"I can tell by It was",
+     "supper,\" she said. \"I can tell by the chimney smoke.\"\nIt was"
+    ],
+    [
+     "dimness of the > she said. \"I can tell by cabin",
+     "dimness of the cabin"
+    ],
+    [
+     "'Do, do, 'enfant do, / L'enfant dormira bientôt.\nDo",
+     "\"Do, do, l'enfant do, / L'enfant dormira bientôt. / Do"
+    ],
+    [
+     "\nAster the",
+     "\nAfter the"
+    ],
+    [
+     "she heard. > \"Well",
+     "she heard.\n\"Well"
+    ],
+    [
+     "\"I I knew",
+     "\"If I knew"
+    ],
+    [
+     "back home, Joe?\nThe Man in the Wilderness says to me, / 'How many strawberries grow in the sea / I",
+     "back home, Joe?\n\"The Man in the Wilderness says to me, / 'How many strawberries grow in the sea?' / I"
+    ],
+    [
+     "in the wood!\"",
+     "in the wood!'\""
+    ],
+    [
+     "hereabouts,\"' ",
+     "hereabouts,\" "
+    ],
+    [
+     "'I-s-l-e d-e-s M-o-n-t-s,'",
+     "\"I-s-l-e d-e-s M-o-n-t-s,\""
+    ],
+    [
+     "couldn't 've",
+     "couldn't've"
+    ],
+    [
+     "\"Sur le pont d'Avignon, Pierre had taught her.\n\" she sang over and over as Oncle / \"On",
+     "\"Sur le pont d'Avignon,\" she sang over and over as Oncle Pierre had taught her.\n\"On"
+    ],
+    [
+     "on y danse.\nSur",
+     "on y danse. / Sur"
+    ],
+    [
+     "tout en rond.",
+     "tout en rond.\""
+    ],
+    [
+     "\"I is a thousand",
+     "\"It is a thousand"
+    ],
+    [
+     "\"De- 393 she answered. \"But lectable",
+     "'Delectable"
+    ],
+    [
+     "Still,' she added",
+     "Still,\" she added"
+    ],
+    [
+     "if I do say son",
+     "if I do say so.\""
+    ],
+    [
+     "\"Tet the girl",
+     "\"Let the girl"
+    ],
+    [
+     "went by. '\"Why",
+     "went by. \"Why"
+    ],
+    [
+     "sighed Marguerite, not",
+     "sighed Marguerite, \"not"
+    ],
+    [
+     "reminded her.\n\" she answered soberly. \"I'd feel",
+     "reminded her.\n\"You can't tell these days,\" she answered soberly. \"I'd feel"
+    ],
+    [
+     "called \"Delectable Mountains'.\"",
+     "called 'Delectable Mountains'.\""
+    ],
+    [
+     "We ime ated Wad 103 cannot",
+     "We cannot"
+    ],
+    [
+     "\"tan' I'll show",
+     "\"an' I'll show"
+    ],
+    [
+     "\"Whig Rose'",
+     "'Whig Rose'"
+    ],
+    [
+     "gathered 3",
+     "gathered—\""
+    ],
+    [
+     "\nAn' keep us safe",
+     "\n\"An' keep us safe"
+    ],
+    [
+     "\"The snow it fell and the winds did blow.\nI wandered high and I wandered low Till night came on me black as a crow, And never a light did shine or show, Calico, sprigged calico!\" The final warning had never seemed more sad and solemn. \"So, maids who pass where the laurels grow,\nThink on this tale of long ago.\nSet not your hearts on a furbelow, / Lest you live to curse sprigged calico, / Calico, sprigged calico!\"\nAnd then the chairs",
+     "\"The snow it fell and the winds did blow. / I wandered high and I wandered low / Till night came on me black as a crow, / And never a light did shine or show, / Calico, sprigged calico!\"\nThe final warning had never seemed more sad and solemn.\n\"So, maids who pass where the laurels grow, / Think on this tale of long ago. / Set not your hearts on a furbelow, / Lest you live to curse sprigged calico, / Calico, sprigged calico!\"\nAnd then the chairs"
+    ],
+    [
+     "fast asleep.\nPut the salt right in the hand, And call \"Here Nanny, Nanny, Nan!'\" Round",
+     "fast asleep. / Put the salt right in the hand, / And call 'Here Nanny, Nanny, Nan!'\"\nRound"
+    ],
+    [
+     "Regina Ccelorum",
+     "Regina Cœlorum"
+    ],
+    [
+     "festin a.",
+     "festina."
+    ],
+    [
+     "\"Pm—lI want",
+     "\"I'm—I want"
+    ],
+    [
+     "Noël Noël Noël!\"\n",
+     "\"Noël—Noël—Noël!\"\n"
+    ],
+    [
+     "\"Pentends le ciel retentir Des cantiques des Saints Anges, Et la terre tressaillir Des transports de leurs louanges. C'est L'Oinct qui devoit venir, Il est déjà dans ses langes. Miracle! prodige nouveau, Le fils de Dieu dans le berceau!\nMa is plus grand prodige encore, Ce grand Roi, que le ciel adore, Doit expirer sur un poteau. Noël! Noël! Noël!\" *",
+     "\"J'entends le ciel retentir / Des cantiques des Saints Anges, / Et la terre tressaillir / Des transports de leurs louanges. / C'est l'Oinct qui devoit venir, / Il est déjà dans ses langes. / Miracle! prodige nouveau, / Le fils de Dieu dans le berceau! / Mais plus grand prodige encore, / Ce grand Roi, que le ciel adore, / Doit expirer sur un poteau. / Noël! Noël! Noël!\" *\n* This old carol may be freely rendered as follows:— / I hear the heavens resound / To such angelic song / That trembling stirs the ground, / While rolls the news along / The Heavenly Child is found, / To Whom all praise belong. / Oh! wondrous miracle, / A God in his cradle! / Yet must we wonder more, / This King the heavens adore / Must die upon a cross."
+    ],
+    [
+     "\"''Twould be pretty",
+     "\"'Twould be pretty"
+    ],
+    [
+     "bientôt.\nDo, do, l",
+     "bientôt. / Do, do, l"
+    ],
+    [
+     "name than \"Maggie!\"",
+     "name than 'Maggie'!\""
+    ],
+    [
+     "'Giant Despair'. \"'Twas",
+     "'Giant Despair'. 'Twas"
+    ],
+    [
+     "Take care 33 not to wake him",
+     "Take care not to wake him—\""
+    ],
+    [
+     "They're worse 'n Penob",
+     "They're worse 'n Penob"
+    ],
+    [
+     "to > \"I must go on, I must not stop,\" turn",
+     "to turn"
+    ],
+    [
+     "'What the earth covers we must forget.\"",
+     "\"What the earth covers we must forget.\""
+    ],
+    [
+     "after a Siesta fat ee aa Ser War og SH oye 1%\nSPRING 209 slight",
+     "after a slight"
+    ],
+    [
+     "\"Say vou ain't!\" er Fare 5 on rh See i SAI ae gl ee oer ene hie es noes 2 ia SS mace ad hae A ek rede Ce See Th\nSPRING 213",
+     "\"Say you ain't!\"\n"
+    ],
+    [
+     "do your part \"Dad blast ye!\"",
+     "do your part—\"\n\"Dad blast ye!\""
+    ],
+    [
+     "'Nothin' tastier",
+     "\"Nothin' tastier"
+    ],
+    [
+     "left \"em half",
+     "left 'em half"
+    ],
+    [
+     "four o\" them",
+     "four o' them"
+    ],
+    [
+     "\nYou have no children of your",
+     "\n\"You have no children of your"
+    ],
+    [
+     "fellin' trees. \"You're in for trouble",
+     "fellin' trees. 'You're in for trouble"
+    ],
+    [
+     "together. \"'Twon't",
+     "together. 'Twon't"
+    ],
+    [
+     "quietly. '\"Take",
+     "quietly. \"Take"
+    ],
+    [
+     "he \"lowed",
+     "he 'lowed"
+    ],
+    [
+     "I told \"em",
+     "I told 'em"
+    ],
+    [
+     "will, child,' Aunt",
+     "will, child,\" Aunt"
+    ],
+    [
+     "called \"The Maypole.'",
+     "called 'The Maypole.'"
+    ],
+    [
+     "to tend \"em",
+     "to tend 'em"
+    ],
+    [
+     "in sight i:",
+     "in sight—\""
+    ],
+    [
+     " * This old carol may be freely rendered as follows:—I hear the heavens resound To such angelic song That trembling stirs the ground, While rolls the news along The Heavenly Child is found, To Whom all praise belong. Oh! wondrous miracle, A God in his cradle! Yet must we wonder more, This King the heavens adore Must die upon a cross.",
+     ""
+    ]
+   ]
   },
   "williams-many-dimensions": {
    "title": "Many Dimensions (1931)",
