@@ -238,6 +238,8 @@ The living truth for project state is the Obsidian vault:
     python3 pipeline/fetch_shelf.py pd2027 --plan [--today 2027-01-01]  # the 1931 books: what a run would take (docs/PUBLIC-DOMAIN-DAY-2027.md)
     python3 pipeline/pin_se.py pd2027                  # on the day: pin + fetch the Standard Ebooks ones, then structure_texts.py
     python3 tests/pd_day_test.py                       # the lock: nothing is asked for before its day (offline)
+    python3 pipeline/vote_scans.py --fetch <slug>      # several scans of one printing voted word by word -> data/unscanned/ (also --text, --report, --check)
+    python3 tests/vote_scans_test.py                   # the vote's rules and the shipped texts, offline
     python3 pipeline/build_kipling_shelf.py [--check]  # the Kipling shelf's work uids (kipling:<work>); --check mints 0
     python3 tests/kipling_shelf_test.py                # the Kipling ledger, offline
     python3 tests/author_shelves_test.py               # the Tolkien/Lewis/Sayers/Chesterton shelves: SE fetcher, gate, converters, offline

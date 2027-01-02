@@ -1,0 +1,30 @@
+{
+ "armer-waterless-mountain": {
+  "archive_id": "waterlessmountai0000arme_l2c7",
+  "sha256": "5b8d30968ea542919b3ef71ee6aa73d1f9a14ad0af393edd9a63acb76086ae24"
+ },
+ "aulen-christus-victor": {
+  "archive_id": "christusvictor0000gust_y6q7",
+  "sha256": "0b9c8f2139fae713b0d4ec68d17af4136d2f26fe1d9c494b8145ec445199cf57"
+ },
+ "belloc-essays-of-a-catholic": {
+  "archive_id": "essaysofcatholic0000hila_u9o4",
+  "sha256": "b2bcd0f5c15806f7ed4c8437f24701d4a58fe52c0274ad98fe2cd5c80ceea045"
+ },
+ "butterfield-whig-interpretation": {
+  "archive_id": "whiginterpretati0000butt",
+  "sha256": "ec338de444fe79a8feba15f6a96dfc71a256834da881ceafbedf912f7584d84d"
+ },
+ "field-calico-bush": {
+  "archive_id": "calicobush0000rach",
+  "sha256": "630afaf2fbf68e57f59840beb9cc1bc9e2b4b1d461039b688caa571a5899e62c"
+ },
+ "warfield-calvin-and-calvinism": {
+  "archive_id": "calvincalvinism0000warf",
+  "sha256": "d31d8b8b13533ec243aefe48822accea5fc09e147147be4d1f4ea607868fefeb"
+ },
+ "williams-many-dimensions": {
+  "archive_id": "manydimensions00will",
+  "sha256": "653620c6fd405d1874c3027576b6986214a82f591713670abe7fcce766303d94"
+ }
+}

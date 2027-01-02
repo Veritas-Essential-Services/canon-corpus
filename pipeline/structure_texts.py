@@ -7205,6 +7205,15 @@ def convert_unscanned(path, slug, title, author, ident):
     return {"slug": slug, "title": title, "author": author, "source": src, "scheme": scheme,
             "units": units}
 
+def convert_voted(path, slug):
+    """A text voted from several scans of one printing (pipeline/vote_scans.py, 2027-01-02): the document as
+    shipped, its scheme, rights, scan leaves and footnotes carried through."""
+    book = json.load(open(path, encoding="utf-8"))
+    src = {**book["source"], "path": os.path.relpath(path, CORPUS), "sha256": sha256(path)}
+    return {"slug": slug, "title": book["title"], "author": book["author"], "lang": "en", "source": src,
+            "scheme": {"citation": "chapter + paragraph", "resolution": "paragraph", **book["scheme"]},
+            "rights": book["rights"], "units": [{"links": [], **u} for u in book["units"]]}
+
 def sh_roman_to_str(n):
     vals = [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"),
             (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
@@ -8392,6 +8401,10 @@ def main():
             ident = _fsa.ARCHIVE_OCR[slug][0]
             jobs.append((slug, lambda p=path, s=slug, t=title, a=author, i=ident, x=extra, h=hfix:
                          convert_archive_ocr_prose(p, s, t, a, i, x, h)))
+    for slug in _fsa.VOTED_TEXTS:
+        path = os.path.join(CORPUS, "archive", slug + ".unscanned.json")
+        if os.path.exists(path):
+            jobs.append((slug, lambda p=path, s=slug: convert_voted(p, s)))
     # The illustrated-classics queue (2026-11-01): pinned GITenberg texts, one converter (QUEUE_BOOKS).
     gdir = os.path.join(CORPUS, "gitenberg")
     for slug, cfg in QUEUE_BOOKS.items():

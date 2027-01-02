@@ -21,6 +21,22 @@ release queue (wordhoard `apps/thewordhoard/data/release-queue.json`). This page
   (`_rights_checked` says what each showed). Three stay held: *All Is Grist*, *The Floating Admiral*, and Shepard's
   *Wind in the Willows*; `_read_first` says why. No scan is proofread, so no room serves one yet.
 
+### 2 January
+
+- Standard Ebooks published seventeen books of 1931, not two. Fourteen more are pinned and built: *Shadows on the Rock* and
+  *The Floating Admiral* (both on the house's list; they replace the raw scans), and, not on the list, *The Sittaford
+  Mystery*, *The Good Earth*, *The Waves*, *The Road Back*, *The Glass Key*, *If I Were You*, *Tarzan the Invincible*,
+  *The Secret at Shadow Ranch*, *What Happened at Midnight*, *Without My Cloak*, *Dawn's Left Hand*, *Brothers in the West*.
+  The seventeenth, Faulkner's *Sanctuary*, is left out until Adam says: it turns on a rape, and children use the Armarium.
+- archive.org unlocked most of its 1931 lending scans. Where several copies of one book are open, their OCR can be voted
+  against each other (`pipeline/vote_scans.py`, books and copies in `pipeline/vote_scans.json`). Built that way, with the damaged
+  lines read on the page images: *Waterless Mountain* (4 copies), *Calico Bush* (3), *Many Dimensions* and Belloc's *Essays of a
+  Catholic* (3 each), *The Whig Interpretation of History* (1, collated against the 1973 Pelican),
+  Aulén's *Christus Victor* (1 copy, read through once, its footnotes and headings taken from the page images). The working texts ship in
+  `data/unscanned/`, pinned in `voted.json`.
+- *The Place of the Lion*: the only open scan (Faber, 1952) lost its full stops. Held until another copy opens.
+- Warfield's *Perfectionism*, vol. II, is a book of 1932: 1 January 2028.
+
 ## What happens without anyone
 
 - **The page.** `thewordhoard.com/opening.html` moves the 46 from "Opening next" to "Opened in 2027" by the

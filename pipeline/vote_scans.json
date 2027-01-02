@@ -1,0 +1,2200 @@
+{
+ "_about": "Recipes for pipeline/vote_scans.py: which copies of which printing, where its chapters begin. No text.",
+ "shared": {
+  "warfield": {
+   "\\b([Jj]en|[Dd]igest|[Mm]andat|[Ss]u|[Tt]heologic|[Ll]uculent|[Dd]ilucid|[Cc]ord|[Pp]lan(?= a et)|[Pp]lan(?= a\\)))(?: )a\\b(?= ?[,;.)]|(?<=su a)| et| selecta|\\. The| which was)": "\\1a",
+   "\\b(dissert|verb|curios|reformat|ips|pu) is\\b": "\\1is",
+   "(?<!\\d)(?=1[5-9]\\d{3}(?!\\d))(1[5-9]\\d{0,2})(?:38|83)(\\d{0,2})(?!\\d)": "\\g<1>3\\2",
+   "\\bDet\\b": "Dei",
+   "\\bef\\.": "cf.",
+   "\\bhoe(?= [a-z]+(?:is|um|us|em|am|st)\\b)": "hoc",
+   "\\$§": "§§",
+   "\\$\\$": "§§",
+   "\\$(?= ?\\d)": "§",
+   "\\bxy\\.(?= ?\\d)": "xv.",
+   "\\bvy\\.(?= ?\\d)": "v.",
+   "\\bHncyclop": "Encyclop",
+   "\\bHinleitung": "Einleitung",
+   "\\bHpist": "Epist",
+   "Biahler|Buhler": "Bähler",
+   "[fF]rangais": "français",
+   "\\bVapolog": "l'apolog",
+   "Curcellzeus": "Curcellæus",
+   "theologiz\\b": "theologiæ",
+   "Theologiz\\b": "Theologiæ",
+   "([Cc])hristianz\\b": "\\1hristianæ",
+   "\\bApoe\\.": "Apoc.",
+   "\\b(?:K[éoO]stlin|K6stlin|KoOstlin|KOstlin)\\b": "Köstlin",
+   "(?<=\\b[Pp]re)é(?=[a-z])": "ë",
+   "\\breé(?=[a-z])": "reë",
+   "\\b([Cc])o?odrdin": "\\1oördin",
+   "\\b([Cc])odrdin": "\\1oördin",
+   "\\bco-?éperat": "coöperat",
+   "\\brdle\\b": "rôle",
+   "\\b[Ff]iir\\b": "für",
+   "Tiibingen": "Tübingen",
+   "Jahrbiich": "Jahrbüch",
+   "\\bMiiller": "Müller",
+   "\\bMiinster": "Münster",
+   "\\bLiicke": "Lücke",
+   "Geschicte": "Geschichte",
+   "\\bGenéve\\b": "Genève",
+   "\\b(si|Si)écle": "\\1ècle",
+   "\\bprobléme": "problème",
+   "(?i)Angouléme": "Angoulême",
+   "\\btéte\\b": "tête",
+   "seiziéme": "seizième",
+   "Brunetiére": "Brunetière",
+   "Bruyére": "Bruyère",
+   "Neuchatel": "Neuchâtel",
+   "Evangélique": "Évangélique",
+   "(?<![\\w’'])(?:[JTI]bid|\\[bid|I[JT]bid)\\b": "Ibid",
+   "\\b(?:J|IJ|T)nst(?=\\b|it)": "Inst",
+   "\\bTIT(?=\\. ?[ivxl])": "III",
+   "\\bCf,": "Cf.",
+   "\\b(Opp|pp|Pp|Op|ed|ii|iii|iv|vi|vii)\\b,(?= [\\divxl])": "\\1.",
+   "\\bFF, (?=[A-Z])": "F. ",
+   "(?<![\\w’'.])P, (?=\\d)": "P. ",
+   "(?<![\\w’'.])(?:J|T|JT|\\[)[.,] ?(?=(?:[ivx]+)[.,] ?\\d)": "I. ",
+   "\\b([ivxl]+), (?=\\d+[.;:)])(?<=[ivxl]{2}, )(?=\\d+[:;] [a-z])": "\\1. ",
+   "(\\w{2,})wm\\b": "\\1um",
+   "\\bhwman": "human",
+   "\\bwnaqua": "unaqua",
+   "\\bwnicum": "unicum",
+   "\\bwtroque": "utroque",
+   "\\bnuwm?inis\\b": "numinis",
+   "\\bnumn?inis\\b": "numinis",
+   "\\bnwmen\\b": "numen",
+   "\\bn[tvz]hilo\\b": "nihilo",
+   "\\bqut\\b": "qui",
+   "\\beg\\. ": "e.g. ",
+   "\\bef\\. (?=[A-Z])": "cf. ",
+   " _+ ?(?=\\w)": " ",
+   " ([.]) (?=[a-z])": " ",
+   "([a-z])\\|\\|?": "\\1",
+   " \\|\\|? ": " ",
+   "(?<=[a-z,]) ~ (?=[a-z])": " ",
+   "(?<=[a-z,;]) [•_|]+ ": " "
+  }
+ },
+ "books": {
+  "armer-waterless-mountain": {
+   "title": "Waterless Mountain (1931)",
+   "author": "Laura Adams Armer",
+   "printing": "New York: Longmans, Green, 1931 (printings of 1931 to 1938 from the same plates)",
+   "copies": [
+    [
+     "waterlessmountai0000arme_l2c7",
+     null,
+     "d72119aeb63880d8cb69843a97b5a190e2900d0e01157c6a8cc40b0b13aa7860"
+    ],
+    [
+     "waterlessmountai00arme",
+     null,
+     "984ade54f135dedbc8afd9207d1f752d46f465d8aaf958fea482a15309ecb3f8"
+    ],
+    [
+     "bwb_P9-DBH-160",
+     null,
+     "b89086e83ee9f0270ab7030a5ae73e4d0c540dc40ac0d5088613dcba35f45f57"
+    ],
+    [
+     "bwb_S0-BKQ-619",
+     null,
+     "1a5f22e84ff4e126a64cc5d4cd44c80da06b07599dd25a13eb8617e3fefc0b29"
+    ]
+   ],
+   "leaves": [
+    12,
+    261
+   ],
+   "chapters": [
+    [
+     12,
+     "Foreword",
+     "In August 1924,"
+    ],
+    [
+     18,
+     "Chapter I: The Friends of Younger Brother",
+     "In the month"
+    ],
+    [
+     26,
+     "Chapter II: Yellow Beak",
+     "When Younger Brother"
+    ],
+    [
+     32,
+     "Chapter III: Spring Pollen",
+     "Elder Brother riding"
+    ],
+    [
+     42,
+     "Chapter IV: A New Song",
+     "Younger Brother and"
+    ],
+    [
+     49,
+     "Chapter V: A Friend in Need",
+     "\"But Grandfather, I"
+    ],
+    [
+     54,
+     "Chapter VI: The First Spinner",
+     "The gray tiger"
+    ],
+    [
+     58,
+     "Chapter VII: The Young Daughter of Hasteen Sani",
+     "Hasteen Sani was"
+    ],
+    [
+     66,
+     "Chapter VIII: The Trail of Beauty",
+     "Ever since Younger"
+    ],
+    [
+     72,
+     "Chapter IX: The Basket Ceremony",
+     "For days the"
+    ],
+    [
+     78,
+     "Chapter X: The Pack Rat",
+     "It was certainly"
+    ],
+    [
+     87,
+     "Chapter XI: Christmas at the Trading Post",
+     "Mother took"
+    ],
+    [
+     94,
+     "Chapter XII: The Giant Dragon Fly",
+     "Three winters"
+    ],
+    [
+     101,
+     "Chapter XIII: Water from the Pool",
+     "As the giant"
+    ],
+    [
+     107,
+     "Chapter XIV: The Dance of the Maidens",
+     "The full moon"
+    ],
+    [
+     113,
+     "Chapter XV: The Dark Wind",
+     "Something was"
+    ],
+    [
+     120,
+     "Chapter XVI: Westward Bound",
+     "Mile after"
+    ],
+    [
+     128,
+     "Chapter XVII: Adventures of the Pinto",
+     "\"Hurray for"
+    ],
+    [
+     137,
+     "Chapter XVIII: Secrets to Share",
+     "Younger Brother's spirits"
+    ],
+    [
+     142,
+     "Chapter XIX: Beautiful under the Cottonwoods",
+     "In the freshness"
+    ],
+    [
+     151,
+     "Chapter XX: The Western Mountain",
+     "For four days"
+    ],
+    [
+     157,
+     "Chapter XXI: Exit the Pinto, Enter the Fire Horse",
+     "In the morning when Younger Brother awoke"
+    ],
+    [
+     165,
+     "Chapter XXII: By the Wide Waters of the West",
+     "The Big Man's sister"
+    ],
+    [
+     175,
+     "Chapter XXIII: Story of the Western Clans",
+     "When morning"
+    ],
+    [
+     183,
+     "Chapter XXIV: The Movie Hero Speaks",
+     "During four"
+    ],
+    [
+     187,
+     "Chapter XXV: The House Dedication",
+     "At home again"
+    ],
+    [
+     196,
+     "Chapter XXVI: On the Mountain Top",
+     "As the company"
+    ],
+    [
+     205,
+     "Chapter XXVII: The Pack Rat’s Nest",
+     "Once more"
+    ],
+    [
+     211,
+     "Chapter XXVIII: Four Pots in a Cave",
+     "At the trading"
+    ],
+    [
+     221,
+     "Chapter XXIX: Come on the Trail of Song",
+     "In the meantime"
+    ],
+    [
+     227,
+     "Chapter XXX: The Sand Painting of the Whirling Logs",
+     "On the morning"
+    ],
+    [
+     232,
+     "Chapter XXXI: The Dance of the Yays",
+     "The night was"
+    ],
+    [
+     237,
+     "Chapter XXXII: The Song in Their Hearts",
+     "Again the month"
+    ],
+    [
+     248,
+     "Chapter XXXIII: The Deep Below",
+     "Day after day the"
+    ],
+    [
+     255,
+     "Chapter XXXIV: Carrying On",
+     "Sheep shearing"
+    ]
+   ],
+   "skip": [
+    14,
+    15,
+    16,
+    17,
+    38,
+    46,
+    62,
+    74,
+    82,
+    118,
+    132,
+    148,
+    162,
+    172,
+    178,
+    192,
+    216,
+    240,
+    252
+   ],
+   "everywhere": {
+    "\\bpi(fi|n)on": "piñon"
+   },
+   "fix": [
+    [
+     66,
+     "made a a to new",
+     "made a new"
+    ],
+    [
+     93,
+     "dar\\",
+     "dark"
+    ],
+    [
+     93,
+     "<^A",
+     "A"
+    ],
+    [
+     94,
+     "had ) TY, reached",
+     "had reached"
+    ],
+    [
+     164,
+     "Exir rHE Timo, EmER ruE fire horse 129",
+     ""
+    ],
+    [
+     189,
+     "«May",
+     "\"May"
+    ],
+    [
+     211,
+     "Younger 7 Ae Brother",
+     "Younger Brother"
+    ],
+    [
+     221,
+     "and s posse",
+     "and his posse"
+    ],
+    [
+     233,
+     "<-And",
+     "And"
+    ],
+    [
+     235,
+     "c. As",
+     "As"
+    ],
+    [
+     248,
+     "struck i their",
+     "struck their"
+    ],
+    [
+     187,
+     "in the HOME again in the early autumn, Younger little",
+     "in the little"
+    ]
+   ],
+   "mend": [
+    ["yin-i-ke-toko", "yin-i-ke-to-ko"],
+    [
+     "turned I our",
+     "turned our"
+    ],
+    [
+     "alj bino",
+     "albino"
+    ],
+    [
+     "and [looked",
+     "and looked"
+    ],
+    [
+     "had first I gath",
+     "had first gath"
+    ],
+    [
+     "rode [his",
+     "rode his"
+    ],
+    [
+     "of I cedars",
+     "of cedars"
+    ],
+    [
+     "of i| the man",
+     "of the man"
+    ],
+    [
+     "not $i req",
+     "not req"
+    ],
+    [
+     "For days the wedding.",
+     "For days the young daughter of Hasteen Sani had watched her mother preparing for the wedding."
+    ],
+    [
+     "stood Stubbornly immovable halfway up the bank. the I The",
+     "stood stubbornly immovable halfway up the bank. The"
+    ],
+    [
+     "blanket a I red",
+     "blanket a red"
+    ],
+    [
+     "encirj cling",
+     "encircling"
+    ],
+    [
+     "and Si wagons",
+     "and wagons"
+    ],
+    [
+     "death. I 'I He had",
+     "death.\nHe had"
+    ],
+    [
+     "had the I two",
+     "had the two"
+    ],
+    [
+     "The po- ice",
+     "The police"
+    ],
+    [
+     "ready I all",
+     "ready all"
+    ]
+   ]
+  },
+  "field-calico-bush": {
+   "title": "Calico Bush (1931)",
+   "author": "Rachel Field",
+   "printing": "New York: Macmillan, 1931",
+   "copies": [
+    [
+     "calicobush0000rach",
+     null,
+     "be125154b0e04f92a57b44e2843d9273f8ec809c1777af45266af9fd56fc2003"
+    ],
+    [
+     "bwb_Y0-BUJ-736",
+     null,
+     "47b14fc8065538f71b97e52713c1b57595b707643649715a094471264bf1f922"
+    ],
+    [
+     "calicobush0000lewi",
+     null,
+     "66206656860a51ea2761018d93d64dc17f13e8bafd776709d59a2b0efc246c82"
+    ]
+   ],
+   "leaves": [
+    14,
+    236
+   ],
+   "heads": [
+    "Summer",
+    "Fall",
+    "Winter",
+    "Spring",
+    "Calico Bush"
+   ],
+   "chapters": [
+    [
+     14,
+     "Maypole Point"
+    ],
+    [
+     20,
+     "Part I: Summer",
+     "1743 and a fine"
+    ],
+    [
+     86,
+     "Part II: Fall",
+     "It was the first"
+    ],
+    [
+     136,
+     "Part III: Winter",
+     "Ethan and Timothy"
+    ],
+    [
+     184,
+     "Part IV: Spring",
+     "The spring thaw"
+    ]
+   ],
+   "skip": [
+    94,
+    95,
+    134,
+    135,
+    165,
+    182,
+    183,
+    221
+   ],
+   "everywhere": {
+    "Grand'm[éeèi]+re": "Grand'mère",
+    "(?<=\\w)'s-": "'s-",
+    "\\b0['\\\"](?=\\s|$)": "o'",
+    "\\bo\\\"(?=\\s\\w)": "o'",
+    "(^|\\s)[\\\"']+tan'(?=\\s)": "\\1\"an'",
+    "(^|\\s)\\\"?'?\\\"'?an['\\\"](?=\\s)": "\\1\"an'",
+    "No[ée]l": "Noël",
+    "[Bb]ient\\w+t(?=[.,])": "bientôt",
+    "\\btant\\w+t(?=[.,])": "tantôt",
+    "VOinct": "L'Oinct",
+    "\\beyés\\b": "eyes",
+    "°T(?='?\\w)": "'T",
+    "déja": "déjà",
+    "\"T'was": "\"'Twas",
+    "\"T'ain't": "\"'Tain't",
+    "T'would": "'Twould",
+    "T'won't": "'Twon't",
+    "T'wasn't": "'Twasn't",
+    "Tls vont": "Ils vont",
+    "\\b([A-Za-z]{2,}) in'": "\\1in'",
+    "(?<=[a-z,'] )\"(?=(?:bout|fore|mos\\b|mos'|n |Twas|Tain't))": "'",
+    "\\bI'won't heal": "'Twon't heal",
+    "(?<=\\w )['\\\"]?tan' (?=\\w)": "\"an' ",
+    "\\\"Tt's": "\"It's",
+    "['\\\"][TI]sle des": "\"Isle des"
+   },
+   "sweep": {
+    "\\b(?!(?:an|put|come|go|get|step|set|all|is|was|an|stay|in)\\b(?! in' ))([A-Za-z]{2,}) in'(?=[\\s,.;!?\\\"])": "\\1in'",
+    "(^|\\s)\\\"An\\\" ": "\\1\"An' ",
+    "\" \"(?=Twas)": "\"'",
+    "\"(?=n the Man)": "'",
+    "d' Avignon": "d'Avignon",
+    "(?<=[\\w,] )\"(?=(?:n|most|bout|fore|round) )": "'",
+    "\"\\* \"(?=\\'T)": "\"",
+    "\"\\* \"(?=Twas)": "\"'",
+    "\"(?=(?:n|most)\\b(?= the| a| as|))(?<=(?:wiser|etter|s an\\') \")": "'",
+    "explaining\\. 'See": "explaining. \"See",
+    "(?<=\\w )\"(?=n the Man)": "'"
+   },
+   "mend": [
+    ["reminded Susan. ee and \"She's got", "reminded Susan. \"She's got"],
+    ["till noon. and the sun", "till noon, and the sun"],
+    ["at '°em from", "at 'em from"],
+    ["be wiser \"n the", "be wiser 'n the"],
+    ["heard Grand'- miére say", "heard Grand'mère say"],
+    [
+     "Wherever you go in the State of Maine You'll come across some old French strain—A scarlet thread in the sober skein Of later settlers, since first Champlain Charted those islands of the sea In the name of France and the Fleur-de-Lis. Changed, misspelled, and lost perhaps, You can find some yet if you search the maps, A scattered handful of six or so With Mount Desert and Isle au Haut. Those lilies of France were far too frail For the bitter winters; the northeast gale; The sharp-toothed ledges; the icy tides; The bristling spruce on the mountain sides; For a land that succors a needly tree Can be less kind to a fleur-de-lis. It's years now since they were broken and lost; Sturdier stock has weathered the frost. But here and there in some far place A name persists, or a foreign face; A lift of shoulder; a turn of head; Along with an Old World chest or bed; A Breton Bible; a silver spoon;\nix And feet more quick to a fiddle tune; A gift for taking the last, mad chance Because some great-great came from France. These are the facts, and precious few, Of a certain Marguerite Ledoux, A Bound-out Girl, thirteen or so, To Dolly Sargent and her man Joe, And their brood of children born and bred In the pleasant port of Marblehead. No one knows what sent them forth, Picking a course part east, part north, In an open sloop, as like as not, Piled with whatever goods they'd got; And no one knows, or ever will, How they built that chimney and rough doorsill, Laid on the roof and stuffed each chink, And deepened the spring that they might drink. Settlers make mention of births and dying, But for the rest, there's no use trying. It's the same long round, in sun and rain, Sun-up to sun-down, and over again. Trees must be felled and chips set flying, Fires must burn and pans kept frying. There's wool to be sheared, and spun by hand, And crops wrung somehow from half-cleared land. Winters of sleet, and storm by night. Northern summers too brief and bright, A fight for bare necessities—Yes, Marguerite knew all of these. But she is a legend, none the less, A flowering sprig in the wilderness, A name blown out of years ago, A sprightly phantom in calico. This is her story, and this is why I think of her when tides run high On rocky ledges; when some wild bird Calls with a note she may have heard; When berries ripen in marshy ground, Bright as the ones she must have found In other seasons of sun and rain, On the island-scattered coast of Maine.",
+     "Wherever you go in the State of Maine / You'll come across some old French strain— / A scarlet thread in the sober skein / Of later settlers, since first Champlain / Charted those islands of the sea / In the name of France and the Fleur-de-Lis. / Changed, misspelled, and lost perhaps, / You can find some yet if you search the maps, / A scattered handful of six or so / With Mount Desert and Isle au Haut. / Those lilies of France were far too frail / For the bitter winters; the northeast gale; / The sharp-toothed ledges; the icy tides; / The bristling spruce on the mountain sides; / For a land that succors a needly tree / Can be less kind to a fleur-de-lis. / It's years now since they were broken and lost; / Sturdier stock has weathered the frost. / But here and there in some far place / A name persists, or a foreign face; / A lift of shoulder; a turn of head; / Along with an Old World chest or bed; / A Breton Bible; a silver spoon; / And feet more quick to a fiddle tune; / A gift for taking the last, mad chance / Because some great-great came from France.\nThese are the facts, and precious few, / Of a certain Marguerite Ledoux, / A Bound-out Girl, thirteen or so, / To Dolly Sargent and her man Joe, / And their brood of children born and bred / In the pleasant port of Marblehead. / No one knows what sent them forth, / Picking a course part east, part north, / In an open sloop, as like as not, / Piled with whatever goods they'd got; / And no one knows, or ever will, / How they built that chimney and rough doorsill, / Laid on the roof and stuffed each chink, / And deepened the spring that they might drink.\nSettlers make mention of births and dying, / But for the rest, there's no use trying. / It's the same long round, in sun and rain, / Sun-up to sun-down, and over again. / Trees must be felled and chips set flying, / Fires must burn and pans kept frying. / There's wool to be sheared, and spun by hand, / And crops wrung somehow from half-cleared land. / Winters of sleet, and storm by night, / Northern summers too brief and bright, / A fight for bare necessities— / Yes, Marguerite knew all of these. / But she is a legend, none the less, / A flowering sprig in the wilderness, / A name blown out of years ago, / A sprightly phantom in calico.\nThis is her story, and this is why / I think of her when tides run high / On rocky ledges; when some wild bird / Calls with a note she may have heard; / When berries ripen in marshy ground, / Bright as the ones she must have found / In other seasons of sun and rain, / On the island-scattered coast of Maine."
+    ],
+    [
+     " Calico, sprigged calico, My love, Judy, she plagued me so For a weddin' dress of calico That off to Portsmouth I must go, Twenty miles in a storm of snow.\nCalico, sprigged calico! O, Judy, what for would you have me go So far an' wide in a northeast blow? The Parson will wed us as true, I know, In patches as in sprigged calico. But she shook her head and she wouldn't take \"no,\" For her heart it was fixed on calico, On calico, sprigged calico. While she by the fire did bend and sew Off I set, for I loved her so, Too well to lose her to black-eyed Joe All for the want of calico,\nOf calico, sprigged calico! The snow it fell and the winds did blow. I wandered high and I wandered low Till night came on me black as a crow, And never a light did shine or show, Calico, sprigged calico! I laid me down where the laurels grow, All spent with the cold and the falling snow. \"O, Judy,\" I cried in deepest woe, \"Cursed be our love and calico,\n\"Calico, sprigged calico!\" 'I was Spring before they found me so, Dead and perished from top to toe. Tears from my Judy's eyes did flow, \"O cruel pride that laid him low, \"My true love's died for calico,\n\"For calico, sprigged calico!\" So, maids who pass where the laurels grow, Think on this tale of long ago.\nSet not your hearts on a furbelow / Lest you live to curse sprigged calico, / Calico, sprigged calico!",
+     "\nCalico, sprigged calico, / My love, Judy, she plagued me so / For a weddin' dress of calico / That off to Portsmouth I must go, / Twenty miles in a storm of snow. / Calico, sprigged calico!\nO, Judy, what for would you have me go / So far an' wide in a northeast blow? / The Parson will wed us as true, I know, / In patches as in sprigged calico.\nBut she shook her head and she wouldn't take \"no,\" / For her heart it was fixed on calico, / On calico, sprigged calico. / While she by the fire did bend and sew / Off I set, for I loved her so, / Too well to lose her to black-eyed Joe / All for the want of calico, / Of calico, sprigged calico!\nThe snow it fell and the winds did blow. / I wandered high and I wandered low / Till night came on me black as a crow, / And never a light did shine or show,\nI laid me down where the laurels grow, / All spent with the cold and the falling snow. / \"O, Judy,\" I cried in deepest woe, / \"Cursed be our love and calico, / \"Calico, sprigged calico!\"\n'Twas Spring before they found me so, / Dead and perished from top to toe. / Tears from my Judy's eyes did flow, / \"O cruel pride that laid him low, / \"My true love's died for calico, / \"For calico, sprigged calico!\"\nSo, maids who pass where the laurels grow, / Think on this tale of long ago. / Set not your hearts on a furbelow / Lest you live to curse sprigged calico, / Calico, sprigged calico!"
+    ],
+    [
+     "she te ak; td sie ae La Se hp Sel\n22 CALTICOSB USF heard",
+     "she heard"
+    ],
+    [
+     "supper,\" the chimney smoke.\" 3 she said. \"I can tell by It was",
+     "supper,\" she said. \"I can tell by the chimney smoke.\"\nIt was"
+    ],
+    [
+     "dimness of the > she said. \"I can tell by cabin",
+     "dimness of the cabin"
+    ],
+    [
+     "'Do, do, 'enfant do, / L'enfant dormira bientôt.\nDo",
+     "\"Do, do, l'enfant do, / L'enfant dormira bientôt. / Do"
+    ],
+    [
+     "\nAster the",
+     "\nAfter the"
+    ],
+    [
+     "she heard. > \"Well",
+     "she heard.\n\"Well"
+    ],
+    [
+     "\"I I knew",
+     "\"If I knew"
+    ],
+    [
+     "back home, Joe?\nThe Man in the Wilderness says to me, / 'How many strawberries grow in the sea / I",
+     "back home, Joe?\n\"The Man in the Wilderness says to me, / 'How many strawberries grow in the sea?' / I"
+    ],
+    [
+     "in the wood!\"",
+     "in the wood!'\""
+    ],
+    [
+     "hereabouts,\"' ",
+     "hereabouts,\" "
+    ],
+    [
+     "'I-s-l-e d-e-s M-o-n-t-s,'",
+     "\"I-s-l-e d-e-s M-o-n-t-s,\""
+    ],
+    [
+     "couldn't 've",
+     "couldn't've"
+    ],
+    [
+     "\"Sur le pont d'Avignon, Pierre had taught her.\n\" she sang over and over as Oncle / \"On",
+     "\"Sur le pont d'Avignon,\" she sang over and over as Oncle Pierre had taught her.\n\"On"
+    ],
+    [
+     "on y danse.\nSur",
+     "on y danse. / Sur"
+    ],
+    [
+     "tout en rond.",
+     "tout en rond.\""
+    ],
+    [
+     "\"I is a thousand",
+     "\"It is a thousand"
+    ],
+    [
+     "\"De- 393 she answered. \"But lectable",
+     "'Delectable"
+    ],
+    [
+     "Still,' she added",
+     "Still,\" she added"
+    ],
+    [
+     "if I do say son",
+     "if I do say so.\""
+    ],
+    [
+     "\"Tet the girl",
+     "\"Let the girl"
+    ],
+    [
+     "went by. '\"Why",
+     "went by. \"Why"
+    ],
+    [
+     "sighed Marguerite, not",
+     "sighed Marguerite, \"not"
+    ],
+    [
+     "reminded her.\n\" she answered soberly. \"I'd feel",
+     "reminded her.\n\"You can't tell these days,\" she answered soberly. \"I'd feel"
+    ],
+    [
+     "called \"Delectable Mountains'.\"",
+     "called 'Delectable Mountains'.\""
+    ],
+    [
+     "We ime ated Wad 103 cannot",
+     "We cannot"
+    ],
+    [
+     "\"tan' I'll show",
+     "\"an' I'll show"
+    ],
+    [
+     "\"Whig Rose'",
+     "'Whig Rose'"
+    ],
+    [
+     "gathered 3",
+     "gathered—\""
+    ],
+    [
+     "\nAn' keep us safe",
+     "\n\"An' keep us safe"
+    ],
+    [
+     "\"The snow it fell and the winds did blow.\nI wandered high and I wandered low Till night came on me black as a crow, And never a light did shine or show, Calico, sprigged calico!\" The final warning had never seemed more sad and solemn. \"So, maids who pass where the laurels grow,\nThink on this tale of long ago.\nSet not your hearts on a furbelow, / Lest you live to curse sprigged calico, / Calico, sprigged calico!\"\nAnd then the chairs",
+     "\"The snow it fell and the winds did blow. / I wandered high and I wandered low / Till night came on me black as a crow, / And never a light did shine or show, / Calico, sprigged calico!\"\nThe final warning had never seemed more sad and solemn.\n\"So, maids who pass where the laurels grow, / Think on this tale of long ago. / Set not your hearts on a furbelow, / Lest you live to curse sprigged calico, / Calico, sprigged calico!\"\nAnd then the chairs"
+    ],
+    [
+     "fast asleep.\nPut the salt right in the hand, And call \"Here Nanny, Nanny, Nan!'\" Round",
+     "fast asleep. / Put the salt right in the hand, / And call 'Here Nanny, Nanny, Nan!'\"\nRound"
+    ],
+    [
+     "Regina Ccelorum",
+     "Regina Cœlorum"
+    ],
+    [
+     "festin a.",
+     "festina."
+    ],
+    [
+     "\"Pm—lI want",
+     "\"I'm—I want"
+    ],
+    [
+     "Noël Noël Noël!\"\n",
+     "\"Noël—Noël—Noël!\"\n"
+    ],
+    [
+     "\"Pentends le ciel retentir Des cantiques des Saints Anges, Et la terre tressaillir Des transports de leurs louanges. C'est L'Oinct qui devoit venir, Il est déjà dans ses langes. Miracle! prodige nouveau, Le fils de Dieu dans le berceau!\nMa is plus grand prodige encore, Ce grand Roi, que le ciel adore, Doit expirer sur un poteau. Noël! Noël! Noël!\" *",
+     "\"J'entends le ciel retentir / Des cantiques des Saints Anges, / Et la terre tressaillir / Des transports de leurs louanges. / C'est l'Oinct qui devoit venir, / Il est déjà dans ses langes. / Miracle! prodige nouveau, / Le fils de Dieu dans le berceau! / Mais plus grand prodige encore, / Ce grand Roi, que le ciel adore, / Doit expirer sur un poteau. / Noël! Noël! Noël!\" *\n* This old carol may be freely rendered as follows:— / I hear the heavens resound / To such angelic song / That trembling stirs the ground, / While rolls the news along / The Heavenly Child is found, / To Whom all praise belong. / Oh! wondrous miracle, / A God in his cradle! / Yet must we wonder more, / This King the heavens adore / Must die upon a cross."
+    ],
+    [
+     "\"''Twould be pretty",
+     "\"'Twould be pretty"
+    ],
+    [
+     "bientôt.\nDo, do, l",
+     "bientôt. / Do, do, l"
+    ],
+    [
+     "name than \"Maggie!\"",
+     "name than 'Maggie'!\""
+    ],
+    [
+     "'Giant Despair'. \"'Twas",
+     "'Giant Despair'. 'Twas"
+    ],
+    [
+     "Take care 33 not to wake him",
+     "Take care not to wake him—\""
+    ],
+    [
+     "They're worse 'n Penob",
+     "They're worse 'n Penob"
+    ],
+    [
+     "to > \"I must go on, I must not stop,\" turn",
+     "to turn"
+    ],
+    [
+     "'What the earth covers we must forget.\"",
+     "\"What the earth covers we must forget.\""
+    ],
+    [
+     "after a Siesta fat ee aa Ser War og SH oye 1%\nSPRING 209 slight",
+     "after a slight"
+    ],
+    [
+     "\"Say vou ain't!\" er Fare 5 on rh See i SAI ae gl ee oer ene hie es noes 2 ia SS mace ad hae A ek rede Ce See Th\nSPRING 213",
+     "\"Say you ain't!\"\n"
+    ],
+    [
+     "do your part \"Dad blast ye!\"",
+     "do your part—\"\n\"Dad blast ye!\""
+    ],
+    [
+     "'Nothin' tastier",
+     "\"Nothin' tastier"
+    ],
+    [
+     "left \"em half",
+     "left 'em half"
+    ],
+    [
+     "four o\" them",
+     "four o' them"
+    ],
+    [
+     "\nYou have no children of your",
+     "\n\"You have no children of your"
+    ],
+    [
+     "fellin' trees. \"You're in for trouble",
+     "fellin' trees. 'You're in for trouble"
+    ],
+    [
+     "together. \"'Twon't",
+     "together. 'Twon't"
+    ],
+    [
+     "quietly. '\"Take",
+     "quietly. \"Take"
+    ],
+    [
+     "he \"lowed",
+     "he 'lowed"
+    ],
+    [
+     "I told \"em",
+     "I told 'em"
+    ],
+    [
+     "will, child,' Aunt",
+     "will, child,\" Aunt"
+    ],
+    [
+     "called \"The Maypole.'",
+     "called 'The Maypole.'"
+    ],
+    [
+     "to tend \"em",
+     "to tend 'em"
+    ],
+    [
+     "in sight i:",
+     "in sight—\""
+    ],
+    [
+     " * This old carol may be freely rendered as follows:—I hear the heavens resound To such angelic song That trembling stirs the ground, While rolls the news along The Heavenly Child is found, To Whom all praise belong. Oh! wondrous miracle, A God in his cradle! Yet must we wonder more, This King the heavens adore Must die upon a cross.",
+     ""
+    ]
+   ]
+  },
+  "williams-many-dimensions": {
+   "title": "Many Dimensions (1931)",
+   "author": "Charles Williams",
+   "printing": "Grand Rapids: Eerdmans, printed 1965, from the plates of 1949; and Faber's of 1947. First published by Gollancz, 1931",
+   "copies": [
+    [
+     "manydimensions00will",
+     null,
+     "44bd3e32513e609fd13dbe71b74081f2b646abde23c38d8ccd54c23476ceba3e"
+    ],
+    [
+     "manydimensions0000char_w1t8",
+     null,
+     "df93d65b31a543c2fea37230a5b616d131e91217a728a4228382990df79135f3"
+    ],
+    [
+     "bwb_KV-421-784",
+     null,
+     "8215ac55bbef9995f8138c520b44f8d4b20334606e263d86e08e69e2c87f9f68"
+    ],
+    [
+     "in.ernet.dli.2015.182225",
+     null,
+     "daff5d4adbc8b15bd664610995118a4073b6e752cb8eb866b6cd25f91fc888e7"
+    ]
+   ],
+   "leaves": [
+    12,
+    283
+   ],
+   "chapters": [
+    [
+     12,
+     "Chapter I: The Stone",
+     "\"Do you"
+    ],
+    [
+     23,
+     "Chapter II: The Pupil of Organic Law",
+     "\"You ought"
+    ],
+    [
+     43,
+     "Chapter III: The Tale of the End of Desire",
+     "When Miss"
+    ],
+    [
+     57,
+     "Chapter IV: Vision in the Stone",
+     "Lord Arglay spent"
+    ],
+    [
+     70,
+     "Chapter V: The Loss of a Type",
+     "Nor was"
+    ],
+    [
+     92,
+     "Chapter VI: The Problem of Time",
+     "Sir Giles"
+    ],
+    [
+     108,
+     "Chapter VII: The Miracles at Rich",
+     "Half-way down"
+    ],
+    [
+     121,
+     "Chapter VIII: The Conference",
+     "The room"
+    ],
+    [
+     132,
+     "Chapter IX: The Action of Lord Arglay",
+     "Lord Arglay, insisting"
+    ],
+    [
+     149,
+     "Chapter X: The Appeal of the Mayor of Rich",
+     "Oliver Doncaster"
+    ],
+    [
+     164,
+     "Chapter XI: The First Refusal of Chloe Burnett",
+     "Chloe's chief"
+    ],
+    [
+     179,
+     "Chapter XII: National Transport",
+     "The General"
+    ],
+    [
+     194,
+     "Chapter XIII: The Refusal of Lord Arglay",
+     "\"Wandsworth?\" Professor"
+    ],
+    [
+     214,
+     "Chapter XIV: The Second Refusal of Chloe Burnett",
+     "Lord Arglay asserted"
+    ],
+    [
+     226,
+     "Chapter XV: The Possessiveness of Mr. Frank Lindsay",
+     "Neither"
+    ],
+    [
+     240,
+     "Chapter XVI: The Discovery of Sir Giles Tumulty",
+     "The same"
+    ],
+    [
+     252,
+     "Chapter XVII: The Judgement of Lord Arglay",
+     "Twenty-four hours"
+    ],
+    [
+     268,
+     "Chapter XVIII: The Process of Organic Law",
+     "Cecilia Sheldrake"
+    ]
+   ],
+   "skip": [],
+   "loose": [
+    "in.ernet.dli.2015.182225"
+   ],
+   "long_dash": true,
+   "rejoin": true,
+   "mend": [
+    ["a return of. firmness. '\"'We can't", "a return of firmness. \"We can't"],
+    ["I can't see., Nancy", "I can't see, Nancy"],
+    ["\"Go on, child.\". In", "\"Go on, child.\" In"],
+    ["the Embassy. \"' 'Say: for those", "the Embassy. \"Say: for those"],
+    ["on his side,, and", "on his side, and"],
+    ["seventy- three", "seventy-three"],
+    ["in space?\" IgI \"It", "in space?\" \"It"],
+    ["Virgin- Mother", "Virgin-Mother"],
+    ["in silence- for", "in silence for"],
+    ["there, -growing", "there, growing"],
+    ["Stone is unchanged' \", Lord Arglay", "Stone is unchanged,'\" Lord Arglay"],
+    ["\"Cowardly fool!'* Chloe", "\"Cowardly fool!\" Chloe"],
+    [
+     "uncle—\"'",
+     "uncle—\""
+    ],
+    [
+     "destroy him / \" he",
+     "destroy him—\" he"
+    ],
+    [
+     "Cesar's wife",
+     "Cæsar's wife"
+    ],
+    [
+     "No,lam.",
+     "No, I am."
+    ],
+    [
+     "O never mind… Yes",
+     "O never mind … Yes"
+    ],
+    [
+     "I mean that I just was,\"",
+     "\"I mean that I just was,\""
+    ],
+    [
+     "brother-inlaw. \"It",
+     "brother-in-law. \"It"
+    ],
+    [
+     "couldn't think not yet",
+     "couldn't think—not yet"
+    ],
+    [
+     "Justice's \\ \\ house",
+     "Justice's house"
+    ],
+    [
+     "she read—\"Foreign Office, \"to May.",
+     "she read—\n\"Foreign Office, / \"10 May."
+    ],
+    [
+     "\"J. BRucE CUMBERLAND.\"",
+     "\"J. Bruce Cumberland.\""
+    ],
+    [
+     "more than—\" Cheery",
+     "more than \"Cheery"
+    ],
+    [
+     "\n' ' I—of Islam?\" Chloecried. \"Do youmeana Muhammedan?\"'",
+     "\n\"I—of Islam?\" Chloe cried. \"Do you mean a Muhammedan?\""
+    ],
+    [
+     "bought it \"?",
+     "bought it—\""
+    ],
+    [
+     "Angus M.. Shel",
+     "Angus M. Shel"
+    ],
+    [
+     "'\\I know",
+     "\"I know"
+    ],
+    [
+     "\"i. It is",
+     "\"1. It is"
+    ],
+    [
+     "point to point, / without",
+     "point to point, without"
+    ],
+    [
+     "answered.\"You locked",
+     "answered. \"You locked"
+    ],
+    [
+     "Sheldrake broke in,—\"look here, Mrs. \" \"Shut",
+     "Sheldrake broke in,—\"look here, Mrs.—\" \"Shut"
+    ],
+    [
+     "happens when itiss* 'What then",
+     "happens when it is.\"\n\"What then"
+    ],
+    [
+     "isn't hzs,\"",
+     "isn't his,\""
+    ],
+    [
+     "7'y su is, j'y",
+     "J'y suis, j'y"
+    ],
+    [
+     "all by your-\n) self.\". ' Chloe looked",
+     "all by yourself.\"\nChloe looked"
+    ],
+    [
+     "didn t know",
+     "didn't know"
+    ],
+    [
+     "- ho was",
+     "who was"
+    ],
+    [
+     "secretary? \"",
+     "secretary?\""
+    ],
+    [
+     "made a \"list",
+     "made a list"
+    ],
+    [
+     "said. \"' 'Dazed",
+     "said. \"'Dazed"
+    ],
+    [
+     "\n\"'To—\"'",
+     "\n\"'To—'\""
+    ],
+    [
+     "\"TI speak",
+     "\"I speak"
+    ],
+    [
+     "puppy-dog!\"' puppy-dog!\"'",
+     "puppy-dog!\""
+    ],
+    [
+     "\"OImay…'",
+     "\"I may…\""
+    ],
+    [
+     "\"Tf, I",
+     "\"If I"
+    ],
+    [
+     "agian",
+     "again"
+    ],
+    [
+     "regretfullly",
+     "regretfully"
+    ],
+    [
+     "swordhilt",
+     "sword-hilt"
+    ],
+    [
+     "same thing arid",
+     "same thing and"
+    ],
+    [
+     "\"Yours, \"Arglay.\" There had",
+     "\"Yours, / \"Arglay.\"\nThere had"
+    ],
+    [
+     "\" Charles Williams, who died in the summer of 1945 at the age of fifty-nine, was a man of unusual genius in several kinds of writing. His work included poetry, drama, literary criticism, and several important volumes in the field of religion and theology; and, in addition, a series of seven remarkable novels. These novels have been constantly asked for by a small but enthusiastic public. There is nothing in fiction quite like them. They may be described as supernatural thrillers; 'popular' novels, in the best sense, by a man who had something important and quite individual to say. When we say 'thrillers', we mean that their plots are adventurous and breathless, their scenes sometimes entrancing and sometimes horrifying; and when we say 'supernatural', we mean that Williams had a real experience of the supernatural world to communicate. He excels in descriptions of strange experiences such as many people have had once or twice in their lives and have been unable to put into words. There are pages which describe, with a frightful clarity, the deterioration and damnation of a human soul; and pages which describe the triumphant struggle towards salvation. These are novels which can be read on a train journey and are likely to carry you past your destination; they are also novels that you will want to keep and read a second and a third time with increased appreciation and deeper understanding. \"… one of the most gifted and influential Christian writers England has produced this century.\" TIME MAGAZINE '… a great English believer unites the seen with the unseen in a glory and a terror that are unforgettable.\"\nNEW YORK HERALD TRIBUNE \"Reading Charles Williams is an unforgettable experience.\" SATURDAY REVIEW \"It is satire, romance, thriller, morality and glimpses of eternity all rolled into one.\" THE NEW YORK TIMES NOVELS WAR IN HEAVEN, DESCENT INTO HELL,—PLACE OF THE LION MANY DIMENSIONS SHADOWS OF ECSTACY THEOLOGY THE DESCENT OF THE DOVE, $1.95 A Short History of the Holy Spirit in the Church. \"A great and lucent book.\"—C. V. Wedgwood WM. B. EERDMANS PUBLISHING CO., GRAND RAPIDS, MICH.",
+     "\""
+    ],
+    [
+     "end of desire. \" \"What",
+     "end of desire.\"\n\"What"
+    ],
+    [
+     "house. I \"If you",
+     "house. I—\"\n\"If you"
+    ],
+    [
+     "what \"has happened",
+     "what has happened"
+    ],
+    [
+     "all clear \"I want to know\" Arg",
+     "all clear—\"\n\"I want to know,\" Arg"
+    ],
+    [
+     "interrupted \"about",
+     "interrupted, \"about"
+    ],
+    [
+     "the word—\" victim—\"",
+     "the word—\"victim—\""
+    ],
+    [
+     "very\" anxious",
+     "very anxious"
+    ],
+    [
+     "to himself, \"This is where I ought to be.\"",
+     "to himself, 'This is where I ought to be.'"
+    ],
+    [
+     "hesitated…\"me",
+     "hesitated … \"me"
+    ],
+    [
+     "there kicking a",
+     "there kicking—\""
+    ],
+    [
+     "don't you?\" + said. The Possessiveness of Mr. Frank Lindsay—",
+     "don't you?\""
+    ],
+    [
+     "authoritative. ) \"but of course if you must have it done—\" The hand slid } down his arm to his hand and lingered there. Lord Arglay @ took it and held it. \"Yes, think,\" he said. \"Think, very carefully, 9 yourself.\" The Refusal of Lord Arglay Chloe",
+     "authoritative.\nChloe"
+    ],
+    [
+     "\"Yes, think\" he",
+     "\"Yes, think,\" he"
+    ],
+    [
+     "her, \"'for all that is in the Stone, except the accidents of time, q beastly hands away,—\" she cried. \"I am my own to keep and } command.\" The Refusal of Lord Arglay I is here",
+     "her, \"for all that is in the Stone, except the accidents of time, is here"
+    ]
+   ]
+  },
+  "williams-place-of-the-lion": {
+   "title": "The Place of the Lion (1931)",
+   "author": "Charles Williams",
+   "printing": "London: Faber, 1952. First published by Gollancz, 1931",
+   "copies": [
+    [
+     "in.ernet.dli.2015.225993",
+     null,
+     "1f6af53f3a598a147e2c065549981fbcc6b76ce94e34eebeebb1618cebea3c86"
+    ]
+   ],
+   "leaves": [
+    5,
+    210
+   ],
+   "chapters": [
+    [
+     5,
+     "Chapter I: The Lioness"
+    ]
+   ],
+   "skip": []
+  },
+  "butterfield-whig-interpretation": {
+   "reset": ["whiginterpretationofhistory"],
+   "mend": [
+    ["unless he. can show", "unless he can show"],
+    ["perverse the_ways", "perverse the ways"],
+    ["them away. September, 1931", "them away.\nH. B.\nSeptember, 1931"],
+    ["called the '—whig", "called the whig"],
+    ["speech of the prosecution co the", "speech of the prosecution to the"],
+    ["Magna Cart a is", "Magna Carta is"],
+    ["can makehis", "can make his"],
+    ["has dis- \\ covered", "has discovered"],
+    ["is bound To converge", "is bound to converge"],
+    ["demonstrating Throughout", "demonstrating throughout"],
+    ["take _qn_iheir_ due", "take on their due"],
+    ["observed through, the lapse", "observed through the lapse"],
+    ["is onlyrn relation j to the _2oth ^century", "is only in relation to the 20th century"],
+    ["or annthpr in the past -has", "or another in the past has"],
+    ["for us. _ He", "for us. He"],
+    ["makes everything,i easy", "makes everything easy"],
+    ["see lifejvith the", "see life with the"],
+    ["our own. \\ It", "our own. It"],
+    ["perhaps eve** wicked", "perhaps even wicked"],
+    ["at cldse hand", "at close hand"],
+    ["in this I sense", "in this sense"],
+    ["in de'taih IT is", "in detail. It is"],
+    ["he takesTuft-shoxt cut", "he takes his short cut"],
+    ["believe in Tome", "believe in some"],
+    ["It is atirhi^ poiirt-that^vveTend to", "It is at this point that we tend to"],
+    ["an ~ excuse", "an excuse"],
+    ["has his readyl complexity", "has his organisation and abridgment of history ready-made and has a clean path through the complexity"],
+    ["inferences organisation and abridgment of history madeTand has a clean path through th made", "inferences made"],
+    ["kind of I 'limitation; to", "kind of limitation to"],
+    ["—^estimating", "—estimating"],
+    ["into an - apology", "into an apology"],
+    ["the I 8 th century to many", "the 18th century to many"],
+    ["CathoMics of the I 6th", "Catholics of the 16th"],
+    ["of I 7th century", "of 17th century"],
+    ["provi- t dence", "providence"],
+    ["upheaval in the I 6th century it", "upheaval in the 16th century it"],
+    ["our labours - whether", "our labours—whether"],
+    ["the past - abstractions", "the past—abstractions"],
+    ["words: \"Beware", "words: 'Beware"],
+    ["too much excusing.\" '?", "too much excusing.'"],
+    ["like Martin Luther - here", "like Martin Luther—here"],
+    ["misconceptions con-' cerning", "misconceptions concerning"],
+    ["Magna Cart a to", "Magna Carta to"],
+    ["beyond I the", "beyond the"],
+    ["evidence- and they", "evidence—and they"],
+    ["fetes and ideas - what", "fêtes and ideas—what"],
+    ["chance and change - the", "chance and change—the"],
+    ["though even - which is much more difficult -he", "though even—which is much more difficult—he"],
+    ["year I 500;", "year 1500;"],
+    ["one society - what", "one society—what"],
+    ["can sec novel", "can see novel"],
+    ["being tried - a", "being tried—a"],
+    ["and were ious ideals", "and were compelled even to alter religious ideals"],
+    ["the I 8 th century not", "the 18th century not"],
+    ["sin in his- ^ torical", "sin in historical"],
+    ["and things.\"To develop", "and things.' 'To develop"],
+    ["Madame de Stael,'", "Madame de Staël,'"],
+    ["the Due de Broglie", "the Duc de Broglie"],
+    ["It is net easy", "It is not easy"],
+    ["Alexander YI", "Alexander VI"],
+    ["force in nature - something", "force in nature—something"],
+    ["the Due d'Enghien", "the Duc d'Enghien"],
+    ["loose desire - free", "loose desire—free"],
+    ["he has tc describe", "he has to describe"],
+    ["him tc examine", "him to examine"],
+    ["who, to \"he historian", "who, to the historian"],
+    ["has \"oo exalted", "has too exalted"],
+    ["must seek che", "must seek the"],
+    ["never safe la", "never safe to"]
+   ],
+   "title": "The Whig Interpretation of History (1931)",
+   "author": "Herbert Butterfield",
+   "printing": "London: Bell, 1931 (a later printing from the same plates), against the Pelican of 1973",
+   "copies": [
+    [
+     "whiginterpretati0000butt",
+     null,
+     "0fb6eae89a123aec4a4b2f69684c26ffb1101ee3ab2230546a52669df1953836"
+    ],
+    [
+     "whiginterpretationofhistory",
+     null,
+     "c53c52fb8e749d2daf6553bfd6ff58ade2a1e1f9d91c4b12dfd5eefe32a373e0"
+    ]
+   ],
+   "leaves": [
+    8,
+    145
+   ],
+   "chapters": [
+    [
+     8,
+     "Preface"
+    ],
+    [
+     12,
+     "I. Introduction"
+    ],
+    [
+     20,
+     "II. The Underlying Assumption"
+    ],
+    [
+     45,
+     "III. The Historical Process"
+    ],
+    [
+     75,
+     "IV. History and Judgments of Value"
+    ],
+    [
+     101,
+     "V. The Art of the Historian"
+    ],
+    [
+     118,
+     "VI. Moral Judgments in History"
+    ]
+   ],
+   "heads": [
+    "Whig Interpretation of History",
+    "Preface",
+    "The Underlying Assumption",
+    "The Historical Process",
+    "History and Judgments of Value",
+    "The Art of the Historian",
+    "Moral Judgments in History",
+    "Introduction"
+   ],
+   "skip": [
+    10,
+    11
+   ]
+  },
+  "belloc-essays-of-a-catholic": {
+   "title": "Essays of a Catholic Layman in England (1931)",
+   "author": "Hilaire Belloc",
+   "printing": "London: Sheed & Ward, July 1931",
+   "copies": [
+    [
+     "essaysofcatholic0000hila_u9o4",
+     null,
+     "46d61f03adefc8fda6e38b255a23ae71fc779d6f079793f4c5c2c6a317ea81a1"
+    ],
+    [
+     "essaysofcatholic0000bell",
+     null,
+     "187c401662298a036943aa9fbb3e00ac4c5e16c9839e46781adac881dc597cac"
+    ],
+    [
+     "essaysofcatholic0000hila_s3l9",
+     null,
+     "237daa17789a2426788538d2097f2ee089fc5c88c74f3939dc5df22f25bfca9d"
+    ]
+   ],
+   "leaves": [
+    12,
+    326
+   ],
+   "chapters": [
+    [
+     12,
+     "Preface"
+    ],
+    [
+     16,
+     "I. The New Paganism"
+    ],
+    [
+     32,
+     "II. On Usury"
+    ],
+    [
+     52,
+     "III. The Approach to the Sceptic"
+    ],
+    [
+     68,
+     "IV. The Catholic Church and the Modern State"
+    ],
+    [
+     92,
+     "V. The Conversion of England"
+    ],
+    [
+     128,
+     "VI. The Counter-Attack Through History"
+    ],
+    [
+     156,
+     "VII. A Letter to an Anglo-Catholic Friend"
+    ],
+    [
+     164,
+     "VIII. On Legend"
+    ],
+    [
+     180,
+     "IX. The Faith Through the Press",
+     "I write of a Catholic Press"
+    ],
+    [
+     198,
+     "X. Science as the Enemy of Truth"
+    ],
+    [
+     242,
+     "XI. The Schools"
+    ],
+    [
+     262,
+     "XII. The Revival of Latin"
+    ],
+    [
+     270,
+     "XIII. An Article of Mr. Haldane’s"
+    ],
+    [
+     290,
+     "XIV. The Faith and Industrial Capitalism"
+    ],
+    [
+     304,
+     "XV. A Letter to Dean Inge"
+    ],
+    [
+     312,
+     "XVI. The Two Cultures of the West"
+    ]
+   ],
+   "skip": [
+    31,
+    155
+   ],
+   "heads": [
+    "Essays of a Catholic"
+   ],
+   "notes": {
+    "37": [
+     "*When I was first stammering out my elements as a boy at Oxford a learned professor assured us in his lecture that the text of Aristotle must have become corrupt, because he could never have said so silly a thing as to call usury wrong. What St. Thomas called it I will wager he never knew.",
+     "†I found in Tunis three years ago that the Mahommedan olive planter wanting to raise a loan for the development of his estate could not get the money from his fellow Mahommedans, but had to borrow from Europeans."
+    ],
+    "41": [
+     "*Witness the continued interest still paid on bank overdrafts by our failing industries. Another excellent example of the writing off of usurious interest is the scaling down of the French and Italian debts to America."
+    ],
+    "138": [
+     "*\"How Anti-Catholic History is written\"—C.T.S."
+    ],
+    "297": [
+     "*Here I must repeat in another form what I said about Political labels in a former essay. I can conceive no sort of notion why an English Catholic should not vote, if he is fool enough to take that useless trouble, for a professional politician calling himself Socialist or Communist or Anarchist, as well as for one calling himself Unionist or Liberal. It can make no practical difference and we all know very well that these terms as used in the puppet show at Westminster no longer represent realities."
+    ],
+    "300": [
+     "*Also in my book: \"The Servile State.\""
+    ]
+   },
+   "everywhere": {
+    "manceuv": "manœuv",
+    "minutiz": "minutiæ",
+    "\\bJiil": "Jül"
+   },
+   "sweep": {
+    "\\b(back|picture|colour) ofa ": "\\1 of a ",
+    "(?<![\\w,.!?])'?\"'(\\w[^\"']*)\"'?": "\"\\1\"",
+    "(?<=[\\w,.!?])\"'(?=[\\s.,;)])": "\"",
+    "'\"'(?=the Sc)": "\"",
+    "restricttions": "restrictions",
+    "\\bacompany": "a company"
+   },
+   "mend": [
+    ["New Paganisn. must", "New Paganism must"],
+    ["through you. wealth", "through your wealth"],
+    ["began as an_ institution", "began as an institution"],
+    ["(1530- 40;", "(1530-40;"],
+    ["JudzoDeutsch", "Judæo-Deutsch"],
+    ["that it I on the right", "that it is on the right"],
+    ["If it I to be attained", "If it is to be attained"],
+    ["alone can [present", "alone can present"],
+    ["A man I a thoroughly", "A man is a thoroughly"],
+    [
+     "my name. H. BELLOC Kings Land\nShipley,\nHorsham 20th May, 1931",
+     "my name.\nH. Belloc\nKings Land, Shipley, Horsham / 20th May, 1931"
+    ],
+    [
+     "\"the sterilisation of the unfit\" as a positive law It",
+     "\"the sterilisation of the unfit\" as a positive law. It"
+    ],
+    [
+     "\"usura' \"usury",
+     "\"usura\" \"usury"
+    ],
+    [
+     "\"usus\" \"a use",
+     "\"usus,\" \"a use"
+    ],
+    [
+     "usefulf)",
+     "useful†)"
+    ],
+    [
+     "produceat all), Usury",
+     "produce at all), Usury"
+    ],
+    [
+     "not tellme. Noone",
+     "not tell me. No one"
+    ],
+    [
+     "has it, 'Un Jour viendra,' or if you prefer Homer, \"Ecro-erai fjpap or av… It will indeed.",
+     "has it, \"Un jour viendra,\" or if you prefer Homer, Ἔσσεται ἦμαρ ὅτ᾽ ἄν …\nIt will indeed."
+    ],
+    [
+     "Reforma- 54 ESS AUYES, ee On ay Ase CAC data: ©) qe, tion\" was",
+     "Reformation\" was"
+    ],
+    [
+     "and _ hist",
+     "and hist"
+    ],
+    [
+     "perdvoca",
+     "μετάνοια"
+    ],
+    [
+     "indeeed",
+     "indeed"
+    ],
+    [
+     "loseaff",
+     "lose aff"
+    ],
+    [
+     "toits",
+     "to its"
+    ],
+    [
+     "but solong",
+     "but so long"
+    ],
+    [
+     "\"the equivalent' of",
+     "\"the equivalent\" of"
+    ],
+    [
+     "2oth, 2st,",
+     "20th, 21st,"
+    ],
+    [
+     "highlycult",
+     "highly cult"
+    ],
+    [
+     "merely condeming",
+     "merely condemning"
+    ],
+    [
+     "matters,it",
+     "matters, it"
+    ],
+    [
+     "in tell gence",
+     "intelligence"
+    ],
+    [
+     "\"Udi est",
+     "\"Ubi est"
+    ],
+    [
+     "\"'scientific' thesis",
+     "\"scientific\" thesis"
+    ],
+    [
+     "England' implies",
+     "England\" implies"
+    ],
+    [
+     "es caped",
+     "escaped"
+    ],
+    [
+     "\"Alpine \" \"N",
+     "\"Alpine\" \"N"
+    ],
+    [
+     "In hoc urbe",
+     "In hac urbe"
+    ],
+    [
+     "Schiirer",
+     "Schürer"
+    ],
+    [
+     "'Rentes'-—",
+     "'Rentes'—"
+    ],
+    [
+     "\n'Further, even",
+     "\n\"Further, even"
+    ],
+    [
+     "preWar",
+     "pre-War"
+    ],
+    [
+     "badly in mixed",
+     "badly inmixed"
+    ],
+    [
+     "\"'He's a permanent",
+     "\"He's a permanent"
+    ],
+    [
+     "said, '\"We know",
+     "said, \"We know"
+    ],
+    [
+     "so-called \"'scientific'",
+     "so-called \"scientific\""
+    ],
+    [
+     "is: '\"This 'therefore'",
+     "is: \"This 'therefore'"
+    ],
+    [
+     "THE papers",
+     "The papers"
+    ],
+    [
+     "WE call",
+     "We call"
+    ],
+    [
+     "Lik FINE Set ose hay: THE modern",
+     "The modern"
+    ],
+    [
+     "Ill THE APPROACH TO THE SCEPTIC Sc",
+     "Sc"
+    ],
+    [
+     "THis essay",
+     "This essay"
+    ],
+    [
+     "HuMANLY",
+     "Humanly"
+    ],
+    [
+     "Vil\nA LETTER TO AN ANGLO-CATHOLIC FRIEND WE of",
+     "We of"
+    ],
+    [
+     "many Cases its",
+     "many cases its"
+    ],
+    [
+     "I write of a Catholic Press I write",
+     "I write"
+    ],
+    [
+     "\"Science I the enemy",
+     "\"Science is the enemy"
+    ],
+    [
+     "Tue education",
+     "The education"
+    ],
+    [
+     "Ir there",
+     "If there"
+    ]
+   ]
+  },
+  "aulen-christus-victor": {
+   "title": "Christus Victor: An Historical Study of the Three Main Types of the Idea of the Atonement (1931)",
+   "author": "Gustaf Aulén, tr. A. G. Hebert",
+   "printing": "London: S.P.C.K.; New York: Macmillan, 1931",
+   "copies": [
+    ["christusvictor0000gust_y6q7", null, "5ec99f1d5e6d7d32b35c900a45f44f5fe359fb88695b2b94ca726349c4749244"]
+   ],
+   "leaves": [8, 179],
+   "chapters": [
+    [8, "Translator’s Preface"],
+    [20, "Chapter I: The Problem and Its Answers"],
+    [35, "Chapter II: Irenæus"],
+    [55, "Chapter III: The Fathers in East and West"],
+    [80, "Chapter IV: The New Testament"],
+    [100, "Chapter V: The Middle Ages"],
+    [120, "Chapter VI: Luther"],
+    [142, "Chapter VII: Since the Reformation"],
+    [163, "Chapter VIII: The Three Types"]
+   ],
+   "skip": [16, 17, 18, 19],
+   "foot": {"11": "I Published by Aschendorff,", "23": "' I will be", "24": "of the absolute Dualism", "30": "I Ritschl, Rechtfertigung und", "36": "I \"Die kiinftige Gestaltung", "37": "I Adv. Her., IV.,", "38": "I \"Ut occideret quidem", "39": "I Adv. Her., Wil.,", "40": "I \" Verbum ipse", "41": "Ade. Hat. Noo, 3.", "43": "BAde. Heri NV. 39.3:", "44": "I \"Fin Bestandteil des", "45": "I Ade; Her. lV.", "46": "Sete, diglidin, Nip Veale", "48": "2 P, 229. This", "49": "Ady. FHer., Ub; 2%.", "50": "I \" Per passionem", "51": "2 Some words of", "52": "* Ade. Her., Is,.20..3.", "53": "t Ade, Her, Vata", "54": "Ady Tet, Vi, 28.03:", "55": "See Rashdall, p. 365.", "56": "I Christliche Versohnungslehre, pp.", "58": "I Dogmengeschichte, 4th edn.,", "60": "I Cf. p. 99,", "61": "I Cf. Thornton, The", "62": "I On the Incarnation", "63": "I Against the Arians,", "64": "I Against the Arians,", "65": "* Great Catechism, ch.", "66": "I The Idea of", "67": "I See p. 43", "68": "I Great Catechism, ch.", "69": "I That the ransom", "71": "I See p. 42,", "72": "I Great Catechism, ch.", "74": "I See p. 72", "76": "I On the Incarnation", "77": "' Orat., 45. ?", "84": "", "85": "tee 0S:", "91": "* Otto Schmitz, Die", "94": "I Cf. A. Fridrichsen,", "95": "* In Svensk teologisk", "96": "I R. Gyllenberg, Kristusbilden", "97": "* R. Gyllenberg, Kristusbilden", "100": "I Cf. James Morgan,", "101": "I De peenitentia, 2.", "103": "* \"Das Gesetz ist", "118": "I E. T. in", "121": "I Aufsitze das Numinose", "122": "I Luther's Works (Weimar", "124": "I Luther's Works, XXX.,", "125": "I The Shorter Commentary", "129": "* Luther's Works (Weimar", "131": "* Luther's Works, XXIII.,", "132": "I Bring, pp. 166", "137": "I \"Merita Christi sunt", "139": "* Luther's Works, X.,", "146": "I Die Theologie des", "150": "I PF, A. Philippi,", "165": "I Cf. p. too.", "168": "' The humanistic theology", "175": "' These are not", "176": "is not worthy of", "177": "* Cf. Rashdall, p."},
+   "notes": {
+    "11": ["¹ Published by Aschendorff, Münster-in-Westfalen, 1928 and 1929."],
+    "23": ["¹ It will be well to explain at this point, once and for all, the sense in which the word Dualism is used in this book. It is not used in the sense of a metaphysical Dualism between the Infinite and the finite, or between spirit and matter; nor, again, in the sense of the absolute Dualism between Good and Evil typical of the Zoroastrian and Manichean teaching, in which Evil is treated as an eternal principle opposed to Good. It is used in the sense in which the idea constantly occurs in Scripture, of the opposition between God and that which in His own created world resists His will; between the Divine Love and the rebellion of created wills against Him. This Dualism is an altogether radical opposition, but it is not an absolute Dualism; for in the scriptural view evil has not an eternal existence. We shall see later that in the dominant theology of the eighteenth and nineteenth centuries there has been a tendency to confuse this scriptural idea of Dualism with the other two forms, and therefore an effort to escape from it and to minimise its importance (see pp. 27, 70 f., 165 n.)."],
+    "24": [],
+    "30": ["¹ Ritschl, Rechtfertigung und Versöhnung, I., p. 224.", "² See footnote to p. 20, above."],
+    "36": ["¹ \"Die künftige Gestaltung der Dinge,\" Kyrios Christos, 3rd edn., p. 334.", "² Adv. Hæreses, II., 14. 7. For the quotations from Irenæus Harvey's text has been followed."],
+    "37": ["¹ Adv. Hær., IV., 33. 4. Cf. \"Quomodo enim homo transiet in Deum, si non Deus in hominem?\" (III., 19. 1).", "² Cf. Harnack, History of Dogma, E.T. II., 274.", "³ Ibid., p. 293."],
+    "38": ["¹ \"Ut occideret quidem peccatum, evacuaret autem mortem, et vivificaret hominem\" (Adv. Hær., III., 18. 7)."],
+    "39": ["¹ Adv. Hær., III., 23. 1.", "² Epideixis 37."],
+    "40": ["¹ \"Verbum ipse Deus\" (Adv. Hær., II., 13).", "² Ibid., V., 15. 2."],
+    "41": ["¹ Adv. Hær., V., 9. 2.", "² Das orthodoxe Christentum des Ostens. Quotation from the English translation, The Orthodox Eastern Church, by Donald A. Lowrie (London, 1929), pp. 49-50."],
+    "43": ["¹ Adv. Hær., IV., 39. 3.", "² Ibid., IV., 41. 2, 3.", "³ Ibid., V., 14. 3.", "⁴ Ibid., IV., 40. 3."],
+    "44": ["¹ \"Ein Bestandteil des Todes,\" Die Theologie des Irenäus, pp. 80 f.", "² Adv. Hær., V., 27. 2."],
+    "45": ["¹ Adv. Hær., IV., 41. 2.", "² Ibid., V., 24. 4."],
+    "46": ["¹ Adv. Hær., V., 1. 1."],
+    "48": ["¹ Op. cit., p. 113.", "² P. 229. This book contains a vigorous criticism of Harnack, which is for the most part sound, but is not always fully justified."],
+    "49": ["¹ Adv. Hær., III., 21. 10; 22. 4.", "² Epideixis 34.", "³ There is, indeed, in Irenæus no depreciation of the significance of Christ's death; and the remarks of Seeberg (Lehrbuch der Dogmengeschichte, 2nd edn., I., p. 330) fall into the mistake of reading Irenæus in the light of the Latin doctrine of the Atonement. Seeberg says: \"The cross of Christ has not (in Irenæus) the significance which, after Paul, was usual. The death of Christ is indeed regarded as necessary, on account of the recapitulation; but the forgiveness of sins has not its basis in this, but appears as a function exercised by Christ in virtue of His Deity.\" He refers to Adv. Hær., V., 17. 2, where Irenæus says: \"Thus, in forgiving sins, He made men whole, and showed clearly who He was.\" Seeberg's argument shows a complete incapacity to understand the thought of Irenæus, and the nature of the classic idea of the Atonement. It may be remarked that it has always been something of a problem for the Latin theory how Christ could forgive sins in the days of His ministry. The classic idea finds, of course, no difficulty here; but this does not in the least involve any depreciation of the significance of the death on the cross."],
+    "50": ["¹ \"Per passionem reconciliavit nos Deo.\" (Adv. Hær., III., 16. 9).", "² Adv. Hær., IV., 5. 4."],
+    "51": ["¹ 2 Cor. v. 19.", "² Some words of Zankow (op. cit., p. 55) are as true of Irenæus, and of the later Greek Fathers, as of Eastern Christianity in general: \"Christ's Resurrection is inseparably connected with His death on the cross. For the Orthodox Church, as well for its theology as for its popular conceptions, salvation is only finally complete in the Resurrection. Sin and death are conquered, and life is bestowed upon men. Only the Resurrection is the real earnest of salvation and of eternal life.\"", "³ \"In adunitionem et communionem Dei et hominis\" (Adv. Hær., V., 1. 1)."],
+    "52": ["¹ Adv. Hær., II., 20. 3.", "² Ibid., III., 18. 6."],
+    "53": ["¹ Adv. Hær., V., 24. 4."],
+    "54": ["¹ Adv. Hær., V., 21. 3."],
+    "55": ["¹ See Rashdall, p. 365."],
+    "56": ["¹ Christliche Versöhnungslehre, pp. 217 ff."],
+    "58": ["¹ Dogmengeschichte, 4th edn., III., 203."],
+    "60": ["¹ Cf. p. 99, below."],
+    "61": ["¹ Cf. Thornton, The Incarnate Lord, pp. 311-316. \"What determined the issue in the fourth century was not this question of words (Logos or Son), but the demands of soteriology. Irenæus and Athanasius (in his earlier phase) had both linked the Logos terminology to a profoundly objective doctrine of redemption. … The Christology of Athanasius … was already settled by his conception of Christ as the Redeemer\" (p. 311)."],
+    "62": ["¹ On the Incarnation of the Word, ch. 7."],
+    "63": ["¹ Against the Arians, II., 69."],
+    "64": ["¹ Against the Arians, II., 68."],
+    "65": ["¹ Great Catechism, ch. 24, 1 and 2."],
+    "66": ["¹ The Idea of Atonement in Christian Theology, p. 364."],
+    "67": ["¹ See p. 43 f., above."],
+    "68": ["¹ Great Catechism, ch. 22.", "² In Matthæum, xvi. 8. Translation from Rashdall, p. 259, where the Greek is printed in full."],
+    "69": ["¹ That the ransom was paid to God is occasionally asserted, as by John of Damascus. Cf. p. 72, below.", "² \"Now is the judgment of this world: now shall the prince of this world be cast out.\""],
+    "71": ["¹ See p. 42, above.", "² Origen has also the idea that Christ, the Son of the rightful King, disguises Himself as an ordinary man, in order that He may the more easily persuade the devil's prisoners to follow Him out of the prison-house.", "³ Great Catechism, ch. 24."],
+    "72": ["¹ Great Catechism, ch. 26."],
+    "74": ["¹ See p. 72 f., below.", "² See p. 126, below."],
+    "76": ["¹ On the Incarnation of the Word, ch. 9.", "² History of Dogma, III., 305 ff."],
+    "77": ["¹ Orat., 45.", "² Christliche Versöhnungslehre, p. 219.", "³ See especially the De Trinitate, Bk. IV."],
+    "79": ["¹ On the Incarnation of the Word, ch. 27."],
+    "84": ["¹ P. 48."],
+    "85": ["¹ P. 65."],
+    "91": ["¹ Otto Schmitz, Die Opferanschauungen des späteren Judentums und die Opferaussagen des Neuen Testaments, pp. 213 ff.", "² Schmitz, pp. 220 ff. Cf. Wrede, Paulus, who says that while this passage leaves room for various interpretations, it contains nothing inconsistent with the fundamental Pauline thought, that \"it is God's own Love itself that, the enmity being ended, brings to pass atonement and peace\" (p. 78)."],
+    "94": ["¹ Cf. A. Fridrichsen, 'The Conflict of Jesus with the Unclean Spirits,' in Theology, March, 1931, p. 133: \"The idea of resurrection and exaltation does not—so it seems—fall directly in with the idea of the λύτρον; it is death and Sheol that form the scene of the redemption. And it is probably the oldest interpretation of Jesus' death that the death is the victory; the resurrection (glorification) comes as the reward, the seal, the completion, the manifestation of the result.\""],
+    "95": ["¹ In Svensk teologisk Kvartalskrift, Häfte, 4, 1929; English translation in Theology, March, 1931."],
+    "96": ["¹ R. Gyllenberg, Kristusbilden i Hebreerbrevet, p. 57.", "² Ibid., pp. 84 f."],
+    "97": ["¹ R. Gyllenberg, Kristusbilden i Hebreerbrevet, p. 60."],
+    "100": ["¹ Cf. James Morgan, The Importance of Tertullian, for the influence of legal conceptions on Tertullian's mind.", "² De pœnitentia, 6."],
+    "101": ["¹ De pœnitentia, 2."],
+    "103": ["¹ \"Das Gesetz ist das Rückgrat, das Knochengerüst, der granite Grund der geistigen Welt,\" Der Mittler, p. 414.", "² 'Anselms Lehre vom Werke Christi in ihrer bleibenden Bedeutung,' in Zeitschift für systematische Theologie, 1923, pp. 376-396."],
+    "118": ["¹ E. T. in English Hymnal, No. 130. For other instances belonging to this period see Hymns 122 and 129."],
+    "121": ["¹ Aufsätze das Numinose betreffend, p. 200.", "² Der Mittler, pp. 413 f.", "³ The reasons which explain what must, in my view, appear as an amazing misinterpretation of Luther's teaching, may be summed up as three; they will all be fully illustrated in this chapter and the next. (1) The doctrine of the Atonement was not raised in Luther's day as a polemical issue, and thus his utterances on the subject attracted relatively little attention. (2) Luther's use, in a new sense, of such typically 'Latin' terms as Satisfaction and Merit was not unnaturally misunderstood. (3) There has been a general assumption that the so-called 'objective' and 'subjective' views of the Atonement are exclusive alternatives; the existence of the classic idea has been all but overlooked, and its typical features have not been noticed. I would like to add here a warm appreciation of a book on Luther which has lately appeared in Sweden: Dualismen hos Luther, by Ragnar Bring. This book is carefully documented, and fixes with precision what Luther actually said on the subject; it has the further merit of interpreting Luther's teaching on the Atonement in relation to his teaching as a whole."],
+    "122": ["¹ Luther's Works (Weimar edn.), XX., pp. 334 f."],
+    "124": ["¹ Luther's Works, XXX., i., p. 186.", "² On Gal. iii. 13: \"Christ redeemed us from the curse of the Law, having become a curse for us … that upon the Gentiles might come the blessing of Abraham in Christ Jesus.\""],
+    "125": ["¹ The Shorter Commentary on Galatians (1531) reads here: \"Ista sunt capitalia nostræ theologiæ, quæ obscuraverunt Sophistæ.\""],
+    "129": ["¹ Luther's Works (Weimar edn.), XXXVII., p. 63; Bring, pp. 129 ff.", "² Cf. my book, Den kristna gudsbilden, pp. 225-234."],
+    "131": ["¹ Luther's Works, XXIII., p. 709; Bring, p. 159."],
+    "132": ["¹ Bring, pp. 166 f."],
+    "137": ["¹ \"Merita Christi sunt spiritus et vita, sunt gratia et veritas\"; Luther's Works, II., p. 427; Bring, p. 182, cf. pp. 175 ff.", "² Luther's Works, XXXIV., i., pp. 301 f.; Bring, p. 176."],
+    "139": ["¹ Luther's Works, X., iii., p. 49; Bring, p. 186.", "² The original Latin is as follows: Traditional text: \"ea (libertas) est, qua Christus nos liberavit, non e servitute aliqua humana aut vi Tyrannorum, sed ira Dei æterna.\" The Rörer MS.: \"est libertas a lege, peccatis, morte, a potentia diaboli, ira Dei, extremo iudicio\" (Bring, pp. 180-182)."],
+    "146": ["¹ Die Theologie des Andreas Osiander, p. 246.", "² \"Obœdientia legis perfecta seu impletio legis est ad salutem necessaria.\""],
+    "150": ["¹ F. A. Philippi, Christliche Glaubenslehre, IV., 2, p. 38."],
+    "165": ["¹ Cf. p. 100. It is also true that Der Mittler shows in some respects an approach towards the classic idea; but Brunner falls far short of grasping that idea with full clearness."],
+    "168": ["¹ The humanistic theology divides man into a 'higher' and a 'lower' nature; in the 'lower' nature it finds the seat of sin, but it regards the 'higher' nature as shading off into the Divine. In contrast with this, the New Testament and Luther agree in finding the root of sin in the centre of man's being, in the egoism of his separate individuality, which makes the advantage or the perfection of the self the aim of human life. In Paul, the contrast between the 'flesh' and the 'spirit' (e.g., Rom. viii. 5 ff.) is not that of man's 'lower' and 'higher' nature; it is the contrast between the self-centredness of the natural man, living for himself, doing the desires of the flesh and of the mind, and the new direction which has been given to the lives of those who are under the dominion of the Spirit of God. Similarly, Luther speaks of the natural man as incurvatus in se; but faith rapit nos a nobis et ponit nos extra nos. And while the Latin type of view regards the Atonement as primarily the remission of the punishment of sin, the classic idea directs attention not primarily to the punishment or other consequences of sin, but to the sin itself. It is the sin itself that is overcome by Christ, and annihilated; it is from the power of sin itself that man is set free."],
+    "175": ["¹ These are not logical contradictions. When, for instance, Luther speaks of the Christian as simul justus et peccator, the meaning is not that he is at once and in the same sense sinless and sinful. It is that two different principles are present together in him, so that he can be regarded from two aspects: on the one hand, he is a child of God, alive unto God, justified; on the other, he is not worthy of this Divine vocation. And the more deeply he recognises his Divine vocation, the more he becomes conscious of his own sin: as Luther again says, Quo quisque magis pius est, eo plus sentit illam pugnam."],
+    "176": [],
+    "177": ["¹ Cf. Rashdall, p. 399: \"None of them (the schoolmen) blasphemed against God's gift of reason as did Luther. Philosophy and rational theology were things for which Luther frankly confessed that he had no use.\""]
+   },
+   "sweep": {"\\bIren(?:z|e|a|ze|ez)us\\b": "Irenæus", "\\bmedizval": "mediæval", "(?<=\\s)['\\\"]{2,3} ?(?=\\w)": "\"", "^['\\\"]{2,3} ?(?=\\w)": "\"", "(?<=[\\s(—])' ?([A-Za-z][^'\\\"]{0,70}?[\\w.,;]) ?'(?=[\\s,.;:?!)*—]|$)": "'\\1'", "(?<=[\\s(—])'([A-Za-z][^'\\\"]{0,70}?[\\w.,;]) '(?=[\\s,.;:?!)*—]|$)": "'\\1'", "(?<=[\\w.,?!;])\\\"'(?=[\\s;:),.]|$)": "\"", "\\bmedieval\\b": "mediæval", "Rivi.re\\b": "Rivière", "\\b([Ff])ormule\\b": "\\1ormulæ", "Vers[oé]hnung": "Versöhnung", "Erl[dé]sung": "Erlösung", "\\\" ?([^\\\"]+?) ?\\\"": "\"\\1\"", "(?<=\\w)_(?=\\s)": "", "(?<=\\s)_(?=\\w)": "", " [~^] ": " ", "(?<=,)\"(?=[a-z])": "\" ", "(?<=\\w)\"(?=\\()|(?<=[.?])\"(?=[A-Z(])": "\" ", "(?<=[:;])\"(?=\\w)": " \"", "(?<=:)\" (?=[A-Z])": " \"", "(?<=[a-z])\"(?=[A-Za-z])": " \""},
+   "honesty": "One copy only, so a misread word that still makes sense can stand. Read through once for sense, with doubtful places, the sectional headings and the footnotes taken from the page images. Chapter and paragraph are this printing's own; the sectional headings count as paragraphs.",
+   "mend": [
+    ["the Christusvictor theme", "the Christus-victor theme"],
+    ["on that whic \"s purely", "on that which is purely"],
+    ["and tnat the", "and that the"],
+    ["A. G, HEBERT, S.S:MKeiuamM, Newark.", "A. G. Hebert, S.S.M.\nKelham, Newark."],
+    ["the power of the enemy.\"\nBut though", "the power of the enemy.\"²\nBut though"],
+    ["till 1693)\"In", "till 1693) \"In"],
+    ["of grace. \" Mankind", "of grace. \"Mankind"],
+    ["Dr. AvutEN", "Dr. Aulén"],
+    ["Versdhnungsgedankens", "Versöhnungsgedankens"],
+    ["Zeitschrift fir systematische", "Zeitschrift für systematische"],
+    ["1930, PP- 501-538", "1930, pp. 501-538"],
+    ["for that _ view", "for that view"],
+    ["God's Vv work", "God's work"],
+    ["fecling after", "feeling after"],
+    ["or to. see what", "or to see what"],
+    ["the \" subjective' view, while", "the 'subjective' view, while"],
+    ["Azonement and", "Atonement and"],
+    ["clearly seizes / the", "clearly seizes the"],
+    ["the redemp- _// 'tion is", "the redemption is"],
+    ["work of God Himself. 7 Here", "work of God Himself.\nHere"],
+    ["Mysterium,*", "Mysterium,¹"],
+    ["the institu-, tion", "the institution"],
+    ["is the \\, contrast", "is the contrast"],
+    ["Protestant Ortho- Aloxy", "Protestant Orthodoxy"],
+    ["movement I confronted", "movement is confronted"],
+    ["\"Catholic\" over", "'Catholic' over"],
+    ["return_of both", "return of both"],
+    ["allmdnneliga", "allmänneliga"],
+    ["bokforlag", "bokförlag"],
+    ["forsoningstanken", "försoningstanken"],
+    ["1923, Now appearing", "1923, now appearing"],
+    ["I. THE TRADITIONAL ACCOUNT", "1. The Traditional Account"],
+    ["Versöhnung. 'The very", "Versöhnung. The very"],
+    ["2. Tue 'Criassic' IDEA oF THE ATONEMENT", "2. The 'Classic' Idea of the Atonement"],
+    ["idea is dualistic; God", "idea is dualistic;¹ God"],
+    ["He I reconciled", "He is reconciled"],
+    ["as \"the classic idea' of", "as 'the classic idea' of"],
+    ["misleading. 3. THE CausEs oF THE NEGLECT OF THE Ctassic IDEA OF THE ATONEMENT It must", "misleading.\n3. The Causes of the Neglect of the Classic Idea of the Atonement\nIt must"],
+    ["(i.) Thus theologians", "(ii.) Thus theologians"],
+    ["Latin type., But", "Latin type. But"],
+    ["in so'many", "in so many"],
+    ["comparison with mediæval theology.\"*", "comparison with mediæval theology.\"¹"],
+    ["Dualism* was", "Dualism² was"],
+    ["4. THE Historical PERSPECTIVE", "4. The Historical Perspective"],
+    ["on ¢Ais part", "on this part"],
+    ["as ' naturalistic, rests", "as 'naturalistic,' rests"],
+    ["form of things\";*", "form of things\";¹"],
+    ["1. THE PuRPOSE OF THE INCARNATION", "1. The Purpose of the Incarnation"],
+    ["Ut quid enim descendebat??", "Ut quid enim descendebat?²"],
+    ["incorruption and immortality.\"*", "incorruption and immortality.\"¹"],
+    ["a * naturalistic ' or", "a 'naturalistic' or"],
+    ["quite a secondary place.\"", "quite a secondary place.²"],
+    ["as the God-man.\"*", "as the God-man.\"³"],
+    ["give life to man.\"*", "give life to man.\"¹"],
+    ["bondage of condemnation.\"*", "bondage of condemnation.\"¹"],
+    ["under the dominion of death.\"", "under the dominion of death.\"²"],
+    ["between Incarnation and ment which", "between Incarnation and Atonement which"],
+    ["devTepos Weds", "δεύτερος Θεός"],
+    ["\"the Word is God Himself\";'", "\"the Word is God Himself\";¹"],
+    ["to the flock of life.\"", "to the flock of life.\"²"],
+    ["doctrine is naturalistic.'", "doctrine is 'naturalistic.'"],
+    ["to the life of God.'\"*", "to the life of God.\"¹"],
+    ["2. Sin, DEATH, AND THE DEVIL", "2. Sin, Death, and the Devil"],
+    ["on the Eastern Church,' words", "on the Eastern Church,² words"],
+    ["themselves of all good things.\"*", "themselves of all good things.\"¹"],
+    ["cease to be His sons.\"", "cease to be His sons.\"²"],
+    ["a reconciliatio.»", "a reconciliatio.³"],
+    ["the serpent's head.\"*", "the serpent's head.\"⁴"],
+    ["\"a component part of death.\"*", "\"a component part of death.\"¹"],
+    ["separation from God is death.\"", "separation from God is death.\"²"],
+    ["works of the devil.\"*", "works of the devil.\"¹"],
+    ["closer tion: the place", "closer attention: the place"],
+    ["infringement of justice.'\"*", "infringement of justice.\"¹"],
+    ["3. THE Atoninc Work", "3. The Atoning Work"],
+    ["of Bonwetsch*", "of Bonwetsch¹"],
+    ["Der Mitiler,'", "Der Mittler,²"],
+    ["annulled the disobedience.t", "annulled the disobedience.¹"],
+    ["at the tree.\"?", "at the tree.\"²"],
+    ["final and decisive battle.*", "final and decisive battle.³"],
+    ["involving man's uilt.:", "involving man's guilt."],
+    ["us to God '\"';*", "us to God\";¹"],
+    ["sacrifice for our redemption.\"", "sacrifice for our redemption.\"²"],
+    ["the world to Himself.'\"?", "the world to Himself.\"¹"],
+    ["seen I connection", "seen in connection"],
+    ["Easter and Pentecost.?", "Easter and Pentecost.²"],
+    ["communion of God and man.\"*", "communion of God and man.\"³"],
+    ["and bestowed incorruption. **", "and bestowed incorruption.\"¹"],
+    ["Ad guid descendebat", "Ad quid descendebat"],
+    ["closest possible » relation", "closest possible relation"],
+    ["learn to know God.'\"", "learn to know God.\"²"],
+    ["subject to man.\"*", "subject to man.\"¹"],
+    ["4. CoNCLUSION", "4. Conclusion"],
+    ["He \\. Himself", "He Himself"],
+    ["but by 73s I God's grace only.", "but by God's grace only.\"¹"],
+    ["Ir is not possible, in the rapid", "1. A General Survey\nIt is not possible, in the rapid"],
+    ["Le dogme de la Rédemption,* to", "Le dogme de la Rédemption,¹ to"],
+    ["H. Mandel,\" who", "H. Mandel,¹ who"],
+    ["Tertullian directly—ow to", "Tertullian directly to"],
+    ["Cesarius", "Cæsarius"],
+    ["schlicht religiés.\"", "schlicht religiös.\"¹"],
+    ["in opposttion", "in opposition"],
+    ["drama of redemption.*", "drama of redemption.¹"],
+    ["2. THE INCARNATION AND THE ATONEMENT", "2. The Incarnation and the Atonement"],
+    ["in the background throughout.\"", "in the background throughout.¹"],
+    ["Thus in one place?", "Thus in one place¹"],
+    ["incorruption and immortality.\" It may", "incorruption and immortality.\"¹ It may"],
+    ["given. sius replies", "given. Athanasius replies"],
+    ["and not from without.'", "and not from without.¹"],
+    ["main idea I the same", "main idea is the same"],
+    ["of Nyssa: \"I is of", "of Nyssa: \"It is of"],
+    ["back to the right way?\"*", "back to the right way?\"¹"],
+    ["3. CHRIST AND THE DEVIL", "3. Christ and the Devil"],
+    ["by Christ's death.'\"*", "by Christ's death.\"¹"],
+    ["Irenæus I typical", "Irenæus is typical"],
+    ["one with the Redeemer.'", "one with the Redeemer.¹"],
+    ["he asks as _ the redemption-price of His property.\"", "he asks as the redemption-price of His property.\"¹"],
+    ["paid to God.\" \"But", "paid to God.² \"But"],
+    ["(Gacavov)", "(βάσανον)"],
+    ["nor yet to God,'", "nor yet to God,¹"],
+    ["xii. 31,\" writes", "xii. 31,² writes"],
+    ["Irenæus' and in Origen', who quotes I Cor. il.", "Irenæus¹ and in Origen,² who quotes 1 Cor. ii."],
+    ["in a mystery. which", "in a mystery … which"],
+    ["where Life is active.'\"", "where Life is active.\"³"],
+    ["good and just.\"*", "good and just.\"¹"],
+    ["often plicitly", "often explicitly"],
+    ["Evil is _ overcome", "Evil is overcome"],
+    ["clearly Both sides", "clearly both sides"],
+    ["to this point later.\"", "to this point later.¹"],
+    ["\"the hidden God.\"", "'the hidden God.'²"],
+    ["brings out oe the double", "brings out the double"],
+    ["was \"satisfied'; he", "was 'satisfied'; he"],
+    ["vicarious sacrifice.\"*", "vicarious sacrifice.\"¹"],
+    ["that a\" debt of honour \"is paid", "that a 'debt of honour' is paid"],
+    ["here - anything", "here anything"],
+    ["alien to this doctrine,\" does", "alien to this doctrine,² does"],
+    ["back to himself.\"*", "back to Himself.\"¹"],
+    ["last resort concerned.\"", "last resort concerned.\"²"],
+    ["the same line.*", "the same line.³"],
+    ["itself dead.'\"*", "itself dead.\"¹"],
+    ["Ir is evident that we", "1. Interpretations of the New Testament Teaching\nIt is evident that we"],
+    ["of 'ae classic", "of 'the classic"],
+    ["that zf the", "that if the"],
+    ["the \"scriptural proofs'", "the 'scriptural proofs'"],
+    ["of the \"subjective' or exemplarist", "of the 'subjective' or exemplarist"],
+    ["contact with the \"subjective' view", "contact with the 'subjective' view"],
+    ["nevertheless clearly secondary.\"", "nevertheless clearly secondary.\"¹"],
+    ["impossible. In On this", "impossible. On this"],
+    ["the * primitive' features", "the 'primitive' features"],
+    ["theology is his religion.\"*", "theology is his religion.\"¹"],
+    ["but, on. the contrary", "but, on the contrary"],
+    ["interprets I Cor. ii. 6", "interprets 1 Cor. ii. 6"],
+    ["avails br all", "avails for all"],
+    ["2. THE DraMaA OF REDEMPTION IN THE PAULINE EPISTLES Our", "2. The Drama of Redemption in the Pauline Epistles\nOur"],
+    ["(Col. 11. 14)", "(Col. ii. 14)"],
+    ["is overcome.;", "is overcome."],
+    ["canfiot", "cannot"],
+    ["Law zm toto", "Law in toto"],
+    ["'Principalities,\"Powers,\"Thrones,'", "'Principalities,' 'Powers,' 'Thrones,'"],
+    ["book Dre Geisterwelt", "book Die Geisterwelt"],
+    ["(Phil. i1. 10); 'who", "(Phil. ii. 10); \"who"],
+    ["Iam persuaded", "I am persuaded"],
+    ["our justification\"?", "our justification\""],
+    ["work of saivation", "work of salvation"],
+    ["as Schmitz says,'", "as Schmitz says,¹"],
+    ["Latin doctrine of the Atonement; for the essential", "Latin doctrine of the Atonement;² for the essential"],
+    ["3. THE Crasstc IpDzEA OF THE ATONEMENT IN THE REMAINDER OF THE NEw TESTAMENT The limits", "3. The Classic Idea of the Atonement in the Remainder of the New Testament\nThe limits"],
+    ["(1 Tim. i. 6)", "(1 Tim. ii. 6)"],
+    ["eternal redemption' (Heb", "eternal redemption\" (Heb"],
+    ["The \"world' stands", "The 'world' stands"],
+    ["(John xil, 31)", "(John xii. 31)"],
+    ["in r John ui. 8", "in 1 John iii. 8"],
+    ["with the Unclean Spirits.\"*", "with the Unclean Spirits.\"¹"],
+    ["(Mark iii. 22 7)", "(Mark iii. 22 ff.)"],
+    ["not men towards God.\"", "not men towards God.\"¹"],
+    ["by vill. 6", "by viii. 6"],
+    ["made by God Himself.\" No", "made by God Himself.\"² No"],
+    ["(Heb. vil. 19)", "(Heb. vii. 19)"],
+    ["entirely new possibilities.\"*", "entirely new possibilities.\"¹"],
+    ["4. SUMMARY OF THE New TEsTAMENT Data", "4. Summary of the New Testament Data"],
+    ["Divine \"mercy' and \" grace' stands", "Divine 'mercy' and 'grace' stands"],
+    ["in Is a. lix.", "in Isa. lix."],
+    ["Ir is possible to fix", "1. The Beginnings of the Latin Theory of the Atonement\nIt is possible to fix"],
+    ["satisfaction and merit:*", "satisfaction and merit:¹"],
+    ["which penance makes.\"", "which penance makes.\"²"],
+    ["justice. \"* Since", "justice. \"Since"],
+    ["according to justice?\"*", "according to justice?\"¹"],
+    ["suffhcient", "sufficient"],
+    ["rational is hostia mactaretur). 'The", "rationalis hostia mactaretur). The"],
+    ["ut rational is esset", "ut rationalis esset"],
+    ["The Latin theory of the Atonement first", "2. Anselm of Canterbury\nThe Latin theory of the Atonement first"],
+    ["\"notably Calvin,' carried", "\"notably Calvin,\" carried"],
+    ["spiritual world.\"*", "spiritual world.\"¹"],
+    ["directed to God as its object.\"", "directed to God as its object.²"],
+    ["homo?, Il., 6)", "homo?, II., 6)"],
+    ["and this I precisely", "and this is precisely"],
+    ["a ut difficilius", "aut difficilius"],
+    ["ex debi to pati", "ex debito pati"],
+    ["mag is dare", "magis dare"],
+    ["trad it ad", "tradit ad"],
+    ["homo?, Il., 11)", "homo?, II., 11)"],
+    ["Never-the-less", "Nevertheless"],
+    ["whole emphasis I on", "whole emphasis is on"],
+    ["ponder is sit peccatum—* you", "ponderis sit peccatum—\"you"],
+    ["3. THE THEoLocy oF THE Later Mippie AcEs", "3. The Theology of the Later Middle Ages"],
+    ["It has for a long time been a commonplace of", "4. Abelard\nIt has for a long time been a commonplace of"],
+    ["if Adam/'s", "if Adam's"],
+    ["5. THe DevotionaL AsPEcT", "5. The Devotional Aspect"],
+    ["says 4 Kemp is in", "says à Kempis in"],
+    ["divinttatis", "divinitatis"],
+    ["Mipp_Le AGEs", "6. The Classic Idea of the Atonement in the Middle Ages"],
+    ["Victime paschali,\"", "Victimæ paschali,¹"],
+    ["Ir may be roundly", "1. Interpretations of Luther\nIt may be roundly"],
+    ["element in Luther,\" and", "element in Luther,¹ and"],
+    ["Strafsiéihngedanke", "Strafsühngedanke"],
+    ["chief share in this work.\"", "chief share in this work.²"],
+    ["depth of treatment.'", "depth of treatment.³"],
+    ["The decisive proof that Luther's", "2. The Classic Idea of the Atonement in Luther\nThe decisive proof that Luther's"],
+    ["pees tion", "deception"],
+    ["example among many,'", "example among many,¹"],
+    ["mere man, I who", "mere man, who"],
+    ["assail Him.. God", "assail Him. God"],
+    ["like \"(a worm", "like \"a worm"],
+    ["himself and I slain", "himself and is slain"],
+    ["nostre theologie", "nostræ theologiæ"],
+    ["Third, and piece the", "Third, and chiefly, the"],
+    ["Father's goodness and grace.'\"*", "Father's goodness and grace.\"¹"],
+    ["now obscure.»", "now obscure.¹"],
+    ["articulum redemption is.", "articulum redemptionis."],
+    ["and a everlasting", "and the everlasting"],
+    ["(capitalia nostre theologi a)", "(capitalia nostræ theologiæ)"],
+    ["classi c idea", "classic idea"],
+    ["a \" physical' doctrine", "a 'physical' doctrine"],
+    ["muirabile", "mirabile"],
+    ["Kingdom of Heaven.*", "Kingdom of Heaven.¹"],
+    ["of a ower", "of a power"],
+    ["to show elsewhere.\"", "to show elsewhere.²"],
+    ["3. Law aND THE WraTH oF Gop", "3. Law and the Wrath of God"],
+    ["whom it had condemned.\"", "whom it had condemned.\"¹"],
+    ["must condemn.\"*", "must condemn.\"¹"],
+    ["Hagelian", "Hegelian"],
+    ["4. LUTHER AND THE LaTIN DocTRINE OF THE ATONEMENT We", "4. Luther and the Latin Doctrine of the Atonement\nWe"],
+    ["particular, ' sacrifice,\" merit,' and", "particular, 'sacrifice,' 'merit,' and"],
+    ["grace and truths Thus", "grace and truth.\"¹ Thus"],
+    ["the Pope stole it.?", "the Pope stole it.²"],
+    ["terms Satisfaction in", "term Satisfaction in"],
+    ["to us in Christ.'\"", "to us in Christ.\"¹"],
+    ["the last judgment.\"?", "the last judgment.\"²"],
+    ["the Rorer MS", "the Rörer MS"],
+    ["Lurner's teaching on", "1. Luther and his Successors\nLuther's teaching on"],
+    ["Loci precipui", "Loci præcipui"],
+    ["conception of God.\"?", "conception of God.\"¹"],
+    ["necessary to salvation.\"*", "necessary to salvation.\"²"],
+    ["lumen nature", "lumen naturæ"],
+    ["2. THE DocTRINE OF THE ATONEMENT IN PROTESTANT ORTHODOXY The", "2. The Doctrine of the Atonement in Protestant Orthodoxy\nThe"],
+    ["completely disapeared", "completely disappeared"],
+    ["the. sin of man", "the sin of man"],
+    ["obaedientia activa. 'This", "obœdientia activa. This"],
+    ["obeedientia activa", "obœdientia activa"],
+    ["legislativ a,", "legislativa,"],
+    ["God's justice.\"*", "God's justice.\"¹"],
+    ["nthil", "nihil"],
+    ["a tuning work", "atoning work"],
+    ["which I partly", "which is partly"],
+    ["3. THE ARRIVAL OF THE 'SUBJECTIVE' OR Humanistic DocrrinE The", "3. The Arrival of the 'Subjective' or Humanistic Doctrine\nThe"],
+    ["4. THE NINETEENTH CENTURY", "4. The Nineteenth Century"],
+    ["Lebenserhéhung", "Lebenserhöhung"],
+    ["'s ' Salvation.\"", "'s 'Salvation.'"],
+    ["in our Hearts 2°(p.", "in our hearts\" (p."],
+    ["Tue history of the doctrine", "1. Results\nThe history of the doctrine"],
+    ["dominant Aorm", "dominant form"],
+    ["West in / the", "West in the"],
+    ["with the _/~ New", "with the New"],
+    ["in E. Brunner.\"", "in E. Brunner.¹"],
+    ["2. AN ANALYSIS OF THE THREE TYPES", "2. An Analysis of the Three Types"],
+    ["relation ship between", "relationship between"],
+    ["judgment on sin.*", "judgment on sin.¹"],
+    ["merely \" physical' or. 'naturalistic.'", "merely 'physical' or 'naturalistic.'"],
+    ["If salva- * tion", "If salvation"],
+    ["life, this of itself forms a safeguard / against", "life, this of itself forms a safeguard against"],
+    ["satisfac-_ tion", "satisfaction"],
+    ["deserved by » man", "deserved by man"],
+    [". [It is, therefore", ". It is, therefore"],
+    ["(ui.) Salvation", "(iii.) Salvation"],
+    ["Justification. and_Atonement", "Justification and Atonement"],
+    ["the share 'of God", "the share of God"],
+    ["a Sedrepos Oeds", "a δεύτερος Θεός"],
+    ["made even clearer, for the The Divine Life", "made even clearer, for the very appearance of a naturalistic conception of the Incarnation is avoided. It is impossible to mistake the meaning for Luther of the Deity of Christ; the Divine all-mightiness is the only power that was able to accomplish that which Christ did, to overcome sin, death, and the curse. The Divine Life"],
+    ["in the Latin doctrine. _ The", "in the Latin doctrine.\nThe"],
+    ["direct-agent", "direct agent"],
+    ["powers: 'that hold", "powers that hold"],
+    ["His own. judgment", "His own judgment"],
+    ["Curse, \" by the", "Curse, by the"],
+    ["a ' purified,\" simple' conception", "a 'purified,' 'simple' conception"],
+    ["3. THE Possipitiry oF A RaTIONAL 'THEORY", "3. The Possibility of a Rational Theory"],
+    ["the_antinomies", "the antinomies"],
+    ["at once,the all-ruler", "at once the all-ruler"],
+    ["of \"evil. These", "of evil. These"],
+    ["sharpened to the uttermost.\"", "sharpened to the uttermost.¹"],
+    ["a_purely tational", "a purely rational"],
+    ["a rational -scholasticism", "a rational scholasticism"],
+    ["treated with contempt.\"", "treated with contempt.¹"],
+    ["genuinely _ Christian", "genuinely Christian"],
+    ["man_to God", "man to God"],
+    ["paradoxes;)", "paradoxes:"],
+    ["Iowliness", "lowliness"],
+    ["note of triumph. oe", "note of triumph."],
+    ["battle-song of - triumph", "battle-song of triumph"],
+    ["Christian faith. >", "Christian faith."],
+    ["through death.\" The purpose", "through death.¹ The purpose"],
+    ["between the Incarnation \"and", "between the Incarnation and"],
+    ["that \"The Word gave", "that \"the Word gave"],
+    ["on man's behalf.\" The", "on man's behalf. The"],
+    ["Commentary on Galatians:\" \"Thus", "Commentary on Galatians:² \"Thus"],
+    ["Lord.\" What is it now to be a'Lord'", "Lord. \"What is it now to be a 'Lord'"],
+    ["'This is God's 'deceit'", "This is God's 'deceit'"]
+   ]
+  },
+  "warfield-calvin-and-calvinism": {
+   "title": "Calvin and Calvinism (1931)",
+   "author": "Benjamin Breckinridge Warfield",
+   "printing": "New York: Oxford University Press, 1931 (the collected works)",
+   "copies": [
+    ["calvincalvinism0000warf", null, "12826efd67a8e3a4db6c2fd9b6ff17a0cc34c691b2aad7c67804627c2cbc144f"],
+    ["calvincalvinism0000benj", null, "0874bac788e78cefd620ae89b50c70d0b4546462b3855baec1d9fe22df91a191"]
+   ],
+   "leaves": [12, 451],
+   "columns": {"heads": ["^N\\w+, ?1599", "^A\\w+, ?1813", "^B\\w+, ?1845"], "after": "^So far as one may judge", "drop": "^(?:ON THE LITERARY|INSTITUTES\\W* ?427)"},
+   "skip": [382, 383, 394, 402, 418, 424, 425, 438, 439, 442, 443, 361],
+   "feet": true,
+   "verse": false,
+   "shared": "warfield",
+   "honesty": "Chapter and paragraph are this printing's own; the sectional headings count as paragraphs. The footnotes are set by rule: about four in five of their marks stand on their exact word, the rest at the end of the last paragraph of their page, because no scan shows the figure. Two copies were voted; where they differed and no rule could tell, the first copy's reading stands, so a figure in a reference (3 for 8), a foreign word or a quotation mark may still be misread, most often in the notes. The Greek and Hebrew were put right from the page images where the sense turns on them; some Greek words in the notes remain as the scan garbled them.",
+   "sweep": {
+    "(?<![\\w’'])(?:airéd\\$eos|at7rdéeos|aird@eos|adré0eos|avréfeos|airdéeos|aitéfeos|airéfeos|abréfeos|atréfeos|airé0eos|avTéfeos|atré0eos|atrddeos|adréfeos|airéOeos|airdfeos|ai7éGeos|atrédeos|avrddeos|atrdfeos|avréeos)(?!\\w)": "αὐτόθεος",
+    "(?<![\\w’'])(?:aibrofeds|abrofeds|avrofeds|avrobeds|airofeds|atrofeds|atrofets|adrofeds|atrobeds|atrofe\\$)(?!\\w)": "αὐτοθεός",
+    "\\bisatrobeds": "is αὐτοθεός",
+    "(?<![\\w’'])(?:av['’]rofedrns|a['’]robeétns|a['’]rofedrns|avrofedrns|airofedrns|avrobeéTns|abrofedrns|abrofedrys|abrofeérns|airofebrns|adrodedrns|atrofedrns|atrofedrys|atrodedrms)(?!\\w)": "αὐτοθεότης",
+    "(?<![\\w’'])(?:av['’]roovota|avrovogia|atroovaia|abroovota|abroovcia|adroovcia|abroovoia)(?!\\w)": "αὐτοουσία",
+    "(?<![\\w’'])(?:bréooracts|trdécracts|vréaracts|brécracts|trécraats|técTaots)(?!\\w)": "ὑπόστασις",
+    "(?<![\\w’'])(?:duoobovos|émoovctos)(?!\\w)": "ὁμοούσιος",
+    "\\bdovAeia\\b": "δουλεία",
+    "\\bAatpeta\\b": "λατρεία",
+    "xapaxrnp ris broordcews abou": "χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ",
+    "\\bmpoowmov\\b": "πρόσωπον",
+    "\\bthe Adyos\\b": "the λόγος",
+    "\\bwhose déyos\\b": "whose λόγος",
+    "\\bOeds éx G00 of our": "θεὸς ἐκ θεοῦ of our",
+    "rather @eds éx O00\\.": "rather θεὸς ἐκ θεοῦ.",
+    "\\bkal avroovo\\.os": "καὶ αὐτοούσιος",
+    "\\bayévnros\\b": "ἀγέννητος",
+    "\\brp\\.dedrns\\b": "τριθεότης",
+    "\\brept avtoovgias\\b": "περὶ αὐτοουσίας",
+    "\\béuooverdrns\\b": "ὁμοουσιότης",
+    "\\betre kuploTntes": "εἴτε κυριότητες",
+    "\\bmpornyrs\\b": "πρόληψις",
+    "\\b(?:abroveta|abrovoia)\\b": "αὐτουσία",
+    "&@eod\\\\oy7Tws": "ἀθεολογήτως",
+    "\\bbuxpoxoopos\\b": "μικρόκοσμος",
+    "\\bdvapxos\\b": "ἄναρχος",
+    "\\bdcapxos\\b": "ἄσαρκος",
+    "\\babvrovids\\b": "αὐτουιός"
+   },
+   "marks": {
+    "177": [[71, "only true God,"], [72, "self-existent,"], [73, "simple,"], [74, "invisible,"], [75, "incomprehensible"], [76, "Spirit,"], [77, "infinite,"], [78, "immense,"], [79, "eternal,"], [80, "perfect,"], [81, "Being, power,"], [82, "knowledge,"], [83, "wisdom,"], [84, "righteousness,"], [85, "justice,"], [86, "holiness,"], [87, "holiness, goodness,"], [88, "and truth."], [89, "severity"], [90, "clemency"]]
+   },
+   "chapters": [
+    [12, "I. John Calvin: The Man and His Work", "John Calvin was"],
+    [38, "II. Calvin’s Doctrine of the Knowledge of God", "The first chapters"],
+    [142, "III. Calvin’s Doctrine of God", "Having expounded"],
+    [198, "IV. Calvin’s Doctrine of the Trinity", "When Calvin turns,"],
+    [296, "V. Calvin’s Doctrine of the Creation"],
+    [362, "VI. Calvinism"],
+    [384, "VII. On the Literary History of Calvin’s “Institutes”", "John Calvin was"]
+   ],
+   "mend": [
+    ["II. Hoty Scrrprure", "II. HOLY SCRIPTURE"],
+    ["Ill. Tue TESTIMONY", "III. THE TESTIMONY"],
+    ["IV. HistoricaAL RELATIONS", "IV. HISTORICAL RELATIONS"],
+    ["doctrine of the Trinity. iy; CALVIN'S DOCTRINE OF THE TRINITY", "doctrine of the Trinity."],
+    ["4, CALVINISM AND LUTHERANISM", "4. CALVINISM AND LUTHERANISM"],
+    ["6. CoNsISTENT DEVELOPMENT", "6. CONSISTENT DEVELOPMENT"],
+    ["10. Present ForTUNES OF CALVINISM", "10. PRESENT FORTUNES OF CALVINISM"],
+    [" actu- 9, PosTREDEMPTIONISM ally occurs ultimately to the will of God.", " actually occurs ultimately to the will of God.\n9. POSTREDEMPTIONISM\n"],
+    ["\nOne of the consequences flowing from this fundamental attitude", "\n5. SOTERIOLOGY OF CALVINISM\nOne of the consequences flowing from this fundamental attitude"],
+    ["the de-decree of the fall", "the decree of the fall"],
+    ["massa perdition is in mind", "massa perditionis in mind"],
+    ["typical form of I Calvinism", "typical form of Calvinism"],
+    ["insist-|| j fy I Wes ing upon", "insisting upon"],
+    ["libro secula null a parem", "libro sæcula nulla parem"],
+    ["Preter apostolicas", "Præter apostolicas"],
+    ["hune tu studios a juventus", "hunc tu studiosa juventus"],
+    ["Si cup is optatam", "Si cupis optatam"],
+    [" 111\n", "\n"],
+    ["unwilling admiration.\" 7\n", "unwilling admiration.\"\n"],
+    ["to arrest me.\" 1%\n", "to arrest me.\"\n"],
+    ["sen, this \"I tal and yet cre-In its nature, as we have seen, this\" immortal and yet created essence \"which vitalizes", "In its nature, as we have seen, this immortal and yet created essence which vitalizes"],
+    ["upon Juhdsz", "upon Juhász"],
+    ["Institution is Christiane Religionis a Jo. Calvino conscripte", "Institutionis Christianæ Religionis a Jo. Calvino conscriptæ"],
+    ["Juhd4sz", "Juhász"],
+    ["solid a Joh. Calvini de Relig. Chr. Inst it.", "solida Joh. Calvini de Relig. Chr. Instit."],
+    ["Louis Eréss", "Louis Eröss"]
+   ],
+   "mend_notes": [
+    ["nihilo is expressed in §72 but", "nihilo is expressed in ברא but"],
+    ["ob yap guvorrd ov6¢ auvvonra maoly éorw, et wh Tw Oeds 6G cumevar, Kal 6 Xpiords adrod:", "οὐ γὰρ συνοπτὰ οὐδὲ συννοητὰ πᾶσίν ἐστιν, εἰ μή τῳ θεὸς δῷ συνιέναι, καὶ ὁ Χριστὸς αὐτοῦ:"],
+    ["The Father alone is 6 Oeés, rnyf GedrnTos, the Son is eds,", "The Father alone is ὁ θεός, πηγὴ θεότητος, the Son is θεός,"],
+    ["placed the Son érdés rod warpés and declared Him séyoootcws", "placed the Son ἐκτὸς τοῦ πατρός and declared Him ὁμοιούσιος"],
+    ["use of 853, which", "use of ברא, which"],
+    ["understands the X73 of Gen. i. I in", "understands the ברא of Gen. i. 1 in"],
+    ["edition 2> (vol.", "edition 2b (vol."],
+    ["8vo of 9% sheets", "8vo of 9½ sheets"],
+    ["letters jhuh were", "letters jhvh were"],
+    ["A. H. MeNeile", "A. H. McNeile"],
+    ["Ausfiihrliches Lehrbuch der Hebriiischen", "Ausführliches Lehrbuch der Hebräischen"],
+    ["except F. Bottcher", "except F. Böttcher"],
+    ["Historie literatury tezké", "Historie literatury čezké"],
+    ["Skladu Welikého zbozj", "Skladu Welikého zbožj"],
+    ["poslednjm neyhorssjm Wéku", "poslednjm neyhorssjm Wěku"],
+    ["Knihy étyry skladu velikého zbozi mandrosti", "Knihy čtyry skladu velikého zboží mandrosti"],
+    ["Kalvin Janos, A. Keresztyén Vallis Alapvonalai (Institutio Religionis Christians). Az 1536-iki els6 latin kiad4s utan. Forditotta Nagy Karoly, ny. r. tanar a Kolozsvari cv. ref. theol. fakultéson.", "Kalvin János, A. Keresztyén Vallás Alapvonalai (Institutio Religionis Christianæ). Az 1536-iki elsö latin kiadás után. Forditotta Nagy Károly, ny. r. tanár a Kolozsvári ev. ref. theol. fakultáson."],
+    ["possession of the late Lic. Theol. Fr. Sebesta", "possession of the late Lic. Theol. Fr. Šebesta"],
+    ["Pastor John Sebesta", "Pastor John Šebesta"],
+    ["Frantisek Sebesta was born", "František Šebesta was born"],
+    ["J. Th. Miller of Herrnhut", "J. Th. Müller of Herrnhut"],
+    ["Sefior Don", "Señor Don"],
+    ["For Streje see", "For Strejc see"],
+    ["en Bohéme au", "en Bohême au"],
+    ["in Osterreich-Ungarn", "in Österreich-Ungarn"],
+    ["Krichson, as cited", "Erichson, as cited"],
+    ["Dobréczénbe", "Döbröczönbe"],
+    ["When Stihelin", "When Stähelin"],
+    ["Encyklopiadie", "Encyklopädie"],
+    ["De predestinatione et providentia", "De prædestinatione et providentia"]
+   ]
+  }
+ }
+}
