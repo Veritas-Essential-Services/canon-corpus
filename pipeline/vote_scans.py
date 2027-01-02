@@ -37,6 +37,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 COPIES = os.path.join(ROOT, "data", "corpus", "votes")
 OUT = os.path.join(ROOT, "data", "unscanned")
+SHIPPED = os.path.join(OUT, "voted.json")             # slug -> sha256 of the unpacked text; fetch_sources.py and structure_texts.py read it
 CONFIG = os.path.join(HERE, "vote_scans.json")
 WORDS_URL = "https://raw.githubusercontent.com/dwyl/english-words/master/words_alpha.txt"   # Unlicense; as proof_charles.py
 
@@ -247,7 +248,7 @@ def score(reading, lex):
     return (sum(known(t, lex) for t in reading) - len(reading) - odd, )
 
 
-def vote_page(base, others, lex, log, loose=()):
+def vote_page(base, others, lex, log, loose=(), reset=()):
     """Rule 3. base/others: token lists. -> [(token, index in base or None)]."""
     kb = [key(t) for t in base]
     maps = []
@@ -272,6 +273,13 @@ def vote_page(base, others, lex, log, loose=()):
                 mine = [key(t) for t in reads[k] if re.search(r"\w", t)]
                 twin = [r for j, r in enumerate(reads) if j not in loose and [key(t) for t in r if re.search(r"\w", t)] == mine]
                 reads[k] = twin[0] if twin else None
+            for k in reset:                              # another setting: its page breaks are not ours, so it may mend a
+                n, r = len(reads[0]), reads[k]           # reading of about the same length and never add a run of words
+                if prev < 0 and a < len(base):
+                    r = r[max(0, len(r) - n):]
+                elif a == len(base) and prev >= 0:
+                    r = r[:n]
+                reads[k] = r if n and abs(len(r) - n) <= max(1, n // 2) else None
             reads = [r for r in reads if r is not None]
             pick, how = settle([tuple(r) for r in reads], lex)
             log[how] += 1
@@ -389,7 +397,8 @@ def build(slug, cfg, lex=None, verbose=False):
                 for k in range(n):
                     if bs[a + k][0] and os_[j + k][0]: votes[a + k].append(os_[j + k][1])
         before = len(stream)
-        res = vote_page(b, [o[0] for o in others], lex, log, loose)
+        reset = [n + 1 for n, k in enumerate(here) if cfg["copies"][k + 1][0] in cfg.get("reset", [])]
+        res = vote_page(b, [o[0] for o in others], lex, log, loose, reset)
         seen = set()
         for t, i in res:
             if not 0 <= i < len(b) or i in seen:
@@ -555,6 +564,8 @@ def groupby_leaf(stream):
 
 def document(slug, cfg, units, log):
     how = (f"{len(cfg['copies'])} copies of the same printing voted word by word" if len(cfg["copies"]) > 1 else "ONE copy's OCR, with nothing to vote against")
+    if cfg.get("reset"): how = "one copy's OCR, set against a later setting of the same book, which mends single readings and never adds words"
+    if cfg.get("mend"): how += f", and {len(cfg['mend'])} damaged places put right against the page images"
     return {"slug": slug, "title": cfg["title"], "author": cfg["author"],
             "source": {"format": "voted-scans", "archive_id": cfg["copies"][0][0], "copies": [c[0] for c in cfg["copies"]],
                        "printing": cfg["printing"], "tool": "canon-corpus/pipeline/vote_scans.py"},
@@ -562,6 +573,9 @@ def document(slug, cfg, units, log):
                                     f"{log['points']} differ only in points or capitals, {log['unsettled']} left as the first copy reads. "
                                     "Running heads and folios removed. " + cfg.get("left_out", "Pictures are not carried."),
                        "honesty": "Not proofread by eye against the page. " + cfg.get("honesty", "Chapter and paragraph are this printing's own.")},
+            "rights": {"license": f"Public domain in the United States (first published {cfg.get('year', 1931)})",
+                       "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+                       "redistribute_whole": True},
             "units": units}
 
 
@@ -588,6 +602,7 @@ def main():
                 print(s, ident, hashlib.sha256(open(os.path.join(COPIES, ident + ".xml"), "rb").read()).hexdigest())
         return
     lex, bad = load_lex(), 0
+    shipped = json.load(open(SHIPPED, encoding="utf-8")) if os.path.exists(SHIPPED) else {}
     for s in slugs:
         units, log, odd = build(s, books[s], lex)
         if "--text" in sys.argv: print("\n".join("## " + h[1] + "\n" + x for h, x in log["straight"].items())); continue
@@ -607,6 +622,9 @@ def main():
             print("   ", "same" if same else "DIFFERS"); bad += not same
         else:
             open(dest, "wb").write(gz)
+            shipped[s] = {"archive_id": books[s]["copies"][0][0], "sha256": hashlib.sha256(raw).hexdigest()}
+            with open(SHIPPED, "w", encoding="utf-8") as f:
+                json.dump(dict(sorted(shipped.items())), f, indent=1); f.write("\n")
     sys.exit(1 if bad else 0)
 
 

@@ -129,3 +129,10 @@ The base Iliad is a 1923 printing, so the oddities in its text were looked up on
 Checked for a Gutenberg text. None was found in the GITenberg mirror or in archive.org's gutenberg
 collection. gutenberg.org itself was not reachable from this session. Scans are listed in
 `data/poetry/pool/sources.json`. Nothing was fetched.
+
+## Voted texts (2027-01-02)
+
+`voted.json` pins the working texts `pipeline/vote_scans.py` makes: one file per book, several physical copies of one
+printing voted against each other word by word, damaged places put right against the page images (`mend` in
+`pipeline/vote_scans.json`). `structure_texts.py` builds them with `convert_voted`. US public domain (1931); each
+document says so in its `rights`.

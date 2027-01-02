@@ -25,7 +25,7 @@ Resumable: existing files are skipped.
 Run:  python3 pipeline/fetch_sources.py            # fetch everything missing
       python3 pipeline/fetch_sources.py --list     # show the manifests
 """
-import os, sys, time, urllib.parse, urllib.request
+import json, os, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CORPUS = os.path.join(HERE, "..", "data", "corpus")
@@ -2303,6 +2303,13 @@ SHIPPED_WORKING_TEXT = {
         "0ff9026e0d3b750aa4f6ba0e54d1b1455549ca224aff209bf7f285d2bf475786",
         "Unscanner reading of the NYPL scan (NOT_IN_COPYRIGHT)."),
 }
+# 2027-01-02: texts voted from several scans of one printing (pipeline/vote_scans.py), which keeps their pins.
+with open(os.path.join(HERE, "..", "data", "unscanned", "voted.json"), encoding="utf-8") as _f:
+    VOTED_TEXTS = json.load(_f)
+SHIPPED_WORKING_TEXT.update({
+    _s: (f"archive.org {_v['archive_id']}", f"python3 pipeline/vote_scans.py {_s}", f"archive/{_s}.unscanned.json",
+         f"data/unscanned/{_s}.unscanned.json.gz", _v["sha256"], "voted from archive.org scans; first published 1931, US public domain 2027-01-01.")
+    for _s, _v in VOTED_TEXTS.items()})
 
 # slug -> (author, work, note)  — all probed 200 on 2026-07-21
 CCEL = {

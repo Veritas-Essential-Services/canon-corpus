@@ -42692,5 +42692,95 @@
    "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
    "redistribute_whole": true
   }
+ },
+ "armer-waterless-mountain": {
+  "title": "Waterless Mountain (1931)",
+  "author": "Laura Adams Armer",
+  "format": "voted-scans",
+  "sha256": "5b8d30968ea542919b3ef71ee6aa73d1f9a14ad0af393edd9a63acb76086ae24",
+  "units": 1478,
+  "scheme": {
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "apparatus": "4 copies of the same printing voted word by word, and 18 damaged places put right against the page images: 815 places settled by a majority, 33 by a word list, 4 differ only in points or capitals, 46 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "belloc-essays-of-a-catholic": {
+  "title": "Essays of a Catholic Layman in England (1931)",
+  "author": "Hilaire Belloc",
+  "format": "voted-scans",
+  "sha256": "f5dc69468db7e1e35061d01d44cc63b5ddc8fa1792945030c0ac67184f949323",
+  "units": 797,
+  "scheme": {
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "apparatus": "3 copies of the same printing voted word by word, and 55 damaged places put right against the page images: 632 places settled by a majority, 12 by a word list, 70 differ only in points or capitals, 20 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "butterfield-whig-interpretation": {
+  "title": "The Whig Interpretation of History (1931)",
+  "author": "Herbert Butterfield",
+  "format": "voted-scans",
+  "sha256": "1e48eaef8d0e1ac0bc147840e7d7c07ff98201e8b7493ccc133103729954c493",
+  "units": 69,
+  "scheme": {
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "apparatus": "one copy's OCR, set against a later setting of the same book, which mends single readings and never adds words, and 68 damaged places put right against the page images: 0 places settled by a majority, 121 by a word list, 69 differ only in points or capitals, 173 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "field-calico-bush": {
+  "title": "Calico Bush (1931)",
+  "author": "Rachel Field",
+  "format": "voted-scans",
+  "sha256": "b0a7b776f859e1a348da0a3842af4bc4b8f29f278b4aff267a935591e001e3de",
+  "units": 1207,
+  "scheme": {
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "apparatus": "3 copies of the same printing voted word by word, and 66 damaged places put right against the page images: 634 places settled by a majority, 9 by a word list, 40 differ only in points or capitals, 28 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "williams-many-dimensions": {
+  "title": "Many Dimensions (1931)",
+  "author": "Charles Williams",
+  "format": "voted-scans",
+  "sha256": "91d78b499c2cfb49e123fd8d67fc0f607f43944ed8de46d358bf95c75d14587c",
+  "units": 1673,
+  "scheme": {
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "apparatus": "4 copies of the same printing voted word by word, and 62 damaged places put right against the page images: 3591 places settled by a majority, 63 by a word list, 251 differ only in points or capitals, 56 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
  }
 }
