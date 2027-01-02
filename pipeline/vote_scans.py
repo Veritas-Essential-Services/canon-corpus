@@ -30,11 +30,14 @@ given where the printed initial is an ornament no OCR reads (each read on the pa
 leaves named in `notes` the small type at the foot is cut from the page, and the note as given there (the copies' own reading,
 put right against the page image) rides as `notes` on the paragraph that holds its mark. Where the width of the type does not
 show where the notes begin, `foot` gives the words their first line opens with ("" where the page has none to cut).
+A book with hundreds of numbered notes says `"feet": true` instead: pipeline/vote_notes.py finds, votes and places them by rule.
 prov: 2027-01-02 claude-opus-5-6 drafted; fable_review: pending.
 """
 import collections, difflib, gzip, hashlib, html, io, json, os, re, statistics, sys, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import vote_notes as vn  # noqa: E402
 ROOT = os.path.dirname(HERE)
 COPIES = os.path.join(ROOT, "data", "corpus", "votes")
 OUT = os.path.join(ROOT, "data", "unscanned")
@@ -122,20 +125,21 @@ def junk(line):
     return len(bits) > 2 and sum(len(b) < 3 or not b.isalpha() for b in bits) >= 0.8 * len(bits) and not re.search(r"[a-z]{4}", " ".join(bits))
 
 
-def strip_furniture(rows, head=None, titles=()):
-    """Rule 1."""
+def strip_furniture(rows, head=None, titles=(), cites=False):
+    """Rule 1. `cites`: a line of references (\"9 P. 248. 10 P. 283.\") is not scan dirt."""
+    cite = lambda l: cites and l.h < 60 and re.search(vn.CITE, " ".join(l.toks))
     rows = list(rows)
     n = 0
     bare = lambda s: re.sub(r"[^a-z]", "", s.lower())
     like = lambda l: len(l.toks) < 14 and any(difflib.SequenceMatcher(None, bare(" ".join(l.toks)), x).ratio() > 0.72 for x in titles)
-    rows = [l for l in rows if not junk(l)]
+    rows = [l for l in rows if not junk(l) or cite(l)]
     for k in range(1, min(6, len(rows))):                # a vignette read as letters, then the running head
         if caps(rows[k]) > 0.7 and any(x and x in bare(" ".join(rows[k].toks)) for x in titles) and not any(len(l.toks) > 6 for l in rows[:k]):
             rows = rows[k:]; break
     while rows and n < 6 and (caps(rows[0]) > 0.6 or len("".join(rows[0].toks)) < 3
                               or (n < 2 and like(rows[0])) or (head and re.search(head, " ".join(rows[0].toks)))):
         rows.pop(0); n += 1
-    while rows and (not re.search(r"[A-Za-z]{2}", " ".join(rows[-1].toks)) or re.fullmatch(r"[IVXLlOSTJ\d]{1,4}", " ".join(rows[-1].toks))):
+    while rows and (not re.search(r"[A-Za-z]{2}", " ".join(rows[-1].toks)) and not cite(rows[-1]) or re.fullmatch(r"[IVXLlOSTJ\d]{1,4}", " ".join(rows[-1].toks))):
         rows.pop()
     return rows
 
@@ -207,6 +211,14 @@ def small_type(rows):
             if wide[i] > 0.91 * top: break
             at = i
     return at
+
+
+def flat_feet(rows, cfg, big):
+    """A page whose notes are found by rule: the text and the foot laid out apart, the wreckage of the raised figures lifted out."""
+    at = vn.cut(rows, big)
+    top, low = flat(rows[:at], cfg), flat(rows[at:], cfg)
+    toks, starts, ends, foot, marks = vn.lift(*(a + b for a, b in zip(top, low)), len(top[0]))
+    return (toks, starts, ends), foot, marks
 
 
 def flat(rows, cfg):
@@ -329,12 +341,19 @@ def settle(reads, lex):
         return good[0], "word list"
     if len({tuple(key(t) for t in r) for r in good}) == 1:   # only points or case differ
         return min(good, key=lambda r: (len("".join(r)), good.index(r))), "points"
+    stroke = [re.fullmatch(r"([ivxlc]+)([.,;:)]*)", " ".join(r)) for r in good]
+    if all(stroke) and len({re.sub("i+", "i", m.group(1)) for m in stroke}) == 1:     # ii. against iii.: an OCR loses a stroke, it does not add one
+        return good[max(range(len(good)), key=lambda k: len(stroke[k].group(1)))], "points"
+    if getattr(lex, "seen", None) and len(good) == 2:
+        pick = vn.likelier(good, lex.seen)
+        if pick is not None: return good[pick], "word list"
     return good[0], "unsettled"
 
 
 def curly(s):
     s = re.sub(r"(?<=\S)'\"(?=[\s,.;:!?)—]|$)", "’”", s)
     s = re.sub(r"(?<=[^\s(\[])\"(?=[\s,.;:!?)]|$)", "”", s)
+    s = re.sub(r"(?<=[^\s(\[—])\"(?=—)", "”", s)
     s = re.sub(r'(^|[\s(\[—])(\'?)"', lambda m: m.group(1) + ("‘" if m.group(2) else "") + "“", s)
     s = re.sub(r'(“)\'', r"\1‘", s)
     s = s.replace('"', "”")
@@ -343,13 +362,20 @@ def curly(s):
     return s.replace("'", "’")
 
 
+class Lex(set):
+    """The word list; `seen`, for a book of two copies, is how often each word stands in them."""
+    seen = None
+
+
 def load_lex():
     with open(os.path.join(COPIES, "words_alpha.txt"), encoding="utf-8") as f:
-        return {w.strip() for w in f} - {c for c in "bcdefghjklmnpqrstuvwxyz"}
+        return Lex({w.strip() for w in f} - {c for c in "bcdefghjklmnpqrstuvwxyz"})
 
 
 def build(slug, cfg, lex=None, verbose=False):
     lex = lex or load_lex()
+    if isinstance(cfg.get("shared"), str):               # the same author's words misread alike in several books
+        cfg = {**cfg, "shared": json.load(open(CONFIG, encoding="utf-8"))["shared"][cfg["shared"]]}
     titles = [re.sub(r"[^a-z]", "", s.lower()) for s in [re.sub(r" *\(\d{4}\)", "", cfg["title"]), *cfg.get("heads", []),
               *(re.sub(r"^(Chapter|Part) [^:]*: ", "", c[1]) for c in cfg["chapters"])]]
     copies = []
@@ -358,30 +384,41 @@ def build(slug, cfg, lex=None, verbose=False):
         got = hashlib.sha256(open(p, "rb").read()).hexdigest()
         if sha and got != sha:
             raise SystemExit(f"{slug}: {ident} is not the pinned file ({got})")
-        copies.append([strip_furniture(r, cfg.get("head"), titles) for r in read_copy(p, list(cfg.get("everywhere", {}).items()), cfg.get("rejoin", False))])
+        copies.append([strip_furniture(r, cfg.get("head"), titles, cfg.get("feet")) for r in read_copy(p, list(cfg.get("everywhere", {}).items()), cfg.get("rejoin", False))])
+    if "columns" in cfg: copies = [vn.unfold(c, cfg["columns"]) for c in copies]
     first, last = cfg["leaves"]
     skip = set(cfg.get("skip", []))
     use = [l for l in range(first, last + 1) if l not in skip and len(copies[0][l]) > 3]
-    base = {l: flat(copies[0][l], cfg) for l in use}
+    feet, marked = {}, [collections.defaultdict(list) for _ in copies]     # leaf: where the notes begin; per copy, leaf: raised figures
+    def lay(k, rows, leaf):
+        if not cfg.get("feet"): return flat(rows, cfg)
+        page, foot, marked[k][leaf] = flat_feet(rows, cfg, big[k])
+        if k == 0: feet[leaf] = foot
+        page = ([t if not re.search(r"[ivxlI]{2}", t) else vn.roman(t, lex) for t in page[0]], *page[1:])
+        return page
+    big = [vn.body_height(c) for c in copies] if cfg.get("feet") else []
+    base = {l: lay(0, copies[0][l], l) for l in use}
     side = []                                            # per copy: {base leaf: (tokens, starts, ends)}
-    for c in copies[1:]:
+    for k, c in enumerate(copies[1:], 1):
         m = pair(copies[0], c)
         if sum(l in m for l in use) >= 0.8 * len(use):
-            side.append({l: flat(c[m[l]], cfg) for l in use if l in m})
+            side.append({l: lay(k, c[m[l]], l) for l in use if l in m})
         else:
             allc = [flat(r, cfg) for r in c if r]
             run = [sum((f[k] for f in allc), []) for k in range(3)]
             side.append({l: tuple(r[a:b] for r in run) for l, (a, b) in spans({l: base[l][0] for l in use}, run[0]).items()})
+    lex.seen = collections.Counter(key(hard(t)) for s in [base, *side] for p in s.values() for t in p[0]) if cfg.get("feet") else None
     log = {k: 0 for k in ("agreed", "voted", "word list", "points", "unsettled")}
     log["places"], log["lost"] = [], []
     notes, where = [], []
+    under, raised, closing = [], {}, {}                  # feet: the notes' words by leaf; the raised figures; each page's last word
     stream, alone = [], []      # (token, leaf, line start, indent, line end, short, verse?)
     for leaf in range(first, last + 1):
         rows = copies[0][leaf]
         if leaf in skip or not rows:
             continue
-        b, bs, be = flat(rows, cfg)
-        foot = len(b)
+        b, bs, be = base[leaf] if leaf in base else flat(rows, cfg)
+        foot = feet.get(leaf, len(b))
         if str(leaf) in cfg.get("notes", {}):
             opens = cfg.get("foot", {}).get(str(leaf))        # the foot's first words as the OCR reads them, where the type's width does not tell it
             cut = small_type(rows) if opens is None else len(rows) if not opens else next((i for i, l in enumerate(rows) if " ".join(l.toks).startswith(opens)), None)
@@ -393,17 +430,24 @@ def build(slug, cfg, lex=None, verbose=False):
         loose = [n + 1 for n, k in enumerate(here) if cfg["copies"][k + 1][0] in cfg.get("loose", [])]
         if not others:
             alone.append(leaf)
+        figures = collections.defaultdict(lambda: [[], False])           # base word: the wreckage of the raised figure after it
+        for i, w, sure in marked[0].get(leaf, []): figures[i][0].append(w); figures[i][1] |= sure
         votes = collections.defaultdict(list)
         for i, (st, ind) in enumerate(bs):
             if st: votes[i].append(ind)
-        for o, os_, _ in others:
+        for c, (o, os_, _) in zip(here, others):
+            onto = {}
             for a, j, n in difflib.SequenceMatcher(None, [key(t) for t in b], [key(t) for t in o], autojunk=False).get_matching_blocks():
                 for k in range(n):
+                    onto[j + k] = a + k
                     if bs[a + k][0] and os_[j + k][0]: votes[a + k].append(os_[j + k][1])
+            for i, w, sure in marked[c + 1].get(leaf, []):
+                i = onto.get(i, onto.get(i - 1, -2) + 1)
+                if i >= 0: figures[i][0].append(w); figures[i][1] |= sure
         before = len(stream)
         reset = [n + 1 for n, k in enumerate(here) if cfg["copies"][k + 1][0] in cfg.get("reset", [])]
         res = vote_page(b, [o[0] for o in others], lex, log, loose, reset)
-        seen = set()
+        seen, spots = set(), []
         for t, i in res:
             if not 0 <= i < len(b) or i in seen:
                 stream.append([t, leaf, False, False, False, False]); continue
@@ -411,19 +455,26 @@ def build(slug, cfg, lex=None, verbose=False):
             v = votes.get(i, [])
             stream.append([t, leaf, bs[i][0], bool(v) and sum(v) * 2 >= len(v), be[i][0], be[i][1]])
             if i < foot: body_end = len(stream)
+            if i in figures: spots.append((len(stream) - 1, *figures[i]))
+        if cfg.get("feet"):
+            if foot < len(b):
+                under.append((leaf, [(s[0], s[2], s[3]) for s in stream[body_end:]]))
+            raised[leaf] = [(stream[i], w, sure) for i, w, sure in spots]
         notes += [[s[0] for s in stream[body_end:]]] if foot < len(b) else []
         where += [leaf] if foot < len(b) else []
         if foot < len(b): del stream[body_end:]
+        if stream: closing[leaf] = stream[-1]
         # a run of three words two copies print and the page built from them does not
         made = {tuple(x) for x in threes([hard(s[0]) for s in stream[before:]] + (notes[-1] if foot < len(b) else []))}
         sets = [{tuple(x) for x in threes([hard(x) for x in toks])} for toks in [b] + [o[0] for o in others]]
         seen2 = collections.Counter(x for s in sets for x in s)
         lost = [x for x, c in seen2.items() if c * 2 > len(sets) and c > 1 and x not in made]
         if lost: log["lost"].append((leaf, len(lost), [" ".join(x) for x in lost[:6]]))
+    numbered = number_notes(cfg, under, raised, closing, dict(groupby_leaf(stream)), log) if cfg.get("feet") else {}
     joined = []                                          # a word cut by the foot of a page
     for s in stream:
-        if joined and joined[-1][1] != s[1] and re.search(r"[^\W\d_]-$", joined[-1][0]) and re.match(r"[a-z]", s[0]):
-            joined[-1][0] += SOFT + s[0]
+        if joined and joined[-1][1] != s[1] and re.search(r"[^\W\d_]-$", vn.bare(joined[-1][0])) and re.match(r"[a-z]", s[0]):
+            joined[-1][0] = vn.bare(joined[-1][0]) + SOFT + s[0] + vn.only(joined[-1][0])
             s = None
         if s: joined.append(s)
     stream = joined
@@ -459,7 +510,7 @@ def build(slug, cfg, lex=None, verbose=False):
             stream[at:end + 1] = [[w, leaf, k == 0, k == 0, False, False] for k, w in enumerate(words)]
     log["odd"] = []
     for i, s in enumerate(stream):
-        w = s[0]
+        w = vn.bare(s[0])
         if score((hard(w),), lex)[0] < 0 and not (w[:1].isupper() and w.isalpha() and len(w) > 2) and not (SOFT in w) and not re.fullmatch(r"[\"'(]*\d+[.,;:?!)'\"]*|[A-Z][A-Za-z]+(-[A-Z]?[a-z]+)*('s)?[.,;:?!'\"]*", w):
             log["odd"].append((s[1], " ".join(hard(x[0]) for x in stream[max(0, i - 4):i + 5])))
     hyph = collections.Counter(re.sub(r"^\W+|\W+$", "", s[0]).lower() for s in stream if "-" in s[0].strip("-") and SOFT not in s[0])
@@ -490,24 +541,28 @@ def build(slug, cfg, lex=None, verbose=False):
             lines[-1][0].append(s[0]); lines[-1][2] = s[5] if s[4] else lines[-1][2]
         for k, (toks, ind, short) in enumerate(lines):
             run = ind and cur and cur[-1][1] and cur[-1][2] and (short or len(cur) > 1) and len(cur[0][0]) > 1 and cfg.get("verse", True) \
-                and not re.search(r"[.!?][\"']?$", cur[-1][0][-1]) 
+                and not re.search(r"[.!?][\"']?$", vn.bare(cur[-1][0][-1]))
             # an indented line after one that runs on is a line set beside an ornamental initial, not a paragraph
-            open_ = cur and not cur[-1][1 + 1] and not re.search(r"[.!?:;][\"')\]*]*$|^—$", cur[-1][0][-1])
+            open_ = cur and not cur[-1][1 + 1] and not re.search(r"[.!?:;][\"')\]*]*$|^—$", vn.bare(cur[-1][0][-1]))
             if (ind and not run and not open_) or not cur: close()
             cur.append((toks, ind, short))
     close()
-    for u in units:                                       # rule 5
+    def clean(s):                                         # rule 5
         def join(m):
             a, b = m.group(1), m.group(2)
             whole, solid = (a + "-" + b).lower(), (a + b).lower()
             keep = hyph[whole] > 0 and not plain[solid] or (solid not in lex and not plain[solid] and a.lower() in lex and b.lower() in lex)
             return a + "-\x00" + b if keep else a + b
-        u["text"] = re.sub(r"([\wà-ÿ]+)-\x01([\wà-ÿ]+)", join, u["text"]).replace("\x00", "").replace(SOFT, "")
+        s = re.sub(r"([\wà-ÿ]+)-\x01([\wà-ÿ]+)", join, s).replace("\x00", "").replace(SOFT, "")
         if cfg.get("long_dash"):                         # speech broken off: the long dash no OCR saw leaves a gap before the quotation mark
-            u["text"] = re.sub(r"(?<=[\w,]) \"(?=\s|$)", '—"', u["text"])
-        u["text"] = re.sub(r"\s+([,;:.!?])", r"\1", u["text"])
-    for bad_, good in cfg.get("sweep", {}).items():
-        for u in units: u["text"] = re.sub(bad_, good, u["text"])
+            s = re.sub(r"(?<=[\w,]) \"(?=\s|$)", '—"', s)
+        s = re.sub(r"\s+([,;:.!?])", r"\1", s)
+        if cfg.get("feet"): s = vn.roman(s, lex)
+        for bad_, good in {**cfg.get("shared", {}), **cfg.get("sweep", {})}.items(): s = re.sub(bad_, good, s)
+        if cfg.get("feet"): s = vn.quotes(s)
+        return s
+    for u in units: u["text"] = vn.show(clean(u["text"]))
+    numbered = {k: clean(" ".join(v).replace(" — ", "—")) for k, v in numbered.items()}
     for u in units:                                       # rule 8
         if u["text"].count('"') % 2:
             at = [m.start() for m in re.finditer(LONE, u["text"])]
@@ -515,6 +570,7 @@ def build(slug, cfg, lex=None, verbose=False):
                 u["text"] = u["text"][:at[0]] + '"' + u["text"][at[0] + 1:]
                 log["quotes"] = log.get("quotes", 0) + 1
     units = mend(slug, units, cfg.get("mend", []), log)
+    if numbered: log["notes"] = vn.hang(units, mend_notes(slug, numbered, cfg.get("mend_notes", [])), curly, log.get("titled", ()))
     printed = [n for leaf in sorted(cfg.get("notes", {}), key=int) for n in cfg["notes"][leaf]]
     for u in units:                                       # a footnote rides on the paragraph that holds its mark
         for _ in re.findall(r"[*†‡¹²³⁴](?!\s\*)", u["text"]) if printed else []:
@@ -545,6 +601,11 @@ def mend(slug, units, rows, log):
     wrong = []
     for a, b in rows:
         at = [h for h in chapters for _ in range(text[h].count(a))]
+        if not at:                                        # the place of a note no mark was read for may stand inside the words
+            loose = "(%s*)" % vn.LOST
+            at = [h for h in chapters for _ in re.findall(loose.join(map(re.escape, a)), text[h])]
+            if len(at) == 1:
+                hit = re.search(loose.join(map(re.escape, a)), text[at[0]]).group(0); b += "".join(re.findall(vn.LOST, hit)); a = hit
         if len(at) != 1: wrong.append(f"mend {a!r} found {len(at)} times"); continue
         text[at[0]] = text[at[0]].replace(a, b)
     if wrong: raise SystemExit(f"{slug}: " + "; ".join(wrong))
@@ -554,6 +615,55 @@ def mend(slug, units, rows, log):
             out.append({"id": f"{slug}:{h[0]}.{n}", "ref": f"{h[1]}, par. {n}", "text": p.strip()})
     log["straight"] = text
     return out
+
+
+def number_notes(cfg, under, raised, closing, pages, log):
+    """`feet`: rules 3 and 4 of vote_notes.py, chapter by chapter. Writes each mark on its word; -> {(chapter, number): words}"""
+    out = {}
+    heads = [c[0] for c in cfg["chapters"]] + [10 ** 9]
+    log["counts"] = collections.Counter()
+    for c, (lo, hi) in enumerate(zip(heads, heads[1:]), 1):
+        notes = vn.split_notes([p for p in under if lo <= p[0] < hi])
+        if notes and notes[0][1] == lo and notes[0][0] < 2:
+            n, _, toks = notes.pop(0)
+            if toks[0] in ("I", "l", "1"): toks = toks[1:]
+            log.setdefault("titled", []).append((str(c), n)); out[(str(c), n)] = toks
+        for leaf in sorted({n[1] for n in notes}):
+            mine = [n[0] for n in notes if n[1] == leaf]
+            words, orphan = raised.get(leaf, []), vn.orphans(pages.get(leaf, []))
+            order = {id(s): i for i, s in enumerate(pages.get(leaf, []))}
+            had = {id(w[0]) for w in words}
+            words = sorted((w for w in [*words, *((s, ['"'], False) for s in orphan if id(s) not in had)] if id(w[0]) in order), key=lambda w: order[id(w[0])])
+            byhand = {}
+            for n, before in cfg.get("marks", {}).get(str(leaf), []):       # a figure no copy's OCR shows, read on the page image
+                want, page = [key(w) for w in before.split()], pages[leaf]
+                hit = [i for i in range(len(page)) if [key(hard(vn.bare(s[0]))) for s in page[i:i + len(want)]] == want]
+                if len(hit) != 1 or n not in mine: raise SystemExit(f"marks: leaf {leaf} note {n}: {before!r} found {len(hit)} times")
+                byhand[n] = page[hit[0] + len(want) - 1]
+                if not before.endswith('"'): byhand[n][0] = re.sub(r"(?<=[.,;:\w])[\"']+$", "", byhand[n][0])
+            got = {} if byhand else vn.place([n for n in mine if n], [(i, w, sure) for i, (_, w, sure) in enumerate(words)])
+            for n in mine:
+                log["counts"]["placed" if n in got or n in byhand else "unplaced"] += 1
+                if n in byhand: byhand[n][0] += vn.mark(n)
+                elif n in got:
+                    s = words[got[n]][0]
+                    if any(s is o for o in orphan): s[0] = re.sub(r"[\"']+$", "", s[0])
+                    s[0] += vn.mark(n)
+                else: closing[leaf][0] += vn.mark(n, lost=True); log.setdefault("loose_notes", []).append((leaf, n, [w for _, w, _ in words]))
+        for n, leaf, toks in notes: out[(str(c), n)] = toks
+        log.setdefault("numbers", []).append((lo, [n[0] for n in notes]))
+    return out
+
+
+def mend_notes(slug, notes, rows):
+    """Like mend, in the footnotes."""
+    wrong = []
+    for a, b in rows:
+        at = [k for k, v in notes.items() for _ in range(v.count(a))]
+        if len(at) != 1: wrong.append(f"mend_notes {a!r} found {len(at)} times"); continue
+        notes[at[0]] = notes[at[0]].replace(a, b)
+    if wrong: raise SystemExit(f"{slug}: " + "; ".join(wrong))
+    return notes
 
 
 def threes(toks):

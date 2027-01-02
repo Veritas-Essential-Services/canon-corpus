@@ -32,6 +32,17 @@ try: v.mend("x", U, [["absent", "y"]], {}); stop = False
 except SystemExit: stop = True
 check("a mend that is not found exactly once stops the build", stop)
 
+n = v.vn
+check("notes: a run of numbers is chosen whole, a misread figure mended and a wrapped note kept together",
+      [(a, b, " ".join(c)) for a, b, c in n.split_notes([(7, [("1", True, True), ("First", False, False), ("note.", False, False), ("8", True, True), ("Second", False, False),
+       ("one,", False, False), ("going", True, False), ("on.", False, False), ("3", True, True), ("Third.", False, False)])])]
+      == [(1, 7, "First note."), (2, 7, "Second one, going on."), (3, 7, "Third.")])
+check("quotes: one lost mark does not turn the rest of the paragraph about",
+      n.quotes('the "virtues and the " Institutes," but of the " Creed " he') == 'the "virtues and the "Institutes," but of the "Creed" he')
+check("roman numerals the OCR misspelled", n.roman("ili. 4; Ixxx. 2; xill. 3", {"ill"}) == "iii. 4; lxxx. 2; xiii. 3")
+check("two readings: 3 against 8, and a word the book uses against one it does not",
+      (n.likelier([["1883."], ["1888."]], {}), n.likelier([["baker"], ["regeneration"]], collections.Counter(regeneration=9))) == (0, 1))
+
 books = json.load(open(v.CONFIG, encoding="utf-8"))["books"]
 for slug, row in fs.VOTED_TEXTS.items():
     raw = gzip.open(os.path.join(ROOT, "data", "unscanned", slug + ".unscanned.json.gz")).read()
@@ -42,8 +53,13 @@ for slug, row in fs.VOTED_TEXTS.items():
     w = text.split(); runs = collections.Counter(tuple(w[i:i + 12]) for i in range(len(w) - 11))
     check(f"{slug}: no soft marks or scan dirt left, no passage printed twice",
           not any(c in text for c in v.SOFT + "\\^~_|{}<>") and sum(1 for n in runs.values() if n > 1) < 0.01 * len(w))
+    if books[slug].get("feet"):                            # numbered footnotes: most marks stand on their word, and every mark has its note
+        sup = lambda k: "".join("⁰¹²³⁴⁵⁶⁷⁸⁹"[int(c)] for c in k)
+        rows = [(u["text"], x.split(".")[0]) for u in d["units"] for x in u.get("notes", [])]
+        check(f"{slug}: numbered notes hang on their paragraphs, most of them on their word",
+              len(rows) > 100 and sum(not k.isdigit() for _, k in rows) <= len(books[slug]["chapters"]) and sum(k.isdigit() and sup(k) in t for t, k in rows) > 0.6 * len(rows))
     want = sum(len(x) for x in books[slug].get("notes", {}).values())
-    check(f"{slug}: every footnote stands on the paragraph that holds its mark",
+    if not books[slug].get("feet"): check(f"{slug}: every footnote stands on the paragraph that holds its mark",
           sum(len(u.get("notes", [])) for u in d["units"]) == want
           and all(n[0] in u["text"] for u in d["units"] for n in u.get("notes", []) if n[0] in "*†‡¹²³⁴"))
     man = json.load(open(os.path.join(ROOT, "data", "books", "manifest.json"), encoding="utf-8")).get(slug)

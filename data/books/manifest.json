@@ -42800,5 +42800,23 @@
    "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
    "redistribute_whole": true
   }
+ },
+ "warfield-calvin-and-calvinism": {
+  "title": "Calvin and Calvinism (1931)",
+  "author": "Benjamin Breckinridge Warfield",
+  "format": "voted-scans",
+  "sha256": "d31d8b8b13533ec243aefe48822accea5fc09e147147be4d1f4ea607868fefeb",
+  "units": 340,
+  "scheme": {
+   "citation": "chapter + paragraph",
+   "resolution": "paragraph",
+   "apparatus": "2 copies of the same printing voted word by word, and 26 damaged places put right against the page images: 0 places settled by a majority, 1527 by a word list, 506 differ only in points or capitals, 404 left as the first copy reads. Running heads and folios removed. Pictures are not carried.",
+   "honesty": "Not proofread by eye against the page. Chapter and paragraph are this printing's own; the sectional headings count as paragraphs. The footnotes are set by rule: about four in five of their marks stand on their exact word, the rest at the end of the last paragraph of their page, because no scan shows the figure. Two copies were voted; where they differed and no rule could tell, the first copy's reading stands, so a figure in a reference (3 for 8), a foreign word or a quotation mark may still be misread, most often in the notes. The Greek and Hebrew were put right from the page images where the sense turns on them; some Greek words in the notes remain as the scan garbled them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
  }
 }
