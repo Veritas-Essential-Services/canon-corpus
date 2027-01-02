@@ -26,8 +26,9 @@ copy of the SAME setting of type, so the pages and lines match and the scanning 
    that mark is made double.
 
 Chapters are named in the config: [leaf, label, opening words], with the leaf of the first copy; the opening words are
-given where the printed initial is an ornament no OCR reads (each read on the page image). Footnotes: lines set in smaller
-type at the foot of a page (`notes: true`) ride on the unit as `notes`.
+given where the printed initial is an ornament no OCR reads (each read on the page image). Footnotes: on the
+leaves named in `notes` the small type at the foot is cut from the page, and the note as given there (the copies' own reading,
+put right against the page image) rides as `notes` on the paragraph that holds its mark.
 prov: 2027-01-02 claude-opus-5-6 drafted; fable_review: pending.
 """
 import collections, difflib, gzip, hashlib, html, io, json, os, re, statistics, sys, urllib.parse, urllib.request
@@ -66,7 +67,7 @@ def split_tokens(words, read_as=()):
     return re.sub(r"\s*—+\s*", " — ", s).split()
 
 
-def read_copy(path, read_as=()):
+def read_copy(path, read_as=(), rejoin=False):
     """[[Line]] per leaf."""
     out = []
     with open(path, encoding="utf-8", errors="replace") as f:
@@ -82,8 +83,30 @@ def read_copy(path, read_as=()):
                 hs = [b[1] - b[3] for b, _ in ws]
                 rows.append(Line(ws[0][0][0], min(b[3] for b, _ in ws), ws[-1][0][2], max(b[1] for b, _ in ws),
                                  statistics.median(hs), toks))
-        out.append(rows)
+        out.append(one_line(rows) if rejoin else rows)
     return out
+
+
+def one_line(rows):
+    """A line the OCR cut at a long dash, its second half set down elsewhere on the page: joined again."""
+    if len(rows) < 6:
+        return rows
+    h = statistics.median(l.h for l in rows)
+    rows, k = list(rows), 0
+    while k < len(rows):
+        a = rows[k]
+        if len("".join(a.toks)) < 4:                    # a mark in the margin
+            k += 1; continue
+        for j, b in enumerate(rows):
+            if j != k and 0 <= b.x0 - a.x1 < 12 * h and abs((a.y0 + a.y1) - (b.y0 + b.y1)) < 0.7 * h and min(a.y1, b.y1) - max(a.y0, b.y0) > 0.5 * h:
+                dash = ["—"] if b.x0 - a.x1 > 1.6 * h and not re.search(r"[—…]$", a.toks[-1]) and re.match(r"[\"']?\w|\"", b.toks[0]) else []
+                rows[k] = Line(a.x0, min(a.y0, b.y0), b.x1, max(a.y1, b.y1), a.h, a.toks + dash + b.toks)
+                del rows[j]
+                k -= j < k
+                break
+        else:
+            k += 1
+    return rows
 
 
 def caps(line):
@@ -110,7 +133,7 @@ def strip_furniture(rows, head=None, titles=()):
     while rows and n < 6 and (caps(rows[0]) > 0.6 or len("".join(rows[0].toks)) < 3
                               or (n < 2 and like(rows[0])) or (head and re.search(head, " ".join(rows[0].toks)))):
         rows.pop(0); n += 1
-    while rows and not re.search(r"[A-Za-z]{2}", " ".join(rows[-1].toks)):
+    while rows and (not re.search(r"[A-Za-z]{2}", " ".join(rows[-1].toks)) or re.fullmatch(r"[IVXLlOSTJ\d]{1,4}", " ".join(rows[-1].toks))):
         rows.pop()
     return rows
 
@@ -139,7 +162,7 @@ def spans(base, whole):
     def once(k):
         c = collections.Counter(tuple(k[i:i + 5]) for i in range(len(k) - 4))
         return {tuple(k[i:i + 5]): i for i in range(len(k) - 4) if c[tuple(k[i:i + 5])] == 1}
-    where, out = once(ks), {}
+    where, seen = once(ks), []
     for leaf, toks in base.items():
         k = [key(t) for t in toks]
         hits = [(i, where[tuple(k[i:i + 5])]) for i in range(len(k) - 4) if tuple(k[i:i + 5]) in where]
@@ -148,7 +171,13 @@ def spans(base, whole):
         mid = statistics.median(j - i for i, j in hits)
         hits = [(i, j) for i, j in hits if abs(j - i - mid) < 60]
         if hits:
-            out[leaf] = (max(0, hits[0][1] - hits[0][0]), min(len(ks), hits[-1][1] + len(k) - hits[-1][0]))
+            seen.append([leaf, hits[0], hits[-1], len(k)])
+    out = {leaf: [max(0, a[1] - a[0]), min(len(ks), z[1] + n - z[0])] for leaf, a, z, n in seen}
+    for (l1, _, z, n), (l2, a, _, _) in zip(seen, seen[1:]):    # the words between two pages' sure places, shared between them
+        gap = a[1] - z[1] - 5
+        if 0 <= gap < 250 and l2 - l1 < 3:
+            tail = max(0, n - z[0] - 5)
+            out[l1][1] = out[l2][0] = z[1] + 5 + round(gap * tail / max(1, tail + a[0]))
     return out
 
 
@@ -320,7 +349,7 @@ def build(slug, cfg, lex=None, verbose=False):
         got = hashlib.sha256(open(p, "rb").read()).hexdigest()
         if sha and got != sha:
             raise SystemExit(f"{slug}: {ident} is not the pinned file ({got})")
-        copies.append([strip_furniture(r, cfg.get("head"), titles) for r in read_copy(p, list(cfg.get("everywhere", {}).items()))])
+        copies.append([strip_furniture(r, cfg.get("head"), titles) for r in read_copy(p, list(cfg.get("everywhere", {}).items()), cfg.get("rejoin", False))])
     first, last = cfg["leaves"]
     skip = set(cfg.get("skip", []))
     use = [l for l in range(first, last + 1) if l not in skip and len(copies[0][l]) > 3]
@@ -344,7 +373,7 @@ def build(slug, cfg, lex=None, verbose=False):
             continue
         b, bs, be = flat(rows, cfg)
         foot = len(b)
-        if cfg.get("notes"):
+        if str(leaf) in cfg.get("notes", {}):
             foot = sum(len(l.toks) for l in rows[:small_type(rows)])
             foot -= sum(1 for t in b[:foot] if SOFT in t)
         here = [k for k, s in enumerate(side) if leaf in s]
@@ -385,9 +414,10 @@ def build(slug, cfg, lex=None, verbose=False):
             s = None
         if s: joined.append(s)
     stream = joined
+    often = collections.Counter(re.sub(r"\W", "", s[0]) for s in stream)
     for s in list(stream):                               # rule 7
         m = re.fullmatch(r"([\"'(]*)([A-Za-z']+?)([.,;:!?\"')]*)", s[0])
-        if m and not known(m.group(2), lex) and m.group(2)[1:].islower():
+        if m and not known(m.group(2), lex) and m.group(2)[1:].islower() and often[m.group(2)] < 3:
             w = m.group(2)
             cuts = {(w[:k], w[k:]) for k in range(1, len(w)) if (w[:k].lower() in SMALL and len(w) - k > 1 and w[k:] in lex) or (w[k:] in SMALL and w[:k].lower() in lex and k > 1)}
             if len(cuts) == 1:
@@ -472,7 +502,12 @@ def build(slug, cfg, lex=None, verbose=False):
                 u["text"] = u["text"][:at[0]] + '"' + u["text"][at[0] + 1:]
                 log["quotes"] = log.get("quotes", 0) + 1
     units = mend(slug, units, cfg.get("mend", []), log)
-    for u in units: u["text"] = curly(u["text"])
+    printed = [n for leaf in sorted(cfg.get("notes", {}), key=int) for n in cfg["notes"][leaf]]
+    for u in units:                                       # a footnote rides on the paragraph that holds its mark
+        for _ in re.findall(r"[*†‡](?!\s\*)", u["text"]) if printed else []:
+            u.setdefault("notes", []).append(curly(printed.pop(0)))
+        u["text"] = curly(u["text"])
+    if printed and "--text" not in sys.argv: raise SystemExit(f"{slug}: no mark in the text for the footnotes {printed}")
     words = sum(len(u["text"].split()) for u in units)
     bad = collections.Counter(w for u in units for w in re.findall(r"[A-Za-zà-ÿ’]+", u["text"]) if w[0].islower() and not known(w.replace("’", "'"), lex))
     log.update(words=words, unknown=sum(bad.values()), one_copy_only=alone)

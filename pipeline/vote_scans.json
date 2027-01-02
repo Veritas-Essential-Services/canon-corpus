@@ -293,6 +293,76 @@
      "in the HOME again in the early autumn, Younger little",
      "in the little"
     ]
+   ],
+   "mend": [
+    [
+     "turned I our",
+     "turned our"
+    ],
+    [
+     "alj bino",
+     "albino"
+    ],
+    [
+     "and [looked",
+     "and looked"
+    ],
+    [
+     "had first I gath",
+     "had first gath"
+    ],
+    [
+     "rode [his",
+     "rode his"
+    ],
+    [
+     "of I cedars",
+     "of cedars"
+    ],
+    [
+     "of i| the man",
+     "of the man"
+    ],
+    [
+     "not $i req",
+     "not req"
+    ],
+    [
+     "For days the wedding.",
+     "For days the young daughter of Hasteen Sani had watched her mother preparing for the wedding."
+    ],
+    [
+     "stood Stubbornly immovable halfway up the bank. the I The",
+     "stood stubbornly immovable halfway up the bank. The"
+    ],
+    [
+     "blanket a I red",
+     "blanket a red"
+    ],
+    [
+     "encirj cling",
+     "encircling"
+    ],
+    [
+     "and Si wagons",
+     "and wagons"
+    ],
+    [
+     "death. I 'I He had",
+     "death.\nHe had"
+    ],
+    [
+     "had the I two",
+     "had the two"
+    ],
+    [
+     "The po- ice",
+     "The police"
+    ],
+    [
+     "ready I all",
+     "ready all"
+    ]
    ]
   },
   "field-calico-bush": {
@@ -400,7 +470,8 @@
     "\"\\* \"(?=\\'T)": "\"",
     "\"\\* \"(?=Twas)": "\"'",
     "\"(?=(?:n|most)\\b(?= the| a| as|))(?<=(?:wiser|etter|s an\\') \")": "'",
-    "explaining\\. 'See": "explaining. \"See"
+    "explaining\\. 'See": "explaining. \"See",
+    "(?<=\\w )\"(?=n the Man)": "'"
    },
    "mend": [
     [
@@ -783,7 +854,226 @@
    "loose": [
     "in.ernet.dli.2015.182225"
    ],
-   "long_dash": true
+   "long_dash": true,
+   "rejoin": true,
+   "mend": [
+    [
+     "uncle—\"'",
+     "uncle—\""
+    ],
+    [
+     "destroy him / \" he",
+     "destroy him—\" he"
+    ],
+    [
+     "Cesar's wife",
+     "Cæsar's wife"
+    ],
+    [
+     "No,lam.",
+     "No, I am."
+    ],
+    [
+     "O never mind… Yes",
+     "O never mind … Yes"
+    ],
+    [
+     "I mean that I just was,\"",
+     "\"I mean that I just was,\""
+    ],
+    [
+     "brother-inlaw. \"It",
+     "brother-in-law. \"It"
+    ],
+    [
+     "couldn't think not yet",
+     "couldn't think—not yet"
+    ],
+    [
+     "Justice's \\ \\ house",
+     "Justice's house"
+    ],
+    [
+     "she read—\"Foreign Office, \"to May.",
+     "she read—\n\"Foreign Office, / \"10 May."
+    ],
+    [
+     "\"J. BRucE CUMBERLAND.\"",
+     "\"J. Bruce Cumberland.\""
+    ],
+    [
+     "more than—\" Cheery",
+     "more than \"Cheery"
+    ],
+    [
+     "\n' ' I—of Islam?\" Chloecried. \"Do youmeana Muhammedan?\"'",
+     "\n\"I—of Islam?\" Chloe cried. \"Do you mean a Muhammedan?\""
+    ],
+    [
+     "bought it \"?",
+     "bought it—\""
+    ],
+    [
+     "Angus M.. Shel",
+     "Angus M. Shel"
+    ],
+    [
+     "'\\I know",
+     "\"I know"
+    ],
+    [
+     "\"i. It is",
+     "\"1. It is"
+    ],
+    [
+     "point to point, / without",
+     "point to point, without"
+    ],
+    [
+     "answered.\"You locked",
+     "answered. \"You locked"
+    ],
+    [
+     "Sheldrake broke in,—\"look here, Mrs. \" \"Shut",
+     "Sheldrake broke in,—\"look here, Mrs.—\" \"Shut"
+    ],
+    [
+     "happens when itiss* 'What then",
+     "happens when it is.\"\n\"What then"
+    ],
+    [
+     "isn't hzs,\"",
+     "isn't his,\""
+    ],
+    [
+     "7'y su is, j'y",
+     "J'y suis, j'y"
+    ],
+    [
+     "all by your-\n) self.\". ' Chloe looked",
+     "all by yourself.\"\nChloe looked"
+    ],
+    [
+     "didn t know",
+     "didn't know"
+    ],
+    [
+     "- ho was",
+     "who was"
+    ],
+    [
+     "secretary? \"",
+     "secretary?\""
+    ],
+    [
+     "made a \"list",
+     "made a list"
+    ],
+    [
+     "said. \"' 'Dazed",
+     "said. \"'Dazed"
+    ],
+    [
+     "\n\"'To—\"'",
+     "\n\"'To—'\""
+    ],
+    [
+     "\"TI speak",
+     "\"I speak"
+    ],
+    [
+     "puppy-dog!\"' puppy-dog!\"'",
+     "puppy-dog!\""
+    ],
+    [
+     "\"OImay…'",
+     "\"I may…\""
+    ],
+    [
+     "\"Tf, I",
+     "\"If I"
+    ],
+    [
+     "agian",
+     "again"
+    ],
+    [
+     "regretfullly",
+     "regretfully"
+    ],
+    [
+     "swordhilt",
+     "sword-hilt"
+    ],
+    [
+     "same thing arid",
+     "same thing and"
+    ],
+    [
+     "\"Yours, \"Arglay.\" There had",
+     "\"Yours, / \"Arglay.\"\nThere had"
+    ],
+    [
+     "\" Charles Williams, who died in the summer of 1945 at the age of fifty-nine, was a man of unusual genius in several kinds of writing. His work included poetry, drama, literary criticism, and several important volumes in the field of religion and theology; and, in addition, a series of seven remarkable novels. These novels have been constantly asked for by a small but enthusiastic public. There is nothing in fiction quite like them. They may be described as supernatural thrillers; 'popular' novels, in the best sense, by a man who had something important and quite individual to say. When we say 'thrillers', we mean that their plots are adventurous and breathless, their scenes sometimes entrancing and sometimes horrifying; and when we say 'supernatural', we mean that Williams had a real experience of the supernatural world to communicate. He excels in descriptions of strange experiences such as many people have had once or twice in their lives and have been unable to put into words. There are pages which describe, with a frightful clarity, the deterioration and damnation of a human soul; and pages which describe the triumphant struggle towards salvation. These are novels which can be read on a train journey and are likely to carry you past your destination; they are also novels that you will want to keep and read a second and a third time with increased appreciation and deeper understanding. \"… one of the most gifted and influential Christian writers England has produced this century.\" TIME MAGAZINE '… a great English believer unites the seen with the unseen in a glory and a terror that are unforgettable.\"\nNEW YORK HERALD TRIBUNE \"Reading Charles Williams is an unforgettable experience.\" SATURDAY REVIEW \"It is satire, romance, thriller, morality and glimpses of eternity all rolled into one.\" THE NEW YORK TIMES NOVELS WAR IN HEAVEN, DESCENT INTO HELL,—PLACE OF THE LION MANY DIMENSIONS SHADOWS OF ECSTACY THEOLOGY THE DESCENT OF THE DOVE, $1.95 A Short History of the Holy Spirit in the Church. \"A great and lucent book.\"—C. V. Wedgwood WM. B. EERDMANS PUBLISHING CO., GRAND RAPIDS, MICH.",
+     "\""
+    ],
+    [
+     "end of desire. \" \"What",
+     "end of desire.\"\n\"What"
+    ],
+    [
+     "house. I \"If you",
+     "house. I—\"\n\"If you"
+    ],
+    [
+     "what \"has happened",
+     "what has happened"
+    ],
+    [
+     "all clear \"I want to know\" Arg",
+     "all clear—\"\n\"I want to know,\" Arg"
+    ],
+    [
+     "interrupted \"about",
+     "interrupted, \"about"
+    ],
+    [
+     "the word—\" victim—\"",
+     "the word—\"victim—\""
+    ],
+    [
+     "very\" anxious",
+     "very anxious"
+    ],
+    [
+     "to himself, \"This is where I ought to be.\"",
+     "to himself, 'This is where I ought to be.'"
+    ],
+    [
+     "hesitated…\"me",
+     "hesitated … \"me"
+    ],
+    [
+     "there kicking a",
+     "there kicking—\""
+    ],
+    [
+     "don't you?\" + said. The Possessiveness of Mr. Frank Lindsay—",
+     "don't you?\""
+    ],
+    [
+     "authoritative. ) \"but of course if you must have it done—\" The hand slid } down his arm to his hand and lingered there. Lord Arglay @ took it and held it. \"Yes, think,\" he said. \"Think, very carefully, 9 yourself.\" The Refusal of Lord Arglay Chloe",
+     "authoritative.\nChloe"
+    ],
+    [
+     "\"Yes, think\" he",
+     "\"Yes, think,\" he"
+    ],
+    [
+     "her, \"'for all that is in the Stone, except the accidents of time, q beastly hands away,—\" she cried. \"I am my own to keep and } command.\" The Refusal of Lord Arglay I is here",
+     "her, \"for all that is in the Stone, except the accidents of time, is here"
+    ]
+   ]
   },
   "williams-place-of-the-lion": {
    "title": "The Place of the Lion (1931)",
@@ -937,7 +1227,8 @@
     ],
     [
      180,
-     "IX. The Faith Through the Press"
+     "IX. The Faith Through the Press",
+     "I write of a Catholic Press"
     ],
     [
      198,
@@ -975,14 +1266,231 @@
    "heads": [
     "Essays of a Catholic"
    ],
-   "notes": true,
+   "notes": {
+    "37": [
+     "*When I was first stammering out my elements as a boy at Oxford a learned professor assured us in his lecture that the text of Aristotle must have become corrupt, because he could never have said so silly a thing as to call usury wrong. What St. Thomas called it I will wager he never knew.",
+     "†I found in Tunis three years ago that the Mahommedan olive planter wanting to raise a loan for the development of his estate could not get the money from his fellow Mahommedans, but had to borrow from Europeans."
+    ],
+    "41": [
+     "*Witness the continued interest still paid on bank overdrafts by our failing industries. Another excellent example of the writing off of usurious interest is the scaling down of the French and Italian debts to America."
+    ],
+    "138": [
+     "*\"How Anti-Catholic History is written\"—C.T.S."
+    ],
+    "297": [
+     "*Here I must repeat in another form what I said about Political labels in a former essay. I can conceive no sort of notion why an English Catholic should not vote, if he is fool enough to take that useless trouble, for a professional politician calling himself Socialist or Communist or Anarchist, as well as for one calling himself Unionist or Liberal. It can make no practical difference and we all know very well that these terms as used in the puppet show at Westminster no longer represent realities."
+    ],
+    "300": [
+     "*Also in my book: \"The Servile State.\""
+    ]
+   },
    "everywhere": {
     "manceuv": "manœuv",
     "minutiz": "minutiæ",
-    "\\bJiil": "Jül",
-    "Konigsm": "Königsm",
-    "Weizsacher": "Weizsacher"
-   }
+    "\\bJiil": "Jül"
+   },
+   "sweep": {
+    "\\b(back|picture|colour) ofa ": "\\1 of a ",
+    "(?<![\\w,.!?])'?\"'(\\w[^\"']*)\"'?": "\"\\1\"",
+    "(?<=[\\w,.!?])\"'(?=[\\s.,;)])": "\"",
+    "'\"'(?=the Sc)": "\"",
+    "restricttions": "restrictions",
+    "\\bacompany": "a company"
+   },
+   "mend": [
+    [
+     "my name. H. BELLOC Kings Land\nShipley,\nHorsham 20th May, 1931",
+     "my name.\nH. Belloc\nKings Land, Shipley, Horsham / 20th May, 1931"
+    ],
+    [
+     "\"the sterilisation of the unfit\" as a positive law It",
+     "\"the sterilisation of the unfit\" as a positive law. It"
+    ],
+    [
+     "\"usura' \"usury",
+     "\"usura\" \"usury"
+    ],
+    [
+     "\"usus\" \"a use",
+     "\"usus,\" \"a use"
+    ],
+    [
+     "usefulf)",
+     "useful†)"
+    ],
+    [
+     "produceat all), Usury",
+     "produce at all), Usury"
+    ],
+    [
+     "not tellme. Noone",
+     "not tell me. No one"
+    ],
+    [
+     "has it, 'Un Jour viendra,' or if you prefer Homer, \"Ecro-erai fjpap or av… It will indeed.",
+     "has it, \"Un jour viendra,\" or if you prefer Homer, Ἔσσεται ἦμαρ ὅτ᾽ ἄν …\nIt will indeed."
+    ],
+    [
+     "Reforma- 54 ESS AUYES, ee On ay Ase CAC data: ©) qe, tion\" was",
+     "Reformation\" was"
+    ],
+    [
+     "and _ hist",
+     "and hist"
+    ],
+    [
+     "perdvoca",
+     "μετάνοια"
+    ],
+    [
+     "indeeed",
+     "indeed"
+    ],
+    [
+     "loseaff",
+     "lose aff"
+    ],
+    [
+     "toits",
+     "to its"
+    ],
+    [
+     "but solong",
+     "but so long"
+    ],
+    [
+     "\"the equivalent' of",
+     "\"the equivalent\" of"
+    ],
+    [
+     "2oth, 2st,",
+     "20th, 21st,"
+    ],
+    [
+     "highlycult",
+     "highly cult"
+    ],
+    [
+     "merely condeming",
+     "merely condemning"
+    ],
+    [
+     "matters,it",
+     "matters, it"
+    ],
+    [
+     "in tell gence",
+     "intelligence"
+    ],
+    [
+     "\"Udi est",
+     "\"Ubi est"
+    ],
+    [
+     "\"'scientific' thesis",
+     "\"scientific\" thesis"
+    ],
+    [
+     "England' implies",
+     "England\" implies"
+    ],
+    [
+     "es caped",
+     "escaped"
+    ],
+    [
+     "\"Alpine \" \"N",
+     "\"Alpine\" \"N"
+    ],
+    [
+     "In hoc urbe",
+     "In hac urbe"
+    ],
+    [
+     "Schiirer",
+     "Schürer"
+    ],
+    [
+     "'Rentes'-—",
+     "'Rentes'—"
+    ],
+    [
+     "\n'Further, even",
+     "\n\"Further, even"
+    ],
+    [
+     "preWar",
+     "pre-War"
+    ],
+    [
+     "badly in mixed",
+     "badly inmixed"
+    ],
+    [
+     "\"'He's a permanent",
+     "\"He's a permanent"
+    ],
+    [
+     "said, '\"We know",
+     "said, \"We know"
+    ],
+    [
+     "so-called \"'scientific'",
+     "so-called \"scientific\""
+    ],
+    [
+     "is: '\"This 'therefore'",
+     "is: \"This 'therefore'"
+    ],
+    [
+     "THE papers",
+     "The papers"
+    ],
+    [
+     "WE call",
+     "We call"
+    ],
+    [
+     "Lik FINE Set ose hay: THE modern",
+     "The modern"
+    ],
+    [
+     "Ill THE APPROACH TO THE SCEPTIC Sc",
+     "Sc"
+    ],
+    [
+     "THis essay",
+     "This essay"
+    ],
+    [
+     "HuMANLY",
+     "Humanly"
+    ],
+    [
+     "Vil\nA LETTER TO AN ANGLO-CATHOLIC FRIEND WE of",
+     "We of"
+    ],
+    [
+     "many Cases its",
+     "many cases its"
+    ],
+    [
+     "I write of a Catholic Press I write",
+     "I write"
+    ],
+    [
+     "\"Science I the enemy",
+     "\"Science is the enemy"
+    ],
+    [
+     "Tue education",
+     "The education"
+    ],
+    [
+     "Ir there",
+     "If there"
+    ]
+   ]
   },
   "aulen-christus-victor": {
    "title": "Christus Victor: An Historical Study of the Three Main Types of the Idea of the Atonement (1931)",
