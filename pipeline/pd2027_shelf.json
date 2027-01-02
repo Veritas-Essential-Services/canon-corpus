@@ -18,17 +18,12 @@
   "gag-snippy-and-snappy": "2027-01-01",
   "byington-mother-goose-fun": "2027-01-01",
   "christie-sittaford-mystery": "2027-01-01",
-  "buck-good-earth": "2027-01-01",
   "woolf-the-waves": "2027-01-01",
-  "remarque-road-back": "2027-01-01",
   "hammett-glass-key": "2027-01-01",
   "wodehouse-if-i-were-you": "2027-01-01",
   "burroughs-tarzan-the-invincible": "2027-01-01",
   "keene-secret-at-shadow-ranch": "2027-01-01",
-  "dixon-what-happened-at-midnight": "2027-01-01",
-  "obrien-without-my-cloak": "2027-01-01",
-  "richardson-dawns-left-hand": "2027-01-01",
-  "raynolds-brothers-in-the-west": "2027-01-01"
+  "dixon-what-happened-at-midnight": "2027-01-01"
  },
  "_read_first": {
   "williams-many-dimensions": "the record gives no date: which printing is it, and does it add anything (a later foreword)?",
@@ -94,14 +89,8 @@
   "christie-sittaford-mystery": [
    "christie"
   ],
-  "buck-good-earth": [
-   "buck"
-  ],
   "woolf-the-waves": [
    "woolf"
-  ],
-  "remarque-road-back": [
-   "remarque"
   ],
   "hammett-glass-key": [
    "hammett"
@@ -117,15 +106,6 @@
   ],
   "dixon-what-happened-at-midnight": [
    "dixon"
-  ],
-  "obrien-without-my-cloak": [
-   "brien"
-  ],
-  "richardson-dawns-left-hand": [
-   "richardson"
-  ],
-  "raynolds-brothers-in-the-west": [
-   "raynolds"
   ]
  },
  "standard_ebooks": {
@@ -149,17 +129,9 @@
    "agatha-christie/the-sittaford-mystery",
    "The Sittaford Mystery (London: Collins, 1931)"
   ],
-  "buck-good-earth": [
-   "pearl-s-buck/the-good-earth",
-   "The Good Earth (New York: John Day, 1931)"
-  ],
   "woolf-the-waves": [
    "virginia-woolf/the-waves",
    "The Waves (London: Hogarth Press, 1931)"
-  ],
-  "remarque-road-back": [
-   "erich-maria-remarque/the-road-back/a-w-wheen",
-   "The Road Back (tr. A. W. Wheen; Boston: Little, Brown, 1931)"
   ],
   "hammett-glass-key": [
    "dashiell-hammett/the-glass-key",
@@ -180,18 +152,6 @@
   "dixon-what-happened-at-midnight": [
    "franklin-w-dixon/what-happened-at-midnight",
    "What Happened at Midnight (New York: Grosset & Dunlap, 1931)"
-  ],
-  "obrien-without-my-cloak": [
-   "kate-obrien/without-my-cloak",
-   "Without My Cloak (London: Heinemann, 1931)"
-  ],
-  "richardson-dawns-left-hand": [
-   "dorothy-m-richardson/dawns-left-hand",
-   "Dawn's Left Hand (London: Duckworth, 1931)"
-  ],
-  "raynolds-brothers-in-the-west": [
-   "robert-raynolds/brothers-in-the-west",
-   "Brothers in the West (New York: Harper, 1931)"
   ]
  },
  "_se_authors": {
@@ -200,17 +160,12 @@
   "cather-shadows-on-the-rock": "Willa Cather",
   "detection-club-floating-admiral": "The Detection Club",
   "christie-sittaford-mystery": "Agatha Christie",
-  "buck-good-earth": "Pearl S. Buck",
   "woolf-the-waves": "Virginia Woolf",
-  "remarque-road-back": "Erich Maria Remarque",
   "hammett-glass-key": "Dashiell Hammett",
   "wodehouse-if-i-were-you": "P. G. Wodehouse",
   "burroughs-tarzan-the-invincible": "Edgar Rice Burroughs",
   "keene-secret-at-shadow-ranch": "Carolyn Keene",
-  "dixon-what-happened-at-midnight": "Franklin W. Dixon",
-  "obrien-without-my-cloak": "Kate O'Brien",
-  "richardson-dawns-left-hand": "Dorothy M. Richardson",
-  "raynolds-brothers-in-the-west": "Robert Raynolds"
+  "dixon-what-happened-at-midnight": "Franklin W. Dixon"
  },
  "_se_pins": {
   "ransome-swallowdale": {
@@ -253,14 +208,6 @@
    "commit": "71acaff6e254672f7c29fdbceed36ed7b2b609c9",
    "sha256": "414769b8b58cf9316065b5276a29aa621456e2ca276de6df7fa0d8ec64398253"
   },
-  "buck-good-earth": {
-   "repo": "pearl-s-buck_the-good-earth",
-   "title": "The Good Earth",
-   "year": 1931,
-   "author": "Pearl S. Buck",
-   "commit": "fdd9d5259d61668ec9941c772b6c73f7d8bd6c43",
-   "sha256": "a6b58e8025ee09f4576b8ee42b68b1aa2631ad0f3538b8b88e364bea6a6b4f00"
-  },
   "woolf-the-waves": {
    "repo": "virginia-woolf_the-waves",
    "title": "The Waves",
@@ -268,14 +215,6 @@
    "author": "Virginia Woolf",
    "commit": "a717211e7381aa116aaae5ba42a301c7aab0c19a",
    "sha256": "b56e3a799ddb7928f4748ec9f98611ad637af7919edca1fbbfbaf5fe490e408d"
-  },
-  "remarque-road-back": {
-   "repo": "erich-maria-remarque_the-road-back_a-w-wheen",
-   "title": "The Road Back",
-   "year": 1931,
-   "author": "Erich Maria Remarque",
-   "commit": "4c9e1a109856f27bf26d4b7520e3633d5e408e9e",
-   "sha256": "b9948aa155b3359a92ab15f0929c2112995bf05ebf27923c0669d263bda3f426"
   },
   "hammett-glass-key": {
    "repo": "dashiell-hammett_the-glass-key",
@@ -316,30 +255,6 @@
    "author": "Franklin W. Dixon",
    "commit": "b3e0848184e83200807b073775e64b28a58e1db2",
    "sha256": "242d7657e22c3df15ff863929ffcabf96601626e260b87bfcad9c9fae166b273"
-  },
-  "obrien-without-my-cloak": {
-   "repo": "kate-obrien_without-my-cloak",
-   "title": "Without My Cloak",
-   "year": 1931,
-   "author": "Kate O'Brien",
-   "commit": "834b2d49470bc1ae7fd1c206f68c132986477cff",
-   "sha256": "2b8a267ecdd2c1425d332b70a5b9649667a51a65b9cfa070c64991f1ff8475d7"
-  },
-  "richardson-dawns-left-hand": {
-   "repo": "dorothy-m-richardson_dawns-left-hand",
-   "title": "Dawn's Left Hand",
-   "year": 1931,
-   "author": "Dorothy M. Richardson",
-   "commit": "0aa439d3b0c0365c6679def5776e32bea9ed40fe",
-   "sha256": "367c8efd332d8d59cbd5f8719a9deec7a8d719c5e6b68fd139bf2028e54d9002"
-  },
-  "raynolds-brothers-in-the-west": {
-   "repo": "robert-raynolds_brothers-in-the-west",
-   "title": "Brothers in the West",
-   "year": 1931,
-   "author": "Robert Raynolds",
-   "commit": "8d96253f9f219bfe1b57a5fdf69863213ded6afd",
-   "sha256": "e84ae764b5fc3938c3325540d2cd13a07b9318b81871be8afdf9ca6c15ea1daf"
   }
  },
  "internet_archive": {

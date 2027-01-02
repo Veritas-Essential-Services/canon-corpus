@@ -23,11 +23,15 @@ release queue (wordhoard `apps/thewordhoard/data/release-queue.json`). This page
 
 ### 2 January
 
-- Standard Ebooks published seventeen books of 1931, not two. Fourteen more are pinned and built: *Shadows on the Rock* and
+- Standard Ebooks published seventeen books of 1931, not two. Nine more are pinned and built: *Shadows on the Rock* and
   *The Floating Admiral* (both on the house's list; they replace the raw scans), and, not on the list, *The Sittaford
-  Mystery*, *The Good Earth*, *The Waves*, *The Road Back*, *The Glass Key*, *If I Were You*, *Tarzan the Invincible*,
-  *The Secret at Shadow Ranch*, *What Happened at Midnight*, *Without My Cloak*, *Dawn's Left Hand*, *Brothers in the West*.
-  The seventeenth, Faulkner's *Sanctuary*, is left out until Adam says: it turns on a rape, and children use the Armarium.
+  Mystery*, *The Waves*, *The Glass Key*, *If I Were You*, *Tarzan the Invincible*, *The Secret at Shadow Ranch*, *What Happened
+  at Midnight*. The seventeenth, Faulkner's *Sanctuary*, is left out until Adam says: it turns on a rape, and children use the Armarium.
+- Held by Adam's rule of 2 January ("Nothing sexual or pornographic in the Armarium please"), not pinned until he says:
+  *The Good Earth* (Wang Lung's concubine from the tea house, the old lord's lust for a slave girl), *The Road Back* (the
+  soldiers' brothel), *Without My Cloak* (an affair with a harlot in Amsterdam), *Dawn's Left Hand* (Miriam's affair with
+  Hypo Wilson), *Brothers in the West* (Karin and David's affair). None is explicit; each has a sexual strand. Their Standard
+  Ebooks repositories are in git history (this branch's first commit of 2 January) if he wants any back.
 - archive.org unlocked most of its 1931 lending scans. Where several copies of one book are open, their OCR can be voted
   against each other (`pipeline/vote_scans.py`, books and copies in `pipeline/vote_scans.json`). Built that way, with the damaged
   lines read on the page images: *Waterless Mountain* (4 copies), *Calico Bush* (3), *Many Dimensions* and Belloc's *Essays of a
