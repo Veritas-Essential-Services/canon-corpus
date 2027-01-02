@@ -21,6 +21,16 @@ release queue (wordhoard `apps/thewordhoard/data/release-queue.json`). This page
   (`_rights_checked` says what each showed). Three stay held: *All Is Grist*, *The Floating Admiral*, and Shepard's
   *Wind in the Willows*; `_read_first` says why. No scan is proofread, so no room serves one yet.
 
+### 2 January
+
+- Standard Ebooks published seventeen books of 1931, not two. Fourteen more are pinned and built: *Shadows on the Rock* and
+  *The Floating Admiral* (both on the house's list; they replace the raw scans), and, not on the list, *The Sittaford
+  Mystery*, *The Good Earth*, *The Waves*, *The Road Back*, *The Glass Key*, *If I Were You*, *Tarzan the Invincible*,
+  *The Secret at Shadow Ranch*, *What Happened at Midnight*, *Without My Cloak*, *Dawn's Left Hand*, *Brothers in the West*.
+  The seventeenth, Faulkner's *Sanctuary*, is left out until Adam says: it turns on a rape, and children use the Armarium.
+- archive.org unlocked most of its 1931 lending scans. Where several copies of one book are open, their OCR can be voted
+  against each other.
+
 ## What happens without anyone
 
 - **The page.** `thewordhoard.com/opening.html` moves the 46 from "Opening next" to "Opened in 2027" by the

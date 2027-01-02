@@ -42440,5 +42440,257 @@
    "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
    "redistribute_whole": true
   }
+ },
+ "cather-shadows-on-the-rock": {
+  "title": "Shadows on the Rock (1931)",
+  "author": "Willa Cather",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "1985ca4d4972c8a640947541cdd999b403605eb3e899955acde384642511d09e",
+  "units": 1042,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "detection-club-floating-admiral": {
+  "title": "The Floating Admiral (1931)",
+  "author": "The Detection Club",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "a84145b6d65d16fcbb9404070329a79fffb93839062d4621d7dc57f7486dbb1d",
+  "units": 2086,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "christie-sittaford-mystery": {
+  "title": "The Sittaford Mystery (1931)",
+  "author": "Agatha Christie",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "414769b8b58cf9316065b5276a29aa621456e2ca276de6df7fa0d8ec64398253",
+  "units": 2988,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "buck-good-earth": {
+  "title": "The Good Earth (1931)",
+  "author": "Pearl S. Buck",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "a6b58e8025ee09f4576b8ee42b68b1aa2631ad0f3538b8b88e364bea6a6b4f00",
+  "units": 2350,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "woolf-the-waves": {
+  "title": "The Waves (1931)",
+  "author": "Virginia Woolf",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "b56e3a799ddb7928f4748ec9f98611ad637af7919edca1fbbfbaf5fe490e408d",
+  "units": 555,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "remarque-road-back": {
+  "title": "The Road Back (1931)",
+  "author": "Erich Maria Remarque",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "b9948aa155b3359a92ab15f0929c2112995bf05ebf27923c0669d263bda3f426",
+  "units": 2099,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "hammett-glass-key": {
+  "title": "The Glass Key (1931)",
+  "author": "Dashiell Hammett",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "76eb5e2b662a5caeb97fc931222979a1fa662275e084f8531cde885bb19b7265",
+  "units": 2460,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "wodehouse-if-i-were-you": {
+  "title": "If I Were You (1931)",
+  "author": "P. G. Wodehouse",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "481e96554e3fd046e04e94c9b9f69e4d26b62b78a952601ae14b3abb0990b194",
+  "units": 2919,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "burroughs-tarzan-the-invincible": {
+  "title": "Tarzan the Invincible (1931)",
+  "author": "Edgar Rice Burroughs",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "6f11f40849f2b7e296d321159b50eabc38fd6b698770f2e947d458f9dfc12395",
+  "units": 1507,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "keene-secret-at-shadow-ranch": {
+  "title": "The Secret at Shadow Ranch (1931)",
+  "author": "Carolyn Keene",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "639910c64e15b2bfbb6d91bb833504200a1d585d4f2c20733eae808dee1bc533",
+  "units": 1622,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "dixon-what-happened-at-midnight": {
+  "title": "What Happened at Midnight (1931)",
+  "author": "Franklin W. Dixon",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "242d7657e22c3df15ff863929ffcabf96601626e260b87bfcad9c9fae166b273",
+  "units": 1666,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "obrien-without-my-cloak": {
+  "title": "Without My Cloak (1931)",
+  "author": "Kate O'Brien",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "2b8a267ecdd2c1425d332b70a5b9649667a51a65b9cfa070c64991f1ff8475d7",
+  "units": 4089,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "richardson-dawns-left-hand": {
+  "title": "Dawn's Left Hand (1931)",
+  "author": "Dorothy M. Richardson",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "367c8efd332d8d59cbd5f8719a9deec7a8d719c5e6b68fd139bf2028e54d9002",
+  "units": 768,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
+ },
+ "raynolds-brothers-in-the-west": {
+  "title": "Brothers in the West (1931)",
+  "author": "Robert Raynolds",
+  "format": "standard-ebooks-xhtml",
+  "sha256": "e84ae764b5fc3938c3325540d2cd13a07b9318b81871be8afdf9ca6c15ea1daf",
+  "units": 2059,
+  "scheme": {
+   "citation": "division + paragraph (a numbered stanza at its own number)",
+   "resolution": "paragraph / stanza",
+   "apparatus": "SE's title page, imprint, colophon and uncopyright are not ingested; headings are labels, not units",
+   "honesty": "Standard Ebooks' proofread text, not a transcription of one printing: SE corrects against scans and modernizes some spelling and typography. Divisions are SE's marked sections, exact; paragraphs run within each division as SE sets them."
+  },
+  "rights": {
+   "license": "Public domain in the United States (first published 1931); Standard Ebooks' production dedicated to the public domain (CC0 1.0)",
+   "jurisdiction": "US. Outside the United States the author's life-plus term may still run.",
+   "redistribute_whole": true
+  }
  }
 }

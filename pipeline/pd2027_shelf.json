@@ -16,13 +16,24 @@
   "shepard-wind-in-the-willows": "2027-01-01",
   "rackham-the-chimes": "2027-01-01",
   "gag-snippy-and-snappy": "2027-01-01",
-  "byington-mother-goose-fun": "2027-01-01"
+  "byington-mother-goose-fun": "2027-01-01",
+  "christie-sittaford-mystery": "2027-01-01",
+  "buck-good-earth": "2027-01-01",
+  "woolf-the-waves": "2027-01-01",
+  "remarque-road-back": "2027-01-01",
+  "hammett-glass-key": "2027-01-01",
+  "wodehouse-if-i-were-you": "2027-01-01",
+  "burroughs-tarzan-the-invincible": "2027-01-01",
+  "keene-secret-at-shadow-ranch": "2027-01-01",
+  "dixon-what-happened-at-midnight": "2027-01-01",
+  "obrien-without-my-cloak": "2027-01-01",
+  "richardson-dawns-left-hand": "2027-01-01",
+  "raynolds-brothers-in-the-west": "2027-01-01"
  },
  "_read_first": {
   "williams-many-dimensions": "the record gives no date: which printing is it, and does it add anything (a later foreword)?",
   "williams-place-of-the-lion": "the record gives no date: which printing is it, and does it add anything (a later foreword)?",
   "chesterton-all-is-grist": "a second edition of 1933: does its title-page verso call it a reprint of the 1931 text, or are there essays added in 1933 (those wait until 2029)? READ 2027-01-01, STILL HELD: the verso says only 'First Published October 22nd 1931, Second Edition 1933', not whether anything was added, and the scan itself is marked 'pages missing'. Find a 1931 copy",
-  "detection-club-floating-admiral": "the record dates it 1931 by the work, not the printing: Simon Brett's foreword (2011) and other modern matter are not free READ 2027-01-01, STILL HELD: a Charter paperback of April 1980 from the Doubleday text, 'Copyright 1931, 1932'. No modern foreword, but what the 1932 American edition changed is not free until 2028. Find the 1931 Hodder",
   "butterfield-whig-interpretation": "a 1973 reprint: is it the 1931 text unaltered, with nothing added?",
   "songs-of-praise-enlarged": "catalogued 1925 but as long as the 1931 enlarged edition (942 images): which is it, which printing, and does any hymn carry a later copyright line?",
   "shepard-wind-in-the-willows": "is it the 1931 printing its uploader says? The coloured drawings and the 1933 Scribner matter are later READ 2027-01-01, STILL HELD: not a scan of the 1931 printing but a modern retyped e-book with the drawings dropped in. Its edition list ends at the 38th, 1931, but nothing shows which drawings come from that printing. Find a real scan",
@@ -33,16 +44,15 @@
   "williams-place-of-the-lion": "Faber's reset edition of 1952: 'First published in mcmxxxi by Victor Gollancz'. Same novel, no foreword or added matter in the front pages or contents. Not collated against the 1931 Gollancz (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
   "butterfield-whig-interpretation": "Pelican, 1973: 'First published by Bell 1931'; the preface is signed September 1931 and no later preface is listed. NOT free: the cover and the note on the author (leaf 1) (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
   "songs-of-praise-enlarged": "title page 'Enlarged Edition', Oxford, Humphrey Milford; its preface is the 1931 one. The words edition, an undated printing (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
-  "gag-snippy-and-snappy": "University of Minnesota Press facsimile, 2003: 'Copyright 1931 by Coward-McCann', renewed 1959. Her words and pictures are the 1931 book. NOT free: the Press's own title-page imprint and verso (leaves 2-4) (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)"
+  "gag-snippy-and-snappy": "University of Minnesota Press facsimile, 2003: 'Copyright 1931 by Coward-McCann', renewed 1959. Her words and pictures are the 1931 book. NOT free: the Press's own title-page imprint and verso (leaves 2-4) (title page and verso read from the scan by Claude, 2027-01-01; for Adam to confirm before any room serves it)",
+  "detection-club-floating-admiral": "Standard Ebooks' edition (its scan is a 1988 London reprint, lending only). Collated 2027-01-02 against the 1980 Charter paperback, which prints the 1932 American text: apart from scan noise and one stretch of Appendix I the Charter scan loses, the two agree, and neither has an American spelling among ten tested pairs, so no 1932 revision was found. SE puts it in the US public domain (Claude, 2027-01-02; for Adam to confirm)"
  },
  "_sha1": {
   "aristotle-ross-v3": "a1b3125dae56fabc4e6ccc5c0068e3cd1d4a3598",
   "williams-many-dimensions": "38c79915eddc1306c5f405d0e3e061fe31992b78",
   "williams-place-of-the-lion": "a99ac46cec05e789476db25806e047610dfa0b61",
   "knight-imperial-theme": "e0384f812a4cef8e1578753f4c55b49e5525b14d",
-  "cather-shadows-on-the-rock": "5d00168dbb13a6c7458483448da26c0877991cb0",
   "chesterton-all-is-grist": "b87f7ded2fea4051982acf925eba1234d00156f8",
-  "detection-club-floating-admiral": "0734e332dd8dafa152f92ebafc06f7f1f0b85ddc",
   "butterfield-whig-interpretation": "94ff7da7822b4d4e2a0d079fc24311f97687d64e",
   "songs-of-praise-enlarged": "e954708cc7630b3d9ddd6c339780eb6c433eace0"
  },
@@ -80,6 +90,42 @@
   ],
   "songs-of-praise-enlarged": [
    "dearmer"
+  ],
+  "christie-sittaford-mystery": [
+   "christie"
+  ],
+  "buck-good-earth": [
+   "buck"
+  ],
+  "woolf-the-waves": [
+   "woolf"
+  ],
+  "remarque-road-back": [
+   "remarque"
+  ],
+  "hammett-glass-key": [
+   "hammett"
+  ],
+  "wodehouse-if-i-were-you": [
+   "wodehouse"
+  ],
+  "burroughs-tarzan-the-invincible": [
+   "burroughs"
+  ],
+  "keene-secret-at-shadow-ranch": [
+   "keene"
+  ],
+  "dixon-what-happened-at-midnight": [
+   "dixon"
+  ],
+  "obrien-without-my-cloak": [
+   "brien"
+  ],
+  "richardson-dawns-left-hand": [
+   "richardson"
+  ],
+  "raynolds-brothers-in-the-west": [
+   "raynolds"
   ]
  },
  "standard_ebooks": {
@@ -90,11 +136,81 @@
   "sayers-five-red-herrings": [
    "dorothy-l-sayers/the-five-red-herrings",
    "The Five Red Herrings (London: Gollancz, 1931)"
+  ],
+  "cather-shadows-on-the-rock": [
+   "willa-cather/shadows-on-the-rock",
+   "Shadows on the Rock (New York: Knopf, 1931)"
+  ],
+  "detection-club-floating-admiral": [
+   "the-detection-club/the-floating-admiral",
+   "The Floating Admiral (London: Hodder & Stoughton, 1931)"
+  ],
+  "christie-sittaford-mystery": [
+   "agatha-christie/the-sittaford-mystery",
+   "The Sittaford Mystery (London: Collins, 1931)"
+  ],
+  "buck-good-earth": [
+   "pearl-s-buck/the-good-earth",
+   "The Good Earth (New York: John Day, 1931)"
+  ],
+  "woolf-the-waves": [
+   "virginia-woolf/the-waves",
+   "The Waves (London: Hogarth Press, 1931)"
+  ],
+  "remarque-road-back": [
+   "erich-maria-remarque/the-road-back/a-w-wheen",
+   "The Road Back (tr. A. W. Wheen; Boston: Little, Brown, 1931)"
+  ],
+  "hammett-glass-key": [
+   "dashiell-hammett/the-glass-key",
+   "The Glass Key (New York: Knopf, 1931)"
+  ],
+  "wodehouse-if-i-were-you": [
+   "p-g-wodehouse/if-i-were-you",
+   "If I Were You (New York: Doubleday, Doran, 1931)"
+  ],
+  "burroughs-tarzan-the-invincible": [
+   "edgar-rice-burroughs/tarzan-the-invincible",
+   "Tarzan the Invincible (Tarzana: Burroughs, 1931)"
+  ],
+  "keene-secret-at-shadow-ranch": [
+   "carolyn-keene/the-secret-at-shadow-ranch",
+   "The Secret at Shadow Ranch (New York: Grosset & Dunlap, 1931)"
+  ],
+  "dixon-what-happened-at-midnight": [
+   "franklin-w-dixon/what-happened-at-midnight",
+   "What Happened at Midnight (New York: Grosset & Dunlap, 1931)"
+  ],
+  "obrien-without-my-cloak": [
+   "kate-obrien/without-my-cloak",
+   "Without My Cloak (London: Heinemann, 1931)"
+  ],
+  "richardson-dawns-left-hand": [
+   "dorothy-m-richardson/dawns-left-hand",
+   "Dawn's Left Hand (London: Duckworth, 1931)"
+  ],
+  "raynolds-brothers-in-the-west": [
+   "robert-raynolds/brothers-in-the-west",
+   "Brothers in the West (New York: Harper, 1931)"
   ]
  },
  "_se_authors": {
   "ransome-swallowdale": "Arthur Ransome",
-  "sayers-five-red-herrings": "Dorothy L. Sayers"
+  "sayers-five-red-herrings": "Dorothy L. Sayers",
+  "cather-shadows-on-the-rock": "Willa Cather",
+  "detection-club-floating-admiral": "The Detection Club",
+  "christie-sittaford-mystery": "Agatha Christie",
+  "buck-good-earth": "Pearl S. Buck",
+  "woolf-the-waves": "Virginia Woolf",
+  "remarque-road-back": "Erich Maria Remarque",
+  "hammett-glass-key": "Dashiell Hammett",
+  "wodehouse-if-i-were-you": "P. G. Wodehouse",
+  "burroughs-tarzan-the-invincible": "Edgar Rice Burroughs",
+  "keene-secret-at-shadow-ranch": "Carolyn Keene",
+  "dixon-what-happened-at-midnight": "Franklin W. Dixon",
+  "obrien-without-my-cloak": "Kate O'Brien",
+  "richardson-dawns-left-hand": "Dorothy M. Richardson",
+  "raynolds-brothers-in-the-west": "Robert Raynolds"
  },
  "_se_pins": {
   "ransome-swallowdale": {
@@ -112,6 +228,118 @@
    "author": "Dorothy L. Sayers",
    "commit": "ec57c1dc4ddc05b6558360b7e140144cf0e621ea",
    "sha256": "d863b31d60c8483a5d13e28a74f3f56180460e22606288f40674854139976f51"
+  },
+  "cather-shadows-on-the-rock": {
+   "repo": "willa-cather_shadows-on-the-rock",
+   "title": "Shadows on the Rock",
+   "year": 1931,
+   "author": "Willa Cather",
+   "commit": "d33692aa728cc05557f785fdc79d4543517f6fdd",
+   "sha256": "1985ca4d4972c8a640947541cdd999b403605eb3e899955acde384642511d09e"
+  },
+  "detection-club-floating-admiral": {
+   "repo": "the-detection-club_the-floating-admiral",
+   "title": "The Floating Admiral",
+   "year": 1931,
+   "author": "The Detection Club",
+   "commit": "34a6b948e6b90dc9e383d4c7fef5f52cf0295f6c",
+   "sha256": "a84145b6d65d16fcbb9404070329a79fffb93839062d4621d7dc57f7486dbb1d"
+  },
+  "christie-sittaford-mystery": {
+   "repo": "agatha-christie_the-sittaford-mystery",
+   "title": "The Sittaford Mystery",
+   "year": 1931,
+   "author": "Agatha Christie",
+   "commit": "71acaff6e254672f7c29fdbceed36ed7b2b609c9",
+   "sha256": "414769b8b58cf9316065b5276a29aa621456e2ca276de6df7fa0d8ec64398253"
+  },
+  "buck-good-earth": {
+   "repo": "pearl-s-buck_the-good-earth",
+   "title": "The Good Earth",
+   "year": 1931,
+   "author": "Pearl S. Buck",
+   "commit": "fdd9d5259d61668ec9941c772b6c73f7d8bd6c43",
+   "sha256": "a6b58e8025ee09f4576b8ee42b68b1aa2631ad0f3538b8b88e364bea6a6b4f00"
+  },
+  "woolf-the-waves": {
+   "repo": "virginia-woolf_the-waves",
+   "title": "The Waves",
+   "year": 1931,
+   "author": "Virginia Woolf",
+   "commit": "a717211e7381aa116aaae5ba42a301c7aab0c19a",
+   "sha256": "b56e3a799ddb7928f4748ec9f98611ad637af7919edca1fbbfbaf5fe490e408d"
+  },
+  "remarque-road-back": {
+   "repo": "erich-maria-remarque_the-road-back_a-w-wheen",
+   "title": "The Road Back",
+   "year": 1931,
+   "author": "Erich Maria Remarque",
+   "commit": "4c9e1a109856f27bf26d4b7520e3633d5e408e9e",
+   "sha256": "b9948aa155b3359a92ab15f0929c2112995bf05ebf27923c0669d263bda3f426"
+  },
+  "hammett-glass-key": {
+   "repo": "dashiell-hammett_the-glass-key",
+   "title": "The Glass Key",
+   "year": 1931,
+   "author": "Dashiell Hammett",
+   "commit": "dc6c0f278e63945a696b3e9ee61176fdae9ae58f",
+   "sha256": "76eb5e2b662a5caeb97fc931222979a1fa662275e084f8531cde885bb19b7265"
+  },
+  "wodehouse-if-i-were-you": {
+   "repo": "p-g-wodehouse_if-i-were-you",
+   "title": "If I Were You",
+   "year": 1931,
+   "author": "P. G. Wodehouse",
+   "commit": "fcadfc5abfb70a2242bb5e5caa8220e0ad6d6a33",
+   "sha256": "481e96554e3fd046e04e94c9b9f69e4d26b62b78a952601ae14b3abb0990b194"
+  },
+  "burroughs-tarzan-the-invincible": {
+   "repo": "edgar-rice-burroughs_tarzan-the-invincible",
+   "title": "Tarzan the Invincible",
+   "year": 1931,
+   "author": "Edgar Rice Burroughs",
+   "commit": "9ea1158aa224957e0fd180fc2387129806ae8b79",
+   "sha256": "6f11f40849f2b7e296d321159b50eabc38fd6b698770f2e947d458f9dfc12395"
+  },
+  "keene-secret-at-shadow-ranch": {
+   "repo": "carolyn-keene_the-secret-at-shadow-ranch",
+   "title": "The Secret at Shadow Ranch",
+   "year": 1931,
+   "author": "Carolyn Keene",
+   "commit": "8ccb03879c093d9c213866b6c8dce87ce076ea24",
+   "sha256": "639910c64e15b2bfbb6d91bb833504200a1d585d4f2c20733eae808dee1bc533"
+  },
+  "dixon-what-happened-at-midnight": {
+   "repo": "franklin-w-dixon_what-happened-at-midnight",
+   "title": "What Happened at Midnight",
+   "year": 1931,
+   "author": "Franklin W. Dixon",
+   "commit": "b3e0848184e83200807b073775e64b28a58e1db2",
+   "sha256": "242d7657e22c3df15ff863929ffcabf96601626e260b87bfcad9c9fae166b273"
+  },
+  "obrien-without-my-cloak": {
+   "repo": "kate-obrien_without-my-cloak",
+   "title": "Without My Cloak",
+   "year": 1931,
+   "author": "Kate O'Brien",
+   "commit": "834b2d49470bc1ae7fd1c206f68c132986477cff",
+   "sha256": "2b8a267ecdd2c1425d332b70a5b9649667a51a65b9cfa070c64991f1ff8475d7"
+  },
+  "richardson-dawns-left-hand": {
+   "repo": "dorothy-m-richardson_dawns-left-hand",
+   "title": "Dawn's Left Hand",
+   "year": 1931,
+   "author": "Dorothy M. Richardson",
+   "commit": "0aa439d3b0c0365c6679def5776e32bea9ed40fe",
+   "sha256": "367c8efd332d8d59cbd5f8719a9deec7a8d719c5e6b68fd139bf2028e54d9002"
+  },
+  "raynolds-brothers-in-the-west": {
+   "repo": "robert-raynolds_brothers-in-the-west",
+   "title": "Brothers in the West",
+   "year": 1931,
+   "author": "Robert Raynolds",
+   "commit": "8d96253f9f219bfe1b57a5fdf69863213ded6afd",
+   "sha256": "e84ae764b5fc3938c3325540d2cd13a07b9318b81871be8afdf9ca6c15ea1daf"
   }
  },
  "internet_archive": {
@@ -135,20 +363,10 @@
    "The Imperial Theme (London: Oxford University Press, 1931)",
    "2015.173564.The-Imperial-Theme-Further-Interpretations-Of-Shakespeares-Tragedies-Including-The-Roman-Plays_djvu.txt"
   ],
-  "cather-shadows-on-the-rock": [
-   "shadowsonrock00cath_1",
-   "Shadows on the Rock (New York: Knopf, 1931, first edition)",
-   "shadowsonrock00cath_1_djvu.txt"
-  ],
   "chesterton-all-is-grist": [
    "in.ernet.dli.2015.86879",
    "All Is Grist (London: Methuen, 1931; this scan catalogued as the second edition, 1933)",
    "2015.86879.All-Is-Grist-A-Book-Of-Essays-Second-Edition_djvu.txt"
-  ],
-  "detection-club-floating-admiral": [
-   "floating-admiral-mystery-club",
-   "The Floating Admiral (London: Hodder & Stoughton, 1931)",
-   "Floating Admiral_Mystery Club multi-author_djvu.txt"
   ],
   "butterfield-whig-interpretation": [
    "whiginterpretationofhistory",
