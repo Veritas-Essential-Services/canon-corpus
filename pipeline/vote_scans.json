@@ -1,0 +1,747 @@
+{
+ "_about": "Recipes for pipeline/vote_scans.py: which copies of which printing, where its chapters begin. No text.",
+ "books": {
+  "armer-waterless-mountain": {
+   "title": "Waterless Mountain (1931)",
+   "author": "Laura Adams Armer",
+   "printing": "New York: Longmans, Green, 1931 (printings of 1931 to 1938 from the same plates)",
+   "copies": [
+    [
+     "waterlessmountai0000arme_l2c7",
+     null,
+     "d72119aeb63880d8cb69843a97b5a190e2900d0e01157c6a8cc40b0b13aa7860"
+    ],
+    [
+     "waterlessmountai00arme",
+     null,
+     "984ade54f135dedbc8afd9207d1f752d46f465d8aaf958fea482a15309ecb3f8"
+    ],
+    [
+     "bwb_P9-DBH-160",
+     null,
+     "b89086e83ee9f0270ab7030a5ae73e4d0c540dc40ac0d5088613dcba35f45f57"
+    ],
+    [
+     "bwb_S0-BKQ-619",
+     null,
+     "1a5f22e84ff4e126a64cc5d4cd44c80da06b07599dd25a13eb8617e3fefc0b29"
+    ]
+   ],
+   "leaves": [
+    12,
+    261
+   ],
+   "chapters": [
+    [
+     12,
+     "Foreword",
+     "In August 1924,"
+    ],
+    [
+     18,
+     "Chapter I: The Friends of Younger Brother",
+     "In the month"
+    ],
+    [
+     26,
+     "Chapter II: Yellow Beak",
+     "When Younger Brother"
+    ],
+    [
+     32,
+     "Chapter III: Spring Pollen",
+     "Elder Brother riding"
+    ],
+    [
+     42,
+     "Chapter IV: A New Song",
+     "Younger Brother and"
+    ],
+    [
+     49,
+     "Chapter V: A Friend in Need",
+     "\"But Grandfather, I"
+    ],
+    [
+     54,
+     "Chapter VI: The First Spinner",
+     "The gray tiger"
+    ],
+    [
+     58,
+     "Chapter VII: The Young Daughter of Hasteen Sani",
+     "Hasteen Sani was"
+    ],
+    [
+     66,
+     "Chapter VIII: The Trail of Beauty",
+     "Ever since Younger"
+    ],
+    [
+     72,
+     "Chapter IX: The Basket Ceremony",
+     "For days the"
+    ],
+    [
+     78,
+     "Chapter X: The Pack Rat",
+     "It was certainly"
+    ],
+    [
+     87,
+     "Chapter XI: Christmas at the Trading Post",
+     "Mother took"
+    ],
+    [
+     94,
+     "Chapter XII: The Giant Dragon Fly",
+     "Three winters"
+    ],
+    [
+     101,
+     "Chapter XIII: Water from the Pool",
+     "As the giant"
+    ],
+    [
+     107,
+     "Chapter XIV: The Dance of the Maidens",
+     "The full moon"
+    ],
+    [
+     113,
+     "Chapter XV: The Dark Wind",
+     "Something was"
+    ],
+    [
+     120,
+     "Chapter XVI: Westward Bound",
+     "Mile after"
+    ],
+    [
+     128,
+     "Chapter XVII: Adventures of the Pinto",
+     "\"Hurray for"
+    ],
+    [
+     137,
+     "Chapter XVIII: Secrets to Share",
+     "Younger Brother's spirits"
+    ],
+    [
+     142,
+     "Chapter XIX: Beautiful under the Cottonwoods",
+     "In the freshness"
+    ],
+    [
+     151,
+     "Chapter XX: The Western Mountain",
+     "For four days"
+    ],
+    [
+     157,
+     "Chapter XXI: Exit the Pinto, Enter the Fire Horse",
+     "In the morning"
+    ],
+    [
+     165,
+     "Chapter XXII: By the Wide Waters of the West",
+     "The Big Man's sister"
+    ],
+    [
+     175,
+     "Chapter XXIII: Story of the Western Clans",
+     "When morning"
+    ],
+    [
+     183,
+     "Chapter XXIV: The Movie Hero Speaks",
+     "During four"
+    ],
+    [
+     187,
+     "Chapter XXV: The House Dedication",
+     "At home again"
+    ],
+    [
+     196,
+     "Chapter XXVI: On the Mountain Top",
+     "As the company"
+    ],
+    [
+     205,
+     "Chapter XXVII: The Pack Rat’s Nest",
+     "Once more"
+    ],
+    [
+     211,
+     "Chapter XXVIII: Four Pots in a Cave",
+     "At the trading"
+    ],
+    [
+     221,
+     "Chapter XXIX: Come on the Trail of Song",
+     "In the meantime"
+    ],
+    [
+     227,
+     "Chapter XXX: The Sand Painting of the Whirling Logs",
+     "On the morning"
+    ],
+    [
+     232,
+     "Chapter XXXI: The Dance of the Yays",
+     "The night was"
+    ],
+    [
+     237,
+     "Chapter XXXII: The Song in Their Hearts",
+     "Again the month"
+    ],
+    [
+     248,
+     "Chapter XXXIII: The Deep Below",
+     "Day after day the"
+    ],
+    [
+     255,
+     "Chapter XXXIV: Carrying On",
+     "Sheep shearing"
+    ]
+   ],
+   "skip": [
+    14,
+    15,
+    16,
+    17,
+    38,
+    46,
+    62,
+    74,
+    82,
+    118,
+    132,
+    148,
+    162,
+    172,
+    178,
+    192,
+    216,
+    240,
+    252
+   ],
+   "everywhere": {
+    "\\bpi(fi|n)on": "piñon"
+   },
+   "fix": [
+    [
+     66,
+     "made a a to new",
+     "made a new"
+    ],
+    [
+     93,
+     "dar\\",
+     "dark"
+    ],
+    [
+     93,
+     "<^A",
+     "A"
+    ],
+    [
+     94,
+     "had ) TY, reached",
+     "had reached"
+    ],
+    [
+     164,
+     "Exir rHE Timo, EmER ruE fire horse 129",
+     ""
+    ],
+    [
+     189,
+     "«May",
+     "\"May"
+    ],
+    [
+     211,
+     "Younger 7 Ae Brother",
+     "Younger Brother"
+    ],
+    [
+     221,
+     "and s posse",
+     "and his posse"
+    ],
+    [
+     233,
+     "<-And",
+     "And"
+    ],
+    [
+     235,
+     "c. As",
+     "As"
+    ],
+    [
+     248,
+     "struck i their",
+     "struck their"
+    ],
+    [
+     187,
+     "in the HOME again in the early autumn, Younger little",
+     "in the little"
+    ]
+   ]
+  },
+  "field-calico-bush": {
+   "title": "Calico Bush (1931)",
+   "author": "Rachel Field",
+   "printing": "New York: Macmillan, 1931",
+   "copies": [
+    [
+     "calicobush0000rach",
+     null,
+     "be125154b0e04f92a57b44e2843d9273f8ec809c1777af45266af9fd56fc2003"
+    ],
+    [
+     "bwb_Y0-BUJ-736",
+     null,
+     "47b14fc8065538f71b97e52713c1b57595b707643649715a094471264bf1f922"
+    ],
+    [
+     "calicobush0000lewi",
+     null,
+     "66206656860a51ea2761018d93d64dc17f13e8bafd776709d59a2b0efc246c82"
+    ]
+   ],
+   "leaves": [
+    14,
+    236
+   ],
+   "heads": [
+    "Summer",
+    "Fall",
+    "Winter",
+    "Spring",
+    "Calico Bush"
+   ],
+   "chapters": [
+    [
+     14,
+     "Maypole Point"
+    ],
+    [
+     20,
+     "Part I: Summer",
+     "1743 and a fine"
+    ],
+    [
+     86,
+     "Part II: Fall",
+     "It was the first"
+    ],
+    [
+     136,
+     "Part III: Winter",
+     "Ethan and Timothy"
+    ],
+    [
+     184,
+     "Part IV: Spring",
+     "The spring thaw"
+    ]
+   ],
+   "skip": [
+    94,
+    95,
+    134,
+    135,
+    165,
+    182,
+    183,
+    221
+   ],
+   "everywhere": {
+    "Grand'm[éeèi]+re": "Grand'mère",
+    "(?<=\\w)'s-": "'s-",
+    "\\b0['\\\"](?=\\s|$)": "o'",
+    "\\bo\\\"(?=\\s\\w)": "o'",
+    "(^|\\s)[\\\"']+tan'(?=\\s)": "\\1\"an'",
+    "(^|\\s)\\\"?'?\\\"'?an['\\\"](?=\\s)": "\\1\"an'",
+    "No[ée]l": "Noël",
+    "[Bb]ient\\w+t(?=[.,])": "bientôt",
+    "\\btant\\w+t(?=[.,])": "tantôt",
+    "VOinct": "L'Oinct",
+    "\\beyés\\b": "eyes",
+    "°T(?='?\\w)": "'T",
+    "déja": "déjà",
+    "\\bcom in'": "comin'",
+    "patch in'": "patchin'",
+    "fir in'": "firin'",
+    "\"T'was": "\"'Twas",
+    "\"T'ain't": "\"'Tain't",
+    "T'would": "'Twould",
+    "T'won't": "'Twon't",
+    "T'wasn't": "'Twasn't",
+    "Tls vont": "Ils vont"
+   }
+  },
+  "williams-many-dimensions": {
+   "title": "Many Dimensions (1931)",
+   "author": "Charles Williams",
+   "printing": "Grand Rapids: Eerdmans, printed 1965, from the plates of 1949; and Faber's of 1947. First published by Gollancz, 1931",
+   "copies": [
+    [
+     "manydimensions00will",
+     null,
+     "44bd3e32513e609fd13dbe71b74081f2b646abde23c38d8ccd54c23476ceba3e"
+    ],
+    [
+     "manydimensions0000char_w1t8",
+     null,
+     "df93d65b31a543c2fea37230a5b616d131e91217a728a4228382990df79135f3"
+    ],
+    [
+     "bwb_KV-421-784",
+     null,
+     "8215ac55bbef9995f8138c520b44f8d4b20334606e263d86e08e69e2c87f9f68"
+    ],
+    [
+     "in.ernet.dli.2015.182225",
+     null,
+     "daff5d4adbc8b15bd664610995118a4073b6e752cb8eb866b6cd25f91fc888e7"
+    ]
+   ],
+   "leaves": [
+    12,
+    283
+   ],
+   "chapters": [
+    [
+     12,
+     "Chapter I: The Stone",
+     "\"Do you"
+    ],
+    [
+     23,
+     "Chapter II: The Pupil of Organic Law",
+     "\"You ought"
+    ],
+    [
+     43,
+     "Chapter III: The Tale of the End of Desire",
+     "When Miss"
+    ],
+    [
+     57,
+     "Chapter IV: Vision in the Stone",
+     "Lord Arglay spent"
+    ],
+    [
+     70,
+     "Chapter V: The Loss of a Type",
+     "Nor was"
+    ],
+    [
+     92,
+     "Chapter VI: The Problem of Time",
+     "Sir Giles"
+    ],
+    [
+     108,
+     "Chapter VII: The Miracles at Rich",
+     "Half-way down"
+    ],
+    [
+     121,
+     "Chapter VIII: The Conference",
+     "The room"
+    ],
+    [
+     132,
+     "Chapter IX: The Action of Lord Arglay",
+     "Lord Arglay, insisting"
+    ],
+    [
+     149,
+     "Chapter X: The Appeal of the Mayor of Rich",
+     "Oliver Doncaster"
+    ],
+    [
+     164,
+     "Chapter XI: The First Refusal of Chloe Burnett",
+     "Chloe's chief"
+    ],
+    [
+     179,
+     "Chapter XII: National Transport",
+     "The General"
+    ],
+    [
+     194,
+     "Chapter XIII: The Refusal of Lord Arglay",
+     "\"Wandsworth?\" Professor"
+    ],
+    [
+     214,
+     "Chapter XIV: The Second Refusal of Chloe Burnett",
+     "Lord Arglay asserted"
+    ],
+    [
+     226,
+     "Chapter XV: The Possessiveness of Mr. Frank Lindsay",
+     "Neither"
+    ],
+    [
+     240,
+     "Chapter XVI: The Discovery of Sir Giles Tumulty",
+     "The same"
+    ],
+    [
+     252,
+     "Chapter XVII: The Judgement of Lord Arglay",
+     "Twenty-four hours"
+    ],
+    [
+     268,
+     "Chapter XVIII: The Process of Organic Law",
+     "Cecilia Sheldrake"
+    ]
+   ],
+   "skip": [],
+   "loose": [
+    "in.ernet.dli.2015.182225"
+   ],
+   "long_dash": true
+  },
+  "williams-place-of-the-lion": {
+   "title": "The Place of the Lion (1931)",
+   "author": "Charles Williams",
+   "printing": "London: Faber, 1952. First published by Gollancz, 1931",
+   "copies": [
+    [
+     "in.ernet.dli.2015.225993",
+     null,
+     "1f6af53f3a598a147e2c065549981fbcc6b76ce94e34eebeebb1618cebea3c86"
+    ]
+   ],
+   "leaves": [
+    5,
+    210
+   ],
+   "chapters": [
+    [
+     5,
+     "Chapter I: The Lioness"
+    ]
+   ],
+   "skip": []
+  },
+  "butterfield-whig-interpretation": {
+   "title": "The Whig Interpretation of History (1931)",
+   "author": "Herbert Butterfield",
+   "printing": "London: Bell, 1931 (a later printing from the same plates), against the Pelican of 1973",
+   "copies": [
+    [
+     "whiginterpretati0000butt",
+     null,
+     "0fb6eae89a123aec4a4b2f69684c26ffb1101ee3ab2230546a52669df1953836"
+    ],
+    [
+     "whiginterpretationofhistory",
+     null,
+     "c53c52fb8e749d2daf6553bfd6ff58ade2a1e1f9d91c4b12dfd5eefe32a373e0"
+    ]
+   ],
+   "leaves": [
+    8,
+    145
+   ],
+   "chapters": [
+    [
+     8,
+     "Preface"
+    ],
+    [
+     12,
+     "I. Introduction"
+    ],
+    [
+     20,
+     "II. The Underlying Assumption"
+    ],
+    [
+     45,
+     "III. The Historical Process"
+    ],
+    [
+     75,
+     "IV. History and Judgments of Value"
+    ],
+    [
+     101,
+     "V. The Art of the Historian"
+    ],
+    [
+     118,
+     "VI. Moral Judgments in History"
+    ]
+   ],
+   "heads": [
+    "Whig Interpretation of History",
+    "Preface",
+    "The Underlying Assumption",
+    "The Historical Process",
+    "History and Judgments of Value",
+    "The Art of the Historian",
+    "Moral Judgments in History",
+    "Introduction"
+   ],
+   "skip": [
+    10,
+    11
+   ]
+  },
+  "belloc-essays-of-a-catholic": {
+   "title": "Essays of a Catholic Layman in England (1931)",
+   "author": "Hilaire Belloc",
+   "printing": "London: Sheed & Ward, July 1931",
+   "copies": [
+    [
+     "essaysofcatholic0000hila_u9o4",
+     null,
+     "46d61f03adefc8fda6e38b255a23ae71fc779d6f079793f4c5c2c6a317ea81a1"
+    ],
+    [
+     "essaysofcatholic0000bell",
+     null,
+     "187c401662298a036943aa9fbb3e00ac4c5e16c9839e46781adac881dc597cac"
+    ],
+    [
+     "essaysofcatholic0000hila_s3l9",
+     null,
+     "237daa17789a2426788538d2097f2ee089fc5c88c74f3939dc5df22f25bfca9d"
+    ]
+   ],
+   "leaves": [
+    12,
+    326
+   ],
+   "chapters": [
+    [
+     12,
+     "Preface"
+    ],
+    [
+     16,
+     "I. The New Paganism"
+    ],
+    [
+     32,
+     "II. On Usury"
+    ],
+    [
+     52,
+     "III. The Approach to the Sceptic"
+    ],
+    [
+     68,
+     "IV. The Catholic Church and the Modern State"
+    ],
+    [
+     92,
+     "V. The Conversion of England"
+    ],
+    [
+     128,
+     "VI. The Counter-Attack Through History"
+    ],
+    [
+     156,
+     "VII. A Letter to an Anglo-Catholic Friend"
+    ],
+    [
+     164,
+     "VIII. On Legend"
+    ],
+    [
+     180,
+     "IX. The Faith Through the Press"
+    ],
+    [
+     198,
+     "X. Science as the Enemy of Truth"
+    ],
+    [
+     242,
+     "XI. The Schools"
+    ],
+    [
+     262,
+     "XII. The Revival of Latin"
+    ],
+    [
+     270,
+     "XIII. An Article of Mr. Haldane’s"
+    ],
+    [
+     290,
+     "XIV. The Faith and Industrial Capitalism"
+    ],
+    [
+     304,
+     "XV. A Letter to Dean Inge"
+    ],
+    [
+     312,
+     "XVI. The Two Cultures of the West"
+    ]
+   ],
+   "skip": [
+    31,
+    155
+   ],
+   "heads": [
+    "Essays of a Catholic"
+   ],
+   "notes": true,
+   "everywhere": {
+    "manceuv": "manœuv",
+    "minutiz": "minutiæ",
+    "\\bJiil": "Jül",
+    "Konigsm": "Königsm",
+    "Weizsacher": "Weizsacher"
+   }
+  },
+  "aulen-christus-victor": {
+   "title": "Christus Victor: An Historical Study of the Three Main Types of the Idea of the Atonement (1931)",
+   "author": "Gustaf Aulén, tr. A. G. Hebert",
+   "printing": "London: S.P.C.K.; New York: Macmillan, 1931",
+   "copies": [
+    [
+     "christusvictor0000gust_y6q7",
+     null,
+     "5ec99f1d5e6d7d32b35c900a45f44f5fe359fb88695b2b94ca726349c4749244"
+    ]
+   ],
+   "leaves": [
+    8,
+    184
+   ],
+   "chapters": [
+    [
+     8,
+     "Translator’s Preface"
+    ]
+   ],
+   "skip": [
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ }
+}

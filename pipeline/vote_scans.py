@@ -1,0 +1,531 @@
+#!/usr/bin/env python3
+"""Several scans of one printing, voted against each other word by word -> a working text.
+
+    python3 pipeline/vote_scans.py --fetch <slug>|all    # each copy's OCR (djvu.xml) -> data/corpus/votes/ (gitignored)
+    python3 pipeline/vote_scans.py <slug>|all            # -> data/unscanned/<slug>.unscanned.json.gz (committed)
+    python3 pipeline/vote_scans.py --check <slug>|all    # the committed file is what the copies give
+    python3 pipeline/vote_scans.py --report <slug>       # where the copies could not settle it; writes nothing
+
+Books and copies: pipeline/vote_scans.json. Each copy is the Internet Archive's OCR of a different physical
+copy of the SAME setting of type, so the pages and lines match and the scanning errors do not. Rules:
+
+1. Running heads go: leading lines of a page that are mostly capitals, a bare folio or the title, and a folio alone at the foot.
+2. Leaves are paired by their words, never by number.
+3. On each page the copies are aligned on letters only. Where every copy prints the same token, it stands. In
+   between, each copy's whole reading votes (case, stops and quotation marks included). Most votes wins; a tie goes to
+   the reading whose words are all known words; a tie still open keeps the base's reading and is counted `unsettled`.
+   A copy that lost whole lines there does not vote. When no whole reading has two votes the readings of the commonest length vote token by token.
+4. A paragraph begins where most copies indent the line. Indented lines in a run that stop short of the right margin
+   are verse, kept as one unit with " / ".
+5. A hyphen at a line's end goes, unless the book prints the word with its hyphen elsewhere.
+6. Quotation marks are made curly by position. Nothing is typed in by hand except a row in `fix` (leaf, wrong, right)
+   or `everywhere` (pattern, replacement): scan dirt, and letters read on the page image.
+7. Two words run together, one of them the, of, a, to, in, is, it, and, was, that, for, with: parted, if in one way only.
+
+Chapters are named in the config: [leaf, label, opening words], with the leaf of the first copy; the opening words are
+given where the printed initial is an ornament no OCR reads (each read on the page image). Footnotes: lines set in smaller
+type at the foot of a page (`notes: true`) ride on the unit as `notes`.
+prov: 2027-01-02 claude-opus-5-6 drafted; fable_review: pending.
+"""
+import collections, difflib, gzip, hashlib, html, io, json, os, re, statistics, sys, urllib.parse, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+COPIES = os.path.join(ROOT, "data", "corpus", "votes")
+OUT = os.path.join(ROOT, "data", "unscanned")
+CONFIG = os.path.join(HERE, "vote_scans.json")
+WORDS_URL = "https://raw.githubusercontent.com/dwyl/english-words/master/words_alpha.txt"   # Unlicense; as proof_charles.py
+
+Line = collections.namedtuple("Line", "x0 y0 x1 y1 h toks")
+STRAIGHT = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "„": '"', "ʼ": "'", "`": "'", "´": "'", "–": "—", "ﬁ": "fi", "ﬂ": "fl", "¬": "-", "•": "", "■": ""})
+key = lambda t: re.sub(r"[^a-z0-9à-ÿ]", "", t.lower()) or t
+
+
+SMALL = {"the", "of", "a", "to", "in", "is", "it", "and", "was", "that", "for", "with", "don't"}
+SOFT = "\x01"                                            # a line's end inside a word: "pro-<SOFT>duce"
+I_READ_AS = [(r"(?:T|J|!|\||1)(?=\s|$)", "I"), (r"[PT1l]['l]?ll?(?=\s|$)", "I'll"), (r"[PT1]'?d(?=\s|$)", "I'd"), (r"[PT1]'?ve(?=\s|$)", "I've"),
+             (r"[PT1]'?m(?=\s|$)", "I'm"), (r"[TYl1]([fsnt])(?=\s|$)", r"I\1")]        # a capital I is what these scans misread most
+
+
+def split_tokens(words, read_as=()):
+    s = " ".join(words).translate(STRAIGHT).replace("--", "—").replace("…", "...")
+    s = re.sub(r"(?<=[\s.,?!])' '(?=[\s\w]|$)|^' '(?=\w)", '"', re.sub(r"''", '"', s))
+    s = re.sub(r"(^|\s)[\"'*°]*\*[\"'*°]*(?=\w)", r'\1"', s)
+    s = re.sub(r'""+', '"', s)
+    for bad, good in read_as:
+        s = re.sub(bad, good, s)
+    s = re.sub(r"(?<=\w)\s+([;:!?]['\"]*)(?=\s|$)", r"\1", s)
+    s = re.sub(r"(?<=\S')\s+\"(?=\s|$)", '"', s)
+    s = re.sub(r"\s*\.(?:\s*\.){2,}", lambda m: (". …" if m.group(0).count(".") > 3 else "…"), s)
+    s = re.sub(r"…(?=\w)", "… ", s)
+    for bad, good in I_READ_AS:
+        s = re.sub(r"(^|\s)([\"'*]*)" + bad, r"\1\2" + good, s)
+    return re.sub(r"\s*—+\s*", " — ", s).split()
+
+
+def read_copy(path, read_as=()):
+    """[[Line]] per leaf."""
+    out = []
+    with open(path, encoding="utf-8", errors="replace") as f:
+        src = f.read()
+    for page in src.split("<OBJECT")[1:]:
+        rows = []
+        for body in re.findall(r"<LINE[^>]*>(.*?)</LINE>", page, re.S):
+            ws = [([int(v) for v in c.split(",")[:4]], html.unescape(t).strip())
+                  for c, t in re.findall(r'<WORD coords="([^"]+)"[^>]*>([^<]*)</WORD>', body)]
+            ws = [w for w in ws if w[1]]
+            toks = split_tokens([w[1] for w in ws], read_as)
+            if toks:
+                hs = [b[1] - b[3] for b, _ in ws]
+                rows.append(Line(ws[0][0][0], min(b[3] for b, _ in ws), ws[-1][0][2], max(b[1] for b, _ in ws),
+                                 statistics.median(hs), toks))
+        out.append(rows)
+    return out
+
+
+def caps(line):
+    s = re.sub(r"[^A-Za-z]", "", " ".join(line.toks))
+    return sum(c.isupper() for c in s) / len(s) if s else 1.0
+
+
+def junk(line):
+    """A picture read as letters: nearly every token one or two characters, or not letters at all."""
+    bits = [re.sub(r"[^\w]", "", t) for t in line.toks]
+    return len(bits) > 2 and sum(len(b) < 3 or not b.isalpha() for b in bits) >= 0.8 * len(bits) and not re.search(r"[a-z]{4}", " ".join(bits))
+
+
+def strip_furniture(rows, head=None, titles=()):
+    """Rule 1."""
+    rows = list(rows)
+    n = 0
+    bare = lambda s: re.sub(r"[^a-z]", "", s.lower())
+    like = lambda l: len(l.toks) < 14 and any(difflib.SequenceMatcher(None, bare(" ".join(l.toks)), x).ratio() > 0.72 for x in titles)
+    rows = [l for l in rows if not junk(l)]
+    for k in range(1, min(6, len(rows))):                # a vignette read as letters, then the running head
+        if caps(rows[k]) > 0.7 and any(x and x in bare(" ".join(rows[k].toks)) for x in titles) and not any(len(l.toks) > 6 for l in rows[:k]):
+            rows = rows[k:]; break
+    while rows and n < 6 and (caps(rows[0]) > 0.6 or len("".join(rows[0].toks)) < 3
+                              or (n < 2 and like(rows[0])) or (head and re.search(head, " ".join(rows[0].toks)))):
+        rows.pop(0); n += 1
+    while rows and not re.search(r"[A-Za-z]{2}", " ".join(rows[-1].toks)):
+        rows.pop()
+    return rows
+
+
+def grams(rows):
+    t = [key(w) for l in rows for w in l.toks]
+    return {tuple(t[i:i + 3]) for i in range(len(t) - 2)}
+
+
+def pair(base, other, near=14):
+    """Rule 2: {base leaf: other leaf}."""
+    gb, go = [grams(p) for p in base], [grams(p) for p in other]
+    out, shift = {}, 0
+    for i, g in enumerate(gb):
+        if len(g) < 8:
+            continue
+        best = max(((len(g & go[j]), j) for j in range(max(0, i + shift - near), min(len(go), i + shift + near + 1))), default=(0, 0))
+        if best[0] >= 0.25 * len(g):
+            out[i] = best[1]; shift = best[1] - i
+    return out
+
+
+def spans(base, whole):
+    """Rule 2 for a copy of ANOTHER setting: {base leaf: (from, to)} in its running tokens, by five-word runs each book has once."""
+    ks = [key(t) for t in whole]
+    def once(k):
+        c = collections.Counter(tuple(k[i:i + 5]) for i in range(len(k) - 4))
+        return {tuple(k[i:i + 5]): i for i in range(len(k) - 4) if c[tuple(k[i:i + 5])] == 1}
+    where, out = once(ks), {}
+    for leaf, toks in base.items():
+        k = [key(t) for t in toks]
+        hits = [(i, where[tuple(k[i:i + 5])]) for i in range(len(k) - 4) if tuple(k[i:i + 5]) in where]
+        if len(hits) < 0.2 * len(k):
+            continue
+        mid = statistics.median(j - i for i, j in hits)
+        hits = [(i, j) for i, j in hits if abs(j - i - mid) < 60]
+        if hits:
+            out[leaf] = (max(0, hits[0][1] - hits[0][0]), min(len(ks), hits[-1][1] + len(k) - hits[-1][0]))
+    return out
+
+
+def indents(rows, lo, hi):
+    """Which lines of a page start to the right of their neighbours' margin (a skewed page has a sloping one)."""
+    flags = []
+    width = statistics.median([l.x1 - l.x0 for l in rows]) if rows else 1
+    for i, l in enumerate(rows):
+        near = sorted(m.x0 for m in rows[max(0, i - 5):i + 6])
+        margin = near[len(near) // 4]
+        flags.append(lo * width < l.x0 - margin < hi * width)
+    return flags
+
+
+def small_type(rows):
+    """The first line of the footnotes, or len(rows): the run of lines at the foot whose letters are narrower than the page's."""
+    wide = [(l.x1 - l.x0) / max(1, len(" ".join(l.toks))) if len(" ".join(l.toks)) > 24 else None for l in rows]
+    body = [w for w in wide if w]
+    if len(body) < 6:
+        return len(rows)
+    top = statistics.median(body[:max(4, len(body) // 3)])
+    at = len(rows)
+    for i in range(len(rows) - 1, 2, -1):
+        if wide[i] is not None:
+            if wide[i] > 0.91 * top: break
+            at = i
+    return at
+
+
+def flat(rows, cfg):
+    toks, starts, ends = [], [], []
+    ind = indents(rows, cfg.get("indent", 0.018), 0.6)
+    right = statistics.quantiles([l.x1 for l in rows], n=4)[2] if len(rows) > 1 else 0
+    for l, f in zip(rows, ind):
+        short = l.x1 < right - 0.05 * max(1, right - min(r.x0 for r in rows))
+        for k, t in enumerate(l.toks):
+            toks.append(t); starts.append((k == 0, f and k == 0)); ends.append((k == len(l.toks) - 1, short))
+    return soften(toks, starts, ends)
+
+
+def soften(toks, starts, ends):
+    """Rejoin the words a line's end cut in two, marking the place."""
+    out = ([], [], [])
+    for t, s, e in zip(toks, starts, ends):
+        if out[0] and out[2][-1][0] and re.search(r"[^\W\d_]-$", out[0][-1]) and re.match(r"[^\W\d_]", t):
+            out[0][-1] += SOFT + t; out[2][-1] = (e[0], e[1]) if e[0] else (False, False)
+        else:
+            out[0].append(t); out[1].append(s); out[2].append(e)
+    return out
+
+
+def hard(t):
+    """A cut word as if it were never cut."""
+    return t.replace("-" + SOFT, "")
+
+
+def known(tok, lex):
+    parts = [p for p in re.split(r"[-—]", re.sub(r"[^A-Za-zà-ÿ'\-—]", "", tok).strip("'")) if p]
+    return all(p.lower() in lex or re.sub(r"(n't|'(s|ll|d|re|ve|t|m)?)$", "", p.lower()) in lex for p in parts)
+
+
+def score(reading, lex):
+    """How much a reading looks like print: all words known, no stray marks."""
+    reading = [re.sub(r"…+", "", t) or "—" for t in reading]
+    odd = sum(1 for t in reading if re.search(r"[^\w'\".,;:!?()\[\]—\-&$£*]", t) or re.search(r"[a-z][A-Z]|\w[\"!?;:]\w|[A-Za-z]\d|\d[A-Za-z]", t)
+              or (len(t) == 1 and t not in "aAIO—&*" and not t.isdigit()))
+    return (sum(known(t, lex) for t in reading) - len(reading) - odd, )
+
+
+def vote_page(base, others, lex, log, loose=()):
+    """Rule 3. base/others: token lists. -> [(token, index in base or None)]."""
+    kb = [key(t) for t in base]
+    maps = []
+    for o in others:
+        m = {}
+        for a, b, n in difflib.SequenceMatcher(None, kb, [key(t) for t in o], autojunk=False).get_matching_blocks():
+            for k in range(n):
+                m[a + k] = b + k
+        maps.append(m)
+    raw = base
+    base, others = [hard(t) for t in base], [[hard(t) for t in o] for o in others]
+    anchor = [i for i in range(len(base)) if all(i in m and o[m[i]] == base[i] for m, o in zip(maps, others))]
+    out, prev = [], -1
+    for a in anchor + [len(base)]:
+        reads = [base[prev + 1:a]]
+        for m, o in zip(maps, others):
+            lo = m[prev] + 1 if prev >= 0 else 0
+            hi = m[a] if a < len(base) else len(o)
+            reads.append(o[lo:hi])
+        if any(reads):
+            for k in loose:                              # a copy that lost its points votes on the words only
+                mine = [key(t) for t in reads[k] if re.search(r"\w", t)]
+                twin = [r for j, r in enumerate(reads) if j not in loose and [key(t) for t in r if re.search(r"\w", t)] == mine]
+                reads[k] = twin[0] if twin else None
+            reads = [r for r in reads if r is not None]
+            pick, how = settle([tuple(r) for r in reads], lex)
+            log[how] += 1
+            if how == "unsettled":
+                log.setdefault("places", []).append([" ".join(r) for r in reads]) if isinstance(log, dict) else None
+            same = len(pick) == len(reads[0])
+            for k, t in enumerate(pick):
+                idx = prev + 1 + k if same else (prev + 1 + difflib_index(reads[0], pick, k))
+                out.append((t, idx))
+        if a < len(base):
+            out.append((base[a], a))
+        prev = a
+    return [(raw[i] if 0 <= i < len(raw) and hard(raw[i]) == t else t, i) for t, i in out]
+
+
+def difflib_index(src, pick, k):
+    for a, b, n in difflib.SequenceMatcher(None, [key(t) for t in src], [key(t) for t in pick], autojunk=False).get_matching_blocks():
+        if b <= k < b + n:
+            return a + k - b
+    return min(k, max(0, len(src) - 1)) if src else -10 ** 6
+
+
+def settle(reads, lex):
+    longest = max(reads, key=len)
+    if len(longest) >= 6 and sum(known(t, lex) for t in longest) > 0.8 * len(longest):
+        reads = [r for r in reads if 2 * len(r) >= len(longest)]     # a copy that lost whole lines has no vote on them
+    n = collections.Counter(reads)
+    top = n.most_common()
+    if len(top) == 1:
+        return top[0][0], "agreed"
+    if top[0][1] > top[1][1]:
+        return top[0][0], "voted"
+    tied = [r for r, c in top if c == top[0][1]]
+    if top[0][1] == 1 and len(reads) > 2:                # no two copies agree on the whole: token by token
+        size = collections.Counter(len(r) for r in reads).most_common(1)[0]
+        same = [r for r in reads if len(r) == size[0]]
+        if size[1] > 1 and size[0] > 1:
+            got, how = [], "voted"
+            for col in zip(*same):
+                t, h = settle([(c,) for c in col], lex)
+                got.append(t[0] if t else ""); how = h if h == "unsettled" else how
+            return tuple(t for t in got if t), how
+    best = max(score(r, lex) for r in tied)
+    good = [r for r in tied if score(r, lex) == best]
+    if len(good) == 1:
+        return good[0], "word list"
+    if len({tuple(key(t) for t in r) for r in good}) == 1:   # only points or case differ
+        return min(good, key=lambda r: (len("".join(r)), good.index(r))), "points"
+    return good[0], "unsettled"
+
+
+def curly(s):
+    s = re.sub(r"(?<=\S)'\"(?=[\s,.;:!?)—]|$)", "’”", s)
+    s = re.sub(r"(?<=[^\s(\[])\"(?=[\s,.;:!?)]|$)", "”", s)
+    s = re.sub(r'(^|[\s(\[—])(\'?)"', lambda m: m.group(1) + ("‘" if m.group(2) else "") + "“", s)
+    s = re.sub(r'(“)\'', r"\1‘", s)
+    s = s.replace('"', "”")
+    s = re.sub(r"(^|[\s(\[—“])'(?=(?:tis|twas|twere|twill|em|til|cause|bout|round|neath|gainst)\b)", r"\1’", s, flags=re.I)
+    s = re.sub(r"(^|[\s(\[—“])'(?=\w)", r"\1‘", s)
+    return s.replace("'", "’")
+
+
+def load_lex():
+    with open(os.path.join(COPIES, "words_alpha.txt"), encoding="utf-8") as f:
+        return {w.strip() for w in f} - {c for c in "bcdefghjklmnpqrstuvwxyz"}
+
+
+def build(slug, cfg, lex=None, verbose=False):
+    lex = lex or load_lex()
+    titles = [re.sub(r"[^a-z]", "", s.lower()) for s in [re.sub(r" *\(\d{4}\)", "", cfg["title"]), *cfg.get("heads", []),
+              *(re.sub(r"^(Chapter|Part) [^:]*: ", "", c[1]) for c in cfg["chapters"])]]
+    copies = []
+    for ident, fn, sha in cfg["copies"]:
+        p = os.path.join(COPIES, ident + ".xml")
+        got = hashlib.sha256(open(p, "rb").read()).hexdigest()
+        if sha and got != sha:
+            raise SystemExit(f"{slug}: {ident} is not the pinned file ({got})")
+        copies.append([strip_furniture(r, cfg.get("head"), titles) for r in read_copy(p, list(cfg.get("everywhere", {}).items()))])
+    first, last = cfg["leaves"]
+    skip = set(cfg.get("skip", []))
+    use = [l for l in range(first, last + 1) if l not in skip and len(copies[0][l]) > 3]
+    base = {l: flat(copies[0][l], cfg) for l in use}
+    side = []                                            # per copy: {base leaf: (tokens, starts, ends)}
+    for c in copies[1:]:
+        m = pair(copies[0], c)
+        if sum(l in m for l in use) >= 0.8 * len(use):
+            side.append({l: flat(c[m[l]], cfg) for l in use if l in m})
+        else:
+            allc = [flat(r, cfg) for r in c if r]
+            run = [sum((f[k] for f in allc), []) for k in range(3)]
+            side.append({l: tuple(r[a:b] for r in run) for l, (a, b) in spans({l: base[l][0] for l in use}, run[0]).items()})
+    log = {k: 0 for k in ("agreed", "voted", "word list", "points", "unsettled")}
+    log["places"], log["lost"] = [], []
+    notes, where = [], []
+    stream, alone = [], []      # (token, leaf, line start, indent, line end, short, verse?)
+    for leaf in range(first, last + 1):
+        rows = copies[0][leaf]
+        if leaf in skip or not rows:
+            continue
+        b, bs, be = flat(rows, cfg)
+        foot = len(b)
+        if cfg.get("notes"):
+            foot = sum(len(l.toks) for l in rows[:small_type(rows)])
+            foot -= sum(1 for t in b[:foot] if SOFT in t)
+        here = [k for k, s in enumerate(side) if leaf in s]
+        others = [side[k][leaf] for k in here]
+        loose = [n + 1 for n, k in enumerate(here) if cfg["copies"][k + 1][0] in cfg.get("loose", [])]
+        if not others:
+            alone.append(leaf)
+        votes = collections.defaultdict(list)
+        for i, (st, ind) in enumerate(bs):
+            if st: votes[i].append(ind)
+        for o, os_, _ in others:
+            for a, j, n in difflib.SequenceMatcher(None, [key(t) for t in b], [key(t) for t in o], autojunk=False).get_matching_blocks():
+                for k in range(n):
+                    if bs[a + k][0] and os_[j + k][0]: votes[a + k].append(os_[j + k][1])
+        before = len(stream)
+        res = vote_page(b, [o[0] for o in others], lex, log, loose)
+        seen = set()
+        for t, i in res:
+            if not 0 <= i < len(b) or i in seen:
+                stream.append([t, leaf, False, False, False, False]); continue
+            seen.add(i)
+            v = votes.get(i, [])
+            stream.append([t, leaf, bs[i][0], bool(v) and sum(v) * 2 >= len(v), be[i][0], be[i][1]])
+            if i < foot: body_end = len(stream)
+        notes += [[s[0] for s in stream[body_end:]]] if foot < len(b) else []
+        where += [leaf] if foot < len(b) else []
+        if foot < len(b): del stream[body_end:]
+        # a run of three words two copies print and the page built from them does not
+        made = {tuple(x) for x in threes([hard(s[0]) for s in stream[before:]] + (notes[-1] if foot < len(b) else []))}
+        sets = [{tuple(x) for x in threes([hard(x) for x in toks])} for toks in [b] + [o[0] for o in others]]
+        seen2 = collections.Counter(x for s in sets for x in s)
+        lost = [x for x, c in seen2.items() if c * 2 > len(sets) and c > 1 and x not in made]
+        if lost: log["lost"].append((leaf, len(lost), [" ".join(x) for x in lost[:6]]))
+    joined = []                                          # a word cut by the foot of a page
+    for s in stream:
+        if joined and joined[-1][1] != s[1] and re.search(r"[^\W\d_]-$", joined[-1][0]) and re.match(r"[a-z]", s[0]):
+            joined[-1][0] += SOFT + s[0]
+            s = None
+        if s: joined.append(s)
+    stream = joined
+    for s in list(stream):                               # rule 7
+        m = re.fullmatch(r"([\"'(]*)([A-Za-z']+?)([.,;:!?\"')]*)", s[0])
+        if m and not known(m.group(2), lex) and m.group(2)[1:].islower():
+            w = m.group(2)
+            cuts = {(w[:k], w[k:]) for k in range(1, len(w)) if (w[:k].lower() in SMALL and len(w) - k > 1 and w[k:] in lex) or (w[k:] in SMALL and w[:k].lower() in lex and k > 1)}
+            if len(cuts) == 1:
+                a, b = cuts.pop(); i = stream.index(s)
+                stream[i:i + 1] = [[m.group(1) + a, *s[1:4], False, False], [b + m.group(3), s[1], False, False, s[4], s[5]]]
+                log["run together"] = log.get("run together", 0) + 1
+    missing = []
+    for leaf, wrong, right in cfg.get("fix", []):        # rule 6
+        toks = wrong.split()
+        at = [i for i in range(len(stream)) if stream[i][1] == leaf and [hard(s[0]) for s in stream[i:i + len(toks)]] == toks]
+        if len(at) != 1:
+            missing.append(f"fix {leaf} {wrong!r} found {len(at)} times"); continue
+        new = right.split(); old = stream[at[0]:at[0] + len(toks)]
+        stream[at[0]:at[0] + len(toks)] = [[t] + old[max(0, len(old) - len(new) + k)][1:] for k, t in enumerate(new)]
+    if missing:
+        raise SystemExit(f"{slug}: " + "; ".join(missing))
+    for leaf, label, *opening in cfg["chapters"]:        # the ornamental first letter, which no OCR reads
+        if opening:
+            at = next(i for i, s in enumerate(stream) if s[1] == leaf)
+            words = opening[0].split()
+            end = next((i for i in range(at, at + 40) if key(stream[i][0]) == key(words[-1]) and i - at >= len(words) - 2), None)
+            if end is None:
+                raise SystemExit(f"{slug}: leaf {leaf} does not open with {opening[0]!r}: {[s[0] for s in stream[at:at + 14]]}")
+            stream[at:end + 1] = [[w, leaf, k == 0, k == 0, False, False] for k, w in enumerate(words)]
+    log["odd"] = []
+    for i, s in enumerate(stream):
+        w = s[0]
+        if score((hard(w),), lex)[0] < 0 and not (w[:1].isupper() and w.isalpha() and len(w) > 2) and not (SOFT in w) and not re.fullmatch(r"[\"'(]*\d+[.,;:?!)'\"]*|[A-Z][A-Za-z]+(-[A-Z]?[a-z]+)*('s)?[.,;:?!'\"]*", w):
+            log["odd"].append((s[1], " ".join(hard(x[0]) for x in stream[max(0, i - 4):i + 5])))
+    hyph = collections.Counter(re.sub(r"^\W+|\W+$", "", s[0]).lower() for s in stream if "-" in s[0].strip("-") and SOFT not in s[0])
+    plain = collections.Counter(key(s[0]) for s in stream if "-" not in s[0])
+    chapters = {c[0]: c[1] for c in cfg["chapters"]}
+    units, label, n, cur, lines, counts = [], None, 0, [], [], collections.Counter()
+    def close():
+        nonlocal cur, n
+        if not cur: return
+        verse = len(cur) > 1 and (n or cfg.get("poems")) and all(l[1] for l in cur) and sum(l[2] for l in cur) >= len(cur) - 1
+        text, glue = "", False
+        for toks, _, _ in cur:
+            if verse and text: text += " / "; glue = True
+            for t in toks:
+                if t == "—": text += "—"; glue = True; continue
+                text += t if glue or not text else " " + t
+                glue = False
+        cur = []
+        n += 1
+        units.append({"id": f"{slug}:{counts['ch']}.{n}", "ref": f"{label}, par. {n}", "text": text})
+    pos = 0
+    for leaf, grp in groupby_leaf(stream):
+        if leaf in chapters:
+            close(); label = chapters[leaf]; counts["ch"] += 1; n = 0
+        lines = []
+        for s in grp:
+            if s[2] or not lines: lines.append([[], s[3], False])
+            lines[-1][0].append(s[0]); lines[-1][2] = s[5] if s[4] else lines[-1][2]
+        for k, (toks, ind, short) in enumerate(lines):
+            run = ind and cur and cur[-1][1] and cur[-1][2] and (short or len(cur) > 1) and len(cur[0][0]) > 1 and cfg.get("verse", True) \
+                and not re.search(r"[.!?][\"']?$", cur[-1][0][-1]) 
+            # an indented line after one that runs on is a line set beside an ornamental initial, not a paragraph
+            open_ = cur and not cur[-1][1 + 1] and not re.search(r"[.!?:;][\"')\]*]*$|^—$", cur[-1][0][-1])
+            if (ind and not run and not open_) or not cur: close()
+            cur.append((toks, ind, short))
+    close()
+    for u in units:                                       # rule 5
+        def join(m):
+            a, b = m.group(1), m.group(2)
+            whole, solid = (a + "-" + b).lower(), (a + b).lower()
+            keep = hyph[whole] > 0 and not plain[solid] or (solid not in lex and not plain[solid] and a.lower() in lex and b.lower() in lex)
+            return a + "-\x00" + b if keep else a + b
+        u["text"] = re.sub(r"([\wà-ÿ]+)-\x01([\wà-ÿ]+)", join, u["text"]).replace("\x00", "").replace(SOFT, "")
+        if cfg.get("long_dash"):                         # speech broken off: the long dash no OCR saw leaves a gap before the quotation mark
+            u["text"] = re.sub(r"(?<=[\w,]) \"(?=\s|$)", '—"', u["text"])
+        u["text"] = curly(re.sub(r"\s+([,;:.!?])", r"\1", u["text"]))
+    words = sum(len(u["text"].split()) for u in units)
+    bad = collections.Counter(w for u in units for w in re.findall(r"[A-Za-zà-ÿ’]+", u["text"]) if w[0].islower() and not known(w.replace("’", "'"), lex))
+    log.update(words=words, unknown=sum(bad.values()), one_copy_only=alone)
+    return units, log, bad
+
+
+def threes(toks):
+    k = [key(t) for t in toks if re.search(r"\w", t)]
+    return [k[i:i + 3] for i in range(len(k) - 2)]
+
+
+def groupby_leaf(stream):
+    import itertools
+    return [(k, list(g)) for k, g in itertools.groupby(stream, key=lambda s: s[1])]
+
+
+def document(slug, cfg, units, log):
+    how = (f"{len(cfg['copies'])} copies of the same printing voted word by word" if len(cfg["copies"]) > 1 else "ONE copy's OCR, with nothing to vote against")
+    return {"slug": slug, "title": cfg["title"], "author": cfg["author"],
+            "source": {"format": "voted-scans", "archive_id": cfg["copies"][0][0], "copies": [c[0] for c in cfg["copies"]],
+                       "printing": cfg["printing"], "tool": "canon-corpus/pipeline/vote_scans.py"},
+            "scheme": {"apparatus": f"{how}: {log['voted']} places settled by a majority, {log['word list']} by a word list, "
+                                    f"{log['points']} differ only in points or capitals, {log['unsettled']} left as the first copy reads. "
+                                    "Running heads and folios removed. " + cfg.get("left_out", "Pictures are not carried."),
+                       "honesty": "Not proofread by eye against the page. " + cfg.get("honesty", "Chapter and paragraph are this printing's own.")},
+            "units": units}
+
+
+def pack(doc):
+    raw = (json.dumps(doc, ensure_ascii=False, indent=0) + "\n").encode("utf-8")
+    buf = io.BytesIO()
+    with gzip.GzipFile(fileobj=buf, mode="wb", mtime=0, filename="") as g:
+        g.write(raw)
+    return raw, buf.getvalue()
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    books = json.load(open(CONFIG, encoding="utf-8"))["books"]
+    if not args: sys.exit(__doc__)
+    slugs = list(books) if args[0] == "all" else args
+    os.makedirs(COPIES, exist_ok=True)
+    if "--fetch" in sys.argv:
+        get = lambda url, dest: os.path.exists(dest) or os.replace(urllib.request.urlretrieve(url, dest + ".part")[0], dest)
+        get(WORDS_URL, os.path.join(COPIES, "words_alpha.txt"))
+        for s in slugs:
+            for ident, fn, sha in books[s]["copies"]:
+                get("https://archive.org/download/" + ident + "/" + urllib.parse.quote(fn or ident + "_djvu.xml"), os.path.join(COPIES, ident + ".xml"))
+                print(s, ident, hashlib.sha256(open(os.path.join(COPIES, ident + ".xml"), "rb").read()).hexdigest())
+        return
+    lex, bad = load_lex(), 0
+    for s in slugs:
+        units, log, odd = build(s, books[s], lex)
+        raw, gz = pack(document(s, books[s], units, log))
+        dest = os.path.join(OUT, s + ".unscanned.json.gz")
+        print(f"{s}: {len(units)} units, {log['words']} words; " + ", ".join(f"{k} {log[k]}" for k in ("voted", "word list", "points", "unsettled", "unknown")),
+              "one copy only:", log["one_copy_only"], hashlib.sha256(raw).hexdigest())
+        if "--report" in sys.argv:
+            for p in log["places"]: print("   ", p)
+            for p in log["lost"]: print("  lost", *p)
+            for p in log["odd"]: print("  odd", *p)
+        elif "--check" in sys.argv:
+            same = os.path.exists(dest) and gzip.open(dest).read() == raw
+            print("   ", "same" if same else "DIFFERS"); bad += not same
+        else:
+            open(dest, "wb").write(gz)
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()
